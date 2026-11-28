@@ -1,1 +1,56 @@
-{"updated": 0, "events": []}
+{
+ "updated": 1795889961,
+ "airports": {
+  "KARB": {
+   "name": "Ann Arbor Municipal",
+   "lat": 42.223,
+   "lon": -83.7456,
+   "elev": 839,
+   "code": "KARB"
+  },
+  "KYIP": {
+   "name": "Willow Run (Ypsilanti)",
+   "lat": 42.2379,
+   "lon": -83.5304,
+   "elev": 716,
+   "code": "KYIP"
+  }
+ },
+ "errors": [
+  "opensky KYIP arrival: HTTP Error 403: "
+ ],
+ "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a77446",
+   "reg": "N58HH",
+   "callsign": "N58HH",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a77446-1795889961",
+   "kind": "arrival",
+   "time": 1795889961,
+   "last_seen": 1795889961
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a5310d",
+   "reg": "N4333J",
+   "callsign": "N4333J",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a5310d-1795889961",
+   "kind": "departure",
+   "time": 1795889961,
+   "last_seen": 1795889961
+  }
+ ]
+}

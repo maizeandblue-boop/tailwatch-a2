@@ -146,7 +146,7 @@ def poll_airports(now, events, by_id, state, errors):
             continue
         for ac in resp.get("ac", []):
             hit = classify(ac, ap)
-            if not hit:
+            if not hit or not hit[0]:
                 continue
             kind, agl = hit
             hexid = ac.get("hex", "").lower()
@@ -409,6 +409,7 @@ def cycle(state, flights):
             e.update(b)
     if os.environ.get("OPENSKY_CLIENT_ID"):
         opensky_origins(now, events, state, errors)
+    events[:] = [e for e in events if e.get("kind")]
     cutoff = now - KEEP_DAYS * 86400
     flights["events"] = sorted((e for e in events if e["time"] >= cutoff), key=lambda e: -e["time"])
     state["seen"] = {k: v for k, v in state.get("seen", {}).items() if now - v["t"] < DEDUP_SEC * 2}

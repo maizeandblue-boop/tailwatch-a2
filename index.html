@@ -338,13 +338,13 @@ body{margin:0}
 
   function dirText(dir,pt){ return "the "+dir+(pt&&pt.near?" (first seen near "+pt.near+(pt.region?", "+pt.region:"")+")":""); }
   function otherText(f){
-    if(f.kind==="ground") return "Seen on the ground";
+    if(f.kind==="ground") return f.other?"Arrived from "+cityOf(f.other)+" (seen parked)":"Seen parked here; origin city added overnight";
     if(f.local) return "Local flight, "+(f.kind==="arrival"?"took off from here earlier":"came back here");
     if(f.other) return (f.kind==="arrival"?"From ":"To ")+cityOf(f.other)+(f.other_guess?" (likely)":"");
-    if(f.kind==="arrival"&&f.from_dir) return "From "+dirText(f.from_dir,f.entry);
-    if(f.kind==="departure"&&f.to_dir) return "Headed "+f.to_dir+", out of range";
-    if(f.kind==="arrival") return "Origin not tracked (logged before full tracking began)";
-    return (Date.now()-f.t<10*3600e3)?"Following it to its destination":"Destination unknown";
+    if(f.kind==="arrival"&&f.from_dir) return "From "+dirText(f.from_dir,f.entry)+"; city added overnight";
+    if(f.kind==="departure"&&f.to_dir) return "Headed "+f.to_dir+"; destination added overnight";
+    if(f.kind==="arrival") return "Origin city added overnight from the daily flight archive";
+    return (Date.now()-f.t<10*3600e3)?"Following it to its destination":"Destination added overnight from the daily flight archive";
   }
 
   function detail(f){

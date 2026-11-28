@@ -388,7 +388,11 @@ def opensky_origins(now, events, state, errors):
                         break
 
 
+BACKFILL = {}
+
+
 def cycle(state, flights):
+    BACKFILL.update(load(os.path.join(DATA, "backfill.json"), {}))
     now = int(time.time())
     events = flights["events"]
     by_id = {e["id"]: e for e in events}
@@ -399,6 +403,10 @@ def cycle(state, flights):
     poll_airports(now, events, by_id, state, errors)
     follow_departures(now, by_id, state, errors)
     assign_origins(now, events, state)
+    for e in events:   # results from backfill.py (daily history archive)
+        b = BACKFILL.get(e["id"])
+        if b and not e.get("other"):
+            e.update(b)
     if os.environ.get("OPENSKY_CLIENT_ID"):
         opensky_origins(now, events, state, errors)
     cutoff = now - KEEP_DAYS * 86400
@@ -420,6 +428,9 @@ def publish():
     """Commit and push data/flights.json (used when running inside GitHub Actions)."""
     import subprocess
     run = lambda *a: subprocess.run(a, cwd=ROOT, capture_output=True, text=True)
+    run("git", "stash", "-q")
+    run("git", "pull", "--rebase", "-q")
+    run("git", "stash", "pop", "-q")
     run("git", "add", "data/flights.json")
     if run("git", "diff", "--cached", "--quiet").returncode == 0:
         return

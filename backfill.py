@@ -1,0 +1,163 @@
+#!/usr/bin/env python3
+"""Fill in missing origins/destinations from adsb.lol's published daily history.
+
+adsb.lol publishes each day's full flight traces as GitHub releases in
+adsblol/globe_history_<year> (the sanctioned way to get history in bulk).
+For each logged flight that still lacks an origin (arrivals, planes first seen
+on the ground) or a destination (departures), this downloads that day's archive
+once, pulls out just those planes' traces, and finds the airport where the
+plane was last on the ground before landing here, or first on the ground after
+leaving. Results go to data/backfill.json, which collector.py merges in.
+"""
+import gzip
+import io
+import json
+import math
+import os
+import re
+import subprocess
+import sys
+import tarfile
+import time
+import urllib.request
+from datetime import datetime, timedelta, timezone
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, ROOT)
+import collector as C  # noqa: E402
+
+OUT = os.path.join(ROOT, "data", "backfill.json")
+UA = {"User-Agent": "tailwatch-backfill/1.0", "Accept": "application/vnd.github+json"}
+if os.environ.get("GITHUB_TOKEN"):
+    UA["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
+
+
+def gh(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+        return json.load(r)
+
+
+def release_for(day):
+    """Find the release for a UTC date (tags look like v2026.11.27-planes-readsb-prod-0)."""
+    stamp = day.strftime("%Y.%m.%d")
+    page = 1
+    while page <= 5:
+        rels = gh(f"https://api.github.com/repos/adsblol/globe_history_{day.year}/releases?per_page=30&page={page}")
+        if not rels:
+            break
+        for r in rels:
+            if stamp in r["tag_name"] and "prod" in r["tag_name"] and r.get("assets"):
+                return r
+        page += 1
+    return None
+
+
+def stream_traces(release, wanted):
+    """Download the release's tar (split across assets) and return {hex: trace dict} for wanted hexes."""
+    assets = sorted(release["assets"], key=lambda a: a["name"])
+    names = [a["name"] for a in assets]
+    print("assets:", names, flush=True)
+    urls = [a["browser_download_url"] for a in assets if re.search(r"\.tar(\.[a-z]{2})?$|\.tar\.\w+$", a["name"]) or len(assets) == 1]
+    if not urls:
+        urls = [a["browser_download_url"] for a in assets]
+    # concatenate parts with curl into tar's stdin; let Python read the stream
+    cmd = "set -o pipefail; " + " && ".join(f"curl -sfL '{u}'" for u in urls)
+    proc = subprocess.Popen(["bash", "-c", "{ " + cmd + "; }"], stdout=subprocess.PIPE)
+    found = {}
+    pat = re.compile(r"trace_full_(~?[0-9a-f]{6})\.json$")
+    with tarfile.open(fileobj=proc.stdout, mode="r|*") as tf:
+        for m in tf:
+            mm = pat.search(m.name)
+            if not mm or mm.group(1) not in wanted:
+                continue
+            raw = tf.extractfile(m).read()
+            if raw[:2] == b"\x1f\x8b":
+                raw = gzip.decompress(raw)
+            found[mm.group(1)] = json.loads(raw)
+            if len(found) == len(wanted):
+                break
+    proc.kill()
+    return found
+
+
+def points(trace):
+    base = trace.get("timestamp", 0)
+    for p in trace.get("trace", []):
+        t, lat, lon, alt = base + p[0], p[1], p[2], p[3]
+        gs = p[4] if len(p) > 4 else None
+        yield t, lat, lon, alt, gs
+
+
+def on_ground_at(lat, lon, alt, gs):
+    low = alt == "ground" or (isinstance(alt, (int, float)) and alt < 9000 and (gs or 0) < 160)
+    return C.nearest_airport(lat, lon, C.LOW_FIELD_NM) if low else None
+
+
+def origin_from(trace, t_arr):
+    """Last airport (not KARB/KYIP) the plane was on or near the ground at before t_arr."""
+    best = None
+    for t, lat, lon, alt, gs in points(trace):
+        if t > t_arr - 300:
+            break
+        a = on_ground_at(lat, lon, alt, gs)
+        if a and a[0] not in C.AIRPORTS:
+            best = (a, t)
+    return best
+
+
+def dest_from(trace, t_dep):
+    for t, lat, lon, alt, gs in points(trace):
+        if t < t_dep + 600:
+            continue
+        a = on_ground_at(lat, lon, alt, gs)
+        if a and a[0] not in C.AIRPORTS:
+            return (a, t)
+    return None
+
+
+def main():
+    flights = C.load(C.FLIGHTS, {"events": []})
+    done = C.load(OUT, {})
+    now = time.time()
+    by_day = {}
+    for e in flights["events"]:
+        if e["id"] in done or e.get("other") or e.get("local"):
+            continue
+        if e["kind"] not in ("arrival", "ground", "departure"):
+            continue
+        day = datetime.fromtimestamp(e["time"], timezone.utc).date()
+        if (datetime.now(timezone.utc).date() - day).days < 1:
+            continue  # that day's archive isn't published until after midnight UTC
+        by_day.setdefault(day, []).append(e)
+    days = sorted(set(by_day) | {d - timedelta(days=1) for d in by_day}, reverse=True)
+    for day in days:
+        # this day's flights, plus the next day's still-unresolved arrivals (trips that started yesterday)
+        evs = by_day.get(day, []) + [x for x in by_day.get(day + timedelta(days=1), []) if x["kind"] != "departure"]
+        evs = [x for x in evs if x["id"] not in done]
+        if not evs:
+            continue
+        rel = release_for(day)
+        if not rel:
+            print(f"{day}: no archive published yet", flush=True)
+            continue
+        wanted = {x["hex"] for x in evs}
+        print(f"{day}: {rel['tag_name']} looking for {len(wanted)} planes", flush=True)
+        traces = stream_traces(rel, wanted)
+        print(f"{day}: found {len(traces)} traces", flush=True)
+        for x in evs:
+            tr = traces.get(x["hex"])
+            if not tr:
+                continue
+            hit = dest_from(tr, x["time"]) if x["kind"] == "departure" else origin_from(tr, x["time"])
+            if hit:
+                a, t = hit
+                done[x["id"]] = {"other": C.place(a[0]), "other_time": int(t), "other_src": "history"}
+                print(f"  {x.get('reg') or x['hex']} {x['kind']} -> {a[0]} {a[2]}", flush=True)
+        with open(OUT, "w") as f:
+            json.dump(done, f, indent=1)
+    with open(OUT, "w") as f:
+        json.dump(done, f, indent=1)
+
+
+if __name__ == "__main__":
+    main()

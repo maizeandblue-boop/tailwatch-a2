@@ -1,0 +1,34 @@
+name: Backfill origins from history
+
+# adsb.lol publishes each day's traces shortly after midnight UTC.
+on:
+  schedule:
+    - cron: "30 3 * * *"
+    - cron: "30 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: backfill
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Find origins in the daily archive
+        run: python3 backfill.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Save results
+        run: |
+          git config user.name "flight-watch-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/backfill.json 2>/dev/null || exit 0
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -qm "Backfill flight origins"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

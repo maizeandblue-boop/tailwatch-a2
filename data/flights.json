@@ -1,5 +1,5 @@
 {
- "updated": 1795905480,
+ "updated": 1795905780,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -17,6 +17,8 @@
   }
  },
  "errors": [
+  "wide scan: HTTP Error 429: Too Many Requests",
+  "national scan: 14/14 type lookups failed",
   "KARB: HTTP Error 429: Too Many Requests",
   "KYIP: HTTP Error 429: Too Many Requests",
   "track a75757: HTTP Error 429: Too Many Requests",

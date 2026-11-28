@@ -1,5 +1,5 @@
 {
- "updated": 1795902118,
+ "updated": 1795902418,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,29 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ad73df",
+   "reg": "N966QS",
+   "callsign": "EJA966",
+   "type": "C68A",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ad73df-1795902238",
+   "kind": "arrival",
+   "time": 1795902238,
+   "last_seen": 1795902418,
+   "from_dir": "west",
+   "entry": {
+    "lat": 42.27,
+    "lon": -87.83,
+    "near": "Chicago/Prospect Heights/Wheeling",
+    "region": "IL"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a75757",
@@ -126,7 +149,7 @@
    "id": "KARB-ab5b62-1795900138",
    "kind": "ground",
    "time": 1795900138,
-   "last_seen": 1795901578
+   "last_seen": 1795902418
   },
   {
    "airport": "KYIP",

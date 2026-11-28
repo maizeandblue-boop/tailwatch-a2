@@ -1,5 +1,5 @@
 {
- "updated": 1795902418,
+ "updated": 1795902718,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a06094",
+   "reg": "N123TV",
+   "callsign": "N123TV",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a06094-1795902658",
+   "kind": "arrival",
+   "time": 1795902658,
+   "last_seen": 1795902718
+  },
+  {
+   "airport": "KARB",
+   "hex": "ab5b62",
+   "reg": "N8305A",
+   "callsign": "N8305A",
+   "type": "RV12",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab5b62-1795900138",
+   "kind": "departure",
+   "time": 1795902478,
+   "last_seen": 1795902718
+  },
   {
    "airport": "KYIP",
    "hex": "ad73df",
@@ -136,22 +168,6 @@
    "last_seen": 1795900438
   },
   {
-   "airport": "KARB",
-   "hex": "ab5b62",
-   "reg": "N8305A",
-   "callsign": "N8305A",
-   "type": "RV12",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-ab5b62-1795900138",
-   "kind": "ground",
-   "time": 1795900138,
-   "last_seen": 1795902418
-  },
-  {
    "airport": "KYIP",
    "hex": "ad563d",
    "reg": "N959BP",
@@ -165,7 +181,16 @@
    "id": "KYIP-ad563d-1795900018",
    "kind": "departure",
    "time": 1795900018,
-   "last_seen": 1795900018
+   "last_seen": 1795900018,
+   "other": {
+    "code": "KMKE",
+    "name": "General Mitchell International Airport",
+    "city": "Milwaukee",
+    "region": "WI",
+    "lat": 42.9472,
+    "lon": -87.8966
+   },
+   "other_time": 1795902478
   },
   {
    "airport": "KARB",

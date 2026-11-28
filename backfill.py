@@ -136,14 +136,25 @@ def main():
         if (datetime.now(timezone.utc).date() - day).days < 1:
             continue  # that day's archive isn't published until after midnight UTC
         by_day.setdefault(day, []).append(e)
-    days = sorted(set(by_day) | {d - timedelta(days=1) for d in by_day}, reverse=True)
-    for day in days:
-        # this day's flights, plus the next day's still-unresolved arrivals (trips that started yesterday)
-        evs = by_day.get(day, []) + [x for x in by_day.get(day + timedelta(days=1), []) if x["kind"] != "departure"]
+    today = datetime.now(timezone.utc).date()
+    plan = []   # pass 1: each flight's own day; pass 2: arrivals in the day before, departures in the day after
+    for day in sorted(by_day, reverse=True):
+        plan.append((day, by_day[day]))
+    for day in sorted(by_day, reverse=True):
+        prev = [x for x in by_day[day] if x["kind"] != "departure"]
+        nxt = [x for x in by_day[day] if x["kind"] == "departure"]
+        if prev:
+            plan.append((day - timedelta(days=1), prev))
+        if nxt and day + timedelta(days=1) < today:
+            plan.append((day + timedelta(days=1), nxt))
+    releases = {}
+    for day, evs in plan:
         evs = [x for x in evs if x["id"] not in done]
         if not evs:
             continue
-        rel = release_for(day)
+        if day not in releases:
+            releases[day] = release_for(day)
+        rel = releases[day]
         if not rel:
             print(f"{day}: no archive published yet", flush=True)
             continue

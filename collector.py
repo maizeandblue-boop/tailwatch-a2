@@ -38,6 +38,10 @@ TRACK_MAX_SEC = 10 * 3600       # stop following a departure after this long
 LOST_LOW_FT = 5000              # if a plane vanishes below this, it probably landed nearby
 LANDED_NM = 6                   # nearest airport must be within this to count as the destination
 OPENSKY_EVERY = 3600
+WIDE_NM = 250                   # watch every plane within this radius to learn where arrivals took off
+TRAIL_KEEP_SEC = 12 * 3600
+LOW_FT = 3500                   # below this (MSL) and near a field = on approach or just departed
+LOW_FIELD_NM = 4
 
 BIZJETS = {
     "C25A", "C25B", "C25C", "C25M", "C500", "C501", "C510", "C525", "C526", "C550", "C551",
@@ -175,7 +179,7 @@ def follow_departures(now, by_id, state, errors):
     track = state.setdefault("track", {})
     for hexid, t in list(track.items()):
         ev = by_id.get(t["id"])
-        if not ev or ev.get("other"):
+        if not ev or ev.get("other") or ev.get("local"):
             track.pop(hexid, None)
             continue
         try:
@@ -195,6 +199,9 @@ def follow_departures(now, by_id, state, errors):
                     ev["other"] = place(a[0])
                     ev["other_time"] = now
                     track.pop(hexid)
+                elif a and a[0] in AIRPORTS and now - t["since"] > 900:
+                    ev["local"] = True
+                    track.pop(hexid)
             continue
         last = t.get("last")
         if last and isinstance(last[2], (int, float)) and last[2] < LOST_LOW_FT and now - last[3] > 900:
@@ -204,8 +211,103 @@ def follow_departures(now, by_id, state, errors):
                 ev["other_time"] = last[3]
                 ev["other_guess"] = True
             track.pop(hexid)
+        elif last and isinstance(last[2], (int, float)) and now - last[3] > 900:
+            # vanished at altitude: left coverage; record the direction it was heading
+            h = AIRPORTS[ev["airport"]]
+            if nm(h["lat"], h["lon"], last[0], last[1]) > 40:
+                ev["to_dir"] = bearing_word(h["lat"], h["lon"], last[0], last[1])
+                ev["exit"] = {"lat": round(last[0], 3), "lon": round(last[1], 3)}
+            if now - t["since"] > TRACK_MAX_SEC:
+                track.pop(hexid)
         elif now - t["since"] > TRACK_MAX_SEC:
             track.pop(hexid)
+
+
+def bearing_word(lat1, lon1, lat2, lon2):
+    """Compass direction of point 2 as seen from point 1."""
+    p = math.pi / 180
+    y = math.sin((lon2 - lon1) * p) * math.cos(lat2 * p)
+    x = math.cos(lat1 * p) * math.sin(lat2 * p) - math.sin(lat1 * p) * math.cos(lat2 * p) * math.cos((lon2 - lon1) * p)
+    b = (math.degrees(math.atan2(y, x)) + 360) % 360
+    return ["north", "northeast", "east", "southeast", "south", "southwest", "west", "northwest"][int((b + 22.5) // 45) % 8]
+
+
+def wide_scan(now, state, errors):
+    """Record, for every plane within WIDE_NM, where we first saw it and the last field it was low at."""
+    trail = state.setdefault("trail", {})
+    c = AIRPORTS["KARB"]
+    try:
+        resp = get_json(f"https://api.adsb.lol/v2/point/{c['lat']}/{c['lon']}/{WIDE_NM}", timeout=60)
+    except Exception as exc:
+        errors.append(f"wide scan: {exc}")
+        return
+    for ac in resp.get("ac", []):
+        hexid = (ac.get("hex") or "").lower()
+        lat, lon, alt = ac.get("lat"), ac.get("lon"), ac.get("alt_baro")
+        if not hexid or lat is None:
+            continue
+        tr = trail.get(hexid)
+        if tr is None:
+            tr = trail[hexid] = {"first": [round(lat, 3), round(lon, 3), alt if isinstance(alt, (int, float)) else 0, now]}
+        tr["t"] = now
+        low = alt == "ground" or (isinstance(alt, (int, float)) and alt < LOW_FT and (ac.get("gs") or 0) < 220)
+        if low:
+            a = nearest_airport(lat, lon, LOW_FIELD_NM)
+            if a:
+                prev = tr.get("low")
+                # remember the last field it was low at, and when it was first seen low there
+                if not prev or prev[0] != a[0]:
+                    tr["low"] = [a[0], now, now]
+                else:
+                    prev[2] = now
+    for k in [k for k, v in trail.items() if now - v["t"] > TRAIL_KEEP_SEC]:
+        trail.pop(k)
+
+
+def assign_origins(now, events, state):
+    """Fill in where each arrival came from, using the wide-area trail."""
+    trail = state.get("trail", {})
+    for e in events:
+        if e["kind"] != "arrival" or e.get("other") or e.get("local") or now - e["time"] > 3 * 3600:
+            continue
+        tr = trail.get(e["hex"])
+        if not tr:
+            continue
+        hist = tr.get("hist", [])
+        # fields it was low at before this arrival (excluding the arrival field itself)
+        before = [h for h in hist if h[0] != e["airport"] and h[2] < e["time"] - 300]
+        if before:
+            e["other"] = place(before[-1][0])
+            e["other_time"] = before[-1][2]
+            e["other_src"] = "tracked"
+            continue
+        if any(h[0] in AIRPORTS and h[1] < e["time"] - 600 for h in hist):
+            e["local"] = True       # took off from here earlier and came back: pattern work or a local flight
+            continue
+        first = tr.get("first")
+        if first and first[3] < e["time"] - 300:
+            h = AIRPORTS[e["airport"]]
+            if nm(h["lat"], h["lon"], first[0], first[1]) > 15:
+                e["from_dir"] = bearing_word(h["lat"], h["lon"], first[0], first[1])
+                e["entry"] = {"lat": first[0], "lon": first[1]}
+                near = nearest_airport(first[0], first[1], 30)
+                if near:
+                    e["entry"]["near"] = near[2] or near[1]
+                    e["entry"]["region"] = near[3]
+
+
+def update_low_history(state):
+    """Turn each plane's 'low' marker into a short history of fields it touched."""
+    for tr in state.get("trail", {}).values():
+        low = tr.get("low")
+        if not low:
+            continue
+        hist = tr.setdefault("hist", [])
+        if hist and hist[-1][0] == low[0] and hist[-1][1] == low[1]:
+            hist[-1][2] = low[2]
+        else:
+            hist.append(list(low))
+        del hist[:-6]
 
 
 def opensky_origins(now, events, state, errors):
@@ -248,33 +350,75 @@ def opensky_origins(now, events, state, errors):
                         break
 
 
-def main():
+def cycle(state, flights):
     now = int(time.time())
-    flights = load(FLIGHTS, {"updated": 0, "events": []})
-    state = load(STATE, {})
-    if "seen" not in state and state:   # migrate v1 state
-        state = {"seen": state}
     events = flights["events"]
     by_id = {e["id"]: e for e in events}
     errors = []
-
+    wide_scan(now, state, errors)
+    update_low_history(state)
     poll_airports(now, events, by_id, state, errors)
     follow_departures(now, by_id, state, errors)
-    opensky_origins(now, events, state, errors)
-
+    assign_origins(now, events, state)
+    if os.environ.get("OPENSKY_CLIENT_ID"):
+        opensky_origins(now, events, state, errors)
     cutoff = now - KEEP_DAYS * 86400
-    events = sorted((e for e in events if e["time"] >= cutoff), key=lambda e: -e["time"])
+    flights["events"] = sorted((e for e in events if e["time"] >= cutoff), key=lambda e: -e["time"])
     state["seen"] = {k: v for k, v in state.get("seen", {}).items() if now - v["t"] < DEDUP_SEC * 2}
-    home = {k: dict(v, code=k) for k, v in AIRPORTS.items()}
-    out = {"updated": now, "airports": home, "errors": errors, "events": events}
+    flights.update(updated=now, airports={k: dict(v, code=k) for k, v in AIRPORTS.items()}, errors=errors)
+    return errors
 
+
+def save(flights, state):
     os.makedirs(DATA, exist_ok=True)
     with open(FLIGHTS, "w") as f:
-        json.dump(out, f, indent=1)
+        json.dump(flights, f, indent=1)
     with open(STATE, "w") as f:
         json.dump(state, f)
-    print(f"{len(events)} events, tracking {len(state.get('track', {}))}; errors: {errors or 'none'}")
-    return 1 if sum(e.startswith("K") for e in errors) == len(AIRPORTS) else 0
+
+
+def publish():
+    """Commit and push data/flights.json (used when running inside GitHub Actions)."""
+    import subprocess
+    run = lambda *a: subprocess.run(a, cwd=ROOT, capture_output=True, text=True)
+    run("git", "add", "data/flights.json")
+    if run("git", "diff", "--cached", "--quiet").returncode == 0:
+        return
+    run("git", "commit", "-q", "-m", "Update flight log")
+    for _ in range(3):
+        if run("git", "push", "-q").returncode == 0:
+            return
+        run("git", "pull", "--rebase", "-q")
+
+
+def main():
+    # --loop MINUTES: keep polling every POLL_SEC for that long (one GitHub Actions job),
+    # pushing the log every PUSH_SEC. Without it, run a single cycle.
+    loop_min = 0
+    if "--loop" in sys.argv:
+        loop_min = float(sys.argv[sys.argv.index("--loop") + 1])
+    poll_sec, push_sec = 60, 240
+    flights = load(FLIGHTS, {"updated": 0, "events": []})
+    state = load(STATE, {})
+    if state and "seen" not in state and "trail" not in state:
+        state = {"seen": state}
+    end = time.time() + loop_min * 60
+    last_push = time.time()
+    while True:
+        t0 = time.time()
+        errors = cycle(state, flights)
+        save(flights, state)
+        print(f"{time.strftime('%H:%M:%S')} {len(flights['events'])} events, watching {len(state.get('trail', {}))} planes, "
+              f"tracking {len(state.get('track', {}))}; errors: {errors or 'none'}", flush=True)
+        if loop_min and time.time() - last_push >= push_sec:
+            publish()
+            last_push = time.time()
+        if time.time() + poll_sec > end:
+            break
+        time.sleep(max(5, poll_sec - (time.time() - t0)))
+    if loop_min:
+        publish()
+    return 0
 
 
 if __name__ == "__main__":

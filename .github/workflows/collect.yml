@@ -1,12 +1,15 @@
 name: Collect flights
 
+# One job polls adsb.lol every minute for ~50 minutes, pushing the log every 4 minutes,
+# then starts the next job. The hourly schedule restarts the chain if it ever breaks.
 on:
   schedule:
-    - cron: "*/5 * * * *"   # GitHub runs this every 5-15 min in practice
+    - cron: "7 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: collect
@@ -15,20 +18,34 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 58
     steps:
       - uses: actions/checkout@v4
-      - name: Poll adsb.lol and follow departures
-        run: python3 collector.py
-        env:
-          OPENSKY_CLIENT_ID: ${{ secrets.OPENSKY_CLIENT_ID }}
-          OPENSKY_CLIENT_SECRET: ${{ secrets.OPENSKY_CLIENT_SECRET }}
-      - name: Save new data
+      - name: Restore tracking memory
+        uses: actions/cache/restore@v4
+        with:
+          path: data/state.json
+          key: state-${{ github.run_id }}
+          restore-keys: state-
+      - name: Poll adsb.lol for 50 minutes
         run: |
           git config user.name "flight-watch-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
-          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
-          git commit -m "Update flight log" -q
-          git pull --rebase -q || true
-          git push -q
+          python3 collector.py --loop 50
+        env:
+          OPENSKY_CLIENT_ID: ${{ secrets.OPENSKY_CLIENT_ID }}
+          OPENSKY_CLIENT_SECRET: ${{ secrets.OPENSKY_CLIENT_SECRET }}
+      - name: Save tracking memory
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data/state.json
+          key: state-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Start the next run
+        if: always()
+        run: |
+          curl -sf -X POST \
+            -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/collect.yml/dispatches" \
+            -d '{"ref":"main"}'

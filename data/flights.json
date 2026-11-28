@@ -1,5 +1,5 @@
 {
- "updated": 1795893796,
+ "updated": 1795897053,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,10 +16,24 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "opensky KARB arrival: HTTP Error 403: "
- ],
+ "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a75757",
+   "reg": "N572RJ",
+   "callsign": "N572RJ",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a75757-1795897053",
+   "kind": "ground",
+   "time": 1795897053,
+   "last_seen": 1795897053
+  },
   {
    "airport": "KARB",
    "hex": "a16c2d",

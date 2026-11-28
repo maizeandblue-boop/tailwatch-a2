@@ -407,6 +407,7 @@ def opensky_origins(now, events, state, errors):
 
 
 BACKFILL = {}
+BAD_MATCHES = {"KARB-a75757-1795900738"}
 
 
 def cycle(state, flights):
@@ -421,6 +422,10 @@ def cycle(state, flights):
     update_low_history(state)
     follow_departures(now, by_id, state, errors)
     assign_origins(now, events, state)
+    for e in events:   # one-time cleanup of destinations matched by the old, looser overflight rule
+        if e["id"] in BAD_MATCHES and e.get("other"):
+            for k in ("other", "other_time", "other_guess"):
+                e.pop(k, None)
     for e in events:   # results from backfill.py (daily history archive)
         b = BACKFILL.get(e["id"])
         if b and not e.get("other"):

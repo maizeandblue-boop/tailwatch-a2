@@ -159,5 +159,23 @@ def main():
         json.dump(done, f, indent=1)
 
 
+def probe(day, hexid):
+    """Check that a day's archive can be read: python3 backfill.py --probe 2026-11-27 a482fc"""
+    d = datetime.strptime(day, "%Y-%m-%d").date()
+    rel = release_for(d)
+    print("release:", rel and rel["tag_name"], flush=True)
+    if rel:
+        tr = stream_traces(rel, {hexid}).get(hexid)
+        print("trace points:", len(tr["trace"]) if tr else None, flush=True)
+        if tr:
+            for t, lat, lon, alt, gs in points(tr):
+                a = on_ground_at(lat, lon, alt, gs)
+                if a:
+                    print("  on ground/low near", a[0], datetime.fromtimestamp(t, timezone.utc).strftime("%H:%M"), flush=True)
+
+
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) > 3 and sys.argv[1] == "--probe":
+        probe(sys.argv[2], sys.argv[3])
+    else:
+        main()

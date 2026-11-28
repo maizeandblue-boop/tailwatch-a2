@@ -6,6 +6,11 @@ on:
     - cron: "30 3 * * *"
     - cron: "30 9 * * *"
   workflow_dispatch:
+    inputs:
+      probe:
+        description: "Test only: 'YYYY-MM-DD hex'"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -21,9 +26,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Find origins in the daily archive
-        run: python3 backfill.py
+        run: |
+          if [ -n "$PROBE" ]; then python3 backfill.py --probe $PROBE; exit 0; fi
+          python3 backfill.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROBE: ${{ github.event.inputs.probe }}
       - name: Save results
         run: |
           git config user.name "flight-watch-bot"

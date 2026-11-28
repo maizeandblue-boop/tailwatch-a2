@@ -69,8 +69,9 @@ def stream_traces(release, wanted):
     with tarfile.open(fileobj=proc.stdout, mode="r|*") as tf:
         for m in tf:
             seen += 1
-            if seen <= 12 or seen % 200000 == 0:
-                print("  member:", m.name, m.size, flush=True)
+            if seen <= 3 or seen % 20000 == 0 or ("trace" in m.name and seen % 5000 == 1):
+                print("  member:", seen, m.name, m.size, flush=True)
+            last = m.name
             mm = pat.search(m.name)
             if not mm or mm.group(1) not in wanted:
                 continue
@@ -80,8 +81,9 @@ def stream_traces(release, wanted):
             found[mm.group(1)] = json.loads(raw)
             if len(found) == len(wanted):
                 break
+    rc = proc.poll()
     proc.kill()
-    print(f"  scanned {seen} files", flush=True)
+    print(f"  scanned {seen} files, last {locals().get('last')}, download exit {rc}", flush=True)
     return found
 
 

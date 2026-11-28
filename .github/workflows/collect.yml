@@ -1,0 +1,34 @@
+name: Collect flights
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # GitHub runs this every 5-15 min in practice
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Poll adsb.lol and follow departures
+        run: python3 collector.py
+        env:
+          OPENSKY_CLIENT_ID: ${{ secrets.OPENSKY_CLIENT_ID }}
+          OPENSKY_CLIENT_SECRET: ${{ secrets.OPENSKY_CLIENT_SECRET }}
+      - name: Save new data
+        run: |
+          git config user.name "flight-watch-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Update flight log" -q
+          git pull --rebase -q || true
+          git push -q

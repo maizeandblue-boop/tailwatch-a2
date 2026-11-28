@@ -57,6 +57,7 @@ svg.map{display:block;width:100%;height:auto;background:var(--water)}
 .map .states{fill:none;stroke:var(--border);stroke-width:.6}
 .map .route{fill:none;stroke-width:1.6;stroke-linecap:round;opacity:.38;transition:opacity .2s,stroke-width .2s}
 .map .route.arrival{stroke:var(--arr)} .map .route.departure{stroke:var(--dep)}
+.map .route.partial{stroke-dasharray:5 5}
 .map .route.on{opacity:1;stroke-width:3}
 .map .route.dim{opacity:.1}
 .map .apdot{fill:var(--panel);stroke:var(--muted);stroke-width:1.4}
@@ -281,14 +282,20 @@ body{margin:0}
   ["hub","hubring"].forEach(function(id){var c=document.getElementById(id);c.setAttribute("cx",hubP.x);c.setAttribute("cy",hubP.y);});
   var hl=sv("text",{x:hubP.x+12,y:hubP.y-10,"class":"aplabel on"}); hl.textContent="ANN ARBOR"; document.getElementById("aps").appendChild(hl);
 
+  function endpoint(f){
+    if(f.other&&f.other.lat!=null) return f.other;
+    if(f.kind==="arrival"&&f.entry) return {lat:f.entry.lat,lon:f.entry.lon,partial:true};
+    if(f.kind==="departure"&&f.exit) return {lat:f.exit.lat,lon:f.exit.lon,partial:true};
+    return null;
+  }
   function geom(f){
-    if(!f.other||f.other.lat==null) return null;
-    var o=P(f.other.lon,f.other.lat); if(!o) return null;
+    var e=endpoint(f); if(!e) return null;
+    var o=P(e.lon,e.lat); if(!o) return null;
     var a=f.kind==="arrival"?o:hubP, b=f.kind==="arrival"?hubP:o;
     var mx=(a.x+b.x)/2,my=(a.y+b.y)/2,dx=b.x-a.x,dy=b.y-a.y,len=Math.hypot(dx,dy)||1;
     if(len<4) return null;
     var bow=Math.min(80,len*.22)*(f.kind==="arrival"?1:-1);
-    return {o:o,a:a,b:b,c:{x:mx-dy/len*bow,y:my+dx/len*bow}};
+    return {o:o,a:a,b:b,c:{x:mx-dy/len*bow,y:my+dx/len*bow},partial:!!e.partial};
   }
   function pt(g,t){var u=1-t;return{x:u*u*g.a.x+2*u*t*g.c.x+t*t*g.b.x,y:u*u*g.a.y+2*u*t*g.c.y+t*t*g.b.y};}
 
@@ -303,8 +310,9 @@ body{margin:0}
     var sel=state.sel?byId[state.sel]:null, used={};
     v.forEach(function(f){
       if(!f.g) return;
-      var p=sv("path",{d:"M"+f.g.a.x+","+f.g.a.y+" Q"+f.g.c.x+","+f.g.c.y+" "+f.g.b.x+","+f.g.b.y,"class":"route "+f.kind+(sel?(sel===f?" on":" dim"):"")});
+      var p=sv("path",{d:"M"+f.g.a.x+","+f.g.a.y+" Q"+f.g.c.x+","+f.g.c.y+" "+f.g.b.x+","+f.g.b.y,"class":"route "+f.kind+(f.g.partial?" partial":"")+(sel?(sel===f?" on":" dim"):"")});
       gR.appendChild(p);
+      if(f.g.partial) return;
       var k=f.other.code; if(!used[k]) used[k]={o:f.g.o,on:false}; if(sel===f) used[k].on=true;
     });
     Object.keys(used).forEach(function(k){
@@ -328,10 +336,14 @@ body{margin:0}
     anim=requestAnimationFrame(step);
   }
 
+  function dirText(dir,pt){ return "the "+dir+(pt&&pt.near?" (first seen near "+pt.near+(pt.region?", "+pt.region:"")+")":""); }
   function otherText(f){
     if(f.kind==="ground") return "Seen on the ground";
+    if(f.local) return "Local flight, "+(f.kind==="arrival"?"took off from here earlier":"came back here");
     if(f.other) return (f.kind==="arrival"?"From ":"To ")+cityOf(f.other)+(f.other_guess?" (likely)":"");
-    if(f.kind==="arrival") return "Origin not known yet";
+    if(f.kind==="arrival"&&f.from_dir) return "From "+dirText(f.from_dir,f.entry);
+    if(f.kind==="departure"&&f.to_dir) return "Headed "+f.to_dir+", out of range";
+    if(f.kind==="arrival") return "Origin not tracked (logged before full tracking began)";
     return (Date.now()-f.t<10*3600e3)?"Following it to its destination":"Destination unknown";
   }
 
@@ -340,7 +352,7 @@ body{margin:0}
     var v=visible();
     var rows=f?[
       ["Aircraft",(f.reg||"Hidden tail")+(f.type?" · "+f.type:"")],
-      [f.kind==="arrival"?"From":"To", f.other?((f.other.code||"")+" · "+cityOf(f.other)):(f.kind==="arrival"?"Not known yet":"Not known yet")],
+      [f.kind==="arrival"?"From":"To", f.other?((f.other.code||"")+" · "+cityOf(f.other)):otherText(f).replace(/^(From|To|Headed) /,"")],
       [f.kind==="arrival"?"Landed":f.kind==="departure"?"Took off":"Seen", fT.format(f.t)+" ET, "+fD.format(f.t).split(",")[0]],
       ["Operator", f.owner||f.callsign||"Not broadcast"]
     ]:[["Showing",v.length+(v.length===1?" flight":" flights")],["Busiest field",busiest(v)],["Mapped routes",v.filter(function(x){return x.g;}).length+" of "+v.length],["Tip","Tap a flight to trace it"]];

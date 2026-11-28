@@ -1,5 +1,5 @@
 {
- "updated": 1795905840,
+ "updated": 1795906187,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,14 +16,7 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "wide scan: HTTP Error 429: Too Many Requests",
-  "national scan: 14/14 type lookups failed",
-  "KARB: HTTP Error 429: Too Many Requests",
-  "KYIP: HTTP Error 429: Too Many Requests",
-  "track a75757: HTTP Error 429: Too Many Requests",
-  "track ab5b62: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "events": [
   {
    "airport": "KARB",
@@ -111,7 +104,17 @@
    "id": "KARB-a75757-1795900738",
    "kind": "departure",
    "time": 1795901518,
-   "last_seen": 1795901698
+   "last_seen": 1795901698,
+   "other": {
+    "code": "KYIP",
+    "name": "Willow Run Airport",
+    "city": "Detroit",
+    "region": "MI",
+    "lat": 42.2379,
+    "lon": -83.5304
+   },
+   "other_time": 1795904857,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

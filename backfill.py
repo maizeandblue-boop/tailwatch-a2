@@ -65,8 +65,12 @@ def stream_traces(release, wanted):
     proc = subprocess.Popen(["bash", "-c", "{ " + cmd + "; }"], stdout=subprocess.PIPE)
     found = {}
     pat = re.compile(r"trace_full_(~?[0-9a-f]{6})\.json$")
+    seen = 0
     with tarfile.open(fileobj=proc.stdout, mode="r|*") as tf:
         for m in tf:
+            seen += 1
+            if seen <= 12 or seen % 200000 == 0:
+                print("  member:", m.name, m.size, flush=True)
             mm = pat.search(m.name)
             if not mm or mm.group(1) not in wanted:
                 continue
@@ -77,6 +81,7 @@ def stream_traces(release, wanted):
             if len(found) == len(wanted):
                 break
     proc.kill()
+    print(f"  scanned {seen} files", flush=True)
     return found
 
 

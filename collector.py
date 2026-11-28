@@ -56,13 +56,20 @@ BIZJETS = {
 UA = {"User-Agent": "flight-watch-collector/1.1 (+github pages fan site)"}
 
 
+BACKOFF = {"until": 0}
+
+
 def get_json(url, headers=None, timeout=30, tries=3):
+    if "adsb.lol" in url and time.time() < BACKOFF["until"]:
+        raise RuntimeError("paused after rate limit")
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers=dict(UA, **(headers or {})))
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return json.load(r)
-        except urllib.error.HTTPError:
+        except urllib.error.HTTPError as exc:
+            if exc.code == 429 and "adsb.lol" in url:
+                BACKOFF["until"] = time.time() + 45
             raise
         except Exception:
             if i == tries - 1:
@@ -186,7 +193,9 @@ def poll_airports(now, events, by_id, state, errors):
 def follow_departures(now, by_id, state, errors):
     """Look up each departed plane; when it lands (or vanishes low), record where."""
     track = state.setdefault("track", {})
-    for hexid, t in list(track.items()):
+    items = sorted(track.items(), key=lambda kv: kv[1].get("checked", 0))[:6]
+    for hexid, t in items:
+        t["checked"] = now
         ev = by_id.get(t["id"])
         if not ev or ev.get("other") or ev.get("local"):
             track.pop(hexid, None)
@@ -279,7 +288,7 @@ def wide_scan(now, state, errors):
 
 
 NATIONAL_TYPES = sorted(BIZJETS | {"PC12", "B350", "BE20", "B190", "C208", "B737", "B738", "A320", "CRJ2", "E145"})
-TYPES_PER_CYCLE = 14
+TYPES_PER_CYCLE = 4
 
 
 def national_scan(now, state, errors):
@@ -397,10 +406,13 @@ def cycle(state, flights):
     events = flights["events"]
     by_id = {e["id"]: e for e in events}
     errors = []
-    wide_scan(now, state, errors)
-    national_scan(now, state, errors)
-    update_low_history(state)
     poll_airports(now, events, by_id, state, errors)
+    state["n"] = state.get("n", 0) + 1
+    if state["n"] % 2:
+        wide_scan(now, state, errors)
+    else:
+        national_scan(now, state, errors)
+    update_low_history(state)
     follow_departures(now, by_id, state, errors)
     assign_origins(now, events, state)
     for e in events:   # results from backfill.py (daily history archive)

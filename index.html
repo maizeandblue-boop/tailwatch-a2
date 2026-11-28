@@ -339,7 +339,7 @@ body{margin:0}
   function dirText(dir,pt){ return "the "+dir+(pt&&pt.near?" (first seen near "+pt.near+(pt.region?", "+pt.region:"")+")":""); }
   function otherText(f){
     if(f.kind==="ground") return f.other?"Arrived from "+cityOf(f.other)+" (seen parked)":"Seen parked here; departure city pending, added overnight";
-    if(f.local) return "Local flight, "+(f.kind==="arrival"?"took off from here earlier":"came back here");
+    if(f.local) return (f.kind==="departure"?"To ":"From ")+HOME[f.airport].city+", MI (local flight)";
     if(f.other) return (f.kind==="arrival"?"From ":"To ")+cityOf(f.other)+(f.other_guess?" (likely)":"");
     if(f.kind==="arrival"&&f.from_dir) return "Departure city pending, added overnight";
     if(f.kind==="departure"&&f.to_dir) return "Destination city pending, added overnight";
@@ -352,7 +352,7 @@ body{margin:0}
     var v=visible();
     var rows=f?[
       ["Aircraft",(f.reg||"Hidden tail")+(f.type?" · "+f.type:"")],
-      [f.kind==="departure"?"To":"From", f.other?(cityOf(f.other)+" ("+(f.other.code||"")+")"):"Pending, added overnight"],
+      [f.kind==="departure"?"To":"From", f.other?(cityOf(f.other)+" ("+(f.other.code||"")+")"):f.local?HOME[f.airport].city+", MI (local flight)":"Pending, added overnight"],
       [f.kind==="arrival"?"Landed":f.kind==="departure"?"Took off":"Seen", fT.format(f.t)+" ET, "+fD.format(f.t).split(",")[0]],
       ["Operator", f.owner||f.callsign||"Not broadcast"]
     ]:[["Showing",v.length+(v.length===1?" flight":" flights")],["Busiest field",busiest(v)],["Mapped routes",v.filter(function(x){return x.g;}).length+" of "+v.length],["Tip","Tap a flight to trace it"]];

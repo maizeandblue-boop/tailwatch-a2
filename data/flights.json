@@ -1,5 +1,5 @@
 {
- "updated": 1795907087,
+ "updated": 1795907387,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,29 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a70041",
+   "reg": "N550JP",
+   "callsign": "N550JP",
+   "type": "FA50",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": true,
+   "id": "KYIP-a70041-1795907267",
+   "kind": "arrival",
+   "time": 1795907267,
+   "last_seen": 1795907387,
+   "from_dir": "southeast",
+   "entry": {
+    "lat": 38.975,
+    "lon": -77.51,
+    "near": "Dulles",
+    "region": "VA"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a75757",

@@ -200,6 +200,7 @@ body{margin:0}
         <div class="comments" id="thread-list"></div>
         <form class="compose" id="compose-flight" data-scope="flight">
           <textarea id="cf-text" maxlength="280" placeholder="Seen something? Add a comment about this flight"></textarea>
+          <div class="row"><span class="hint">No personal info and no claims about private individuals.</span></div>
           <div class="row"><input id="cf-name" maxlength="24" placeholder="Nickname (optional)"><button class="btn" type="submit">Post</button></div>
           <div class="err" aria-live="polite"></div>
         </form>
@@ -216,7 +217,7 @@ body{margin:0}
           <form class="compose" id="compose-feed" data-scope="feed">
             <textarea id="cg-text" maxlength="280" placeholder="What are you hearing? Comments post instantly for everyone."></textarea>
             <div class="row"><input id="cg-name" maxlength="24" placeholder="Nickname (optional)"><button class="btn" type="submit">Post</button></div>
-            <div class="row"><span class="hint">No login. 280 characters. Be decent: comments with 3 reports are hidden.</span></div>
+            <div class="row"><span class="hint">No login, 280 characters. No personal info and no claims about private individuals. Comments with 3 reports are hidden.</span></div>
             <div class="err" aria-live="polite"></div>
           </form>
           <div class="comments" id="feed-list"><div class="empty">Loading comments…</div></div>
@@ -249,6 +250,7 @@ body{margin:0}
   <footer>
     <p><b>Unofficial fan project.</b> Not affiliated with or endorsed by the University of Michigan. A plane landing here does not mean anything on its own, and comments are the opinions of anonymous visitors.</p>
     <p>Flight data from the free <a href="https://adsb.lol" style="color:inherit">adsb.lol</a> network (ODbL), with origins from <a href="https://opensky-network.org" style="color:inherit">OpenSky Network</a> when available. Destinations are found by following each plane until it lands; origins can take a few hours to fill in. Some owners hide their tail number through FAA privacy programs, so those planes show without a registration or not at all.</p>
+    <p>See a problem, or want a comment or flight removed? <a href="https://github.com/maizeandblue-boop/tailwatch-a2/issues/new" target="_blank" rel="noopener" style="color:inherit">Send a removal request</a> or use the Report button on any comment.</p>
   </footer>
 </div>
 

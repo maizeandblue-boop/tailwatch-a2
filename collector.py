@@ -115,6 +115,18 @@ def nearest_airport(lat, lon, max_nm=LANDED_NM):
     return best
 
 
+def field_low(lat, lon, alt, gs, max_nm=3):
+    """The airport a plane is on, or just above (under ~1,200 ft over the field and slow), else None."""
+    if alt == "ground":
+        return nearest_airport(lat, lon, max_nm)
+    if not isinstance(alt, (int, float)) or (gs or 999) > 170:
+        return None
+    a = nearest_airport(lat, lon, max_nm)
+    if a and alt - (a[7] if len(a) > 7 else 0) < 1200:
+        return a
+    return None
+
+
 def place(code):
     a = airport_db().get(code)
     if not a:
@@ -193,7 +205,7 @@ def poll_airports(now, events, by_id, state, errors):
 def follow_departures(now, by_id, state, errors):
     """Look up each departed plane; when it lands (or vanishes low), record where."""
     track = state.setdefault("track", {})
-    items = sorted(track.items(), key=lambda kv: kv[1].get("checked", 0))[:6]
+    items = sorted(track.items(), key=lambda kv: kv[1].get("checked", 0))[:3]
     for hexid, t in items:
         t["checked"] = now
         ev = by_id.get(t["id"])
@@ -211,9 +223,9 @@ def follow_departures(now, by_id, state, errors):
             # still near home right after takeoff: keep waiting
             if nm(ac["lat"], ac["lon"], AIRPORTS[ev["airport"]]["lat"], AIRPORTS[ev["airport"]]["lon"]) < 8 and now - t["since"] < 1800:
                 continue
-            if alt == "ground" or (isinstance(alt, (int, float)) and alt < 2500 and (ac.get("gs") or 999) < 150):
-                a = nearest_airport(ac["lat"], ac["lon"])
-                if a and a[0] != ev["airport"]:
+            a = field_low(ac["lat"], ac["lon"], alt, ac.get("gs"))
+            if a:
+                if a[0] != ev["airport"] and a[0] not in AIRPORTS:
                     ev["other"] = place(a[0])
                     ev["other_time"] = now
                     track.pop(hexid)
@@ -223,7 +235,7 @@ def follow_departures(now, by_id, state, errors):
             continue
         last = t.get("last")
         if last and isinstance(last[2], (int, float)) and last[2] < LOST_LOW_FT and now - last[3] > 900:
-            a = nearest_airport(last[0], last[1], 15)
+            a = nearest_airport(last[0], last[1], 8)
             if a and a[0] != ev["airport"]:
                 ev["other"] = place(a[0])
                 ev["other_time"] = last[3]
@@ -260,16 +272,15 @@ def note_ac(trail, ac, now):
     if tr is None:
         tr = trail[hexid] = {"first": [round(lat, 3), round(lon, 3), alt if isinstance(alt, (int, float)) else 0, now]}
     tr["t"] = now
-    gs = ac.get("gs") or 0
-    low = alt == "ground" or (isinstance(alt, (int, float)) and (alt < LOW_FT or alt < 9000) and gs < 200)
-    if low:
-        a = nearest_airport(lat, lon, LOW_FIELD_NM)
-        if a:
-            prev = tr.get("low")
-            if not prev or prev[0] != a[0]:
-                tr["low"] = [a[0], now, now]
-            else:
-                prev[2] = now
+    if tr.get("first") and len(tr["first"]) < 5:
+        tr["first"].append(ac.get("baro_rate") or 0)
+    a = field_low(lat, lon, alt, ac.get("gs"))
+    if a:
+        prev = tr.get("low")
+        if not prev or prev[0] != a[0]:
+            tr["low"] = [a[0], now, now]
+        else:
+            prev[2] = now
 
 
 def wide_scan(now, state, errors):
@@ -288,7 +299,7 @@ def wide_scan(now, state, errors):
 
 
 NATIONAL_TYPES = sorted(BIZJETS | {"PC12", "B350", "BE20", "B190", "C208", "B737", "B738", "A320", "CRJ2", "E145"})
-TYPES_PER_CYCLE = 4
+TYPES_PER_CYCLE = 2
 
 
 def national_scan(now, state, errors):
@@ -332,16 +343,14 @@ def assign_origins(now, events, state):
             e["local"] = True       # took off from here earlier and came back: pattern work or a local flight
             continue
         first = tr.get("first")
-        if e["kind"] == "arrival" and first and first[3] < e["time"] - 300:
-            h = AIRPORTS[e["airport"]]
-            if nm(h["lat"], h["lon"], first[0], first[1]) > 15:
-                e["from_dir"] = bearing_word(h["lat"], h["lon"], first[0], first[1])
-                e["entry"] = {"lat": first[0], "lon": first[1]}
-                near = nearest_airport(first[0], first[1], 30)
-                if near:
-                    e["entry"]["near"] = near[2] or near[1]
-                    e["entry"]["region"] = near[3]
-
+        if e["kind"] == "arrival" and first and first[3] < e["time"] - 300 and isinstance(first[2], (int, float)):
+            # first seen climbing out not far above a field: that field is almost certainly where it took off
+            near = nearest_airport(first[0], first[1], 12)
+            climbing = len(first) > 4 and first[4] > 300
+            if near and near[0] not in AIRPORTS and climbing and first[2] - (near[7] if len(near) > 7 else 0) < 6000:
+                e["other"] = place(near[0])
+                e["other_time"] = first[3]
+                e["other_guess"] = True
 
 def update_low_history(state):
     """Turn each plane's 'low' marker into a short history of fields it touched."""
@@ -407,11 +416,8 @@ def cycle(state, flights):
     by_id = {e["id"]: e for e in events}
     errors = []
     poll_airports(now, events, by_id, state, errors)
-    state["n"] = state.get("n", 0) + 1
-    if state["n"] % 2:
-        wide_scan(now, state, errors)
-    else:
-        national_scan(now, state, errors)
+    wide_scan(now, state, errors)
+    national_scan(now, state, errors)
     update_low_history(state)
     follow_departures(now, by_id, state, errors)
     assign_origins(now, events, state)

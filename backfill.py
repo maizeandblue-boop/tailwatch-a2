@@ -96,8 +96,7 @@ def points(trace):
 
 
 def on_ground_at(lat, lon, alt, gs):
-    low = alt == "ground" or (isinstance(alt, (int, float)) and alt < 9000 and (gs or 0) < 160)
-    return C.nearest_airport(lat, lon, C.LOW_FIELD_NM) if low else None
+    return C.field_low(lat, lon, alt, gs)
 
 
 def origin_from(trace, t_arr):

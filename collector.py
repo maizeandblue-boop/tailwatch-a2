@@ -17,6 +17,7 @@ import os
 import sys
 import time
 import urllib.parse
+import urllib.error
 import urllib.request
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -55,10 +56,18 @@ BIZJETS = {
 UA = {"User-Agent": "flight-watch-collector/1.1 (+github pages fan site)"}
 
 
-def get_json(url, headers=None, timeout=30):
-    req = urllib.request.Request(url, headers=dict(UA, **(headers or {})))
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.load(r)
+def get_json(url, headers=None, timeout=30, tries=3):
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers=dict(UA, **(headers or {})))
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return json.load(r)
+        except urllib.error.HTTPError:
+            raise
+        except Exception:
+            if i == tries - 1:
+                raise
+            time.sleep(3 * (i + 1))
 
 
 def load(path, default):
@@ -232,8 +241,30 @@ def bearing_word(lat1, lon1, lat2, lon2):
     return ["north", "northeast", "east", "southeast", "south", "southwest", "west", "northwest"][int((b + 22.5) // 45) % 8]
 
 
+def note_ac(trail, ac, now):
+    """Remember where we first saw a plane and the last airport it was on or near the ground at."""
+    hexid = (ac.get("hex") or "").lower()
+    lat, lon, alt = ac.get("lat"), ac.get("lon"), ac.get("alt_baro")
+    if not hexid or lat is None:
+        return
+    tr = trail.get(hexid)
+    if tr is None:
+        tr = trail[hexid] = {"first": [round(lat, 3), round(lon, 3), alt if isinstance(alt, (int, float)) else 0, now]}
+    tr["t"] = now
+    gs = ac.get("gs") or 0
+    low = alt == "ground" or (isinstance(alt, (int, float)) and (alt < LOW_FT or alt < 9000) and gs < 200)
+    if low:
+        a = nearest_airport(lat, lon, LOW_FIELD_NM)
+        if a:
+            prev = tr.get("low")
+            if not prev or prev[0] != a[0]:
+                tr["low"] = [a[0], now, now]
+            else:
+                prev[2] = now
+
+
 def wide_scan(now, state, errors):
-    """Record, for every plane within WIDE_NM, where we first saw it and the last field it was low at."""
+    """Every plane within WIDE_NM of Ann Arbor, every cycle."""
     trail = state.setdefault("trail", {})
     c = AIRPORTS["KARB"]
     try:
@@ -242,50 +273,57 @@ def wide_scan(now, state, errors):
         errors.append(f"wide scan: {exc}")
         return
     for ac in resp.get("ac", []):
-        hexid = (ac.get("hex") or "").lower()
-        lat, lon, alt = ac.get("lat"), ac.get("lon"), ac.get("alt_baro")
-        if not hexid or lat is None:
-            continue
-        tr = trail.get(hexid)
-        if tr is None:
-            tr = trail[hexid] = {"first": [round(lat, 3), round(lon, 3), alt if isinstance(alt, (int, float)) else 0, now]}
-        tr["t"] = now
-        low = alt == "ground" or (isinstance(alt, (int, float)) and alt < LOW_FT and (ac.get("gs") or 0) < 220)
-        if low:
-            a = nearest_airport(lat, lon, LOW_FIELD_NM)
-            if a:
-                prev = tr.get("low")
-                # remember the last field it was low at, and when it was first seen low there
-                if not prev or prev[0] != a[0]:
-                    tr["low"] = [a[0], now, now]
-                else:
-                    prev[2] = now
+        note_ac(trail, ac, now)
     for k in [k for k, v in trail.items() if now - v["t"] > TRAIL_KEEP_SEC]:
         trail.pop(k)
+
+
+NATIONAL_TYPES = sorted(BIZJETS | {"PC12", "B350", "BE20", "B190", "C208", "B737", "B738", "A320", "CRJ2", "E145"})
+TYPES_PER_CYCLE = 14
+
+
+def national_scan(now, state, errors):
+    """Business jets and charter types anywhere in the country, a few types per cycle, so a jet
+    that left Miami is already known to have been on the ground there before it reaches Michigan."""
+    trail = state.setdefault("trail", {})
+    i = state.get("type_i", 0) % len(NATIONAL_TYPES)
+    batch = (NATIONAL_TYPES + NATIONAL_TYPES)[i:i + TYPES_PER_CYCLE]
+    state["type_i"] = (i + TYPES_PER_CYCLE) % len(NATIONAL_TYPES)
+    fails = 0
+    for typ in batch:
+        try:
+            resp = get_json(f"https://api.adsb.lol/v2/type/{typ}", timeout=30, tries=2)
+        except Exception:
+            fails += 1
+            continue
+        for ac in resp.get("ac", []):
+            note_ac(trail, ac, now)
+    if fails > len(batch) // 2:
+        errors.append(f"national scan: {fails}/{len(batch)} type lookups failed")
 
 
 def assign_origins(now, events, state):
     """Fill in where each arrival came from, using the wide-area trail."""
     trail = state.get("trail", {})
     for e in events:
-        if e["kind"] != "arrival" or e.get("other") or e.get("local") or now - e["time"] > 3 * 3600:
+        if e["kind"] not in ("arrival", "ground") or e.get("other") or e.get("local") or now - e["time"] > 3 * 3600:
             continue
         tr = trail.get(e["hex"])
         if not tr:
             continue
         hist = tr.get("hist", [])
         # fields it was low at before this arrival (excluding the arrival field itself)
-        before = [h for h in hist if h[0] != e["airport"] and h[2] < e["time"] - 300]
+        before = [h for h in hist if h[0] not in AIRPORTS and h[2] < e["time"] - (300 if e["kind"] == "arrival" else 0)]
         if before:
             e["other"] = place(before[-1][0])
             e["other_time"] = before[-1][2]
             e["other_src"] = "tracked"
             continue
-        if any(h[0] in AIRPORTS and h[1] < e["time"] - 600 for h in hist):
+        if e["kind"] == "arrival" and any(h[0] in AIRPORTS and h[1] < e["time"] - 600 for h in hist):
             e["local"] = True       # took off from here earlier and came back: pattern work or a local flight
             continue
         first = tr.get("first")
-        if first and first[3] < e["time"] - 300:
+        if e["kind"] == "arrival" and first and first[3] < e["time"] - 300:
             h = AIRPORTS[e["airport"]]
             if nm(h["lat"], h["lon"], first[0], first[1]) > 15:
                 e["from_dir"] = bearing_word(h["lat"], h["lon"], first[0], first[1])
@@ -356,6 +394,7 @@ def cycle(state, flights):
     by_id = {e["id"]: e for e in events}
     errors = []
     wide_scan(now, state, errors)
+    national_scan(now, state, errors)
     update_low_history(state)
     poll_airports(now, events, by_id, state, errors)
     follow_departures(now, by_id, state, errors)

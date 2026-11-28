@@ -1,5 +1,5 @@
 {
- "updated": 1795901038,
+ "updated": 1795901278,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,29 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a779d1",
+   "reg": "N581C",
+   "callsign": "N581C",
+   "type": "SR20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a779d1-1795901098",
+   "kind": "arrival",
+   "time": 1795901098,
+   "last_seen": 1795901278,
+   "from_dir": "northwest",
+   "entry": {
+    "lat": 42.623,
+    "lon": -84.685,
+    "near": "Charlotte",
+    "region": "MI"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a75757",
    "reg": "N572RJ",
@@ -32,7 +55,7 @@
    "id": "KARB-a75757-1795900738",
    "kind": "ground",
    "time": 1795900738,
-   "last_seen": 1795901038
+   "last_seen": 1795901098
   },
   {
    "airport": "KARB",
@@ -48,7 +71,7 @@
    "id": "KARB-a19dd0-1795900558",
    "kind": null,
    "time": 1795900558,
-   "last_seen": 1795901038
+   "last_seen": 1795901218
   },
   {
    "airport": "KYIP",
@@ -103,7 +126,7 @@
    "id": "KARB-ab5b62-1795900138",
    "kind": "ground",
    "time": 1795900138,
-   "last_seen": 1795900558
+   "last_seen": 1795901278
   },
   {
    "airport": "KYIP",

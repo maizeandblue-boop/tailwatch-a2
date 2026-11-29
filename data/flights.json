@@ -1,5 +1,5 @@
 {
- "updated": 1795924295,
+ "updated": 1795924535,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ad444e",
+   "reg": "",
+   "callsign": "N954JC",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-ad444e-1795924355",
+   "kind": "arrival",
+   "time": 1795924355,
+   "last_seen": 1795924535,
+   "other": {
+    "code": "KLOU",
+    "name": "Bowman Field",
+    "city": "Louisville",
+    "region": "KY",
+    "lat": 38.228,
+    "lon": -85.6637
+   },
+   "other_time": 1795918656,
+   "other_guess": true
+  },
   {
    "airport": "KYIP",
    "hex": "a956ad",

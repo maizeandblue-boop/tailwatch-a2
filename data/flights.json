@@ -1,5 +1,5 @@
 {
- "updated": 1795912739,
+ "updated": 1795913039,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,58 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "aaa178",
+   "reg": "N784XJ",
+   "callsign": "TCN784",
+   "type": "C750",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-aaa178-1795912979",
+   "kind": "arrival",
+   "time": 1795912979,
+   "last_seen": 1795913039,
+   "other": {
+    "code": "KMSP",
+    "name": "Minneapolis\u2013Saint Paul International Airport / Wold\u2013Chamberlain Field",
+    "city": "Minneapolis",
+    "region": "MN",
+    "lat": 44.8801,
+    "lon": -93.2217
+   },
+   "other_time": 1795905098,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
+   "hex": "aae39d",
+   "reg": "N800TY",
+   "callsign": "N800TY",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aae39d-1795912919",
+   "kind": "arrival",
+   "time": 1795912919,
+   "last_seen": 1795913039,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1795909521,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "ab7077",

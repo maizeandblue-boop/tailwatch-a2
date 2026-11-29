@@ -1,5 +1,5 @@
 {
- "updated": 1795925135,
+ "updated": 1795925435,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -138,7 +138,16 @@
    "id": "KYIP-a119ce-1795916114",
    "kind": "departure",
    "time": 1795916114,
-   "last_seen": 1795916114
+   "last_seen": 1795916114,
+   "other": {
+    "code": "KOMA",
+    "name": "Eppley Airfield",
+    "city": "Omaha",
+    "region": "NE",
+    "lat": 41.3032,
+    "lon": -95.8941
+   },
+   "other_time": 1795925375
   },
   {
    "airport": "KARB",
@@ -397,7 +406,17 @@
     "lon": -90.937,
     "near": "West Helena",
     "region": "AR"
-   }
+   },
+   "other": {
+    "code": "KGKY",
+    "name": "Arlington Municipal Airport",
+    "city": "Arlington",
+    "region": "TX",
+    "lat": 32.6639,
+    "lon": -97.0943
+   },
+   "other_time": 1795884603,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -530,7 +549,17 @@
     "lon": -77.51,
     "near": "Dulles",
     "region": "VA"
-   }
+   },
+   "other": {
+    "code": "KIAD",
+    "name": "Washington Dulles International Airport",
+    "city": "Dulles",
+    "region": "VA",
+    "lat": 38.9445,
+    "lon": -77.4558
+   },
+   "other_time": 1795903062,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -563,7 +592,8 @@
    "id": "KYIP-a06094-1795902658",
    "kind": "arrival",
    "time": 1795902658,
-   "last_seen": 1795902838
+   "last_seen": 1795902838,
+   "local": true
   },
   {
    "airport": "KARB",
@@ -602,7 +632,17 @@
     "lon": -87.83,
     "near": "Chicago/Prospect Heights/Wheeling",
     "region": "IL"
-   }
+   },
+   "other": {
+    "code": "KPWK",
+    "name": "Chicago Executive Airport",
+    "city": "Chicago/Prospect Heights/Wheeling",
+    "region": "IL",
+    "lat": 42.1142,
+    "lon": -87.9015
+   },
+   "other_time": 1795899738,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -618,7 +658,8 @@
    "id": "KARB-a75757-1795900738",
    "kind": "departure",
    "time": 1795901518,
-   "last_seen": 1795901698
+   "last_seen": 1795901698,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -641,7 +682,17 @@
     "lon": -84.685,
     "near": "Charlotte",
     "region": "MI"
-   }
+   },
+   "other": {
+    "code": "KMKG",
+    "name": "Muskegon County Airport",
+    "city": "Muskegon",
+    "region": "MI",
+    "lat": 43.1695,
+    "lon": -86.2382
+   },
+   "other_time": 1795898196,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -664,7 +715,18 @@
     "lon": -83.869,
     "near": "Ann Arbor",
     "region": "MI"
-   }
+   },
+   "other": {
+    "code": "KADG",
+    "name": "Lenawee County Airport",
+    "city": "Adrian",
+    "region": "MI",
+    "lat": 41.8662,
+    "lon": -84.078
+   },
+   "other_time": 1795899449,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KARB",
@@ -680,7 +742,8 @@
    "id": "KARB-a5a038-1795900198",
    "kind": "departure",
    "time": 1795900258,
-   "last_seen": 1795900438
+   "last_seen": 1795900438,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -721,7 +784,8 @@
    "id": "KARB-a6abf0-1795899958",
    "kind": "arrival",
    "time": 1795899958,
-   "last_seen": 1795900438
+   "last_seen": 1795900438,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -737,7 +801,17 @@
    "id": "KYIP-a237a9-1795899958",
    "kind": "ground",
    "time": 1795899958,
-   "last_seen": 1795899958
+   "last_seen": 1795899958,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1795899218,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -753,7 +827,8 @@
    "id": "KARB-a75757-1795897053",
    "kind": "ground",
    "time": 1795897053,
-   "last_seen": 1795897053
+   "last_seen": 1795897053,
+   "local": true
   },
   {
    "airport": "KARB",
@@ -785,7 +860,17 @@
    "id": "KARB-a82bdb-1795893796",
    "kind": "arrival",
    "time": 1795893796,
-   "last_seen": 1795893796
+   "last_seen": 1795893796,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1795879194,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -801,7 +886,8 @@
    "id": "KYIP-a1f1b0-1795893796",
    "kind": "departure",
    "time": 1795893796,
-   "last_seen": 1795893796
+   "last_seen": 1795893796,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -833,7 +919,8 @@
    "id": "KYIP-a77446-1795889961",
    "kind": "arrival",
    "time": 1795889961,
-   "last_seen": 1795889961
+   "last_seen": 1795889961,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -849,7 +936,8 @@
    "id": "KYIP-a5310d-1795889961",
    "kind": "departure",
    "time": 1795889961,
-   "last_seen": 1795889961
+   "last_seen": 1795889961,
+   "local": true
   }
  ]
 }

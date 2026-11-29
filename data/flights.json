@@ -1,5 +1,5 @@
 {
- "updated": 1795990778,
+ "updated": 1795991022,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -17,17 +17,13 @@
   }
  },
  "errors": [
-  "KARB: paused after rate limit",
-  "KYIP: paused after rate limit",
-  "wide scan: paused after rate limit",
-  "national scan: 2/2 type lookups failed",
-  "track a2303b: paused after rate limit",
-  "track a2f739: paused after rate limit",
-  "track ac2247: paused after rate limit"
+  "track a2f739: HTTP Error 429: Too Many Requests",
+  "track ac2247: paused after rate limit",
+  "track a4921e: paused after rate limit"
  ],
  "events": [
   {
-   "airport": "KARB",
+   "airport": "KYIP",
    "hex": "a2303b",
    "reg": "N240CK",
    "callsign": "KFS65",
@@ -37,10 +33,10 @@
    "jet": true,
    "hidden": false,
    "pia": false,
-   "id": "KARB-a2303b-1795990658",
+   "id": "KYIP-a2303b-1795990958",
    "kind": "arrival",
-   "time": 1795990658,
-   "last_seen": 1795990658
+   "time": 1795990958,
+   "last_seen": 1795991022
   },
   {
    "airport": "KYIP",
@@ -263,7 +259,16 @@
    "id": "KARB-a26009-1795981882",
    "kind": "departure",
    "time": 1795982115,
-   "last_seen": 1795982235
+   "last_seen": 1795982235,
+   "other": {
+    "code": "KCXY",
+    "name": "Capital City Airport",
+    "city": "Harrisburg",
+    "region": "PA",
+    "lat": 40.2171,
+    "lon": -76.8515
+   },
+   "other_time": 1795990838
   },
   {
    "airport": "KYIP",
@@ -627,7 +632,8 @@
    "exit": {
     "lat": 44.277,
     "lon": -85.112
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

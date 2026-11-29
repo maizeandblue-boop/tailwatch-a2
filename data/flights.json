@@ -1,5 +1,5 @@
 {
- "updated": 1795988043,
+ "updated": 1795988343,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,32 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a5704c",
+   "reg": "N45FM",
+   "callsign": "N45FM",
+   "type": "BE58",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a5704c-1795988163",
+   "kind": "arrival",
+   "time": 1795988163,
+   "last_seen": 1795988343,
+   "other": {
+    "code": "KMBS",
+    "name": "MBS International Airport",
+    "city": "Freeland",
+    "region": "MI",
+    "lat": 43.5332,
+    "lon": -84.0831
+   },
+   "other_time": 1795985845,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
    "hex": "a7277d",
    "reg": "N560FX",
    "callsign": "LXJ560",
@@ -32,7 +58,7 @@
    "id": "KYIP-a7277d-1795988043",
    "kind": "arrival",
    "time": 1795988043,
-   "last_seen": 1795988043,
+   "last_seen": 1795988223,
    "other": {
     "code": "KMDW",
     "name": "Chicago Midway International Airport",
@@ -327,7 +353,16 @@
    "id": "KYIP-a4c327-1795975704",
    "kind": "departure",
    "time": 1795975704,
-   "last_seen": 1795975704
+   "last_seen": 1795975704,
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1795988343
   },
   {
    "airport": "KYIP",

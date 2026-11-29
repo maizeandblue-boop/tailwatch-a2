@@ -1,5 +1,5 @@
 {
- "updated": 1795962272,
+ "updated": 1795962566,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,48 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a30eb9",
+   "reg": "N2964S",
+   "callsign": "N2964S",
+   "type": "C150",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a30eb9-1795962386",
+   "kind": "arrival",
+   "time": 1795962386,
+   "last_seen": 1795962566
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a3beee",
+   "reg": "N340SR",
+   "callsign": "N340SR",
+   "type": "LJ45",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a3beee-1795962326",
+   "kind": "arrival",
+   "time": 1795962326,
+   "last_seen": 1795962446,
+   "other": {
+    "code": "KBKL",
+    "name": "Burke Lakefront Airport",
+    "city": "Cleveland",
+    "region": "OH",
+    "lat": 41.5175,
+    "lon": -81.6833
+   },
+   "other_time": 1795960931,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "a744f0",

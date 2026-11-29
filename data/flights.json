@@ -1,5 +1,5 @@
 {
- "updated": 1795913039,
+ "updated": 1795913279,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-aaa178-1795912979",
    "kind": "arrival",
    "time": 1795912979,
-   "last_seen": 1795913039,
+   "last_seen": 1795913099,
    "other": {
     "code": "KMSP",
     "name": "Minneapolis\u2013Saint Paul International Airport / Wold\u2013Chamberlain Field",
@@ -58,7 +58,7 @@
    "id": "KARB-aae39d-1795912919",
    "kind": "arrival",
    "time": 1795912919,
-   "last_seen": 1795913039,
+   "last_seen": 1795913099,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -165,7 +165,17 @@
    "id": "KARB-a5a038-1795908587",
    "kind": "departure",
    "time": 1795909521,
-   "last_seen": 1795909701
+   "last_seen": 1795909701,
+   "other": {
+    "code": "KFPK",
+    "name": "Fitch H Beach Airport",
+    "city": "Charlotte",
+    "region": "MI",
+    "lat": 42.5745,
+    "lon": -84.8114
+   },
+   "other_time": 1795912259,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

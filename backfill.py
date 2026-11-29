@@ -111,7 +111,10 @@ def leg_end(trace, t_ref, forward):
     home = list(C.AIRPORTS.values())
     for t, lat, lon, alt, gs in pts:
         if prev_t is not None and abs(t - prev_t) > 1200:
-            break                      # long gap: the previous leg ended out of coverage
+            high = all(isinstance(x, (int, float)) and x > 15000 for x in (alt, last[3]))
+            if not high or abs(t - prev_t) > 5 * 3600:
+                break                  # long gap while low: the previous leg ended out of coverage
+            # gap at cruise altitude (e.g. over an ocean): same flight, keep walking
         if not away and min(C.nm(lat, lon, h["lat"], h["lon"]) for h in home) > 10:
             away = True                # left the Ann Arbor area, so a home-field match now means a local round trip
         a = on_ground_at(lat, lon, alt, gs)

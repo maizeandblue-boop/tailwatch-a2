@@ -15,6 +15,15 @@ service cloud.firestore {
         && request.resource.data.lastPost == request.time;
     }
 
+    // Visitor counter: each doc holds one number, n, and anyone signed in can only add 1 to it.
+    match /stats/{doc} {
+      allow read: if true;
+      allow create: if signedIn() && request.resource.data.keys().hasOnly(['n'])
+        && request.resource.data.n == 1;
+      allow update: if signedIn() && request.resource.data.keys().hasOnly(['n'])
+        && request.resource.data.n == resource.data.n + 1;
+    }
+
     match /comments/{cid} {
       allow read: if true;
 

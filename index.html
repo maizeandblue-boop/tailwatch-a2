@@ -83,6 +83,19 @@ svg.map{display:block;width:100%;height:auto;background:var(--water)}
 .inset .rw.on{stroke:var(--accent)}
 .inset text{font:500 10px var(--f-mono);fill:var(--ink)}
 .inset .city{fill:var(--land);stroke:var(--border)}
+.tablecard{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.tablecard .maphead input{font:inherit;font-size:13px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 10px;min-width:0;width:220px;max-width:100%}
+.tablecard .maphead .tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tscroll{overflow-x:auto;max-height:560px;overflow-y:auto}
+table.ft{border-collapse:collapse;width:100%;font-size:13px;min-width:860px}
+table.ft th{position:sticky;top:0;background:var(--panel);text-align:left;font-weight:600;font-size:12px;color:var(--muted);border-bottom:1px solid var(--line);padding:0;white-space:nowrap}
+table.ft th button{font:inherit;color:inherit;background:none;border:0;padding:9px 10px;cursor:pointer;width:100%;text-align:left}
+table.ft th button[aria-sort]{color:var(--ink)}
+table.ft td{white-space:nowrap;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+table.ft tr{cursor:pointer} table.ft tbody tr:hover{background:var(--bg)}
+table.ft tr.on{box-shadow:inset 3px 0 0 var(--accent)}
+table.ft .mono{font-family:var(--f-mono);font-size:12px;white-space:nowrap}
+table.ft .pend{color:var(--muted);font-style:italic}
 .logcard{display:flex;flex-direction:column;gap:10px;min-width:0}
 .controls{display:flex;flex-wrap:wrap;gap:8px}
 .seg{display:inline-flex;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px}
@@ -161,7 +174,7 @@ body{margin:0}
     <div>
       <h1>Tail Watch A2</h1>
       <p class="sub">Planes landing at and leaving Ann Arbor and Willow Run, mapped by where they came from or went. Built from public ADS-B signals and updated every few minutes.</p>
-      <div class="status"><span id="status"><span class="dot"></span>Loading flights…</span><span id="range-note"></span></div>
+      <div class="status"><span id="status"><span class="dot"></span>Loading flights…</span><span id="range-note"></span><span id="viewers"></span></div>
     </div>
   </header>
 
@@ -259,6 +272,14 @@ body{margin:0}
     </section>
   </div>
 
+  <section class="tablecard" aria-label="Flight table">
+    <div class="maphead">
+      <h2>Flight table</h2>
+      <div class="tools"><input id="t-q" type="search" placeholder="Search tail, city, type, operator" aria-label="Search flights"><button class="btn" type="button" id="t-csv">Download CSV</button></div>
+    </div>
+    <div class="tscroll"><table class="ft" id="ftable"><thead><tr></tr></thead><tbody></tbody></table></div>
+  </section>
+
   <footer>
     <p><b>Unofficial fan project.</b> Not affiliated with or endorsed by the University of Michigan. A plane landing here does not mean anything on its own, and comments are the opinions of anonymous visitors.</p>
     <p>Flight data from the free <a href="https://adsb.lol" style="color:inherit">adsb.lol</a> network (ODbL), with origins from <a href="https://opensky-network.org" style="color:inherit">OpenSky Network</a> when available. Destinations are found by following each plane until it lands; origins can take a few hours to fill in. Some owners hide their tail number through FAA privacy programs, so those planes show without a registration or not at all.</p>
@@ -287,7 +308,7 @@ body{margin:0}
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
   function sv(t,a){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);return e;}
   function P(lon,lat){ if(!proj) return null; var p=proj([lon,lat]); return p?{x:p[0],y:p[1]}:null; }
-  function cityOf(o){ return o ? ((o.city||o.name||o.code)+(o.region&&o.region.length<=3?", "+o.region:"")) : ""; }
+  function cityOf(o){ return o ? ((o.city||o.name||o.code)+(o.region&&o.region!=="US"?", "+o.region:"")) : ""; }
   var hubA=P(HOME.KARB.lon,HOME.KARB.lat), hubB=P(HOME.KYIP.lon,HOME.KYIP.lat);
   var hubP = hubA&&hubB ? {x:(hubA.x+hubB.x)/2,y:(hubA.y+hubB.y)/2} : {x:713,y:208};
   ["hub","hubring"].forEach(function(id){var c=document.getElementById(id);c.setAttribute("cx",hubP.x);c.setAttribute("cy",hubP.y);});
@@ -326,7 +347,7 @@ body{margin:0}
       if(f.g.partial) return;
       var k=f.other.code; if(!used[k]) used[k]={o:f.g.o,on:false}; if(sel===f) used[k].on=true; if(f.watch) used[k].w=true;
     });
-    var drawn=gR.childNodes.length, pend=v.filter(function(f){return !f.g&&f.kind!=="ground";}).length;
+    var drawn=gR.childNodes.length, pend=v.filter(function(f){return !f.g&&!f.other&&!f.local&&f.kind!=="ground";}).length;
     var note=document.getElementById("mapnote");
     note.textContent = drawn ? (pend? pend+" more "+(pend===1?"flight":"flights")+" will appear once "+(pend===1?"its":"their")+" city is confirmed" : "") : (v.length ? "Routes appear here once each flight's city is confirmed" : "");
     Object.keys(used).forEach(function(k){
@@ -380,8 +401,51 @@ body{margin:0}
   }
   function busiest(v){var a=v.filter(function(f){return f.airport==="KARB";}).length;return v.length?(a>=v.length-a?"Ann Arbor ("+a+")":"Willow Run ("+(v.length-a)+")"):"–";}
 
+  var TCOLS=[["t","Date & time (ET)"],["field","Field"],["kind","Type of move"],["reg","Tail"],["type","Aircraft"],["from","From"],["to","To"],["watch","Watch list"],["op","Operator"]];
+  var tsort={k:"t",dir:-1}, tq="";
+  function tRow(f){
+    var home=HOME[f.airport].city+", MI ("+f.airport+")";
+    var oth=f.other?cityOf(f.other)+" ("+f.other.code+")"+(f.other_guess?" (likely)":""):f.local?home+" (local)":"";
+    var dep=f.kind==="departure";
+    return {f:f,t:f.t,field:f.airport==="KARB"?"Ann Arbor":"Willow Run",kind:{arrival:"Arrival",departure:"Departure",ground:"Parked"}[f.kind]||f.kind,
+      reg:f.reg||"Hidden tail",type:(f.type||"")+(f.jet?" (jet)":""),from:dep?home:oth,to:dep?oth:home,
+      watch:f.watch?f.watch.school+(f.watch.near?" (near campus)":" (state)"):"",op:f.owner||f.callsign||""};
+  }
+  function tRows(v){
+    var q=tq.toLowerCase();
+    var rows=v.map(tRow).filter(function(r){return !q||[r.reg,r.type,r.from,r.to,r.watch,r.op,r.field,r.kind].join(" ").toLowerCase().indexOf(q)>=0;});
+    rows.sort(function(a,b){var x=a[tsort.k],y=b[tsort.k];if(x===y)return b.t-a.t;if(x===""||x==null)return 1;if(y===""||y==null)return -1;return (x<y?-1:1)*tsort.dir;});
+    return rows;
+  }
+  function renderTable(v){
+    var tb=document.querySelector("#ftable tbody"), hr=document.querySelector("#ftable thead tr");
+    hr.replaceChildren();
+    TCOLS.forEach(function(c){var th=el("th"),b=el("button",null,c[1]+(tsort.k===c[0]?(tsort.dir<0?" ↓":" ↑"):""));b.type="button";
+      if(tsort.k===c[0])b.setAttribute("aria-sort",tsort.dir<0?"descending":"ascending");
+      b.addEventListener("click",function(){if(tsort.k===c[0])tsort.dir*=-1;else{tsort.k=c[0];tsort.dir=c[0]==="t"?-1:1;}renderTable(visible());});
+      th.appendChild(b);hr.appendChild(th);});
+    tb.replaceChildren();
+    var rows=tRows(v);
+    if(!rows.length){var tr=el("tr"),td=el("td","pend",v.length?"No flights match this search.":"No flights match these filters.");td.colSpan=TCOLS.length;tr.appendChild(td);tb.appendChild(tr);return;}
+    rows.forEach(function(r){
+      var tr=el("tr",r.f.id===state.sel?"on":null);
+      TCOLS.forEach(function(c){var val=c[0]==="t"?fD.format(r.t).replace(/^\w+, /,"")+", "+fT.format(r.t):r[c[0]];
+        var td=el("td",(c[0]==="t"||c[0]==="reg"||c[0]==="type"?"mono":"")+(val===""?" pend":""),val===""?(c[0]==="from"||c[0]==="to"?"Pending":"–"):val);
+        if(c[0]==="watch"&&val){var tg=el("span","tag watch",val);tg.style.marginLeft="0";td.replaceChildren(tg);}
+        tr.appendChild(td);});
+      tr.addEventListener("click",function(){state.sel=r.f.id;render();fly(r.f);document.getElementById("map").scrollIntoView({behavior:reduce?"auto":"smooth",block:"nearest"});});
+      tb.appendChild(tr);
+    });
+  }
+  function csv(){
+    var rows=tRows(visible()), q=function(x){x=String(x==null?"":x);return /[",\n]/.test(x)?'"'+x.replace(/"/g,'""')+'"':x;};
+    var out=[TCOLS.map(function(c){return q(c[1]);}).join(",")].concat(rows.map(function(r){return TCOLS.map(function(c){return q(c[0]==="t"?new Date(r.t).toISOString():r[c[0]]);}).join(",");}));
+    var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([out.join("\n")],{type:"text/csv"}));a.download="tailwatch-flights.csv";document.body.appendChild(a);a.click();a.remove();
+  }
+
   function render(){
     var v=visible();
+    renderTable(v);
     if(state.sel&&!v.some(function(f){return f.id===state.sel;})) state.sel=null;
     var sel=state.sel?byId[state.sel]:null;
     document.getElementById("s-all").textContent=v.length;
@@ -524,9 +588,37 @@ body{margin:0}
         commentCount={}; C.forEach(function(c){if(c.fid)commentCount[c.fid]=(commentCount[c.fid]||0)+1;});
         render();
       },function(){document.getElementById("feed-list").replaceChildren(el("div","empty","Comments couldn't load. Refresh to try again."));});
+      startViewers();
     }catch(e){
       db=null; document.getElementById("feed-list").replaceChildren(el("div","empty","Comments couldn't load. Refresh to try again."));
     }
+  }
+
+  // ---------------- Visitor counter ----------------
+  // Each open tab adds 1 to a counter for the current 5-minute slot, once per slot, so a full slot's count
+  // is roughly how many people have the page open. Visits count once per browser session.
+  var SLOT=5*60e3;
+  function day(t){return new Date(t).toISOString().slice(0,10);}
+  function slot(t){return "slot_"+day(t)+"_"+Math.floor((t%86400e3)/SLOT);}
+  function startViewers(){
+    var stats=db.collection("stats"), out=document.getElementById("viewers");
+    function bump(id){return stats.doc(id).set({n:firebase.firestore.FieldValue.increment(1)},{merge:true});}
+    function n(snap){return (snap.exists&&snap.data().n)||0;}
+    ensureUser().then(function(){
+      var first=true; try{first=!sessionStorage.getItem("tw-visit");sessionStorage.setItem("tw-visit","1");}catch(e){}
+      if(first){bump("visits").catch(function(){});bump("visits_"+day(Date.now())).catch(function(){});}
+      var last=null;
+      function beat(){
+        if(document.hidden) return;
+        var now=Date.now(), k=slot(now), p=k!==last?bump(k):Promise.resolve(); last=k;
+        p.catch(function(){}).then(function(){return Promise.all(["visits","visits_"+day(now),k,slot(now-SLOT)].map(function(id){return stats.doc(id).get();}));})
+        .then(function(r){
+          var live=Math.max(n(r[2]),n(r[3]),1);
+          out.replaceChildren(el("span","dot"),document.createTextNode(live+" viewing now · "+n(r[1]).toLocaleString()+" visits today · "+n(r[0]).toLocaleString()+" all time"));
+        }).catch(function(){});
+      }
+      beat(); setInterval(beat,SLOT); document.addEventListener("visibilitychange",beat);
+    }).catch(function(){});
   }
 
   function showTab(which){["flights","feed"].forEach(function(k){var on=k===which;document.getElementById("tab-"+k).setAttribute("aria-selected",on?"true":"false");document.getElementById("pane-"+k).hidden=!on;});}
@@ -536,6 +628,8 @@ body{margin:0}
   function seg(id,key,num){var g=document.getElementById(id);g.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;syncSeg(id,b.dataset.v);state[key]=num?Number(b.dataset.v):b.dataset.v;render();if(!state.sel)fly(null);});}
   seg("f-ap","ap");seg("f-kind","kind");seg("f-range","range",true);
   document.getElementById("f-jet").addEventListener("change",function(e){state.jet=e.target.checked;render();if(!state.sel)fly(null);});
+  document.getElementById("t-q").addEventListener("input",function(e){tq=e.target.value;renderTable(visible());});
+  document.getElementById("t-csv").addEventListener("click",csv);
   document.getElementById("f-watch").addEventListener("change",function(e){state.watch=e.target.checked;render();if(!state.sel)fly(null);});
 
   render(); loadFlights(); startComments();

@@ -1,5 +1,5 @@
 {
- "updated": 1795969655,
+ "updated": 1795969912,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,15 +16,7 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "KARB: paused after rate limit",
-  "KYIP: paused after rate limit",
-  "wide scan: paused after rate limit",
-  "national scan: 2/2 type lookups failed",
-  "track a5e3d4: paused after rate limit",
-  "track a2303b: paused after rate limit",
-  "track a4921e: paused after rate limit"
- ],
+ "errors": [],
  "events": [
   {
    "airport": "KYIP",
@@ -109,7 +101,16 @@
    "id": "KYIP-a5e3d4-1795965577",
    "kind": "departure",
    "time": 1795965577,
-   "last_seen": 1795965637
+   "last_seen": 1795965637,
+   "other": {
+    "code": "KTYS",
+    "name": "McGhee Tyson Airport",
+    "city": "Knoxville/Maryville",
+    "region": "TN",
+    "lat": 35.811,
+    "lon": -83.994
+   },
+   "other_time": 1795969852
   },
   {
    "airport": "KYIP",

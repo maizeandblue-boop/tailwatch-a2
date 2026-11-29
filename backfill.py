@@ -99,26 +99,39 @@ def on_ground_at(lat, lon, alt, gs):
     return C.field_low(lat, lon, alt, gs)
 
 
-def origin_from(trace, t_arr):
-    """Last airport (not KARB/KYIP) the plane was on or near the ground at before t_arr."""
-    best = None
-    for t, lat, lon, alt, gs in points(trace):
-        if t > t_arr - 300:
-            break
+def leg_end(trace, t_ref, forward):
+    """Walk from t_ref along the flight until it lands (or the track ends / has a long gap).
+    Returns (airport, time, certain) or None. Home fields are returned too (local flights)."""
+    pts = list(points(trace))
+    if not forward:
+        pts = [p for p in pts if p[0] <= t_ref - 120][::-1]
+    else:
+        pts = [p for p in pts if p[0] >= t_ref + 120]
+    prev_t, last, away = None, None, False
+    home = list(C.AIRPORTS.values())
+    for t, lat, lon, alt, gs in pts:
+        if prev_t is not None and abs(t - prev_t) > 1200:
+            break                      # long gap: the previous leg ended out of coverage
+        if not away and min(C.nm(lat, lon, h["lat"], h["lon"]) for h in home) > 10:
+            away = True                # left the Ann Arbor area, so a home-field match now means a local round trip
         a = on_ground_at(lat, lon, alt, gs)
-        if a and a[0] not in C.AIRPORTS:
-            best = (a, t)
-    return best
+        if a and (a[0] not in C.AIRPORTS or away):
+            return a, t, True
+        prev_t, last = t, (t, lat, lon, alt)
+    if last:                           # coverage ended: nearest field to where we lost it, if it was low
+        t, lat, lon, alt = last
+        a = C.nearest_airport(lat, lon, 12)
+        if a and isinstance(alt, (int, float)) and alt - (a[7] if len(a) > 7 else 0) < 5000:
+            return a, t, False
+    return None
+
+
+def origin_from(trace, t_arr):
+    return leg_end(trace, t_arr, forward=False)
 
 
 def dest_from(trace, t_dep):
-    for t, lat, lon, alt, gs in points(trace):
-        if t < t_dep + 600:
-            continue
-        a = on_ground_at(lat, lon, alt, gs)
-        if a and a[0] not in C.AIRPORTS:
-            return (a, t)
-    return None
+    return leg_end(trace, t_dep, forward=True)
 
 
 def main():
@@ -167,9 +180,15 @@ def main():
                 continue
             hit = dest_from(tr, x["time"]) if x["kind"] == "departure" else origin_from(tr, x["time"])
             if hit:
-                a, t = hit
-                done[x["id"]] = {"other": C.place(a[0]), "other_time": int(t), "other_src": "history"}
-                print(f"  {x.get('reg') or x['hex']} {x['kind']} -> {a[0]} {a[2]}", flush=True)
+                a, t, certain = hit
+                if a[0] in C.AIRPORTS:
+                    done[x["id"]] = {"local": True}
+                    print(f"  {x.get('reg') or x['hex']} {x['kind']} -> local flight", flush=True)
+                else:
+                    done[x["id"]] = {"other": C.place(a[0]), "other_time": int(t), "other_src": "history"}
+                    if not certain:
+                        done[x["id"]]["other_guess"] = True
+                    print(f"  {x.get('reg') or x['hex']} {x['kind']} -> {a[0]} {a[2]}{'' if certain else ' (likely)'}", flush=True)
         with open(OUT, "w") as f:
             json.dump(done, f, indent=1)
     with open(OUT, "w") as f:

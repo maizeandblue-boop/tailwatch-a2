@@ -428,7 +428,7 @@ def cycle(state, flights):
                 e.pop(k, None)
     for e in events:   # results from backfill.py (daily history archive)
         b = BACKFILL.get(e["id"])
-        if b and not e.get("other"):
+        if b and not e.get("other") and not e.get("local"):
             e.update(b)
     if os.environ.get("OPENSKY_CLIENT_ID"):
         opensky_origins(now, events, state, errors)

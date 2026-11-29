@@ -70,5 +70,42 @@
   },
   "other_time": 1795879194,
   "other_src": "history"
+ },
+ "KYIP-a06094-1795902658": {
+  "local": true
+ },
+ "KARB-a75757-1795900738": {
+  "local": true
+ },
+ "KYIP-a7c6d4-1795900318": {
+  "other": {
+   "code": "KADG",
+   "name": "Lenawee County Airport",
+   "city": "Adrian",
+   "region": "MI",
+   "lat": 41.8662,
+   "lon": -84.078
+  },
+  "other_time": 1795899449,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KARB-a5a038-1795900198": {
+  "local": true
+ },
+ "KARB-a6abf0-1795899958": {
+  "local": true
+ },
+ "KARB-a75757-1795897053": {
+  "local": true
+ },
+ "KYIP-a1f1b0-1795893796": {
+  "local": true
+ },
+ "KYIP-a77446-1795889961": {
+  "local": true
+ },
+ "KYIP-a5310d-1795889961": {
+  "local": true
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": 1795921913,
+ "updated": 1795922213,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,22 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a2f739",
+   "reg": "N290TX",
+   "callsign": "YEL90",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": true,
+   "id": "KARB-a2f739-1795921973",
+   "kind": "arrival",
+   "time": 1795921973,
+   "last_seen": 1795921973
+  },
   {
    "airport": "KYIP",
    "hex": "a7c6d4",

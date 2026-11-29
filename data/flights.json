@@ -1,5 +1,5 @@
 {
- "updated": 1795924535,
+ "updated": 1795924835,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,22 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a4d988",
+   "reg": "N411TH",
+   "callsign": "N411TH",
+   "type": "S22T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4d988-1795924835",
+   "kind": "departure",
+   "time": 1795924835,
+   "last_seen": 1795924835
+  },
+  {
+   "airport": "KYIP",
    "hex": "ad444e",
    "reg": "",
    "callsign": "N954JC",
@@ -32,7 +48,7 @@
    "id": "KYIP-ad444e-1795924355",
    "kind": "arrival",
    "time": 1795924355,
-   "last_seen": 1795924535,
+   "last_seen": 1795924655,
    "other": {
     "code": "KLOU",
     "name": "Bowman Field",

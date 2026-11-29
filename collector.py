@@ -421,7 +421,7 @@ ALERT_MAX_AGE = 12 * 3600       # never alert about flights older than this (e.g
 def tag_watch(events):
     for e in events:
         o = e.get("other") or {}
-        w = next((w for w in WATCH if o.get("region") == w["state"]), None)
+        w = next((w for w in WATCH if o.get("region") == w["state"] and str(o.get("code", "")).startswith("K")), None)
         if not w:
             e.pop("watch", None)
             continue

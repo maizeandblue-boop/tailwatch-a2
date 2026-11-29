@@ -204,7 +204,12 @@ def probe(day, hexid):
         tr = stream_traces(rel, {hexid}).get(hexid)
         print("trace points:", len(tr["trace"]) if tr else None, flush=True)
         if tr:
+            last = 0
             for t, lat, lon, alt, gs in points(tr):
+                if t - last > 900:
+                    near = C.nearest_airport(lat, lon, 30)
+                    print("  ", datetime.fromtimestamp(t, timezone.utc).strftime("%H:%M"), lat, lon, alt, gs, near and near[0], flush=True)
+                    last = t
                 a = on_ground_at(lat, lon, alt, gs)
                 if a:
                     print("  on ground/low near", a[0], datetime.fromtimestamp(t, timezone.utc).strftime("%H:%M"), flush=True)

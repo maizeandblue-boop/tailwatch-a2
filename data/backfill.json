@@ -107,5 +107,17 @@
  },
  "KYIP-a5310d-1795889961": {
   "local": true
+ },
+ "KYIP-a956ad-1795923113": {
+  "other": {
+   "code": "LHBP",
+   "name": "Budapest Liszt Ferenc International Airport",
+   "city": "Budapest",
+   "region": "Hungary",
+   "lat": 47.4302,
+   "lon": 19.2624
+  },
+  "other_time": 1795892400,
+  "other_src": "history"
  }
 }

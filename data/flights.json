@@ -1,5 +1,5 @@
 {
- "updated": 1795972413,
+ "updated": 1795972593,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-ab0a2e-1795970165",
    "kind": "arrival",
    "time": 1795970165,
-   "last_seen": 1795970225,
+   "last_seen": 1795972533,
    "other": {
     "code": "KFCM",
     "name": "Flying Cloud Airport",

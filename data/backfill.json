@@ -1,1 +1,74 @@
-{}
+{
+ "KYIP-a119ce-1795910361": {
+  "other": {
+   "code": "KGKY",
+   "name": "Arlington Municipal Airport",
+   "city": "Arlington",
+   "region": "TX",
+   "lat": 32.6639,
+   "lon": -97.0943
+  },
+  "other_time": 1795884603,
+  "other_src": "history"
+ },
+ "KYIP-a70041-1795907267": {
+  "other": {
+   "code": "KIAD",
+   "name": "Washington Dulles International Airport",
+   "city": "Dulles",
+   "region": "VA",
+   "lat": 38.9445,
+   "lon": -77.4558
+  },
+  "other_time": 1795903062,
+  "other_src": "history"
+ },
+ "KYIP-ad73df-1795902238": {
+  "other": {
+   "code": "KPWK",
+   "name": "Chicago Executive Airport",
+   "city": "Chicago/Prospect Heights/Wheeling",
+   "region": "IL",
+   "lat": 42.1142,
+   "lon": -87.9015
+  },
+  "other_time": 1795899738,
+  "other_src": "history"
+ },
+ "KYIP-a779d1-1795901098": {
+  "other": {
+   "code": "KMKG",
+   "name": "Muskegon County Airport",
+   "city": "Muskegon",
+   "region": "MI",
+   "lat": 43.1695,
+   "lon": -86.2382
+  },
+  "other_time": 1795898196,
+  "other_src": "history"
+ },
+ "KYIP-a237a9-1795899958": {
+  "other": {
+   "code": "KPTK",
+   "name": "Oakland County International Airport",
+   "city": "Pontiac",
+   "region": "MI",
+   "lat": 42.6655,
+   "lon": -83.4201
+  },
+  "other_time": 1795899218,
+  "other_src": "history"
+ },
+ "KARB-a82bdb-1795893796": {
+  "other": {
+   "code": "KJXN",
+   "name": "Jackson County Airport/Reynolds Field",
+   "city": "Jackson",
+   "region": "MI",
+   "lat": 42.2605,
+   "lon": -84.463
+  },
+  "other_time": 1795879194,
+  "other_src": "history"
+ }
+}

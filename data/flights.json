@@ -1,5 +1,5 @@
 {
- "updated": 1795996242,
+ "updated": 1795996542,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -257,7 +257,16 @@
    "id": "KYIP-ac7029-1795983277",
    "kind": "departure",
    "time": 1795983477,
-   "last_seen": 1795983537
+   "last_seen": 1795983537,
+   "other": {
+    "code": "KSLC",
+    "name": "Salt Lake City International Airport",
+    "city": "Salt Lake City",
+    "region": "UT",
+    "lat": 40.7889,
+    "lon": -111.9799
+   },
+   "other_time": 1795996422
   },
   {
    "airport": "KYIP",

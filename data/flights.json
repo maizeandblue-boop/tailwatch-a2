@@ -1,5 +1,5 @@
 {
- "updated": 1795993820,
+ "updated": 1795994120,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -64,7 +64,7 @@
    "id": "KYIP-a31ca0-1795992050",
    "kind": "arrival",
    "time": 1795992050,
-   "last_seen": 1795992192,
+   "last_seen": 1795993880,
    "other": {
     "code": "KDPA",
     "name": "Dupage Airport",

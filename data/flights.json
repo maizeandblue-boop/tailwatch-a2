@@ -1,5 +1,5 @@
 {
- "updated": 1795986115,
+ "updated": 1795986416,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -98,32 +98,6 @@
    "kind": "arrival",
    "time": 1795982968,
    "last_seen": 1795985476,
-   "other": {
-    "code": "KHPN",
-    "name": "Westchester County Airport",
-    "city": "White Plains",
-    "region": "NY",
-    "lat": 41.067,
-    "lon": -73.7076
-   },
-   "other_time": 1795977246,
-   "other_src": "tracked"
-  },
-  {
-   "airport": "KARB",
-   "hex": "adc2dd",
-   "reg": "N986QS",
-   "callsign": "EJA986",
-   "type": "C68A",
-   "desc": "",
-   "owner": "",
-   "jet": true,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-adc2dd-1795982608",
-   "kind": "arrival",
-   "time": 1795982608,
-   "last_seen": 1795982608,
    "other": {
     "code": "KHPN",
     "name": "Westchester County Airport",
@@ -280,22 +254,6 @@
    "kind": "arrival",
    "time": 1795976606,
    "last_seen": 1795976726
-  },
-  {
-   "airport": "KARB",
-   "hex": "a063d6",
-   "reg": "N124PC",
-   "callsign": "N124PC",
-   "type": "MU2",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a063d6-1795976246",
-   "kind": "arrival",
-   "time": 1795976246,
-   "last_seen": 1795976366
   },
   {
    "airport": "KYIP",
@@ -464,9 +422,8 @@
    },
    "other_time": 1795984744,
    "watch": {
-    "key": "ucla",
-    "school": "UCLA",
-    "near": false
+    "key": "CA",
+    "state": "California"
    },
    "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/2"
   },
@@ -631,9 +588,8 @@
    "other_time": 1795980123,
    "other_guess": true,
    "watch": {
-    "key": "ucla",
-    "school": "UCLA",
-    "near": false
+    "key": "CA",
+    "state": "California"
    },
    "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/1"
   },
@@ -846,22 +802,6 @@
    "last_seen": 1795922453
   },
   {
-   "airport": "KARB",
-   "hex": "a2f739",
-   "reg": "N290TX",
-   "callsign": "YEL90",
-   "type": "E55P",
-   "desc": "",
-   "owner": "",
-   "jet": true,
-   "hidden": false,
-   "pia": true,
-   "id": "KARB-a2f739-1795921973",
-   "kind": "arrival",
-   "time": 1795921973,
-   "last_seen": 1795921973
-  },
-  {
    "airport": "KYIP",
    "hex": "a7c6d4",
    "reg": "N60VU",
@@ -917,23 +857,6 @@
    "kind": "arrival",
    "time": 1795916054,
    "last_seen": 1795916534,
-   "local": true
-  },
-  {
-   "airport": "KYIP",
-   "hex": "a055ab",
-   "reg": "N120WE",
-   "callsign": "N120WE",
-   "type": "C82T",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KYIP-a055ab-1795915514",
-   "kind": "arrival",
-   "time": 1795915514,
-   "last_seen": 1795915874,
    "local": true
   },
   {

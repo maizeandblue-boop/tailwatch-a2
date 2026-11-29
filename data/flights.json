@@ -1,5 +1,5 @@
 {
- "updated": 1795977441,
+ "updated": 1795977741,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,22 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a98815",
+   "reg": "N713KB",
+   "callsign": "N713KB",
+   "type": "TBM7",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a98815-1795977501",
+   "kind": "arrival",
+   "time": 1795977501,
+   "last_seen": 1795977741
+  },
   {
    "airport": "KYIP",
    "hex": "a3beee",
@@ -128,7 +144,17 @@
    "id": "KYIP-ad444e-1795974352",
    "kind": "departure",
    "time": 1795974352,
-   "last_seen": 1795974412
+   "last_seen": 1795974412,
+   "other": {
+    "code": "KOWX",
+    "name": "Putnam County Airport",
+    "city": "Ottawa",
+    "region": "OH",
+    "lat": 41.0356,
+    "lon": -83.982
+   },
+   "other_time": 1795976606,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

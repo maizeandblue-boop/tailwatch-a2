@@ -1,5 +1,5 @@
 {
- "updated": 1795990478,
+ "updated": 1795990778,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,8 +16,32 @@
    "code": "KYIP"
   }
  },
- "errors": [],
+ "errors": [
+  "KARB: paused after rate limit",
+  "KYIP: paused after rate limit",
+  "wide scan: paused after rate limit",
+  "national scan: 2/2 type lookups failed",
+  "track a2303b: paused after rate limit",
+  "track a2f739: paused after rate limit",
+  "track ac2247: paused after rate limit"
+ ],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a2303b",
+   "reg": "N240CK",
+   "callsign": "KFS65",
+   "type": "FA20",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a2303b-1795990658",
+   "kind": "arrival",
+   "time": 1795990658,
+   "last_seen": 1795990658
+  },
   {
    "airport": "KYIP",
    "hex": "ac2247",

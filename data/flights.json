@@ -1,5 +1,5 @@
 {
- "updated": 1795981642,
+ "updated": 1795981882,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,22 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a26009",
+   "reg": "N252MK",
+   "callsign": "N252MK",
+   "type": "M20P",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a26009-1795981882",
+   "kind": "ground",
+   "time": 1795981882,
+   "last_seen": 1795981882
+  },
   {
    "airport": "KYIP",
    "hex": "a0e58a",
@@ -341,7 +357,17 @@
    "id": "KARB-a6370c-1795967455",
    "kind": "departure",
    "time": 1795967844,
-   "last_seen": 1795967844
+   "last_seen": 1795967844,
+   "other": {
+    "code": "KSUA",
+    "name": "Witham Field",
+    "city": "Stuart",
+    "region": "FL",
+    "lat": 27.1817,
+    "lon": -80.2211
+   },
+   "other_time": 1795980949,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

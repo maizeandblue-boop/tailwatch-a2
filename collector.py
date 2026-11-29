@@ -275,6 +275,12 @@ def note_ac(trail, ac, now):
     if tr.get("first") and len(tr["first"]) < 5:
         tr["first"].append(ac.get("baro_rate") or 0)
     a = field_low(lat, lon, alt, ac.get("gs"))
+    rate = ac.get("baro_rate") or 0
+    if not a and isinstance(alt, (int, float)) and rate > 500:
+        # caught climbing out: low and close to a field it is going up from counts as having left it
+        n = nearest_airport(lat, lon, 8)
+        if n and alt - (n[7] if len(n) > 7 else 0) < 4000:
+            a = n
     if a:
         prev = tr.get("low")
         if not prev or prev[0] != a[0]:

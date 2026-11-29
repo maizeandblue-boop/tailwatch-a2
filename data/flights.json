@@ -1,5 +1,5 @@
 {
- "updated": 1795974179,
+ "updated": 1795974472,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,22 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "ad444e",
+   "reg": "",
+   "callsign": "N954JC",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-ad444e-1795974352",
+   "kind": "departure",
+   "time": 1795974352,
+   "last_seen": 1795974412
+  },
+  {
+   "airport": "KYIP",
    "hex": "ad3292",
    "reg": "N95CT",
    "callsign": "N95CT",
@@ -32,7 +48,7 @@
    "id": "KYIP-ad3292-1795974119",
    "kind": "arrival",
    "time": 1795974119,
-   "last_seen": 1795974179,
+   "last_seen": 1795974228,
    "other": {
     "code": "KPMP",
     "name": "Pompano Beach Airpark",

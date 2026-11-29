@@ -498,6 +498,17 @@ def cycle(state, flights):
     tag_watch(events)
     send_alerts(now, events, errors)
     events[:] = [e for e in events if e.get("kind")]
+    # A plane that dips low over one home field and lands at the other a few minutes later only arrived at the second.
+    drop = set()
+    for e in events:
+        if e["kind"] != "arrival":
+            continue
+        for f in events:
+            if (f is not e and f["hex"] == e["hex"] and f["airport"] != e["airport"]
+                    and f["kind"] in ("arrival", "ground") and 0 < f["time"] - e["time"] < 20 * 60
+                    and not any(g["hex"] == e["hex"] and g["kind"] == "departure" and e["time"] < g["time"] < f["time"] for g in events)):
+                drop.add(e["id"])
+    events[:] = [e for e in events if e["id"] not in drop]
     cutoff = now - KEEP_DAYS * 86400
     flights["events"] = sorted((e for e in events if e["time"] >= cutoff), key=lambda e: -e["time"])
     state["seen"] = {k: v for k, v in state.get("seen", {}).items() if now - v["t"] < DEDUP_SEC * 2}

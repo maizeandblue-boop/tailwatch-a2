@@ -83,6 +83,8 @@ svg.map{display:block;width:100%;height:auto;background:var(--water)}
 .inset .rw.on{stroke:var(--accent)}
 .inset text{font:500 10px var(--f-mono);fill:var(--ink)}
 .inset .city{fill:var(--land);stroke:var(--border)}
+.board.tablemode{grid-template-columns:minmax(0,1fr)} .board.tablemode .mapcard{display:none}
+.controls[hidden]{display:none}
 .tablecard{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
 .tablecard .maphead input{font:inherit;font-size:13px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 10px;min-width:0;width:220px;max-width:100%}
 .tablecard .maphead .tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
@@ -234,21 +236,10 @@ body{margin:0}
     <section class="logcard" aria-label="Flights and comments">
       <div class="tabs" role="tablist">
         <button type="button" role="tab" id="tab-flights" aria-selected="true" aria-controls="pane-flights">Flights</button>
+        <button type="button" role="tab" id="tab-table" aria-selected="false" aria-controls="pane-table">Table</button>
         <button type="button" role="tab" id="tab-feed" aria-selected="false" aria-controls="pane-feed">Live feed<span class="live" aria-hidden="true"></span><span class="count" id="feed-count">0</span></button>
       </div>
-      <div id="pane-feed" role="tabpanel" aria-labelledby="tab-feed" hidden>
-        <div style="display:flex;flex-direction:column;gap:10px">
-          <form class="compose" id="compose-feed" data-scope="feed">
-            <textarea id="cg-text" maxlength="280" placeholder="What are you hearing? Comments post instantly for everyone."></textarea>
-            <div class="row"><input id="cg-name" maxlength="24" placeholder="Nickname (optional)"><button class="btn" type="submit">Post</button></div>
-            <div class="row"><span class="hint">No login, 280 characters. No personal info and no claims about private individuals. Comments with 3 reports are hidden.</span></div>
-            <div class="err" aria-live="polite"></div>
-          </form>
-          <div class="comments" id="feed-list"><div class="empty">Loading comments…</div></div>
-        </div>
-      </div>
-      <div id="pane-flights" role="tabpanel" aria-labelledby="tab-flights" style="display:flex;flex-direction:column;gap:10px">
-        <div class="controls">
+        <div class="controls" id="controls">
           <div class="seg" role="group" aria-label="Airport" id="f-ap">
             <button type="button" data-v="all" aria-pressed="true">Both</button>
             <button type="button" data-v="KARB" aria-pressed="false">Ann Arbor</button>
@@ -267,18 +258,31 @@ body{margin:0}
           <label class="tog"><input type="checkbox" id="f-jet"> Jets only</label>
           <label class="tog" title="Flights to or from California, Indiana, Alabama or North Carolina"><input type="checkbox" id="f-watch"> Watch list</label>
         </div>
-        <div class="list" id="list"></div>
-      </div>
-    </section>
-  </div>
-
-  <section class="tablecard" aria-label="Flight table">
+      <div id="pane-table" role="tabpanel" aria-labelledby="tab-table" hidden>
+        <div class="tablecard">
     <div class="maphead">
       <h2>Flight table</h2>
       <div class="tools"><input id="t-q" type="search" placeholder="Search tail, city, type, operator" aria-label="Search flights"><button class="btn" type="button" id="t-csv">Download CSV</button></div>
     </div>
     <div class="tscroll"><table class="ft" id="ftable"><thead><tr></tr></thead><tbody></tbody></table></div>
-  </section>
+  </div>
+      </div>
+      <div id="pane-feed" role="tabpanel" aria-labelledby="tab-feed" hidden>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <form class="compose" id="compose-feed" data-scope="feed">
+            <textarea id="cg-text" maxlength="280" placeholder="What are you hearing? Comments post instantly for everyone."></textarea>
+            <div class="row"><input id="cg-name" maxlength="24" placeholder="Nickname (optional)"><button class="btn" type="submit">Post</button></div>
+            <div class="row"><span class="hint">No login, 280 characters. No personal info and no claims about private individuals. Comments with 3 reports are hidden.</span></div>
+            <div class="err" aria-live="polite"></div>
+          </form>
+          <div class="comments" id="feed-list"><div class="empty">Loading comments…</div></div>
+        </div>
+      </div>
+      <div id="pane-flights" role="tabpanel" aria-labelledby="tab-flights" style="display:flex;flex-direction:column;gap:10px">
+        <div class="list" id="list"></div>
+      </div>
+    </section>
+  </div>
 
   <footer>
     <p><b>Unofficial fan project.</b> Not affiliated with or endorsed by the University of Michigan. A plane landing here does not mean anything on its own, and comments are the opinions of anonymous visitors.</p>
@@ -434,7 +438,7 @@ body{margin:0}
         var td=el("td",(c[0]==="t"||c[0]==="reg"||c[0]==="type"?"mono":"")+(val===""?" pend":""),val===""?(c[0]==="from"||c[0]==="to"?"Pending":"–"):val);
         if(c[0]==="watch"&&val){var tg=el("span","tag watch",val);tg.style.marginLeft="0";td.replaceChildren(tg);}
         tr.appendChild(td);});
-      tr.addEventListener("click",function(){state.sel=r.f.id;render();fly(r.f);document.getElementById("map").scrollIntoView({behavior:reduce?"auto":"smooth",block:"nearest"});});
+      tr.addEventListener("click",function(){state.sel=r.f.id;showTab("flights");render();fly(r.f);document.getElementById("map").scrollIntoView({behavior:reduce?"auto":"smooth",block:"nearest"});});
       tb.appendChild(tr);
     });
   }
@@ -623,7 +627,10 @@ body{margin:0}
     }).catch(function(){});
   }
 
-  function showTab(which){["flights","feed"].forEach(function(k){var on=k===which;document.getElementById("tab-"+k).setAttribute("aria-selected",on?"true":"false");document.getElementById("pane-"+k).hidden=!on;});}
+  function showTab(which){["flights","table","feed"].forEach(function(k){var on=k===which;document.getElementById("tab-"+k).setAttribute("aria-selected",on?"true":"false");document.getElementById("pane-"+k).hidden=!on;});
+    document.getElementById("controls").hidden=which==="feed";
+    document.querySelector(".board").classList.toggle("tablemode",which==="table");}
+  document.getElementById("tab-table").addEventListener("click",function(){showTab("table");});
   document.getElementById("tab-flights").addEventListener("click",function(){showTab("flights");});
   document.getElementById("tab-feed").addEventListener("click",function(){showTab("feed");});
   function syncSeg(id,v){document.getElementById(id).querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.v===v?"true":"false");});}

@@ -265,7 +265,7 @@ body{margin:0}
             <button type="button" data-v="30" aria-pressed="false">30 days</button>
           </div>
           <label class="tog"><input type="checkbox" id="f-jet"> Jets only</label>
-          <label class="tog" title="Flights to or from Alabama, Indiana, North Carolina (Wake Forest) or California (UCLA)"><input type="checkbox" id="f-watch"> Watch list</label>
+          <label class="tog" title="Flights to or from California, Indiana, Alabama or North Carolina"><input type="checkbox" id="f-watch"> Watch list</label>
         </div>
         <div class="list" id="list"></div>
       </div>
@@ -391,7 +391,7 @@ body{margin:0}
       [f.kind==="departure"?"To":"From", f.other?(cityOf(f.other)+" ("+(f.other.code||"")+")"):f.local?HOME[f.airport].city+", MI (local flight)":"Pending, added overnight"],
       [f.kind==="arrival"?"Landed":f.kind==="departure"?"Took off":"Seen", fT.format(f.t)+" ET, "+fD.format(f.t).split(",")[0]],
       ["Operator", f.owner||f.callsign||"Not broadcast"]
-    ].concat(f.watch?[["Watch list", f.watch.school+(f.watch.near?" (near campus)":" (same state)")]]:[]):[["Showing",v.length+(v.length===1?" flight":" flights")],["Busiest field",busiest(v)],["Mapped routes",v.filter(function(x){return x.g;}).length+" of "+v.length],["Tip","Tap a flight to trace it"]];
+    ].concat(f.watch?[["Watch list", wname(f)]]:[]):[["Showing",v.length+(v.length===1?" flight":" flights")],["Busiest field",busiest(v)],["Mapped routes",v.filter(function(x){return x.g;}).length+" of "+v.length],["Tip","Tap a flight to trace it"]];
     rows.forEach(function(r){var c=el("div");c.appendChild(el("span",null,r[0]));c.appendChild(el("b",null,r[1]));d.appendChild(c);});
     var L=document.getElementById("extlinks"); L.replaceChildren(); L.hidden=!f;
     if(f){
@@ -410,7 +410,7 @@ body{margin:0}
     var dep=f.kind==="departure";
     return {f:f,t:f.t,field:f.airport==="KARB"?"Ann Arbor":"Willow Run",kind:{arrival:"Arrival",departure:"Departure",ground:"Parked"}[f.kind]||f.kind,
       reg:f.reg||"Hidden tail",type:(f.type||"")+(f.jet?" (jet)":""),from:dep?home:oth,to:dep?oth:home,
-      watch:f.watch?f.watch.school+(f.watch.near?" (near campus)":" (state)"):"",op:f.owner||f.callsign||""};
+      watch:f.watch?wname(f):"",op:f.owner||f.callsign||""};
   }
   function tRows(v){
     var q=tq.toLowerCase();
@@ -469,7 +469,7 @@ body{margin:0}
       var t=el("div","t",fT.format(f.t)); t.appendChild(el("small",null,f.airport));
       var w=el("div","who"); w.appendChild(el("b",null,f.reg||"Hidden tail"));
       if(f.jet) w.appendChild(el("span","tag","Jet"));
-      if(f.watch){ w.appendChild(el("span","tag watch",f.watch.school+(f.watch.near?" area":" state"))); b.classList.add("watch"); }
+      if(f.watch){ w.appendChild(el("span","tag watch",wname(f))); b.classList.add("watch"); }
       var n=commentCount[f.id]; if(n) w.appendChild(el("span","count",n+(n===1?" comment":" comments")));
       w.appendChild(el("div","r"+(f.other?"":" pend"),otherText(f)+(f.desc||f.type?" · "+(f.desc||f.type):"")));
       var kindLabel={arrival:"Arrival",departure:"Departure",ground:"On ground"}[f.kind]||f.kind;
@@ -480,14 +480,15 @@ body{margin:0}
     renderComments();
   }
 
+  function wname(f){ return f.watch.state||({CA:"California",IN:"Indiana",AL:"Alabama",NC:"North Carolina"})[f.other&&f.other.region]||"Watch list"; }
   function watchBar(){
     var bar=document.getElementById("watchbar"), now=Date.now();
     var w=F.filter(function(f){return f.watch&&now-f.t<7*86400e3;});
     bar.replaceChildren(); bar.hidden=false;
-    if(!w.length){ bar.appendChild(el("span",null,"Watch list: no flights from Alabama, Indiana, Wake Forest (NC) or UCLA (CA) in the last 7 days.")); return; }
+    if(!w.length){ bar.appendChild(el("span",null,"Watch list: no flights to or from California, Indiana, Alabama or North Carolina in the last 7 days.")); return; }
     var f=w[0];
     bar.appendChild(el("b",null,"Watch list"));
-    bar.appendChild(el("span",null,(f.reg||"Hidden tail")+" "+(f.kind==="departure"?"left for ":"came in from ")+cityOf(f.other)+" ("+f.watch.school+"), "+rel(f.t)+(w.length>1?". "+w.length+" watch-list flights this week.":".")));
+    bar.appendChild(el("span",null,(f.reg||"Hidden tail")+" "+(f.kind==="departure"?"left for ":"came in from ")+cityOf(f.other)+", "+rel(f.t)+(w.length>1?". "+w.length+" watch-list flights this week.":".")));
     var btn=el("button",null,"Show "+(w.length>1?"them":"it")); btn.type="button";
     btn.addEventListener("click",function(){state.watch=true;document.getElementById("f-watch").checked=true;state.sel=w.length===1?f.id:null;render();if(w.length===1)fly(f);});
     bar.appendChild(btn);

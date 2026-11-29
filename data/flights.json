@@ -1,5 +1,5 @@
 {
- "updated": 1795914479,
+ "updated": 1795914779,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "c060fd",
+   "reg": "C-GKSY",
+   "callsign": "CGKSY",
+   "type": "PA31",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-c060fd-1795914539",
+   "kind": "arrival",
+   "time": 1795914539,
+   "last_seen": 1795914719,
+   "other": {
+    "code": "KCMI",
+    "name": "University of Illinois Willard Airport",
+    "city": "Savoy",
+    "region": "IL",
+    "lat": 40.0398,
+    "lon": -88.2762
+   },
+   "other_time": 1795909761,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "a9bba9",

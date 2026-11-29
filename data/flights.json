@@ -1,5 +1,5 @@
 {
- "updated": 1795911880,
+ "updated": 1795912139,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,22 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ab7077",
+   "reg": "N836US",
+   "callsign": "JUS729",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab7077-1795912019",
+   "kind": "arrival",
+   "time": 1795912019,
+   "last_seen": 1795912139
+  },
   {
    "airport": "KARB",
    "hex": "a055ab",
@@ -283,17 +299,7 @@
    "id": "KARB-a75757-1795900738",
    "kind": "departure",
    "time": 1795901518,
-   "last_seen": 1795901698,
-   "other": {
-    "code": "KYIP",
-    "name": "Willow Run Airport",
-    "city": "Detroit",
-    "region": "MI",
-    "lat": 42.2379,
-    "lon": -83.5304
-   },
-   "other_time": 1795904857,
-   "other_guess": true
+   "last_seen": 1795901698
   },
   {
    "airport": "KYIP",

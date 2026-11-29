@@ -1,5 +1,5 @@
 {
- "updated": 1795991803,
+ "updated": 1795992110,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a31ca0",
+   "reg": "",
+   "callsign": "N3WM",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-a31ca0-1795992050",
+   "kind": "arrival",
+   "time": 1795992050,
+   "last_seen": 1795992110,
+   "other": {
+    "code": "KDPA",
+    "name": "Dupage Airport",
+    "city": "Chicago/West Chicago",
+    "region": "IL",
+    "lat": 41.9078,
+    "lon": -88.2486
+   },
+   "other_time": 1795989218,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "a2303b",

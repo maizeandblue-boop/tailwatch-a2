@@ -1,5 +1,5 @@
 {
- "updated": 1795969912,
+ "updated": 1795970165,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,48 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ab0a2e",
+   "reg": "N810JK",
+   "callsign": "N810JK",
+   "type": "G280",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": true,
+   "id": "KYIP-ab0a2e-1795970165",
+   "kind": "arrival",
+   "time": 1795970165,
+   "last_seen": 1795970165,
+   "other": {
+    "code": "KFCM",
+    "name": "Flying Cloud Airport",
+    "city": "Minneapolis",
+    "region": "MN",
+    "lat": 44.8272,
+    "lon": -93.4571
+   },
+   "other_time": 1795955804,
+   "other_guess": true
+  },
+  {
+   "airport": "KARB",
+   "hex": "a26009",
+   "reg": "N252MK",
+   "callsign": "N252MK",
+   "type": "M20P",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a26009-1795970105",
+   "kind": "arrival",
+   "time": 1795970105,
+   "last_seen": 1795970165
+  },
   {
    "airport": "KYIP",
    "hex": "ad7078",

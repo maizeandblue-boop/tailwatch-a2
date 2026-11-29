@@ -1,5 +1,5 @@
 {
- "updated": 1795913279,
+ "updated": 1795913579,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -208,7 +208,16 @@
    "id": "KYIP-a89241-1795908887",
    "kind": "departure",
    "time": 1795908887,
-   "last_seen": 1795908903
+   "last_seen": 1795908903,
+   "other": {
+    "code": "KTEB",
+    "name": "Teterboro Airport",
+    "city": "Teterboro",
+    "region": "NJ",
+    "lat": 40.8501,
+    "lon": -74.0608
+   },
+   "other_time": 1795913399
   },
   {
    "airport": "KARB",

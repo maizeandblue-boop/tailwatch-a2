@@ -1,5 +1,5 @@
 {
- "updated": 1795994420,
+ "updated": 1795994720,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -232,7 +232,16 @@
    "id": "KYIP-a2f739-1795984048",
    "kind": "departure",
    "time": 1795984048,
-   "last_seen": 1795984048
+   "last_seen": 1795984048,
+   "other": {
+    "code": "KBCT",
+    "name": "Boca Raton Airport",
+    "city": "Boca Raton",
+    "region": "FL",
+    "lat": 26.3785,
+    "lon": -80.1077
+   },
+   "other_time": 1795994600
   },
   {
    "airport": "KYIP",

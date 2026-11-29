@@ -1,5 +1,5 @@
 {
- "updated": 1795983028,
+ "updated": 1795983199,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-adc2dd-1795982968",
    "kind": "arrival",
    "time": 1795982968,
-   "last_seen": 1795983028,
+   "last_seen": 1795983139,
    "other": {
     "code": "KHPN",
     "name": "Westchester County Airport",

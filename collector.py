@@ -271,6 +271,12 @@ def note_ac(trail, ac, now):
     tr = trail.get(hexid)
     if tr is None:
         tr = trail[hexid] = {"first": [round(lat, 3), round(lon, 3), alt if isinstance(alt, (int, float)) else 0, now]}
+    # what the plane has done since it was last on the ground: how far from Ann Arbor it got,
+    # and whether it dropped out of view for a while (left our area or flew out of coverage)
+    sm = tr.setdefault("since", {"far": 0, "gap": False})
+    if tr.get("t") and now - tr["t"] > 1800:
+        sm["gap"] = True
+    sm["far"] = max(sm["far"], round(nm(lat, lon, AIRPORTS["KARB"]["lat"], AIRPORTS["KARB"]["lon"])))
     tr["t"] = now
     if tr.get("first") and len(tr["first"]) < 5:
         tr["first"].append(ac.get("baro_rate") or 0)
@@ -283,6 +289,9 @@ def note_ac(trail, ac, now):
             a = n
     if a:
         prev = tr.get("low")
+        if not prev or prev[0] != a[0] or now - prev[2] > 600:
+            tr["leg"] = dict(sm)       # the flight that just ended
+        tr["since"] = {"far": 0, "gap": False}
         if not prev or prev[0] != a[0]:
             tr["low"] = [a[0], now, now]
         else:
@@ -345,8 +354,12 @@ def assign_origins(now, events, state):
             e["other_time"] = before[-1][2]
             e["other_src"] = "tracked"
             continue
-        if e["kind"] == "arrival" and any(h[0] in AIRPORTS and h[1] < e["time"] - 600 for h in hist):
-            e["local"] = True       # took off from here earlier and came back: pattern work or a local flight
+        leg = tr.get("leg")
+        if (e["kind"] == "arrival" and any(h[0] in AIRPORTS and h[1] < e["time"] - 600 for h in hist)
+                and leg and leg["far"] < 150 and not leg["gap"]
+                and any(g["hex"] == e["hex"] and g["kind"] == "departure" and g["airport"] in AIRPORTS
+                        and e["time"] - 6 * 3600 < g["time"] < e["time"] for g in events)):
+            e["local"] = True       # we saw it take off from here, stay nearby and come back: a local flight
             continue
         first = tr.get("first")
         if e["kind"] == "arrival" and first and first[3] < e["time"] - 300 and isinstance(first[2], (int, float)):
@@ -470,7 +483,7 @@ def send_alerts(now, events, errors):
 
 
 BACKFILL = {}
-BAD_MATCHES = {"KARB-a75757-1795900738"}
+BAD_MATCHES = {"KARB-a75757-1795900738", "KYIP-ab742e-1795984744"}
 
 
 def cycle(state, flights):
@@ -487,7 +500,7 @@ def cycle(state, flights):
     assign_origins(now, events, state)
     for e in events:   # one-time cleanup of destinations matched by the old, looser overflight rule
         if e["id"] in BAD_MATCHES and e.get("other"):
-            for k in ("other", "other_time", "other_guess"):
+            for k in ("other", "other_time", "other_guess", "local"):
                 e.pop(k, None)
     for e in events:   # results from backfill.py (daily history archive)
         b = BACKFILL.get(e["id"])

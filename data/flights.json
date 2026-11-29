@@ -1,5 +1,5 @@
 {
- "updated": 1795978281,
+ "updated": 1795978521,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,22 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ac7029",
+   "reg": "N900LC",
+   "callsign": "N900LC",
+   "type": "F900",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": true,
+   "id": "KYIP-ac7029-1795978521",
+   "kind": "arrival",
+   "time": 1795978521,
+   "last_seen": 1795978521
+  },
   {
    "airport": "KYIP",
    "hex": "a222bd",
@@ -64,7 +80,16 @@
    "id": "KYIP-a3beee-1795977146",
    "kind": "departure",
    "time": 1795977146,
-   "last_seen": 1795977146
+   "last_seen": 1795977146,
+   "other": {
+    "code": "KBKL",
+    "name": "Burke Lakefront Airport",
+    "city": "Cleveland",
+    "region": "OH",
+    "lat": 41.5175,
+    "lon": -81.6833
+   },
+   "other_time": 1795978521
   },
   {
    "airport": "KYIP",

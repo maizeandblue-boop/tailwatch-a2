@@ -1,5 +1,5 @@
 {
- "updated": 1795910301,
+ "updated": 1795910541,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,45 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a055ab",
+   "reg": "N120WE",
+   "callsign": "N120WE",
+   "type": "C82T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a055ab-1795910541",
+   "kind": "ground",
+   "time": 1795910541,
+   "last_seen": 1795910541
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a119ce",
+   "reg": "N170GL",
+   "callsign": "AIP1169",
+   "type": "B190",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a119ce-1795910361",
+   "kind": "arrival",
+   "time": 1795910361,
+   "last_seen": 1795910421,
+   "from_dir": "southwest",
+   "entry": {
+    "lat": 34.49,
+    "lon": -90.937,
+    "near": "West Helena",
+    "region": "AR"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a5a038",

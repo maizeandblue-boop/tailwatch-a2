@@ -406,6 +406,67 @@ def opensky_origins(now, events, state, errors):
                         break
 
 
+# Schools whose head coaches are on the watch list. A flight to or from one of these states is flagged,
+# and "near campus" if the other airport is within NEAR_CAMPUS_NM of the school.
+WATCH = [
+    {"key": "alabama", "school": "Alabama", "state": "AL", "lat": 33.2140, "lon": -87.5391},
+    {"key": "indiana", "school": "Indiana", "state": "IN", "lat": 39.1682, "lon": -86.5230},
+    {"key": "wake", "school": "Wake Forest", "state": "NC", "lat": 36.1335, "lon": -80.2770},
+    {"key": "ucla", "school": "UCLA", "state": "CA", "lat": 34.0689, "lon": -118.4452},
+]
+NEAR_CAMPUS_NM = 60
+ALERT_MAX_AGE = 12 * 3600       # never alert about flights older than this (e.g. ones filled in days later)
+
+
+def tag_watch(events):
+    for e in events:
+        o = e.get("other") or {}
+        w = next((w for w in WATCH if o.get("region") == w["state"]), None)
+        if not w:
+            e.pop("watch", None)
+            continue
+        near = o.get("lat") is not None and nm(o["lat"], o["lon"], w["lat"], w["lon"]) <= NEAR_CAMPUS_NM
+        e["watch"] = {"key": w["key"], "school": w["school"], "near": bool(near)}
+
+
+def send_alerts(now, events, errors):
+    """Open a GitHub issue for each newly flagged flight. The repo owner gets it as a
+    GitHub notification (email and the GitHub mobile app), so no extra accounts are needed."""
+    token, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
+    for e in events:
+        if not e.get("watch") or e.get("alerted"):
+            continue
+        if now - e["time"] > ALERT_MAX_AGE or not token or not repo:
+            e["alerted"] = "skipped" if now - e["time"] > ALERT_MAX_AGE else e.get("alerted")
+            continue
+        w, o = e["watch"], e["other"]
+        city = f"{o.get('city') or o.get('name') or o.get('code')}, {o.get('region')}"
+        field = AIRPORTS[e["airport"]]["name"] if "name" in AIRPORTS[e["airport"]] else e["airport"]
+        verb = {"arrival": "landed at", "ground": "is parked at", "departure": "left"}[e["kind"]]
+        tail = e.get("reg") or "A plane with a hidden tail number"
+        dirw = "to" if e["kind"] == "departure" else "from"
+        title = f"{w['school']} watch: {tail} {verb} {field} {dirw} {city}" + (" (near campus)" if w["near"] else "")
+        from datetime import datetime
+        from zoneinfo import ZoneInfo
+        when = datetime.fromtimestamp(e["time"], ZoneInfo("America/Detroit")).strftime("%-I:%M %p ET on %a %b %-d")
+        body = (f"**{tail}**{' (' + e['type'] + ')' if e.get('type') else ''} {verb} {field} {dirw} "
+                f"**{city}** ({o.get('code')}, {o.get('name', '')}) at {when}.\n\n"
+                f"Flagged because {o.get('region')} is home to {w['school']}"
+                f"{' and the airport is within about 70 miles of campus' if w['near'] else ''}.\n\n"
+                f"Operator: {e.get('owner') or e.get('callsign') or 'not broadcast'}\n\n"
+                f"Site: https://maizeandblue-boop.github.io/tailwatch-a2/")
+        req = urllib.request.Request(
+            f"https://api.github.com/repos/{repo}/issues", method="POST",
+            data=json.dumps({"title": title, "body": body, "labels": ["watch alert"]}).encode(),
+            headers={"Authorization": "Bearer " + token, "Accept": "application/vnd.github+json",
+                     "Content-Type": "application/json", **UA})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                e["alerted"] = json.load(r).get("html_url", True)
+        except Exception as ex:  # try again next cycle
+            errors.append(f"alert: {ex}")
+
+
 BACKFILL = {}
 BAD_MATCHES = {"KARB-a75757-1795900738"}
 
@@ -432,6 +493,8 @@ def cycle(state, flights):
             e.update(b)
     if os.environ.get("OPENSKY_CLIENT_ID"):
         opensky_origins(now, events, state, errors)
+    tag_watch(events)
+    send_alerts(now, events, errors)
     events[:] = [e for e in events if e.get("kind")]
     cutoff = now - KEEP_DAYS * 86400
     flights["events"] = sorted((e for e in events if e["time"] >= cutoff), key=lambda e: -e["time"])

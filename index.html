@@ -14,7 +14,7 @@
   --bg:#eef1f0; --panel:#fbfcfb; --ink:#17201f; --muted:#5b6866; --line:#d6dddb;
   --land:#e3e9e6; --border:#c3ccc9; --water:#f6f8f7;
   --arr:#0e7c6b; --arr-soft:#dcefeb; --dep:#7a3fc4; --dep-soft:#ece3f8;
-  --accent:#d9480f; --accent-soft:#fbe6dc; --warn-bg:#fff4d6; --warn-ink:#7a5300;
+  --accent:#d9480f; --accent-soft:#fbe6dc; --watch:#a16207; --watch-soft:#fdf0d0; --warn-bg:#fff4d6; --warn-ink:#7a5300;
   --f-display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
   --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
@@ -24,12 +24,12 @@
   --bg:#0f1514; --panel:#161e1d; --ink:#e7eeec; --muted:#93a3a0; --line:#27322f;
   --land:#1d2826; --border:#33433f; --water:#121a19;
   --arr:#4fd1b9; --arr-soft:#15322d; --dep:#b794f4; --dep-soft:#2a2140;
-  --accent:#ff8a4c; --accent-soft:#3a2216; --warn-bg:#3a2f10; --warn-ink:#f5d27a; color-scheme:dark}}
+  --accent:#ff8a4c; --accent-soft:#3a2216; --watch:#f6c453; --watch-soft:#3a2f10; --warn-bg:#3a2f10; --warn-ink:#f5d27a; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0f1514; --panel:#161e1d; --ink:#e7eeec; --muted:#93a3a0; --line:#27322f;
   --land:#1d2826; --border:#33433f; --water:#121a19;
   --arr:#4fd1b9; --arr-soft:#15322d; --dep:#b794f4; --dep-soft:#2a2140;
-  --accent:#ff8a4c; --accent-soft:#3a2216; --warn-bg:#3a2f10; --warn-ink:#f5d27a; color-scheme:dark}
+  --accent:#ff8a4c; --accent-soft:#3a2216; --watch:#f6c453; --watch-soft:#3a2f10; --warn-bg:#3a2f10; --warn-ink:#f5d27a; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--f-body)}
 .wrap{max-width:1200px;margin:0 auto;padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:18px}
@@ -58,6 +58,13 @@ svg.map{display:block;width:100%;height:auto;background:var(--water)}
 .map .route{fill:none;stroke-width:1.6;stroke-linecap:round;opacity:.38;transition:opacity .2s,stroke-width .2s}
 .map .route.arrival{stroke:var(--arr)} .map .route.departure{stroke:var(--dep)}
 .map .route.partial{stroke-dasharray:5 5}
+.map .route.watch{stroke:var(--watch);opacity:.85;stroke-width:2.4}
+.map .apdot.watch{stroke:var(--watch);stroke-width:2.2}
+.tag.watch{background:var(--watch-soft);color:var(--watch)}
+.flight.watch{box-shadow:inset 3px 0 0 var(--watch)}
+.watchbar{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;background:var(--watch-soft);color:var(--ink);border-radius:10px;padding:9px 14px;font-size:14px}
+.watchbar b{color:var(--watch)}
+.watchbar button{font:inherit;font-size:13px;background:none;border:0;color:var(--watch);text-decoration:underline;cursor:pointer;padding:0}
 .map .route.on{opacity:1;stroke-width:3}
 .map .route.dim{opacity:.1}
 .map .apdot{fill:var(--panel);stroke:var(--muted);stroke-width:1.4}
@@ -158,6 +165,8 @@ body{margin:0}
     </div>
   </header>
 
+  <div class="watchbar" id="watchbar" hidden></div>
+
   <section class="stats" aria-label="Summary">
     <div class="stat"><div class="n" id="s-all">–</div><div class="l" id="s-all-l">Flights</div></div>
     <div class="stat"><div class="n" id="s-arr">–</div><div class="l">Arrivals</div></div>
@@ -169,7 +178,7 @@ body{margin:0}
     <section class="mapcard" aria-label="Route map">
       <div class="maphead">
         <h2 id="maptitle">All routes</h2>
-        <div class="legend"><span><i style="background:var(--arr)"></i>Arrival</span><span><i style="background:var(--dep)"></i>Departure</span></div>
+        <div class="legend"><span><i style="background:var(--arr)"></i>Arrival</span><span><i style="background:var(--dep)"></i>Departure</span><span><i style="background:var(--watch)"></i>Watch list</span></div>
       </div>
       <div style="position:relative">
         <svg class="map" id="map" viewBox="0 0 960 600" role="img" aria-label="Map of the United States with routes into and out of Ann Arbor">
@@ -243,6 +252,7 @@ body{margin:0}
             <button type="button" data-v="30" aria-pressed="false">30 days</button>
           </div>
           <label class="tog"><input type="checkbox" id="f-jet"> Jets only</label>
+          <label class="tog" title="Flights to or from Alabama, Indiana, North Carolina (Wake Forest) or California (UCLA)"><input type="checkbox" id="f-watch"> Watch list</label>
         </div>
         <div class="list" id="list"></div>
       </div>
@@ -271,7 +281,7 @@ body{margin:0}
   var fD=new Intl.DateTimeFormat("en-US",{timeZone:tz,weekday:"long",month:"short",day:"numeric"});
   var NS="http://www.w3.org/2000/svg";
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var state={ap:"all",kind:"all",range:7,jet:false,sel:null};
+  var state={ap:"all",kind:"all",range:7,jet:false,watch:false,sel:null};
   var F=[], byId={}, updated=0, anim=null;
 
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
@@ -302,7 +312,7 @@ body{margin:0}
 
   function visible(){
     var now=Date.now();
-    return F.filter(function(f){return (state.ap==="all"||f.airport===state.ap)&&(state.kind==="all"||f.kind===state.kind)&&(!state.jet||f.jet)&&now-f.t<state.range*86400e3;});
+    return F.filter(function(f){return (state.ap==="all"||f.airport===state.ap)&&(state.kind==="all"||f.kind===state.kind)&&(!state.jet||f.jet)&&(!state.watch||f.watch)&&now-f.t<state.range*86400e3;});
   }
 
   function drawMap(v){
@@ -311,17 +321,17 @@ body{margin:0}
     var sel=state.sel?byId[state.sel]:null, used={};
     v.forEach(function(f){
       if(!f.g) return;
-      var p=sv("path",{d:"M"+f.g.a.x+","+f.g.a.y+" Q"+f.g.c.x+","+f.g.c.y+" "+f.g.b.x+","+f.g.b.y,"class":"route "+f.kind+(f.g.partial?" partial":"")+(sel?(sel===f?" on":" dim"):"")});
+      var p=sv("path",{d:"M"+f.g.a.x+","+f.g.a.y+" Q"+f.g.c.x+","+f.g.c.y+" "+f.g.b.x+","+f.g.b.y,"class":"route "+f.kind+(f.watch?" watch":"")+(f.g.partial?" partial":"")+(sel?(sel===f?" on":" dim"):"")});
       gR.appendChild(p);
       if(f.g.partial) return;
-      var k=f.other.code; if(!used[k]) used[k]={o:f.g.o,on:false}; if(sel===f) used[k].on=true;
+      var k=f.other.code; if(!used[k]) used[k]={o:f.g.o,on:false}; if(sel===f) used[k].on=true; if(f.watch) used[k].w=true;
     });
     var drawn=gR.childNodes.length, pend=v.filter(function(f){return !f.g&&f.kind!=="ground";}).length;
     var note=document.getElementById("mapnote");
     note.textContent = drawn ? (pend? pend+" more "+(pend===1?"flight":"flights")+" will appear once "+(pend===1?"its":"their")+" city is confirmed" : "") : (v.length ? "Routes appear here once each flight's city is confirmed" : "");
     Object.keys(used).forEach(function(k){
       var u=used[k],right=u.o.x<880;
-      gA.appendChild(sv("circle",{cx:u.o.x,cy:u.o.y,r:3.6,"class":"apdot"+(u.on?" on":"")}));
+      gA.appendChild(sv("circle",{cx:u.o.x,cy:u.o.y,r:3.6,"class":"apdot"+(u.w?" watch":"")+(u.on?" on":"")}));
       var t=sv("text",{x:u.o.x+(right?7:-7),y:u.o.y+4,"class":"aplabel"+(u.on?" on":""),"text-anchor":right?"start":"end"});
       t.textContent=k.length===4&&k[0]==="K"?k.slice(1):k; gA.appendChild(t);
     });
@@ -359,7 +369,7 @@ body{margin:0}
       [f.kind==="departure"?"To":"From", f.other?(cityOf(f.other)+" ("+(f.other.code||"")+")"):f.local?HOME[f.airport].city+", MI (local flight)":"Pending, added overnight"],
       [f.kind==="arrival"?"Landed":f.kind==="departure"?"Took off":"Seen", fT.format(f.t)+" ET, "+fD.format(f.t).split(",")[0]],
       ["Operator", f.owner||f.callsign||"Not broadcast"]
-    ]:[["Showing",v.length+(v.length===1?" flight":" flights")],["Busiest field",busiest(v)],["Mapped routes",v.filter(function(x){return x.g;}).length+" of "+v.length],["Tip","Tap a flight to trace it"]];
+    ].concat(f.watch?[["Watch list", f.watch.school+(f.watch.near?" (near campus)":" (same state)")]]:[]):[["Showing",v.length+(v.length===1?" flight":" flights")],["Busiest field",busiest(v)],["Mapped routes",v.filter(function(x){return x.g;}).length+" of "+v.length],["Tip","Tap a flight to trace it"]];
     rows.forEach(function(r){var c=el("div");c.appendChild(el("span",null,r[0]));c.appendChild(el("b",null,r[1]));d.appendChild(c);});
     var L=document.getElementById("extlinks"); L.replaceChildren(); L.hidden=!f;
     if(f){
@@ -394,6 +404,7 @@ body{margin:0}
       var t=el("div","t",fT.format(f.t)); t.appendChild(el("small",null,f.airport));
       var w=el("div","who"); w.appendChild(el("b",null,f.reg||"Hidden tail"));
       if(f.jet) w.appendChild(el("span","tag","Jet"));
+      if(f.watch){ w.appendChild(el("span","tag watch",f.watch.school+(f.watch.near?" area":" state"))); b.classList.add("watch"); }
       var n=commentCount[f.id]; if(n) w.appendChild(el("span","count",n+(n===1?" comment":" comments")));
       w.appendChild(el("div","r"+(f.other?"":" pend"),otherText(f)+(f.desc||f.type?" · "+(f.desc||f.type):"")));
       var kindLabel={arrival:"Arrival",departure:"Departure",ground:"On ground"}[f.kind]||f.kind;
@@ -402,6 +413,19 @@ body{margin:0}
       list.appendChild(b);
     });
     renderComments();
+  }
+
+  function watchBar(){
+    var bar=document.getElementById("watchbar"), now=Date.now();
+    var w=F.filter(function(f){return f.watch&&now-f.t<7*86400e3;});
+    bar.replaceChildren(); bar.hidden=false;
+    if(!w.length){ bar.appendChild(el("span",null,"Watch list: no flights from Alabama, Indiana, Wake Forest (NC) or UCLA (CA) in the last 7 days.")); return; }
+    var f=w[0];
+    bar.appendChild(el("b",null,"Watch list"));
+    bar.appendChild(el("span",null,(f.reg||"Hidden tail")+" "+(f.kind==="departure"?"left for ":"came in from ")+cityOf(f.other)+" ("+f.watch.school+"), "+rel(f.t)+(w.length>1?". "+w.length+" watch-list flights this week.":".")));
+    var btn=el("button",null,"Show "+(w.length>1?"them":"it")); btn.type="button";
+    btn.addEventListener("click",function(){state.watch=true;document.getElementById("f-watch").checked=true;state.sel=w.length===1?f.id:null;render();if(w.length===1)fly(f);});
+    bar.appendChild(btn);
   }
 
   function setStatus(){
@@ -417,7 +441,7 @@ body{margin:0}
       updated=(d.updated||0)*1000;
       F=(d.events||[]).map(function(e){var f=Object.assign({},e);f.t=e.time*1000;f.g=geom(f);return f;});
       byId={}; F.forEach(function(f){byId[f.id]=f;});
-      setStatus(); render();
+      setStatus(); watchBar(); render();
     }).catch(function(){document.getElementById("status").textContent="Couldn't load flight data. Retrying in a few minutes.";});
   }
 
@@ -512,6 +536,7 @@ body{margin:0}
   function seg(id,key,num){var g=document.getElementById(id);g.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;syncSeg(id,b.dataset.v);state[key]=num?Number(b.dataset.v):b.dataset.v;render();if(!state.sel)fly(null);});}
   seg("f-ap","ap");seg("f-kind","kind");seg("f-range","range",true);
   document.getElementById("f-jet").addEventListener("change",function(e){state.jet=e.target.checked;render();if(!state.sel)fly(null);});
+  document.getElementById("f-watch").addEventListener("change",function(e){state.watch=e.target.checked;render();if(!state.sel)fly(null);});
 
   render(); loadFlights(); startComments();
   setInterval(loadFlights,3*60e3); setInterval(function(){setStatus();renderComments();},60e3);

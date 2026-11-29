@@ -1,5 +1,5 @@
 {
- "updated": 1795937571,
+ "updated": 1795937871,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -99,7 +99,17 @@
    "id": "KYIP-a956ad-1795923113",
    "kind": "arrival",
    "time": 1795923113,
-   "last_seen": 1795923293
+   "last_seen": 1795923293,
+   "other": {
+    "code": "LHBP",
+    "name": "Budapest Liszt Ferenc International Airport",
+    "city": "Budapest",
+    "region": "Hungary",
+    "lat": 47.4302,
+    "lon": 19.2624
+   },
+   "other_time": 1795892400,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",

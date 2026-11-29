@@ -1,5 +1,5 @@
 {
- "updated": 1795980768,
+ "updated": 1795981069,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -436,7 +436,23 @@
    "id": "KYIP-aaa178-1795964018",
    "kind": "departure",
    "time": 1795964018,
-   "last_seen": 1795964018
+   "last_seen": 1795964018,
+   "other": {
+    "code": "KSTS",
+    "name": "Charles M. Schulz Sonoma County Airport",
+    "city": "Santa Rosa",
+    "region": "CA",
+    "lat": 38.509,
+    "lon": -122.813
+   },
+   "other_time": 1795980123,
+   "other_guess": true,
+   "watch": {
+    "key": "ucla",
+    "school": "UCLA",
+    "near": false
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/1"
   },
   {
    "airport": "KYIP",

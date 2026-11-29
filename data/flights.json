@@ -1,5 +1,5 @@
 {
- "updated": 1795913579,
+ "updated": 1795913879,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,22 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a30615",
+   "reg": "N294TX",
+   "callsign": "YEL94",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": true,
+   "id": "KYIP-a30615-1795913819",
+   "kind": "arrival",
+   "time": 1795913819,
+   "last_seen": 1795913879
+  },
   {
    "airport": "KYIP",
    "hex": "aaa178",
@@ -58,7 +74,7 @@
    "id": "KARB-aae39d-1795912919",
    "kind": "arrival",
    "time": 1795912919,
-   "last_seen": 1795913099,
+   "last_seen": 1795913699,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",

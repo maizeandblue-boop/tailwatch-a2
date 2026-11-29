@@ -1,5 +1,5 @@
 {
- "updated": 1795931886,
+ "updated": 1795932186,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -48,7 +48,16 @@
    "id": "KYIP-a4d988-1795924835",
    "kind": "departure",
    "time": 1795924835,
-   "last_seen": 1795924895
+   "last_seen": 1795924895,
+   "other": {
+    "code": "KMSN",
+    "name": "Dane County Regional Truax Field",
+    "city": "Madison",
+    "region": "WI",
+    "lat": 43.1399,
+    "lon": -89.3375
+   },
+   "other_time": 1795931946
   },
   {
    "airport": "KYIP",

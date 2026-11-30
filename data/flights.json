@@ -1,5 +1,5 @@
 {
- "updated": 1796070064,
+ "updated": 1796070391,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,48 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a6abf0",
+   "reg": "N529SC",
+   "callsign": "N529SC",
+   "type": "CRUZ",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6abf0-1796070331",
+   "kind": "arrival",
+   "time": 1796070331,
+   "last_seen": 1796070391,
+   "other": {
+    "code": "CYQG",
+    "name": "Windsor International Airport",
+    "city": "Windsor",
+    "region": "ON",
+    "lat": 42.2756,
+    "lon": -82.9556
+   },
+   "other_time": 1796055721,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~2b6c11",
+   "reg": "",
+   "callsign": "",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-~2b6c11-1796070331",
+   "kind": "arrival",
+   "time": 1796070331,
+   "last_seen": 1796070391
+  },
+  {
+   "airport": "KYIP",
    "hex": "a06094",
    "reg": "N123TV",
    "callsign": "N123TV",
@@ -32,7 +74,7 @@
    "id": "KYIP-a06094-1796069728",
    "kind": "departure",
    "time": 1796069728,
-   "last_seen": 1796070064
+   "last_seen": 1796070391
   },
   {
    "airport": "KYIP",
@@ -48,7 +90,7 @@
    "id": "KYIP-ac6d56-1796069189",
    "kind": "departure",
    "time": 1796069189,
-   "last_seen": 1796070064
+   "last_seen": 1796070391
   },
   {
    "airport": "KARB",
@@ -149,7 +191,7 @@
    "id": "KYIP-a1f1b0-1796067941",
    "kind": "departure",
    "time": 1796067941,
-   "last_seen": 1796070064,
+   "last_seen": 1796070391,
    "local": true
   },
   {
@@ -182,7 +224,7 @@
    "id": "KYIP-a744f0-1796067707",
    "kind": "departure",
    "time": 1796067707,
-   "last_seen": 1796070064,
+   "last_seen": 1796070271,
    "local": true
   },
   {
@@ -338,7 +380,7 @@
    "id": "KYIP-a95320-1796065802",
    "kind": "departure",
    "time": 1796065802,
-   "last_seen": 1796070064,
+   "last_seen": 1796070391,
    "local": true
   },
   {
@@ -397,7 +439,7 @@
    "id": "KARB-a6abf0-1796065502",
    "kind": "departure",
    "time": 1796065502,
-   "last_seen": 1796070064,
+   "last_seen": 1796070271,
    "local": true
   },
   {

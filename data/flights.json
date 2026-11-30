@@ -1,5 +1,5 @@
 {
- "updated": 1796070391,
+ "updated": 1796070659,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,39 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "~2b6c3e",
+   "reg": "",
+   "callsign": "",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-~2b6c3e-1796070659",
+   "kind": "arrival",
+   "time": 1796070659,
+   "last_seen": 1796070659
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a7c6d4",
+   "reg": "N60VU",
+   "callsign": "N60VU",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a7c6d4-1796070451",
+   "kind": "arrival",
+   "time": 1796070451,
+   "last_seen": 1796070659,
+   "local": true
+  },
+  {
+   "airport": "KYIP",
    "hex": "a6abf0",
    "reg": "N529SC",
    "callsign": "N529SC",
@@ -32,7 +65,7 @@
    "id": "KYIP-a6abf0-1796070331",
    "kind": "arrival",
    "time": 1796070331,
-   "last_seen": 1796070391,
+   "last_seen": 1796070659,
    "other": {
     "code": "CYQG",
     "name": "Windsor International Airport",
@@ -74,7 +107,7 @@
    "id": "KYIP-a06094-1796069728",
    "kind": "departure",
    "time": 1796069728,
-   "last_seen": 1796070391
+   "last_seen": 1796070659
   },
   {
    "airport": "KYIP",
@@ -90,7 +123,7 @@
    "id": "KYIP-ac6d56-1796069189",
    "kind": "departure",
    "time": 1796069189,
-   "last_seen": 1796070391
+   "last_seen": 1796070659
   },
   {
    "airport": "KARB",
@@ -191,7 +224,7 @@
    "id": "KYIP-a1f1b0-1796067941",
    "kind": "departure",
    "time": 1796067941,
-   "last_seen": 1796070391,
+   "last_seen": 1796070659,
    "local": true
   },
   {
@@ -380,7 +413,7 @@
    "id": "KYIP-a95320-1796065802",
    "kind": "departure",
    "time": 1796065802,
-   "last_seen": 1796070391,
+   "last_seen": 1796070599,
    "local": true
   },
   {

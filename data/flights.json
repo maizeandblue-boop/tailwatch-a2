@@ -1,5 +1,5 @@
 {
- "updated": 1796059712,
+ "updated": 1796060032,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,38 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "~07be7725a8",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~07be7725a8-1796059972",
+   "kind": "departure",
+   "time": 1796059972,
+   "last_seen": 1796060032
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a372d4",
+   "reg": "N321JE",
+   "callsign": "N321JE",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a372d4-1796059834",
+   "kind": "departure",
+   "time": 1796059834,
+   "last_seen": 1796059972
+  },
+  {
    "airport": "KARB",
    "hex": "a75757",
    "reg": "N572RJ",
@@ -32,7 +64,7 @@
    "id": "KARB-a75757-1796059232",
    "kind": "ground",
    "time": 1796059232,
-   "last_seen": 1796059712
+   "last_seen": 1796060032
   },
   {
    "airport": "KYIP",
@@ -318,7 +350,7 @@
    "id": "KYIP-a744f0-1796054580",
    "kind": "departure",
    "time": 1796054580,
-   "last_seen": 1796057212,
+   "last_seen": 1796059894,
    "local": true
   },
   {
@@ -641,7 +673,16 @@
    "id": "KARB-a2076a-1796050860",
    "kind": "departure",
    "time": 1796051117,
-   "last_seen": 1796051177
+   "last_seen": 1796051177,
+   "other": {
+    "code": "KHPN",
+    "name": "Westchester County Airport",
+    "city": "White Plains",
+    "region": "NY",
+    "lat": 41.067,
+    "lon": -73.7076
+   },
+   "other_time": 1796059972
   },
   {
    "airport": "KARB",

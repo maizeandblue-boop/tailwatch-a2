@@ -1,5 +1,5 @@
 {
- "updated": 1796045539,
+ "updated": 1796045799,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,8 +16,53 @@
    "code": "KYIP"
   }
  },
- "errors": [],
+ "errors": [
+  "track a701ec: HTTP Error 429: Too Many Requests",
+  "track a10fce: paused after rate limit"
+ ],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a701ec",
+   "reg": "N5501F",
+   "callsign": "N5501F",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a701ec-1796044879",
+   "kind": "departure",
+   "time": 1796045799,
+   "last_seen": 1796045799
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a21cb8",
+   "reg": "N235SW",
+   "callsign": "BYA235",
+   "type": "E120",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a21cb8-1796045799",
+   "kind": "arrival",
+   "time": 1796045799,
+   "last_seen": 1796045799,
+   "other": {
+    "code": "KCAK",
+    "name": "Akron Canton Regional Airport",
+    "city": "Akron",
+    "region": "OH",
+    "lat": 40.9161,
+    "lon": -81.4422
+   },
+   "other_time": 1796012524,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "a10fce",
@@ -48,7 +93,7 @@
    "id": "KARB-a5a038-1796045179",
    "kind": "ground",
    "time": 1796045179,
-   "last_seen": 1796045479
+   "last_seen": 1796045799
   },
   {
    "airport": "KYIP",
@@ -65,22 +110,6 @@
    "kind": "departure",
    "time": 1796045119,
    "last_seen": 1796045359
-  },
-  {
-   "airport": "KARB",
-   "hex": "a701ec",
-   "reg": "N5501F",
-   "callsign": "N5501F",
-   "type": "P28A",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a701ec-1796044879",
-   "kind": "ground",
-   "time": 1796044879,
-   "last_seen": 1796045479
   },
   {
    "airport": "KYIP",
@@ -112,7 +141,8 @@
    "id": "KARB-aa352b-1796043277",
    "kind": "departure",
    "time": 1796043953,
-   "last_seen": 1796045539
+   "last_seen": 1796045799,
+   "local": true
   },
   {
    "airport": "KARB",

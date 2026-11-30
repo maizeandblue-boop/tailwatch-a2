@@ -155,5 +155,186 @@
   },
   "other_time": 1795902345,
   "other_src": "history"
+ },
+ "KYIP-acbbda-1795992312": {
+  "other": {
+   "code": "KISM",
+   "name": "Kissimmee Gateway Airport",
+   "city": "Orlando",
+   "region": "FL",
+   "lat": 28.2898,
+   "lon": -81.4371
+  },
+  "other_time": 1795984018,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-a0fee1-1795989578": {
+  "other": {
+   "code": "KFGX",
+   "name": "Fleming Mason Airport",
+   "city": "Flemingsburg",
+   "region": "KY",
+   "lat": 38.5418,
+   "lon": -83.7434
+  },
+  "other_time": 1795986995,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-aae79d-1795983277": {
+  "other": {
+   "code": "KLAS",
+   "name": "Harry Reid International Airport",
+   "city": "Las Vegas",
+   "region": "NV",
+   "lat": 36.0834,
+   "lon": -115.1518
+  },
+  "other_time": 1795971162,
+  "other_src": "history"
+ },
+ "KYIP-a7c751-1795982295": {
+  "other": {
+   "code": "KTYS",
+   "name": "McGhee Tyson Airport",
+   "city": "Knoxville/Maryville",
+   "region": "TN",
+   "lat": 35.811,
+   "lon": -83.994
+  },
+  "other_time": 1795977817,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-ac7029-1795978521": {
+  "other": {
+   "code": "KUGN",
+   "name": "Waukegan National Airport",
+   "city": "Chicago/Waukegan",
+   "region": "IL",
+   "lat": 42.4222,
+   "lon": -87.8679
+  },
+  "other_time": 1795976104,
+  "other_src": "history"
+ },
+ "KYIP-a222bd-1795977861": {
+  "other": {
+   "code": "KTPL",
+   "name": "Draughon Miller Central Texas Regional Airport",
+   "city": "Temple",
+   "region": "TX",
+   "lat": 31.1525,
+   "lon": -97.4078
+  },
+  "other_time": 1795968916,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KARB-a98815-1795977501": {
+  "other": {
+   "code": "KFMY",
+   "name": "Page Field",
+   "city": "Fort Myers",
+   "region": "FL",
+   "lat": 26.5866,
+   "lon": -81.8633
+  },
+  "other_time": 1795965777,
+  "other_src": "history"
+ },
+ "KYIP-a063d6-1795976606": {
+  "other": {
+   "code": "KMOR",
+   "name": "Morristown Regional Airport",
+   "city": "Morristown",
+   "region": "TN",
+   "lat": 36.1794,
+   "lon": -83.3755
+  },
+  "other_time": 1795971695,
+  "other_src": "history"
+ },
+ "KYIP-a0e58a-1795975944": {
+  "other": {
+   "code": "KTTN",
+   "name": "Trenton Mercer Airport",
+   "city": "Ewing Township",
+   "region": "NJ",
+   "lat": 40.2767,
+   "lon": -74.8135
+  },
+  "other_time": 1795971024,
+  "other_src": "history"
+ },
+ "KARB-a26009-1795970105": {
+  "other": {
+   "code": "KCXY",
+   "name": "Capital City Airport",
+   "city": "Harrisburg",
+   "region": "PA",
+   "lat": 40.2171,
+   "lon": -76.8515
+  },
+  "other_time": 1795961514,
+  "other_src": "history"
+ },
+ "KYIP-a5affa-1795962806": {
+  "other": {
+   "code": "KYNG",
+   "name": "Youngstown Warren Regional Airport",
+   "city": "Youngstown/Warren",
+   "region": "OH",
+   "lat": 41.2607,
+   "lon": -80.6791
+  },
+  "other_time": 1795960982,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-a30eb9-1795962386": {
+  "other": {
+   "code": "KTTF",
+   "name": "Custer Airport",
+   "city": "Monroe",
+   "region": "MI",
+   "lat": 41.9399,
+   "lon": -83.4347
+  },
+  "other_time": 1795961680,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-a744f0-1795959288": {
+  "local": true
+ },
+ "KYIP-ad2a42-1795925915": {
+  "other": {
+   "code": "KMOP",
+   "name": "Mount Pleasant Municipal Airport",
+   "city": "Mount Pleasant",
+   "region": "MI",
+   "lat": 43.6217,
+   "lon": -84.7375
+  },
+  "other_time": 1795922407,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-a2f739-1795922333": {
+  "other": {
+   "code": "KCPS",
+   "name": "St Louis Downtown Airport",
+   "city": "Cahokia/St Louis",
+   "region": "IL",
+   "lat": 38.5707,
+   "lon": -90.1562
+  },
+  "other_time": 1795918929,
+  "other_src": "history"
+ },
+ "KYIP-a7c6d4-1795917074": {
+  "local": true
  }
 }

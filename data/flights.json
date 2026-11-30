@@ -1,5 +1,5 @@
 {
- "updated": 1796048928,
+ "updated": 1796049168,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,10 +16,7 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "track a95320: HTTP Error 429: Too Many Requests",
-  "track ac6d56: paused after rate limit"
- ],
+ "errors": [],
  "events": [
   {
    "airport": "KYIP",
@@ -35,7 +32,7 @@
    "id": "KYIP-c050d5-1796048868",
    "kind": "arrival",
    "time": 1796048868,
-   "last_seen": 1796048928,
+   "last_seen": 1796049108,
    "other": {
     "code": "KVLL",
     "name": "Oakland Troy Airport",
@@ -113,7 +110,7 @@
    "id": "KARB-a19dd0-1796048281",
    "kind": "ground",
    "time": 1796048281,
-   "last_seen": 1796048626
+   "last_seen": 1796049168
   },
   {
    "airport": "KYIP",
@@ -129,7 +126,7 @@
    "id": "KYIP-a30eb9-1796048083",
    "kind": "arrival",
    "time": 1796048083,
-   "last_seen": 1796048928
+   "last_seen": 1796049168
   },
   {
    "airport": "KYIP",
@@ -229,7 +226,8 @@
    "id": "KYIP-a77446-1796047194",
    "kind": "departure",
    "time": 1796047194,
-   "last_seen": 1796048928
+   "last_seen": 1796049168,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -282,7 +280,7 @@
    "airport": "KYIP",
    "hex": "a7c6d4",
    "reg": "N60VU",
-   "callsign": "",
+   "callsign": "N60VU",
    "type": "DV20",
    "desc": "",
    "owner": "",
@@ -292,7 +290,8 @@
    "id": "KYIP-a7c6d4-1796046885",
    "kind": "departure",
    "time": 1796046885,
-   "last_seen": 1796046885
+   "last_seen": 1796049168,
+   "local": true
   },
   {
    "airport": "KARB",

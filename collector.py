@@ -540,21 +540,38 @@ def save(flights, state):
         json.dump(state, f)
 
 
-def publish():
-    """Commit and push data/flights.json (used when running inside GitHub Actions)."""
+_FOLDED = []
+
+
+def publish(flights=None):
+    """Commit and push data/flights.json (used when running inside GitHub Actions).
+    Never merges with git: it takes the latest remote commit, folds in any flights the remote has that this
+    run doesn't (e.g. logged by the previous run in its last minutes), writes the file and pushes."""
     import subprocess
     run = lambda *a: subprocess.run(a, cwd=ROOT, capture_output=True, text=True)
-    run("git", "stash", "-q")
-    run("git", "pull", "--rebase", "-q")
-    run("git", "stash", "pop", "-q")
-    run("git", "add", "data/flights.json")
-    if run("git", "diff", "--cached", "--quiet").returncode == 0:
+    if flights is None:
+        flights = load(FLIGHTS, None)
+    if not flights:
         return
-    run("git", "commit", "-q", "-m", "Update flight log")
-    for _ in range(3):
-        if run("git", "push", "-q").returncode == 0:
+    for _ in range(4):
+        run("git", "fetch", "-q", "origin", "main")
+        run("git", "reset", "-q", "--hard", "origin/main")
+        remote = load(FLIGHTS, {"events": []})          # a broken remote file just counts as empty
+        mine = {e["id"] for e in flights["events"]}
+        cutoff = time.time() - KEEP_DAYS * 86400
+        extra = [e for e in remote.get("events", []) if e.get("id") not in mine and e.get("time", 0) >= cutoff]
+        if extra and not _FOLDED:   # only at hand-off from the previous run; later, a missing id means we dropped it
+            flights["events"] = sorted(flights["events"] + extra, key=lambda e: -e["time"])
+        with open(FLIGHTS, "w") as f:
+            json.dump(flights, f, indent=1)
+        _FOLDED.append(1)
+        run("git", "add", "data/flights.json")
+        if run("git", "diff", "--cached", "--quiet").returncode == 0:
             return
-        run("git", "pull", "--rebase", "-q")
+        run("git", "commit", "-q", "-m", "Update flight log")
+        if run("git", "push", "-q", "origin", "HEAD:main").returncode == 0:
+            return
+        time.sleep(5)
 
 
 def main():
@@ -577,13 +594,13 @@ def main():
         print(f"{time.strftime('%H:%M:%S')} {len(flights['events'])} events, watching {len(state.get('trail', {}))} planes, "
               f"tracking {len(state.get('track', {}))}; errors: {errors or 'none'}", flush=True)
         if loop_min and time.time() - last_push >= push_sec:
-            publish()
+            publish(flights)
             last_push = time.time()
         if time.time() + poll_sec > end:
             break
         time.sleep(max(5, poll_sec - (time.time() - t0)))
     if loop_min:
-        publish()
+        publish(flights)
     return 0
 
 

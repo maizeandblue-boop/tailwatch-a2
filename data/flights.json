@@ -1,5 +1,5 @@
 {
- "updated": 1796057658,
+ "updated": 1796057898,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "c046ea",
+   "reg": "C-GAWF",
+   "callsign": "CGAWF",
+   "type": "B429",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-c046ea-1796057718",
+   "kind": "arrival",
+   "time": 1796057718,
+   "last_seen": 1796057898,
+   "other": {
+    "code": "KPHN",
+    "name": "St Clair County International Airport",
+    "city": "Port Huron",
+    "region": "MI",
+    "lat": 42.911,
+    "lon": -82.5289
+   },
+   "other_time": 1796056229,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "ab30d9",

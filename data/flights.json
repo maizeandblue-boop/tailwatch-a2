@@ -1,5 +1,5 @@
 {
- "updated": 1796057898,
+ "updated": 1796058163,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-c046ea-1796057718",
    "kind": "arrival",
    "time": 1796057718,
-   "last_seen": 1796057898,
+   "last_seen": 1796058036,
    "other": {
     "code": "KPHN",
     "name": "St Clair County International Airport",

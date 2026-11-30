@@ -1,5 +1,5 @@
 {
- "updated": 1796071781,
+ "updated": 1796072037,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,54 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a19dd0",
+   "reg": "N203GT",
+   "callsign": "N203GT",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a19dd0-1796072037",
+   "kind": "ground",
+   "time": 1796072037,
+   "last_seen": 1796072037
+  },
+  {
+   "airport": "KARB",
+   "hex": "aa352b",
+   "reg": "N757MP",
+   "callsign": "N757MP",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa352b-1796070890",
+   "kind": "departure",
+   "time": 1796071917,
+   "last_seen": 1796072037
+  },
+  {
+   "airport": "KYIP",
+   "hex": "0d0c1c",
+   "reg": "XA-VDR",
+   "callsign": "VTM122",
+   "type": "MD83",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0c1c-1796071841",
+   "kind": "arrival",
+   "time": 1796071841,
+   "last_seen": 1796071977
+  },
   {
    "airport": "KYIP",
    "hex": "a45bdd",
@@ -49,22 +97,6 @@
    "kind": "departure",
    "time": 1796071178,
    "last_seen": 1796071541
-  },
-  {
-   "airport": "KARB",
-   "hex": "aa352b",
-   "reg": "N757MP",
-   "callsign": "N757MP",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-aa352b-1796070890",
-   "kind": "ground",
-   "time": 1796070890,
-   "last_seen": 1796071781
   },
   {
    "airport": "KARB",
@@ -146,7 +178,7 @@
    "id": "KYIP-a6abf0-1796070331",
    "kind": "arrival",
    "time": 1796070331,
-   "last_seen": 1796071781,
+   "last_seen": 1796072037,
    "other": {
     "code": "CYQG",
     "name": "Windsor International Airport",
@@ -188,7 +220,7 @@
    "id": "KYIP-a06094-1796069728",
    "kind": "departure",
    "time": 1796069728,
-   "last_seen": 1796071781,
+   "last_seen": 1796072037,
    "local": true
   },
   {

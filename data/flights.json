@@ -1,5 +1,5 @@
 {
- "updated": 1796068359,
+ "updated": 1796068704,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,32 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a6afc2",
+   "reg": "N53TE",
+   "callsign": "N53TE",
+   "type": "C208",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6afc2-1796068464",
+   "kind": "arrival",
+   "time": 1796068464,
+   "last_seen": 1796068704,
+   "other": {
+    "code": "KOSU",
+    "name": "The Ohio State University Airport - Don Scott Field",
+    "city": "Columbus",
+    "region": "OH",
+    "lat": 40.0798,
+    "lon": -83.073
+   },
+   "other_time": 1796065502,
+   "other_src": "tracked"
+  },
+  {
    "airport": "KYIP",
    "hex": "a02d7e",
    "reg": "N110PF",
@@ -32,7 +58,7 @@
    "id": "KYIP-a02d7e-1796068239",
    "kind": "arrival",
    "time": 1796068239,
-   "last_seen": 1796068359,
+   "last_seen": 1796068464,
    "local": true
   },
   {
@@ -91,7 +117,7 @@
    "id": "KYIP-a1f1b0-1796067941",
    "kind": "departure",
    "time": 1796067941,
-   "last_seen": 1796068359
+   "last_seen": 1796068704
   },
   {
    "airport": "KYIP",
@@ -123,7 +149,7 @@
    "id": "KYIP-a744f0-1796067707",
    "kind": "departure",
    "time": 1796067707,
-   "last_seen": 1796068359
+   "last_seen": 1796068704
   },
   {
    "airport": "KYIP",
@@ -277,7 +303,7 @@
    "id": "KYIP-a95320-1796065802",
    "kind": "departure",
    "time": 1796065802,
-   "last_seen": 1796068359,
+   "last_seen": 1796068704,
    "local": true
   },
   {

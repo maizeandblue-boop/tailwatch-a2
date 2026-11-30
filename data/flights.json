@@ -1,5 +1,5 @@
 {
- "updated": 1796022365,
+ "updated": 1796022665,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a2e24d",
+   "reg": "N285TX",
+   "callsign": "YEL5",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": true,
+   "id": "KYIP-a2e24d-1796022425",
+   "kind": "arrival",
+   "time": 1796022425,
+   "last_seen": 1796022605,
+   "other": {
+    "code": "KBDL",
+    "name": "Bradley International Airport",
+    "city": "Hartford",
+    "region": "CT",
+    "lat": 41.9386,
+    "lon": -72.688
+   },
+   "other_time": 1796016160,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "ab5de4",

@@ -1,5 +1,5 @@
 {
- "updated": 1796048341,
+ "updated": 1796048626,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,32 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a06094",
+   "reg": "N123TV",
+   "callsign": "N123TV",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a06094-1796048566",
+   "kind": "arrival",
+   "time": 1796048566,
+   "last_seen": 1796048626,
+   "other": {
+    "code": "KFNT",
+    "name": "Bishop International Airport",
+    "city": "Flint",
+    "region": "MI",
+    "lat": 42.9693,
+    "lon": -83.7434
+   },
+   "other_time": 1796047194,
+   "other_src": "tracked"
+  },
+  {
    "airport": "KARB",
    "hex": "a19dd0",
    "reg": "N203GT",
@@ -32,7 +58,7 @@
    "id": "KARB-a19dd0-1796048281",
    "kind": "ground",
    "time": 1796048281,
-   "last_seen": 1796048341
+   "last_seen": 1796048626
   },
   {
    "airport": "KYIP",
@@ -48,7 +74,7 @@
    "id": "KYIP-a30eb9-1796048083",
    "kind": "arrival",
    "time": 1796048083,
-   "last_seen": 1796048341
+   "last_seen": 1796048626
   },
   {
    "airport": "KYIP",
@@ -148,7 +174,7 @@
    "id": "KYIP-a77446-1796047194",
    "kind": "departure",
    "time": 1796047194,
-   "last_seen": 1796048341
+   "last_seen": 1796048626
   },
   {
    "airport": "KYIP",

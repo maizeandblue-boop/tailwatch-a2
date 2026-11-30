@@ -1,5 +1,5 @@
 {
- "updated": 1796058163,
+ "updated": 1796058403,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "adbce9",
+   "reg": "N9844E",
+   "callsign": "N9844E",
+   "type": "C82R",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-adbce9-1796058223",
+   "kind": "arrival",
+   "time": 1796058223,
+   "last_seen": 1796058403,
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1796056349,
+   "other_src": "tracked"
+  },
   {
    "airport": "KARB",
    "hex": "c046ea",
@@ -293,7 +319,16 @@
    "id": "KYIP-a60409-1796054460",
    "kind": "departure",
    "time": 1796054460,
-   "last_seen": 1796054460
+   "last_seen": 1796054460,
+   "other": {
+    "code": "KMTN",
+    "name": "Martin State Airport",
+    "city": "Baltimore",
+    "region": "MD",
+    "lat": 39.3257,
+    "lon": -76.4138
+   },
+   "other_time": 1796058343
   },
   {
    "airport": "KYIP",

@@ -348,5 +348,29 @@
   },
   "other_time": 1795974000,
   "other_src": "history"
+ },
+ "KYIP-a30615-1795989218": {
+  "other": {
+   "code": "KTVC",
+   "name": "Cherry Capital Airport",
+   "city": "Traverse City",
+   "region": "MI",
+   "lat": 44.7414,
+   "lon": -85.5822
+  },
+  "other_time": 1795986996,
+  "other_src": "history"
+ },
+ "KARB-a2076a-1795975704": {
+  "other": {
+   "code": "KHPN",
+   "name": "Westchester County Airport",
+   "city": "White Plains",
+   "region": "NY",
+   "lat": 41.067,
+   "lon": -73.7076
+  },
+  "other_time": 1795964863,
+  "other_src": "history"
  }
 }

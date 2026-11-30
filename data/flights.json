@@ -1,5 +1,5 @@
 {
- "updated": 1796055208,
+ "updated": 1796055464,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a6ceb8-1796055208",
    "kind": "arrival",
    "time": 1796055208,
-   "last_seen": 1796055208,
+   "last_seen": 1796055404,
    "other": {
     "code": "KJYO",
     "name": "Leesburg Executive Airport",
@@ -229,7 +229,7 @@
    "id": "KARB-aa352b-1796052970",
    "kind": "arrival",
    "time": 1796052970,
-   "last_seen": 1796055208
+   "last_seen": 1796055464
   },
   {
    "airport": "KYIP",

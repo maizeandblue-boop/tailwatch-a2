@@ -1,5 +1,5 @@
 {
- "updated": 1796047495,
+ "updated": 1796047740,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -74,7 +74,7 @@
    "id": "KYIP-a77446-1796047194",
    "kind": "departure",
    "time": 1796047194,
-   "last_seen": 1796047495
+   "last_seen": 1796047555
   },
   {
    "airport": "KYIP",
@@ -201,7 +201,17 @@
    "id": "KARB-a701ec-1796044879",
    "kind": "departure",
    "time": 1796045799,
-   "last_seen": 1796045799
+   "last_seen": 1796045799,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796046825,
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -284,7 +294,17 @@
    "id": "KYIP-~59aa059022-1796044335",
    "kind": "departure",
    "time": 1796044335,
-   "last_seen": 1796044335
+   "last_seen": 1796044335,
+   "other": {
+    "code": "KAGC",
+    "name": "Allegheny County Airport",
+    "city": "Pittsburgh",
+    "region": "PA",
+    "lat": 40.3544,
+    "lon": -79.9302
+   },
+   "other_time": 1796046399,
+   "other_guess": true
   },
   {
    "airport": "KARB",

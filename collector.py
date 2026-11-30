@@ -502,7 +502,7 @@ def cycle(state, flights):
     follow_departures(now, by_id, state, errors)
     assign_origins(now, events, state)
     for e in events:   # one-time cleanup of destinations matched by the old, looser overflight rule
-        if e["id"] in BAD_MATCHES and e.get("other"):
+        if e["id"] in BAD_MATCHES:
             for k in ("other", "other_time", "other_guess", "local", "other_src"):
                 e.pop(k, None)
     for e in events:   # results from backfill.py (daily history archive)

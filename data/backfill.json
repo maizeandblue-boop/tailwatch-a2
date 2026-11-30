@@ -336,5 +336,17 @@
  },
  "KYIP-a7c6d4-1795917074": {
   "local": true
+ },
+ "KYIP-ab742e-1795984744": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1795974000,
+  "other_src": "history"
  }
 }

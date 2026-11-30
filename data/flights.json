@@ -1,5 +1,5 @@
 {
- "updated": 1796058403,
+ "updated": 1796058656,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-adbce9-1796058223",
    "kind": "arrival",
    "time": 1796058223,
-   "last_seen": 1796058403,
+   "last_seen": 1796058476,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -58,7 +58,7 @@
    "id": "KARB-c046ea-1796057718",
    "kind": "arrival",
    "time": 1796057718,
-   "last_seen": 1796058036,
+   "last_seen": 1796058656,
    "other": {
     "code": "KPHN",
     "name": "St Clair County International Airport",

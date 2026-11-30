@@ -107,6 +107,14 @@ def leg_end(trace, t_ref, forward):
         pts = [p for p in pts if p[0] <= t_ref - 120][::-1]
     else:
         pts = [p for p in pts if p[0] >= t_ref + 120]
+    if not pts:
+        return None
+    # The trace has to pick up close to t_ref. If it ends (or starts) hours away from our event, other
+    # flights may have happened in between, so we can't tell which airport this leg really used.
+    t0, alt0 = pts[0][0], pts[0][3]
+    cruising = isinstance(alt0, (int, float)) and alt0 > 5000
+    if abs(t0 - t_ref) > (3 * 3600 if cruising else 1800):
+        return None
     prev_t, last, away = None, None, False
     home = list(C.AIRPORTS.values())
     for t, lat, lon, alt, gs in pts:

@@ -483,7 +483,10 @@ def send_alerts(now, events, errors):
 
 
 BACKFILL = {}
-BAD_MATCHES = {"KARB-a75757-1795900738", "KYIP-ab742e-1795984744"}
+BAD_MATCHES = {"KARB-a75757-1795900738", "KYIP-ab742e-1795984744",
+               # matched from the previous day's archive although the trace ended hours before the arrival
+               "KYIP-a30615-1795989218", "KYIP-a7c751-1795982295", "KYIP-a0e58a-1795975944",
+               "KYIP-ad2a42-1795925915", "KYIP-a2f739-1795922333"}
 
 
 def cycle(state, flights):
@@ -500,7 +503,7 @@ def cycle(state, flights):
     assign_origins(now, events, state)
     for e in events:   # one-time cleanup of destinations matched by the old, looser overflight rule
         if e["id"] in BAD_MATCHES and e.get("other"):
-            for k in ("other", "other_time", "other_guess", "local"):
+            for k in ("other", "other_time", "other_guess", "local", "other_src"):
                 e.pop(k, None)
     for e in events:   # results from backfill.py (daily history archive)
         b = BACKFILL.get(e["id"])

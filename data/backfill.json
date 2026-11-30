@@ -120,57 +120,6 @@
   "other_time": 1795892400,
   "other_src": "history"
  },
- "KYIP-a30615-1795989218": {
-  "other": {
-   "code": "KRIC",
-   "name": "Richmond International Airport",
-   "city": "Richmond",
-   "region": "VA",
-   "lat": 37.5052,
-   "lon": -77.3197
-  },
-  "other_time": 1795909134,
-  "other_src": "history"
- },
- "KYIP-a7c751-1795982295": {
-  "other": {
-   "code": "KRBD",
-   "name": "Dallas Executive Airport",
-   "city": "Dallas",
-   "region": "TX",
-   "lat": 32.6809,
-   "lon": -96.8682
-  },
-  "other_time": 1795907669,
-  "other_src": "history"
- },
- "KYIP-a0e58a-1795975944": {
-  "other": {
-   "code": "KTTN",
-   "name": "Trenton Mercer Airport",
-   "city": "Ewing Township",
-   "region": "NJ",
-   "lat": 40.2767,
-   "lon": -74.8135
-  },
-  "other_time": 1795907768,
-  "other_src": "history"
- },
- "KYIP-ad2a42-1795925915": {
-  "local": true
- },
- "KYIP-a2f739-1795922333": {
-  "other": {
-   "code": "KMSP",
-   "name": "Minneapolis\u2013Saint Paul International Airport / Wold\u2013Chamberlain Field",
-   "city": "Minneapolis",
-   "region": "MN",
-   "lat": 44.8801,
-   "lon": -93.2217
-  },
-  "other_time": 1795896246,
-  "other_src": "history"
- },
  "KYIP-a9bba9-1795914179": {
   "other": {
    "code": "KLRD",

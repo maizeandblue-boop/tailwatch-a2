@@ -1,5 +1,5 @@
 {
- "updated": 1796080009,
+ "updated": 1796080309,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -248,7 +248,7 @@
    "id": "KYIP-~4379d959a4-1796075413",
    "kind": "departure",
    "time": 1796075413,
-   "last_seen": 1796079756,
+   "last_seen": 1796080309,
    "local": true
   },
   {
@@ -981,7 +981,17 @@
    "exit": {
     "lat": 37.844,
     "lon": -87.026
-   }
+   },
+   "other": {
+    "code": "KMCI",
+    "name": "Kansas City International Airport",
+    "city": "Kansas City",
+    "region": "MO",
+    "lat": 39.3017,
+    "lon": -94.7139
+   },
+   "other_time": 1796079265,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

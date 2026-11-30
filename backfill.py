@@ -119,20 +119,35 @@ def leg_end(trace, t_ref, forward):
     home = list(C.AIRPORTS.values())
     for t, lat, lon, alt, gs in pts:
         if prev_t is not None and abs(t - prev_t) > 1200:
-            high = all(isinstance(x, (int, float)) and x > 15000 for x in (alt, last[3]))
-            if not high or abs(t - prev_t) > 5 * 3600:
-                break                  # long gap while low: the previous leg ended out of coverage
-            # gap at cruise altitude (e.g. over an ocean): same flight, keep walking
+            gap = abs(t - prev_t)
+            lt, llat, llon, lalt, lgs = last
+            d = C.nm(lat, lon, llat, llon)
+            num = lambda x: isinstance(x, (int, float))
+            speed = max(gs or 0, lgs or 0)
+            if gap <= 3 * 3600 and num(alt) and num(lalt) and min(alt, lalt) > 3000 and speed > 80 \
+                    and d >= 0.5 * speed * gap / 3600:
+                pass                   # kept flying through a coverage hole (ocean, rural area): same flight
+            elif d < 15:
+                # dropped out and reappeared in about the same place: it was on the ground there in between
+                a1 = C.nearest_airport(lat, lon, 12)
+                a2 = C.nearest_airport(llat, llon, 12)
+                low = lambda a, x: a and (x == "ground" or (num(x) and x - (a[7] if len(a) > 7 else 0) < 5000))
+                stop = a1 if low(a1, alt) else a2 if low(a2, lalt) else None
+                if stop and (stop[0] not in C.AIRPORTS or away):
+                    return stop, (t if forward else lt), bool(a1 and a2 and a1[0] == a2[0])
+                break
+            else:
+                break                  # long gap: the previous leg ended out of coverage
         if not away and min(C.nm(lat, lon, h["lat"], h["lon"]) for h in home) > 10:
             away = True                # left the Ann Arbor area, so a home-field match now means a local round trip
         a = on_ground_at(lat, lon, alt, gs)
         if a and (a[0] not in C.AIRPORTS or away):
             return a, t, True
-        prev_t, last = t, (t, lat, lon, alt)
+        prev_t, last = t, (t, lat, lon, alt, gs)
     if last:                           # coverage ended: nearest field to where we lost it, if it was low
-        t, lat, lon, alt = last
+        t, lat, lon, alt, _ = last
         a = C.nearest_airport(lat, lon, 12)
-        if a and isinstance(alt, (int, float)) and alt - (a[7] if len(a) > 7 else 0) < 5000:
+        if a and (a[0] not in C.AIRPORTS or away) and (alt == "ground" or (isinstance(alt, (int, float)) and alt - (a[7] if len(a) > 7 else 0) < 3000)):
             return a, t, False
     return None
 

@@ -1,5 +1,5 @@
 {
- "updated": 1796072037,
+ "updated": 1796072316,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,32 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a0e247",
+   "reg": "N156UM",
+   "callsign": "N156UM",
+   "type": "EC55",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0e247-1796072097",
+   "kind": "departure",
+   "time": 1796072157,
+   "last_seen": 1796072256,
+   "other": {
+    "code": "KDUH",
+    "name": "Toledo Suburban Airport",
+    "city": "Lambertville",
+    "region": "MI",
+    "lat": 41.7359,
+    "lon": -83.6554
+   },
+   "other_time": 1796047014,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
    "hex": "a19dd0",
    "reg": "N203GT",
    "callsign": "N203GT",
@@ -32,7 +58,7 @@
    "id": "KARB-a19dd0-1796072037",
    "kind": "ground",
    "time": 1796072037,
-   "last_seen": 1796072037
+   "last_seen": 1796072316
   },
   {
    "airport": "KARB",
@@ -48,7 +74,7 @@
    "id": "KARB-aa352b-1796070890",
    "kind": "departure",
    "time": 1796071917,
-   "last_seen": 1796072037
+   "last_seen": 1796072316
   },
   {
    "airport": "KYIP",
@@ -178,7 +204,7 @@
    "id": "KYIP-a6abf0-1796070331",
    "kind": "arrival",
    "time": 1796070331,
-   "last_seen": 1796072037,
+   "last_seen": 1796072316,
    "other": {
     "code": "CYQG",
     "name": "Windsor International Airport",
@@ -220,7 +246,7 @@
    "id": "KYIP-a06094-1796069728",
    "kind": "departure",
    "time": 1796069728,
-   "last_seen": 1796072037,
+   "last_seen": 1796072097,
    "local": true
   },
   {

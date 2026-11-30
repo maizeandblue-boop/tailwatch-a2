@@ -53,7 +53,7 @@ BIZJETS = {
     "FA50", "FA6X", "FA7X", "FA8X", "H25A", "H25B", "H25C", "HA4T", "PRM1", "BE40", "HDJT",
     "PC24", "SF50", "EA50", "WW24",
 }
-UA = {"User-Agent": "flight-watch-collector/1.1 (+github pages fan site)"}
+UA = {"User-Agent": "flight-watch-collector/1.1 (+github pages project)"}
 
 
 BACKOFF = {"until": 0}

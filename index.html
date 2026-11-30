@@ -486,7 +486,7 @@ body{margin:0}
     fetch("data/flights.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
     .then(function(d){
       updated=(d.updated||0)*1000;
-      F=(d.events||[]).map(function(e){var f=Object.assign({},e);f.t=e.time*1000;f.g=geom(f);return f;});
+      F=(d.events||[]).map(function(e){var f=Object.assign({},e);if(f.pia){f.reg="";f.owner="";f.callsign="";}f.t=e.time*1000;f.g=geom(f);return f;});
       byId={}; F.forEach(function(f){byId[f.id]=f;});
       setStatus(); watchBar(); render();
     }).catch(function(){document.getElementById("status").textContent="Couldn't load flight data. Retrying in a few minutes.";});

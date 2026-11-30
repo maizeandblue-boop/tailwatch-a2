@@ -511,6 +511,9 @@ def cycle(state, flights):
             e.update(b)
     if os.environ.get("OPENSKY_CLIENT_ID"):
         opensky_origins(now, events, state, errors)
+    for e in events:   # owners on the FAA's LADD opt-out list: don't show who the plane is
+        if e.get("pia"):
+            e.update(reg="", callsign="", owner="", hidden=True)
     tag_watch(events)
     send_alerts(now, events, errors)
     events[:] = [e for e in events if e.get("kind")]

@@ -1,5 +1,5 @@
 {
- "updated": 1796047194,
+ "updated": 1796047495,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,48 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a72722",
+   "reg": "N560CF",
+   "callsign": "N560CF",
+   "type": "C560",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a72722-1796047435",
+   "kind": "arrival",
+   "time": 1796047435,
+   "last_seen": 1796047495,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796017060,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a744f0",
+   "reg": "N568DC",
+   "callsign": "N568DC",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a744f0-1796047297",
+   "kind": "departure",
+   "time": 1796047297,
+   "last_seen": 1796047297
+  },
+  {
+   "airport": "KYIP",
    "hex": "a77446",
    "reg": "N58HH",
    "callsign": "N58HH",
@@ -32,7 +74,7 @@
    "id": "KYIP-a77446-1796047194",
    "kind": "departure",
    "time": 1796047194,
-   "last_seen": 1796047194
+   "last_seen": 1796047495
   },
   {
    "airport": "KYIP",
@@ -48,7 +90,7 @@
    "id": "KYIP-aaffd1-1796047194",
    "kind": "arrival",
    "time": 1796047194,
-   "last_seen": 1796047194,
+   "last_seen": 1796047297,
    "other": {
     "code": "KIND",
     "name": "Indianapolis International Airport",
@@ -258,7 +300,7 @@
    "id": "KARB-aa352b-1796043277",
    "kind": "departure",
    "time": 1796043953,
-   "last_seen": 1796047194,
+   "last_seen": 1796047435,
    "local": true
   },
   {

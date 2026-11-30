@@ -1,5 +1,5 @@
 {
- "updated": 1796082358,
+ "updated": 1796082598,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -58,7 +58,7 @@
    "id": "KARB-a75757-1796081869",
    "kind": "arrival",
    "time": 1796081869,
-   "last_seen": 1796082358,
+   "last_seen": 1796082538,
    "local": true
   },
   {
@@ -320,7 +320,22 @@
    "id": "KYIP-a9bf60-1796076793",
    "kind": "departure",
    "time": 1796076793,
-   "last_seen": 1796076809
+   "last_seen": 1796076809,
+   "other": {
+    "code": "KHSV",
+    "name": "Huntsville International Airport",
+    "city": "Huntsville",
+    "region": "AL",
+    "lat": 34.6362,
+    "lon": -86.7744
+   },
+   "other_time": 1796081509,
+   "other_guess": true,
+   "watch": {
+    "key": "AL",
+    "state": "Alabama"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/8"
   },
   {
    "airport": "KARB",

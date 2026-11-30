@@ -64,6 +64,7 @@ def stream_traces(release, wanted):
     cmd = "set -o pipefail; " + " && ".join(f"curl -sfL '{u}'" for u in urls)
     proc = subprocess.Popen(["bash", "-c", "{ " + cmd + "; }"], stdout=subprocess.PIPE)
     found = {}
+    tokens = any(C.is_tok(w) for w in wanted)
     pat = re.compile(r"trace_full_(~?[0-9a-f]{6})\.json$")
     seen = 0
     with tarfile.open(fileobj=proc.stdout, mode="r|*") as tf:
@@ -73,12 +74,17 @@ def stream_traces(release, wanted):
                 print("  member:", seen, m.name, m.size, flush=True)
             last = m.name
             mm = pat.search(m.name)
-            if not mm or mm.group(1) not in wanted:
+            if not mm:
+                continue
+            key = mm.group(1)
+            if key not in wanted and tokens:
+                key = C.tok(key)       # opted-out planes are listed under a private token
+            if key not in wanted:
                 continue
             raw = tf.extractfile(m).read()
             if raw[:2] == b"\x1f\x8b":
                 raw = gzip.decompress(raw)
-            found[mm.group(1)] = json.loads(raw)
+            found[key] = json.loads(raw)
             if len(found) == len(wanted):
                 break
     rc = proc.poll()
@@ -163,10 +169,22 @@ def dest_from(trace, t_dep):
 def main():
     flights = C.load(C.FLIGHTS, {"events": []})
     done = C.load(OUT, {})
+    C.LADD_KEY["k"] = C.load(os.path.join(ROOT, "data", "state.json"), {}).get("ladd_key")
+    if C.LADD_KEY["k"]:
+        # results saved before a plane's hex was replaced by its token: move them to the new id
+        ids = {e["id"] for e in flights["events"]}
+        for k in list(done):
+            parts = k.split("-")
+            if len(parts) == 3 and len(parts[1]) == 6 and not parts[1].startswith("~"):
+                nk = f"{parts[0]}-{C.tok(parts[1])}-{parts[2]}"
+                if nk in ids and k not in ids:
+                    done[nk] = done.pop(k)
     now = time.time()
     by_day = {}
     for e in flights["events"]:
         if e["id"] in done or e.get("other") or e.get("local"):
+            continue
+        if C.is_tok(e["hex"]) and not C.LADD_KEY["k"]:
             continue
         if e["kind"] not in ("arrival", "ground", "departure"):
             continue

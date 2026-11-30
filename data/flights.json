@@ -1,5 +1,5 @@
 {
- "updated": 1796045799,
+ "updated": 1796046039,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,11 +16,24 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "track a701ec: HTTP Error 429: Too Many Requests",
-  "track a10fce: paused after rate limit"
- ],
+ "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796045179",
+   "kind": "departure",
+   "time": 1796045919,
+   "last_seen": 1796046039
+  },
   {
    "airport": "KARB",
    "hex": "a701ec",
@@ -51,7 +64,7 @@
    "id": "KYIP-a21cb8-1796045799",
    "kind": "arrival",
    "time": 1796045799,
-   "last_seen": 1796045799,
+   "last_seen": 1796045919,
    "other": {
     "code": "KCAK",
     "name": "Akron Canton Regional Airport",
@@ -78,22 +91,6 @@
    "kind": "departure",
    "time": 1796045359,
    "last_seen": 1796045419
-  },
-  {
-   "airport": "KARB",
-   "hex": "a5a038",
-   "reg": "N4614B",
-   "callsign": "N4614B",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a5a038-1796045179",
-   "kind": "ground",
-   "time": 1796045179,
-   "last_seen": 1796045799
   },
   {
    "airport": "KYIP",
@@ -141,7 +138,7 @@
    "id": "KARB-aa352b-1796043277",
    "kind": "departure",
    "time": 1796043953,
-   "last_seen": 1796045799,
+   "last_seen": 1796046039,
    "local": true
   },
   {

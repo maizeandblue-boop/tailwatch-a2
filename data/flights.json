@@ -1,5 +1,5 @@
 {
- "updated": 1796003359,
+ "updated": 1796003659,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,22 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "adbdee",
+   "reg": "N985CC",
+   "callsign": "N985CE",
+   "type": "H25B",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-adbdee-1796003479",
+   "kind": "arrival",
+   "time": 1796003479,
+   "last_seen": 1796003599
+  },
   {
    "airport": "KYIP",
    "hex": "a05bda",
@@ -1154,7 +1170,17 @@
    "id": "KYIP-a9bba9-1795914179",
    "kind": "arrival",
    "time": 1795914179,
-   "last_seen": 1795914359
+   "last_seen": 1795914359,
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1795904669,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1186,7 +1212,17 @@
    "id": "KYIP-a30615-1795913819",
    "kind": "arrival",
    "time": 1795913819,
-   "last_seen": 1795913939
+   "last_seen": 1795913939,
+   "other": {
+    "code": "KRIC",
+    "name": "Richmond International Airport",
+    "city": "Richmond",
+    "region": "VA",
+    "lat": 37.5052,
+    "lon": -77.3197
+   },
+   "other_time": 1795909134,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1254,7 +1290,17 @@
    "id": "KYIP-ab7077-1795912019",
    "kind": "arrival",
    "time": 1795912019,
-   "last_seen": 1795912259
+   "last_seen": 1795912259,
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1795902345,
+   "other_src": "history"
   },
   {
    "airport": "KARB",

@@ -1,5 +1,5 @@
 {
- "updated": 1796074093,
+ "updated": 1796074393,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,22 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796074213",
+   "kind": "ground",
+   "time": 1796074213,
+   "last_seen": 1796074393
+  },
   {
    "airport": "KARB",
    "hex": "ad6d6e",
@@ -148,7 +164,7 @@
    "id": "KARB-aa352b-1796070890",
    "kind": "departure",
    "time": 1796071917,
-   "last_seen": 1796074093,
+   "last_seen": 1796074393,
    "local": true
   },
   {
@@ -707,7 +723,7 @@
    "id": "KARB-a6abf0-1796065502",
    "kind": "departure",
    "time": 1796065502,
-   "last_seen": 1796074093,
+   "last_seen": 1796074393,
    "local": true
   },
   {

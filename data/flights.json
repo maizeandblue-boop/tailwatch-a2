@@ -1,5 +1,5 @@
 {
- "updated": 1796080909,
+ "updated": 1796081209,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a0ecc3",
+   "reg": "N159MT",
+   "callsign": "N159MT",
+   "type": "EC35",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0ecc3-1796081029",
+   "kind": "arrival",
+   "time": 1796081029,
+   "last_seen": 1796081209,
+   "other": {
+    "code": "KHYX",
+    "name": "Saginaw County H.W. Browne Airport",
+    "city": "Saginaw",
+    "region": "MI",
+    "lat": 43.4334,
+    "lon": -83.8623
+   },
+   "other_time": 1796073022,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "ad2a42",

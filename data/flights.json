@@ -1,5 +1,5 @@
 {
- "updated": 1796054959,
+ "updated": 1796055208,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a6ceb8",
+   "reg": "N538FX",
+   "callsign": "LXJ538",
+   "type": "CL30",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6ceb8-1796055208",
+   "kind": "arrival",
+   "time": 1796055208,
+   "last_seen": 1796055208,
+   "other": {
+    "code": "KJYO",
+    "name": "Leesburg Executive Airport",
+    "city": "Leesburg",
+    "region": "VA",
+    "lat": 39.078,
+    "lon": -77.5575
+   },
+   "other_time": 1796046825,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "a744f0",
@@ -203,7 +229,7 @@
    "id": "KARB-aa352b-1796052970",
    "kind": "arrival",
    "time": 1796052970,
-   "last_seen": 1796054959
+   "last_seen": 1796055208
   },
   {
    "airport": "KYIP",
@@ -219,7 +245,7 @@
    "id": "KYIP-aa3446-1796052970",
    "kind": "ground",
    "time": 1796052970,
-   "last_seen": 1796054959
+   "last_seen": 1796055079
   },
   {
    "airport": "KARB",
@@ -566,7 +592,12 @@
    "id": "KYIP-ab6552-1796047983",
    "kind": "departure",
    "time": 1796047983,
-   "last_seen": 1796047983
+   "last_seen": 1796047983,
+   "to_dir": "south",
+   "exit": {
+    "lat": 31.607,
+    "lon": -81.257
+   }
   },
   {
    "airport": "KARB",

@@ -1,5 +1,5 @@
 {
- "updated": 1796064165,
+ "updated": 1796064465,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,49 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a06094",
+   "reg": "N123TV",
+   "callsign": "N123TV",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a06094-1796064405",
+   "kind": "arrival",
+   "time": 1796064405,
+   "last_seen": 1796064465,
+   "other": {
+    "code": "KFNT",
+    "name": "Bishop International Airport",
+    "city": "Flint",
+    "region": "MI",
+    "lat": 42.9693,
+    "lon": -83.7434
+   },
+   "other_time": 1796047194,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ab30d9",
+   "reg": "N82ZZ",
+   "callsign": "N82ZZ",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab30d9-1796064225",
+   "kind": "arrival",
+   "time": 1796064225,
+   "last_seen": 1796064345,
+   "local": true
+  },
+  {
    "airport": "KARB",
    "hex": "a0e247",
    "reg": "N156UM",
@@ -32,7 +75,7 @@
    "id": "KARB-a0e247-1796063805",
    "kind": "ground",
    "time": 1796063805,
-   "last_seen": 1796063865,
+   "last_seen": 1796064345,
    "other": {
     "code": "KDUH",
     "name": "Toledo Suburban Airport",
@@ -207,7 +250,8 @@
    "id": "KYIP-ab30d9-1796061355",
    "kind": "departure",
    "time": 1796061355,
-   "last_seen": 1796061417
+   "last_seen": 1796061417,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -248,7 +292,7 @@
    "id": "KARB-a5a038-1796060393",
    "kind": "departure",
    "time": 1796061175,
-   "last_seen": 1796064165,
+   "last_seen": 1796064465,
    "local": true
   },
   {
@@ -265,7 +309,7 @@
    "id": "KARB-aa352b-1796060333",
    "kind": "departure",
    "time": 1796061055,
-   "last_seen": 1796064165,
+   "last_seen": 1796064465,
    "local": true
   },
   {
@@ -282,7 +326,8 @@
    "id": "KYIP-a06094-1796060815",
    "kind": "departure",
    "time": 1796060815,
-   "last_seen": 1796060875
+   "last_seen": 1796060875,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -340,7 +385,7 @@
    "id": "KARB-a77446-1796060453",
    "kind": "arrival",
    "time": 1796060453,
-   "last_seen": 1796064165,
+   "last_seen": 1796064465,
    "local": true
   },
   {
@@ -390,7 +435,16 @@
    "id": "KYIP-a6ceb8-1796060093",
    "kind": "departure",
    "time": 1796060093,
-   "last_seen": 1796060153
+   "last_seen": 1796060153,
+   "other": {
+    "code": "KTEB",
+    "name": "Teterboro Airport",
+    "city": "Teterboro",
+    "region": "NJ",
+    "lat": 40.8501,
+    "lon": -74.0608
+   },
+   "other_time": 1796064345
   },
   {
    "airport": "KYIP",

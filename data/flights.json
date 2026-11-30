@@ -1,5 +1,5 @@
 {
- "updated": 1796014284,
+ "updated": 1796014584,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -187,7 +187,18 @@
    "id": "KYIP-acbbda-1795992312",
    "kind": "arrival",
    "time": 1795992312,
-   "last_seen": 1795992408
+   "last_seen": 1795992408,
+   "other": {
+    "code": "KISM",
+    "name": "Kissimmee Gateway Airport",
+    "city": "Orlando",
+    "region": "FL",
+    "lat": 28.2898,
+    "lon": -81.4371
+   },
+   "other_time": 1795984018,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -270,7 +281,18 @@
    "id": "KYIP-a0fee1-1795989578",
    "kind": "arrival",
    "time": 1795989578,
-   "last_seen": 1795989638
+   "last_seen": 1795989638,
+   "other": {
+    "code": "KFGX",
+    "name": "Fleming Mason Airport",
+    "city": "Flemingsburg",
+    "region": "KY",
+    "lat": 38.5418,
+    "lon": -83.7434
+   },
+   "other_time": 1795986995,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -421,7 +443,17 @@
    "id": "KYIP-aae79d-1795983277",
    "kind": "arrival",
    "time": 1795983277,
-   "last_seen": 1795985229
+   "last_seen": 1795985229,
+   "other": {
+    "code": "KLAS",
+    "name": "Harry Reid International Airport",
+    "city": "Las Vegas",
+    "region": "NV",
+    "lat": 36.0834,
+    "lon": -115.1518
+   },
+   "other_time": 1795971162,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -463,7 +495,18 @@
    "id": "KYIP-a7c751-1795982295",
    "kind": "arrival",
    "time": 1795982295,
-   "last_seen": 1795982368
+   "last_seen": 1795982368,
+   "other": {
+    "code": "KTYS",
+    "name": "McGhee Tyson Airport",
+    "city": "Knoxville/Maryville",
+    "region": "TN",
+    "lat": 35.811,
+    "lon": -83.994
+   },
+   "other_time": 1795977817,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KARB",
@@ -529,7 +572,17 @@
    "id": "KYIP-ac7029-1795978521",
    "kind": "arrival",
    "time": 1795978521,
-   "last_seen": 1795978761
+   "last_seen": 1795978761,
+   "other": {
+    "code": "KUGN",
+    "name": "Waukegan National Airport",
+    "city": "Chicago/Waukegan",
+    "region": "IL",
+    "lat": 42.4222,
+    "lon": -87.8679
+   },
+   "other_time": 1795976104,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -545,7 +598,18 @@
    "id": "KYIP-a222bd-1795977861",
    "kind": "arrival",
    "time": 1795977861,
-   "last_seen": 1795977921
+   "last_seen": 1795977921,
+   "other": {
+    "code": "KTPL",
+    "name": "Draughon Miller Central Texas Regional Airport",
+    "city": "Temple",
+    "region": "TX",
+    "lat": 31.1525,
+    "lon": -97.4078
+   },
+   "other_time": 1795968916,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KARB",
@@ -561,7 +625,17 @@
    "id": "KARB-a98815-1795977501",
    "kind": "arrival",
    "time": 1795977501,
-   "last_seen": 1795977981
+   "last_seen": 1795977981,
+   "other": {
+    "code": "KFMY",
+    "name": "Page Field",
+    "city": "Fort Myers",
+    "region": "FL",
+    "lat": 26.5866,
+    "lon": -81.8633
+   },
+   "other_time": 1795965777,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -602,7 +676,17 @@
    "id": "KYIP-a063d6-1795976606",
    "kind": "arrival",
    "time": 1795976606,
-   "last_seen": 1795976726
+   "last_seen": 1795976726,
+   "other": {
+    "code": "KMOR",
+    "name": "Morristown Regional Airport",
+    "city": "Morristown",
+    "region": "TN",
+    "lat": 36.1794,
+    "lon": -83.3755
+   },
+   "other_time": 1795971695,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -618,7 +702,17 @@
    "id": "KYIP-a0e58a-1795975944",
    "kind": "arrival",
    "time": 1795975944,
-   "last_seen": 1795976004
+   "last_seen": 1795976004,
+   "other": {
+    "code": "KTTN",
+    "name": "Trenton Mercer Airport",
+    "city": "Ewing Township",
+    "region": "NJ",
+    "lat": 40.2767,
+    "lon": -74.8135
+   },
+   "other_time": 1795971024,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -753,7 +847,17 @@
    "id": "KARB-a26009-1795970105",
    "kind": "arrival",
    "time": 1795970105,
-   "last_seen": 1795970483
+   "last_seen": 1795970483,
+   "other": {
+    "code": "KCXY",
+    "name": "Capital City Airport",
+    "city": "Harrisburg",
+    "region": "PA",
+    "lat": 40.2171,
+    "lon": -76.8515
+   },
+   "other_time": 1795961514,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -993,7 +1097,18 @@
    "id": "KYIP-a5affa-1795962806",
    "kind": "arrival",
    "time": 1795962806,
-   "last_seen": 1795962926
+   "last_seen": 1795962926,
+   "other": {
+    "code": "KYNG",
+    "name": "Youngstown Warren Regional Airport",
+    "city": "Youngstown/Warren",
+    "region": "OH",
+    "lat": 41.2607,
+    "lon": -80.6791
+   },
+   "other_time": 1795960982,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -1009,7 +1124,18 @@
    "id": "KYIP-a30eb9-1795962386",
    "kind": "arrival",
    "time": 1795962386,
-   "last_seen": 1795962626
+   "last_seen": 1795962626,
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1795961680,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -1051,7 +1177,8 @@
    "id": "KYIP-a744f0-1795959288",
    "kind": "departure",
    "time": 1795959288,
-   "last_seen": 1795959428
+   "last_seen": 1795959428,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -1067,7 +1194,18 @@
    "id": "KYIP-ad2a42-1795925915",
    "kind": "arrival",
    "time": 1795925915,
-   "last_seen": 1795926095
+   "last_seen": 1795926095,
+   "other": {
+    "code": "KMOP",
+    "name": "Mount Pleasant Municipal Airport",
+    "city": "Mount Pleasant",
+    "region": "MI",
+    "lat": 43.6217,
+    "lon": -84.7375
+   },
+   "other_time": 1795922407,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -1160,7 +1298,17 @@
    "id": "KYIP-a2f739-1795922333",
    "kind": "arrival",
    "time": 1795922333,
-   "last_seen": 1795922453
+   "last_seen": 1795922453,
+   "other": {
+    "code": "KCPS",
+    "name": "St Louis Downtown Airport",
+    "city": "Cahokia/St Louis",
+    "region": "IL",
+    "lat": 38.5707,
+    "lon": -90.1562
+   },
+   "other_time": 1795918929,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1176,7 +1324,8 @@
    "id": "KYIP-a7c6d4-1795917074",
    "kind": "departure",
    "time": 1795917074,
-   "last_seen": 1795918776
+   "last_seen": 1795918776,
+   "local": true
   },
   {
    "airport": "KYIP",

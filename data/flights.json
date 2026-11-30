@@ -1,5 +1,5 @@
 {
- "updated": 1796078460,
+ "updated": 1796078760,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,40 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a7c6d4",
+   "reg": "N60VU",
+   "callsign": "N60VU",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a7c6d4-1796078700",
+   "kind": "arrival",
+   "time": 1796078700,
+   "last_seen": 1796078760,
+   "local": true
+  },
+  {
+   "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796078520",
+   "kind": "arrival",
+   "time": 1796078520,
+   "last_seen": 1796078760,
+   "local": true
+  },
   {
    "airport": "KARB",
    "hex": "a6abf0",
@@ -90,7 +124,7 @@
    "id": "KARB-a19dd0-1796077796",
    "kind": "arrival",
    "time": 1796077796,
-   "last_seen": 1796078460,
+   "last_seen": 1796078760,
    "local": true
   },
   {
@@ -205,7 +239,8 @@
    "id": "KARB-a5a038-1796074213",
    "kind": "departure",
    "time": 1796075353,
-   "last_seen": 1796075653
+   "last_seen": 1796075653,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -974,7 +1009,12 @@
    "id": "KYIP-ab6cc0-1796065262",
    "kind": "departure",
    "time": 1796065262,
-   "last_seen": 1796065262
+   "last_seen": 1796065262,
+   "to_dir": "southwest",
+   "exit": {
+    "lat": 25.58,
+    "lon": -101.081
+   }
   },
   {
    "airport": "KYIP",

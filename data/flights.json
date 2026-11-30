@@ -1,5 +1,5 @@
 {
- "updated": 1796009865,
+ "updated": 1796010124,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,37 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ab6909",
+   "reg": "N834US",
+   "callsign": "JUS118",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab6909-1796009884",
+   "kind": "arrival",
+   "time": 1796009884,
+   "last_seen": 1796010004,
+   "other": {
+    "code": "KFWA",
+    "name": "Fort Wayne International Airport",
+    "city": "Fort Wayne",
+    "region": "IN",
+    "lat": 40.9789,
+    "lon": -85.1945
+   },
+   "other_time": 1796008365,
+   "other_src": "tracked",
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/3"
+  },
   {
    "airport": "KYIP",
    "hex": "a05bda",

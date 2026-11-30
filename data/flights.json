@@ -1,5 +1,5 @@
 {
- "updated": 1796065382,
+ "updated": 1796065682,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,64 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a9bba9",
+   "reg": "N726US",
+   "callsign": "JUS726",
+   "type": "B722",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a9bba9-1796065682",
+   "kind": "departure",
+   "time": 1796065682,
+   "last_seen": 1796065682
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a0e247",
+   "reg": "N156UM",
+   "callsign": "N156UM",
+   "type": "EC55",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a0e247-1796065622",
+   "kind": "arrival",
+   "time": 1796065622,
+   "last_seen": 1796065682,
+   "other": {
+    "code": "KDUH",
+    "name": "Toledo Suburban Airport",
+    "city": "Lambertville",
+    "region": "MI",
+    "lat": 41.7359,
+    "lon": -83.6554
+   },
+   "other_time": 1796047014,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
+   "hex": "a6abf0",
+   "reg": "N529SC",
+   "callsign": "N529SC",
+   "type": "CRUZ",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6abf0-1796065502",
+   "kind": "departure",
+   "time": 1796065502,
+   "last_seen": 1796065682
+  },
   {
    "airport": "KYIP",
    "hex": "ab6cc0",
@@ -199,7 +257,7 @@
    "id": "KARB-a09890-1796062653",
    "kind": "departure",
    "time": 1796063145,
-   "last_seen": 1796065382,
+   "last_seen": 1796065682,
    "local": true
   },
   {
@@ -369,7 +427,7 @@
    "id": "KARB-aa352b-1796060333",
    "kind": "departure",
    "time": 1796061055,
-   "last_seen": 1796065382,
+   "last_seen": 1796065682,
    "local": true
   },
   {

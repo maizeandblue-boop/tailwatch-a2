@@ -1,5 +1,5 @@
 {
- "updated": 1796047983,
+ "updated": 1796048341,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a19dd0",
+   "reg": "N203GT",
+   "callsign": "N203GT",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a19dd0-1796048281",
+   "kind": "ground",
+   "time": 1796048281,
+   "last_seen": 1796048341
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a30eb9",
+   "reg": "N2964S",
+   "callsign": "N2964S",
+   "type": "C150",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a30eb9-1796048083",
+   "kind": "arrival",
+   "time": 1796048083,
+   "last_seen": 1796048341
+  },
   {
    "airport": "KYIP",
    "hex": "ab6552",
@@ -48,7 +80,7 @@
    "id": "KARB-a0e247-1796047800",
    "kind": "arrival",
    "time": 1796047800,
-   "last_seen": 1796047983,
+   "last_seen": 1796048083,
    "other": {
     "code": "KDUH",
     "name": "Toledo Suburban Airport",
@@ -116,7 +148,7 @@
    "id": "KYIP-a77446-1796047194",
    "kind": "departure",
    "time": 1796047194,
-   "last_seen": 1796047555
+   "last_seen": 1796048341
   },
   {
    "airport": "KYIP",

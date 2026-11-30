@@ -1,5 +1,5 @@
 {
- "updated": 1796058902,
+ "updated": 1796059155,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-~2607a52d48-1796058842",
    "kind": "departure",
    "time": 1796058842,
-   "last_seen": 1796058902
+   "last_seen": 1796059035
   },
   {
    "airport": "KYIP",
@@ -74,7 +74,7 @@
    "id": "KARB-c046ea-1796057718",
    "kind": "arrival",
    "time": 1796057718,
-   "last_seen": 1796058902,
+   "last_seen": 1796058948,
    "other": {
     "code": "KPHN",
     "name": "St Clair County International Airport",

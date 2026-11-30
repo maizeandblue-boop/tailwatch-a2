@@ -1,5 +1,5 @@
 {
- "updated": 1796062773,
+ "updated": 1796063013,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,16 +16,34 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "KARB: paused after rate limit",
-  "KYIP: paused after rate limit",
-  "wide scan: paused after rate limit",
-  "national scan: 2/2 type lookups failed",
-  "track ab9f97: paused after rate limit",
-  "track a95320: paused after rate limit",
-  "track a6ceb8: paused after rate limit"
- ],
+ "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a23f17",
+   "reg": "N244CK",
+   "callsign": "KFS50",
+   "type": "FA20",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a23f17-1796062833",
+   "kind": "arrival",
+   "time": 1796062833,
+   "last_seen": 1796062953,
+   "other": {
+    "code": "KROC",
+    "name": "Frederick Douglass Greater Rochester International Airport",
+    "city": "Rochester",
+    "region": "NY",
+    "lat": 43.1189,
+    "lon": -77.6724
+   },
+   "other_time": 1796057418,
+   "other_src": "tracked"
+  },
   {
    "airport": "KARB",
    "hex": "a09890",
@@ -40,7 +58,7 @@
    "id": "KARB-a09890-1796062653",
    "kind": "ground",
    "time": 1796062653,
-   "last_seen": 1796062713
+   "last_seen": 1796062833
   },
   {
    "airport": "KYIP",
@@ -155,7 +173,8 @@
    "id": "KARB-a5a038-1796060393",
    "kind": "departure",
    "time": 1796061175,
-   "last_seen": 1796062713
+   "last_seen": 1796063013,
+   "local": true
   },
   {
    "airport": "KARB",
@@ -245,7 +264,7 @@
    "id": "KARB-a77446-1796060453",
    "kind": "arrival",
    "time": 1796060453,
-   "last_seen": 1796062713,
+   "last_seen": 1796063013,
    "local": true
   },
   {
@@ -616,7 +635,7 @@
    "id": "KYIP-a744f0-1796054580",
    "kind": "departure",
    "time": 1796054580,
-   "last_seen": 1796062713,
+   "last_seen": 1796063013,
    "local": true
   },
   {

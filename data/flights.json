@@ -1,5 +1,5 @@
 {
- "updated": 1796082598,
+ "updated": 1796082718,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a6abf0",
+   "reg": "N529SC",
+   "callsign": "N529SC",
+   "type": "CRUZ",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6abf0-1796082718",
+   "kind": "arrival",
+   "time": 1796082718,
+   "last_seen": 1796082718,
+   "other": {
+    "code": "CYQG",
+    "name": "Windsor International Airport",
+    "city": "Windsor",
+    "region": "ON",
+    "lat": 42.2756,
+    "lon": -82.9556
+   },
+   "other_time": 1796055721,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "a372d4",
@@ -1037,7 +1063,16 @@
    "id": "KYIP-abc18d-1796067261",
    "kind": "departure",
    "time": 1796067261,
-   "last_seen": 1796067261
+   "last_seen": 1796067261,
+   "other": {
+    "code": "KSDL",
+    "name": "Scottsdale Airport",
+    "city": "Scottsdale",
+    "region": "AZ",
+    "lat": 33.6229,
+    "lon": -111.911
+   },
+   "other_time": 1796082658
   },
   {
    "airport": "KYIP",

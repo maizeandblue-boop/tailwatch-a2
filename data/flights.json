@@ -1,5 +1,5 @@
 {
- "updated": 1796068704,
+ "updated": 1796069004,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,7 +16,14 @@
    "code": "KYIP"
   }
  },
- "errors": [],
+ "errors": [
+  "KARB: paused after rate limit",
+  "KYIP: paused after rate limit",
+  "wide scan: paused after rate limit",
+  "national scan: 2/2 type lookups failed",
+  "track ab6552: paused after rate limit",
+  "track aae39d: paused after rate limit"
+ ],
  "events": [
   {
    "airport": "KARB",
@@ -32,7 +39,7 @@
    "id": "KARB-a6afc2-1796068464",
    "kind": "arrival",
    "time": 1796068464,
-   "last_seen": 1796068704,
+   "last_seen": 1796068944,
    "other": {
     "code": "KOSU",
     "name": "The Ohio State University Airport - Don Scott Field",
@@ -117,7 +124,7 @@
    "id": "KYIP-a1f1b0-1796067941",
    "kind": "departure",
    "time": 1796067941,
-   "last_seen": 1796068704
+   "last_seen": 1796068944
   },
   {
    "airport": "KYIP",
@@ -149,7 +156,7 @@
    "id": "KYIP-a744f0-1796067707",
    "kind": "departure",
    "time": 1796067707,
-   "last_seen": 1796068704
+   "last_seen": 1796068944
   },
   {
    "airport": "KYIP",
@@ -213,7 +220,7 @@
    "id": "KARB-a0e247-1796067451",
    "kind": "departure",
    "time": 1796067451,
-   "last_seen": 1796067587
+   "last_seen": 1796068944
   },
   {
    "airport": "KYIP",
@@ -303,7 +310,7 @@
    "id": "KYIP-a95320-1796065802",
    "kind": "departure",
    "time": 1796065802,
-   "last_seen": 1796068704,
+   "last_seen": 1796068944,
    "local": true
   },
   {

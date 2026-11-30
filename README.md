@@ -1,6 +1,6 @@
 # Tail Watch A2
 
-Unofficial fan site logging arrivals and departures at Ann Arbor Municipal (KARB)
+Unofficial project logging arrivals and departures at Ann Arbor Municipal (KARB)
 and Willow Run (KYIP), with a route map and a live anonymous comment feed.
 Not affiliated with or endorsed by any university, athletic program or team.
 

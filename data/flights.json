@@ -1,5 +1,5 @@
 {
- "updated": 1796072316,
+ "updated": 1796072514,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -58,7 +58,7 @@
    "id": "KARB-a19dd0-1796072037",
    "kind": "ground",
    "time": 1796072037,
-   "last_seen": 1796072316
+   "last_seen": 1796072376
   },
   {
    "airport": "KARB",
@@ -74,7 +74,7 @@
    "id": "KARB-aa352b-1796070890",
    "kind": "departure",
    "time": 1796071917,
-   "last_seen": 1796072316
+   "last_seen": 1796072514
   },
   {
    "airport": "KYIP",
@@ -204,7 +204,7 @@
    "id": "KYIP-a6abf0-1796070331",
    "kind": "arrival",
    "time": 1796070331,
-   "last_seen": 1796072316,
+   "last_seen": 1796072376,
    "other": {
     "code": "CYQG",
     "name": "Windsor International Airport",
@@ -398,7 +398,7 @@
    "id": "KYIP-a744f0-1796067707",
    "kind": "departure",
    "time": 1796067707,
-   "last_seen": 1796070271,
+   "last_seen": 1796072454,
    "local": true
   },
   {

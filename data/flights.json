@@ -1,5 +1,5 @@
 {
- "updated": 1796074993,
+ "updated": 1796075293,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a06094-1796074993",
    "kind": "arrival",
    "time": 1796074993,
-   "last_seen": 1796074993,
+   "last_seen": 1796075173,
    "other": {
     "code": "KFNT",
     "name": "Bishop International Airport",
@@ -74,7 +74,7 @@
    "id": "KYIP-ac6d56-1796074513",
    "kind": "departure",
    "time": 1796074513,
-   "last_seen": 1796074993
+   "last_seen": 1796075293
   },
   {
    "airport": "KARB",
@@ -138,7 +138,7 @@
    "id": "KYIP-a5310d-1796072825",
    "kind": "departure",
    "time": 1796072825,
-   "last_seen": 1796074993,
+   "last_seen": 1796075293,
    "local": true
   },
   {
@@ -562,7 +562,7 @@
    "id": "KYIP-a744f0-1796067707",
    "kind": "departure",
    "time": 1796067707,
-   "last_seen": 1796074993,
+   "last_seen": 1796075293,
    "local": true
   },
   {
@@ -782,7 +782,7 @@
    "id": "KARB-a6abf0-1796065502",
    "kind": "departure",
    "time": 1796065502,
-   "last_seen": 1796074993,
+   "last_seen": 1796075293,
    "local": true
   },
   {

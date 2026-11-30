@@ -1,5 +1,5 @@
 {
- "updated": 1796060032,
+ "updated": 1796060333,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,86 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "aa352b",
+   "reg": "N757MP",
+   "callsign": "N757MP",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa352b-1796060333",
+   "kind": "ground",
+   "time": 1796060333,
+   "last_seen": 1796060333
+  },
+  {
+   "airport": "KARB",
+   "hex": "aae39d",
+   "reg": "N800TY",
+   "callsign": "N800TY",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aae39d-1796060333",
+   "kind": "departure",
+   "time": 1796060333,
+   "last_seen": 1796060333
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a77446",
+   "reg": "N58HH",
+   "callsign": "N58HH",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a77446-1796060213",
+   "kind": "arrival",
+   "time": 1796060213,
+   "last_seen": 1796060333
+  },
+  {
+   "airport": "KARB",
+   "hex": "a75757",
+   "reg": "N572RJ",
+   "callsign": "N572RJ",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a75757-1796059232",
+   "kind": "departure",
+   "time": 1796060093,
+   "last_seen": 1796060273
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a6ceb8",
+   "reg": "N538FX",
+   "callsign": "LXJ538",
+   "type": "CL30",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6ceb8-1796060093",
+   "kind": "departure",
+   "time": 1796060093,
+   "last_seen": 1796060153
+  },
+  {
    "airport": "KYIP",
    "hex": "~07be7725a8",
    "reg": "",
@@ -32,7 +112,7 @@
    "id": "KYIP-~07be7725a8-1796059972",
    "kind": "departure",
    "time": 1796059972,
-   "last_seen": 1796060032
+   "last_seen": 1796060333
   },
   {
    "airport": "KYIP",
@@ -49,22 +129,6 @@
    "kind": "departure",
    "time": 1796059834,
    "last_seen": 1796059972
-  },
-  {
-   "airport": "KARB",
-   "hex": "a75757",
-   "reg": "N572RJ",
-   "callsign": "N572RJ",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a75757-1796059232",
-   "kind": "ground",
-   "time": 1796059232,
-   "last_seen": 1796060032
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796051177,
+ "updated": 1796051477,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,22 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a72722",
+   "reg": "N560CF",
+   "callsign": "N560CF",
+   "type": "C560",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a72722-1796051237",
+   "kind": "departure",
+   "time": 1796051237,
+   "last_seen": 1796051237
+  },
   {
    "airport": "KARB",
    "hex": "a2076a",
@@ -48,7 +64,7 @@
    "id": "KARB-a6abf0-1796051117",
    "kind": "departure",
    "time": 1796051117,
-   "last_seen": 1796051177
+   "last_seen": 1796051237
   },
   {
    "airport": "KYIP",
@@ -80,7 +96,7 @@
    "id": "KYIP-a1f1b0-1796050468",
    "kind": "departure",
    "time": 1796050468,
-   "last_seen": 1796051177
+   "last_seen": 1796051477
   },
   {
    "airport": "KYIP",
@@ -112,7 +128,7 @@
    "id": "KYIP-~2607a52d48-1796049828",
    "kind": "departure",
    "time": 1796049828,
-   "last_seen": 1796051177
+   "last_seen": 1796051477
   },
   {
    "airport": "KYIP",
@@ -161,7 +177,7 @@
    "id": "KYIP-c050d5-1796048868",
    "kind": "arrival",
    "time": 1796048868,
-   "last_seen": 1796049108,
+   "last_seen": 1796051477,
    "other": {
     "code": "KVLL",
     "name": "Oakland Troy Airport",

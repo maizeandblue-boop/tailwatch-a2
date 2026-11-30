@@ -1,5 +1,5 @@
 {
- "updated": 1796051717,
+ "updated": 1796051957,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,22 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "aa352b",
+   "reg": "N757MP",
+   "callsign": "N757MP",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa352b-1796051897",
+   "kind": "ground",
+   "time": 1796051897,
+   "last_seen": 1796051957
+  },
+  {
+   "airport": "KARB",
    "hex": "a6afc2",
    "reg": "N53TE",
    "callsign": "N53TE",
@@ -32,7 +48,7 @@
    "id": "KARB-a6afc2-1796051597",
    "kind": "arrival",
    "time": 1796051597,
-   "last_seen": 1796051717,
+   "last_seen": 1796051897,
    "other": {
     "code": "KVLL",
     "name": "Oakland Troy Airport",
@@ -138,7 +154,7 @@
    "id": "KYIP-a1f1b0-1796050468",
    "kind": "departure",
    "time": 1796050468,
-   "last_seen": 1796051717
+   "last_seen": 1796051957
   },
   {
    "airport": "KYIP",
@@ -170,7 +186,7 @@
    "id": "KYIP-~2607a52d48-1796049828",
    "kind": "departure",
    "time": 1796049828,
-   "last_seen": 1796051717,
+   "last_seen": 1796051957,
    "local": true
   },
   {

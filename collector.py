@@ -11,7 +11,10 @@ Run every few minutes (GitHub Actions cron). Each run:
 
 Output: data/flights.json (newest first, last 30 days) and data/state.json.
 """
+import hashlib
+import hmac
 import json
+import secrets
 import math
 import os
 import sys
@@ -190,11 +193,16 @@ def poll_airports(now, events, by_id, state, errors):
                     track[hexid] = {"id": ev["id"], "since": ev["time"]}
                 ev["last_seen"] = now
                 for k in ("reg", "callsign", "type", "desc", "owner"):
+                    if ev.get("pia") and k in ("reg", "callsign", "owner"):
+                        continue
                     if not ev.get(k) and row[k]:
                         ev[k] = row[k]
                 prev["t"] = now
                 continue
-            ev = dict(row, id=f"{code}-{hexid}-{now}", kind=kind, time=now, last_seen=now)
+            pub = tok(hexid) if row["pia"] and not hexid.startswith("~") else hexid
+            if pub != hexid:
+                row.update(hex=pub, reg="", callsign="", owner="", hidden=True)
+            ev = dict(row, id=f"{code}-{pub}-{now}", kind=kind, time=now, last_seen=now)
             events.append(ev)
             by_id[ev["id"]] = ev
             seen[key] = {"t": now, "id": ev["id"]}
@@ -343,7 +351,7 @@ def assign_origins(now, events, state):
     for e in events:
         if e["kind"] not in ("arrival", "ground") or e.get("other") or e.get("local") or now - e["time"] > 3 * 3600:
             continue
-        tr = trail.get(e["hex"])
+        tr = trail.get(real_hex(e["hex"], state))
         if not tr:
             continue
         hist = tr.get("hist", [])
@@ -482,6 +490,46 @@ def send_alerts(now, events, errors):
             errors.append(f"alert: {ex}")
 
 
+# Planes whose owners opted out (FAA LADD) are published under a private token instead of their
+# transponder code. The key lives only in the cached tracking state, never in the public repo.
+LADD_KEY = {"k": None}
+
+
+def tok(hexid):
+    key = (LADD_KEY["k"] or "local-test-key").encode()
+    return "~" + hmac.new(key, hexid.encode(), hashlib.sha256).hexdigest()[:10]
+
+
+def is_tok(h):
+    return isinstance(h, str) and h.startswith("~") and len(h) == 11
+
+
+def protect_ladd(events, state):
+    """Give opted-out planes' events a token instead of their hex (also converts older events)."""
+    idmap = {}
+    for e in events:
+        if e.get("pia") and not is_tok(e.get("hex")) and not str(e.get("hex", "")).startswith("~"):
+            t = tok(e["hex"])
+            new = e["id"].replace("-" + e["hex"] + "-", "-" + t + "-")
+            idmap[e["id"]] = new
+            e["id"], e["hex"] = new, t
+            e.update(reg="", callsign="", owner="", hidden=True)
+    if idmap:
+        for v in list(state.get("seen", {}).values()) + list(state.get("track", {}).values()):
+            if v.get("id") in idmap:
+                v["id"] = idmap[v["id"]]
+
+
+def real_hex(h, state, _cache={}):
+    """Turn a token back into the hex it stands for, using the planes we are currently watching."""
+    if not is_tok(h):
+        return h
+    if h not in _cache:
+        for x in state.get("trail", {}):
+            _cache.setdefault(tok(x), x)
+    return _cache.get(h, h)
+
+
 BACKFILL = {}
 BAD_MATCHES = {"KARB-a75757-1795900738", "KYIP-ab742e-1795984744",
                # matched from the previous day's archive although the trace ended hours before the arrival
@@ -500,6 +548,7 @@ def cycle(state, flights):
     national_scan(now, state, errors)
     update_low_history(state)
     follow_departures(now, by_id, state, errors)
+    protect_ladd(events, state)
     assign_origins(now, events, state)
     for e in events:   # one-time cleanup of destinations matched by the old, looser overflight rule
         if e["id"] in BAD_MATCHES:
@@ -560,6 +609,7 @@ def publish(flights=None):
         run("git", "fetch", "-q", "origin", "main")
         run("git", "reset", "-q", "--hard", "origin/main")
         remote = load(FLIGHTS, {"events": []})          # a broken remote file just counts as empty
+        protect_ladd(remote.get("events", []), {})
         mine = {e["id"] for e in flights["events"]}
         cutoff = time.time() - KEEP_DAYS * 86400
         extra = [e for e in remote.get("events", []) if e.get("id") not in mine and e.get("time", 0) >= cutoff]
@@ -588,6 +638,7 @@ def main():
     state = load(STATE, {})
     if state and "seen" not in state and "trail" not in state:
         state = {"seen": state}
+    LADD_KEY["k"] = state.setdefault("ladd_key", secrets.token_hex(16))
     end = time.time() + loop_min * 60
     last_push = time.time()
     while True:

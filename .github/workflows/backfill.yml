@@ -26,6 +26,12 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+      - name: Restore tracking memory (holds the key for opted-out planes)
+        uses: actions/cache/restore@v4
+        with:
+          path: data/state.json
+          key: state-none
+          restore-keys: state-
       - name: Find origins in the daily archive
         run: |
           if [ -n "$PROBE" ]; then python3 backfill.py --probe $PROBE; exit 0; fi

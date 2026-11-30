@@ -1,5 +1,5 @@
 {
- "updated": 1796073406,
+ "updated": 1796073763,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-ad6d6e-1796073205",
    "kind": "ground",
    "time": 1796073205,
-   "last_seen": 1796073406
+   "last_seen": 1796073509
   },
   {
    "airport": "KYIP",
@@ -148,7 +148,8 @@
    "id": "KARB-aa352b-1796070890",
    "kind": "departure",
    "time": 1796071917,
-   "last_seen": 1796073346
+   "last_seen": 1796073763,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -180,7 +181,21 @@
    "id": "KYIP-a45bdd-1796071428",
    "kind": "departure",
    "time": 1796071428,
-   "last_seen": 1796071428
+   "last_seen": 1796071428,
+   "other": {
+    "code": "KTYQ",
+    "name": "Indianapolis Executive Airport",
+    "city": "Indianapolis",
+    "region": "IN",
+    "lat": 40.0307,
+    "lon": -86.2514
+   },
+   "other_time": 1796073703,
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/7"
   },
   {
    "airport": "KYIP",
@@ -692,7 +707,7 @@
    "id": "KARB-a6abf0-1796065502",
    "kind": "departure",
    "time": 1796065502,
-   "last_seen": 1796073406,
+   "last_seen": 1796073763,
    "local": true
   },
   {

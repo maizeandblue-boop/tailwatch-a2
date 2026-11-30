@@ -1,5 +1,9 @@
 {
+<<<<<<< Updated upstream
  "updated": 1796021692,
+=======
+ "updated": 1796021945,
+>>>>>>> Stashed changes
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +22,22 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ab5de4",
+   "reg": "N831US",
+   "callsign": "JUS125",
+   "type": "MD83",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab5de4-1796021705",
+   "kind": "arrival",
+   "time": 1796021705,
+   "last_seen": 1796021885
+  },
   {
    "airport": "KYIP",
    "hex": "ab6909",

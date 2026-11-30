@@ -1,5 +1,5 @@
 {
- "updated": 1796060875,
+ "updated": 1796061115,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,12 +16,24 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "track a1a351: HTTP Error 429: Too Many Requests",
-  "track aae39d: paused after rate limit",
-  "track a06094: paused after rate limit"
- ],
+ "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "aa352b",
+   "reg": "N757MP",
+   "callsign": "N757MP",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa352b-1796060333",
+   "kind": "departure",
+   "time": 1796061055,
+   "last_seen": 1796061115
+  },
   {
    "airport": "KYIP",
    "hex": "a06094",
@@ -52,7 +64,7 @@
    "id": "KYIP-a2fcee-1796060753",
    "kind": "arrival",
    "time": 1796060753,
-   "last_seen": 1796060875
+   "last_seen": 1796060935
   },
   {
    "airport": "KARB",
@@ -68,7 +80,7 @@
    "id": "KARB-a701ec-1796060693",
    "kind": "arrival",
    "time": 1796060693,
-   "last_seen": 1796060875,
+   "last_seen": 1796060995,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -94,7 +106,7 @@
    "id": "KARB-a77446-1796060453",
    "kind": "arrival",
    "time": 1796060453,
-   "last_seen": 1796060875,
+   "last_seen": 1796061115,
    "local": true
   },
   {
@@ -111,23 +123,7 @@
    "id": "KARB-a5a038-1796060393",
    "kind": "ground",
    "time": 1796060393,
-   "last_seen": 1796060753
-  },
-  {
-   "airport": "KARB",
-   "hex": "aa352b",
-   "reg": "N757MP",
-   "callsign": "N757MP",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-aa352b-1796060333",
-   "kind": "ground",
-   "time": 1796060333,
-   "last_seen": 1796060633
+   "last_seen": 1796061055
   },
   {
    "airport": "KARB",
@@ -143,7 +139,7 @@
    "id": "KARB-aae39d-1796060333",
    "kind": "departure",
    "time": 1796060333,
-   "last_seen": 1796060875
+   "last_seen": 1796061115
   },
   {
    "airport": "KARB",
@@ -191,7 +187,7 @@
    "id": "KYIP-~07be7725a8-1796059972",
    "kind": "departure",
    "time": 1796059972,
-   "last_seen": 1796060875
+   "last_seen": 1796061115
   },
   {
    "airport": "KYIP",

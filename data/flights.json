@@ -1,5 +1,5 @@
 {
- "updated": 1796162667,
+ "updated": 1796162981,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,32 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a3c816",
+   "reg": "N3427N",
+   "callsign": "N3427N",
+   "type": "M20P",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3c816-1796162921",
+   "kind": "arrival",
+   "time": 1796162921,
+   "last_seen": 1796162981,
+   "other": {
+    "code": "KOEB",
+    "name": "Branch County Memorial Airport",
+    "city": "Coldwater",
+    "region": "MI",
+    "lat": 41.9334,
+    "lon": -85.0526
+   },
+   "other_time": 1796140222,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
    "hex": "a1f528",
    "reg": "",
    "callsign": "N225SD",
@@ -32,7 +58,7 @@
    "id": "KARB-a1f528-1796162667",
    "kind": "ground",
    "time": 1796162667,
-   "last_seen": 1796162667
+   "last_seen": 1796162981
   },
   {
    "airport": "KARB",
@@ -48,7 +74,7 @@
    "id": "KARB-a09890-1796162547",
    "kind": "arrival",
    "time": 1796162547,
-   "last_seen": 1796162667,
+   "last_seen": 1796162981,
    "other": {
     "code": "KTOL",
     "name": "Eugene F. Kranz Toledo Express Airport",
@@ -148,7 +174,7 @@
    "id": "KYIP-a744f0-1796162091",
    "kind": "arrival",
    "time": 1796162091,
-   "last_seen": 1796162667
+   "last_seen": 1796162981
   },
   {
    "airport": "KYIP",
@@ -421,7 +447,7 @@
    "id": "KYIP-~2607a52d48-1796158855",
    "kind": "departure",
    "time": 1796158855,
-   "last_seen": 1796162607,
+   "last_seen": 1796162981,
    "local": true
   },
   {

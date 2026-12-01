@@ -1,5 +1,5 @@
 {
- "updated": 1796147428,
+ "updated": 1796147646,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a77446-1796147428",
    "kind": "departure",
    "time": 1796147428,
-   "last_seen": 1796147428
+   "last_seen": 1796147646
   },
   {
    "airport": "KARB",
@@ -48,7 +48,7 @@
    "id": "KARB-aa352b-1796146958",
    "kind": "departure",
    "time": 1796147337,
-   "last_seen": 1796147428,
+   "last_seen": 1796147505,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -132,7 +132,7 @@
    "id": "KARB-a91be1-1796146115",
    "kind": "departure",
    "time": 1796146958,
-   "last_seen": 1796147428
+   "last_seen": 1796147646
   },
   {
    "airport": "KARB",
@@ -287,7 +287,7 @@
    "id": "KYIP-~07be7725a8-1796144406",
    "kind": "departure",
    "time": 1796144406,
-   "last_seen": 1796147428,
+   "last_seen": 1796147586,
    "local": true
   },
   {

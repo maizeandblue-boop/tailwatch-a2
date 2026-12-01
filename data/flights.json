@@ -1,5 +1,5 @@
 {
- "updated": 1796085291,
+ "updated": 1796085591,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,22 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "ab140d",
+   "reg": "N81260",
+   "callsign": "N81260",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab140d-1796085411",
+   "kind": "departure",
+   "time": 1796085411,
+   "last_seen": 1796085471
+  },
   {
    "airport": "KYIP",
    "hex": "0d0c1c",
@@ -48,7 +64,7 @@
    "id": "KYIP-a85055-1796083764",
    "kind": "arrival",
    "time": 1796083764,
-   "last_seen": 1796083944,
+   "last_seen": 1796085531,
    "other": {
     "code": "KLNK",
     "name": "Lincoln Airport",

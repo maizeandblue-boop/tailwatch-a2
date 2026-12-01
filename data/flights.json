@@ -1,5 +1,5 @@
 {
- "updated": 1796166331,
+ "updated": 1796166598,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,48 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1f528-1796162667",
+   "kind": "departure",
+   "time": 1796166538,
+   "last_seen": 1796166598
+  },
+  {
+   "airport": "KARB",
+   "hex": "a7f068",
+   "reg": "N610TA",
+   "callsign": "N610TA",
+   "type": "BE20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a7f068-1796166478",
+   "kind": "ground",
+   "time": 1796166478,
+   "last_seen": 1796166538,
+   "other": {
+    "code": "KFNT",
+    "name": "Bishop International Airport",
+    "city": "Flint",
+    "region": "MI",
+    "lat": 42.9693,
+    "lon": -83.7434
+   },
+   "other_time": 1796149396,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "ac6d56",
@@ -82,7 +124,7 @@
    "id": "KARB-a5a038-1796164518",
    "kind": "departure",
    "time": 1796165124,
-   "last_seen": 1796166331
+   "last_seen": 1796166538
   },
   {
    "airport": "KARB",
@@ -226,22 +268,6 @@
    },
    "other_time": 1796140222,
    "other_src": "tracked"
-  },
-  {
-   "airport": "KARB",
-   "hex": "a1f528",
-   "reg": "",
-   "callsign": "N225SD",
-   "type": "",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": true,
-   "pia": false,
-   "id": "KARB-a1f528-1796162667",
-   "kind": "ground",
-   "time": 1796162667,
-   "last_seen": 1796166331
   },
   {
    "airport": "KARB",
@@ -501,7 +527,17 @@
    "id": "KYIP-a7277d-1796160900",
    "kind": "departure",
    "time": 1796160900,
-   "last_seen": 1796160900
+   "last_seen": 1796160900,
+   "other": {
+    "code": "KHPN",
+    "name": "Westchester County Airport",
+    "city": "White Plains",
+    "region": "NY",
+    "lat": 41.067,
+    "lon": -73.7076
+   },
+   "other_time": 1796165124,
+   "other_guess": true
   },
   {
    "airport": "KARB",

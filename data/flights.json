@@ -1,5 +1,5 @@
 {
- "updated": 1796127217,
+ "updated": 1796127506,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,16 @@
    "id": "KYIP-ab5884-1796126077",
    "kind": "departure",
    "time": 1796126077,
-   "last_seen": 1796126317
+   "last_seen": 1796126317,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796127446
   },
   {
    "airport": "KARB",
@@ -80,7 +89,16 @@
    "id": "KYIP-a3bc3d-1796124937",
    "kind": "departure",
    "time": 1796124937,
-   "last_seen": 1796124937
+   "last_seen": 1796124937,
+   "other": {
+    "code": "KUES",
+    "name": "Waukesha County Airport",
+    "city": "Waukesha",
+    "region": "WI",
+    "lat": 43.041,
+    "lon": -88.2371
+   },
+   "other_time": 1796127386
   },
   {
    "airport": "KYIP",

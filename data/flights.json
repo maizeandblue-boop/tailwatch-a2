@@ -1,5 +1,5 @@
 {
- "updated": 1796149396,
+ "updated": 1796149624,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,7 +19,49 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "ab8264",
+   "reg": "N8401R",
+   "callsign": "N8401R",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab8264-1796149624",
+   "kind": "arrival",
+   "time": 1796149624,
+   "last_seen": 1796149624,
+   "other": {
+    "code": "KVLL",
+    "name": "Oakland Troy Airport",
+    "city": "Troy",
+    "region": "MI",
+    "lat": 42.5429,
+    "lon": -83.1779
+   },
+   "other_time": 1796148098,
+   "other_src": "tracked"
+  },
+  {
    "airport": "KYIP",
+   "hex": "~4379d959a4",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~4379d959a4-1796149624",
+   "kind": "arrival",
+   "time": 1796149624,
+   "last_seen": 1796149624
+  },
+  {
+   "airport": "KARB",
    "hex": "a9eb01",
    "reg": "N738YZ",
    "callsign": "N738YZ",
@@ -29,10 +71,10 @@
    "jet": false,
    "hidden": false,
    "pia": false,
-   "id": "KYIP-a9eb01-1796149336",
+   "id": "KARB-a9eb01-1796149456",
    "kind": "arrival",
-   "time": 1796149336,
-   "last_seen": 1796149396
+   "time": 1796149456,
+   "last_seen": 1796149624
   },
   {
    "airport": "KYIP",
@@ -122,7 +164,7 @@
    "id": "KYIP-a77446-1796147428",
    "kind": "departure",
    "time": 1796147428,
-   "last_seen": 1796149396,
+   "last_seen": 1796149456,
    "local": true
   },
   {
@@ -223,7 +265,7 @@
    "id": "KARB-a91be1-1796146115",
    "kind": "departure",
    "time": 1796146958,
-   "last_seen": 1796149396,
+   "last_seen": 1796149624,
    "local": true
   },
   {

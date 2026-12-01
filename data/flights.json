@@ -1,5 +1,5 @@
 {
- "updated": 1796160900,
+ "updated": 1796161218,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a7f068-1796160900",
    "kind": "arrival",
    "time": 1796160900,
-   "last_seen": 1796160900,
+   "last_seen": 1796161218,
    "other": {
     "code": "KFNT",
     "name": "Bishop International Airport",
@@ -74,7 +74,7 @@
    "id": "KARB-a19dd0-1796160780",
    "kind": "ground",
    "time": 1796160780,
-   "last_seen": 1796160900
+   "last_seen": 1796161218
   },
   {
    "airport": "KARB",
@@ -106,7 +106,7 @@
    "id": "KARB-ad0c69-1796160268",
    "kind": "arrival",
    "time": 1796160268,
-   "last_seen": 1796160780
+   "last_seen": 1796161218
   },
   {
    "airport": "KARB",
@@ -122,7 +122,7 @@
    "id": "KARB-aa352b-1796158855",
    "kind": "departure",
    "time": 1796159767,
-   "last_seen": 1796160900,
+   "last_seen": 1796161218,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",

@@ -1,5 +1,5 @@
 {
- "updated": 1796151545,
+ "updated": 1796151866,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -30,9 +30,58 @@
    "hidden": false,
    "pia": false,
    "id": "KARB-a19dd0-1796151545",
-   "kind": "ground",
-   "time": 1796151545,
-   "last_seen": 1796151545
+   "kind": "departure",
+   "time": 1796151866,
+   "last_seen": 1796151866
+  },
+  {
+   "airport": "KARB",
+   "hex": "a2d4b2",
+   "reg": "N28143",
+   "callsign": "N28143",
+   "type": "J5",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a2d4b2-1796151626",
+   "kind": "arrival",
+   "time": 1796151626,
+   "last_seen": 1796151866,
+   "local": true
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a9eb01",
+   "reg": "N738YZ",
+   "callsign": "N738YZ",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a9eb01-1796151626",
+   "kind": "arrival",
+   "time": 1796151626,
+   "last_seen": 1796151866
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ad1619",
+   "reg": "N942RM",
+   "callsign": "N942RM",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ad1619-1796151626",
+   "kind": "arrival",
+   "time": 1796151626,
+   "last_seen": 1796151746
   },
   {
    "airport": "KARB",
@@ -48,7 +97,7 @@
    "id": "KARB-aa352b-1796151208",
    "kind": "arrival",
    "time": 1796151208,
-   "last_seen": 1796151545,
+   "last_seen": 1796151686,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -91,7 +140,16 @@
    "id": "KYIP-~2607a52d48-1796150360",
    "kind": "departure",
    "time": 1796150360,
-   "last_seen": 1796150360
+   "last_seen": 1796150360,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796151626
   },
   {
    "airport": "KYIP",
@@ -207,7 +265,7 @@
    "id": "KYIP-a1f1b0-1796149095",
    "kind": "arrival",
    "time": 1796149095,
-   "last_seen": 1796151545
+   "last_seen": 1796151866
   },
   {
    "airport": "KYIP",
@@ -239,7 +297,7 @@
    "id": "KARB-a20c93-1796148685",
    "kind": "departure",
    "time": 1796148685,
-   "last_seen": 1796151545,
+   "last_seen": 1796151626,
    "local": true
   },
   {
@@ -325,7 +383,16 @@
    "id": "KYIP-a4d4b3-1796147217",
    "kind": "departure",
    "time": 1796147217,
-   "last_seen": 1796147277
+   "last_seen": 1796147277,
+   "other": {
+    "code": "KSUS",
+    "name": "Spirit of St Louis Airport",
+    "city": "St Louis",
+    "region": "MO",
+    "lat": 38.6621,
+    "lon": -90.652
+   },
+   "other_time": 1796151866
   },
   {
    "airport": "KYIP",
@@ -383,7 +450,7 @@
    "id": "KARB-a91be1-1796146115",
    "kind": "departure",
    "time": 1796146958,
-   "last_seen": 1796150645,
+   "last_seen": 1796151806,
    "local": true
   },
   {
@@ -451,7 +518,8 @@
    "id": "KARB-a2d4b2-1796145059",
    "kind": "departure",
    "time": 1796145059,
-   "last_seen": 1796145216
+   "last_seen": 1796145216,
+   "local": true
   },
   {
    "airport": "KARB",
@@ -718,7 +786,17 @@
    "id": "KYIP-abecff-1796141215",
    "kind": "departure",
    "time": 1796141215,
-   "last_seen": 1796141215
+   "last_seen": 1796141215,
+   "other": {
+    "code": "KTMB",
+    "name": "Miami Executive Airport",
+    "city": "Miami",
+    "region": "FL",
+    "lat": 25.6479,
+    "lon": -80.4328
+   },
+   "other_time": 1796150765,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

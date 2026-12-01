@@ -1,5 +1,5 @@
 {
- "updated": 1796168218,
+ "updated": 1796168518,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,22 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "ab5de4",
+   "reg": "N831US",
+   "callsign": "",
+   "type": "MD83",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab5de4-1796168458",
+   "kind": "departure",
+   "time": 1796168458,
+   "last_seen": 1796168458
+  },
+  {
+   "airport": "KYIP",
    "hex": "a05b6f",
    "reg": "N122DD",
    "callsign": "N122DD",
@@ -32,7 +48,7 @@
    "id": "KYIP-a05b6f-1796168158",
    "kind": "arrival",
    "time": 1796168158,
-   "last_seen": 1796168218,
+   "last_seen": 1796168278,
    "other": {
     "code": "KLAN",
     "name": "Capital Region International Airport",
@@ -169,7 +185,21 @@
    "id": "KYIP-~e4bd62386e-1796165184",
    "kind": "departure",
    "time": 1796165184,
-   "last_seen": 1796165184
+   "last_seen": 1796165184,
+   "other": {
+    "code": "KEVV",
+    "name": "Evansville Regional Airport",
+    "city": "Evansville",
+    "region": "IN",
+    "lat": 38.037,
+    "lon": -87.5324
+   },
+   "other_time": 1796168518,
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/13"
   },
   {
    "airport": "KARB",

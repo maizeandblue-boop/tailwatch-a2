@@ -1,5 +1,5 @@
 {
- "updated": 1796095134,
+ "updated": 1796095434,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a63097-1796094654",
    "kind": "arrival",
    "time": 1796094654,
-   "last_seen": 1796094774,
+   "last_seen": 1796095254,
    "other": {
     "code": "KRMY",
     "name": "Brooks Field",

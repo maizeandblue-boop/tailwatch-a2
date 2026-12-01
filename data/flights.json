@@ -1,5 +1,5 @@
 {
- "updated": 1796142170,
+ "updated": 1796142477,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -155,7 +155,7 @@
    "id": "KYIP-a744f0-1796140282",
    "kind": "departure",
    "time": 1796140282,
-   "last_seen": 1796142170,
+   "last_seen": 1796142357,
    "local": true
   },
   {
@@ -172,7 +172,7 @@
    "id": "KARB-a95320-1796140162",
    "kind": "arrival",
    "time": 1796140162,
-   "last_seen": 1796142170,
+   "last_seen": 1796142477,
    "local": true
   },
   {
@@ -189,7 +189,7 @@
    "id": "KARB-ab30d9-1796140162",
    "kind": "arrival",
    "time": 1796140162,
-   "last_seen": 1796142170,
+   "last_seen": 1796142357,
    "local": true
   },
   {
@@ -206,7 +206,17 @@
    "id": "KYIP-a95320-1796139982",
    "kind": "departure",
    "time": 1796139982,
-   "last_seen": 1796140042
+   "last_seen": 1796140042,
+   "other": {
+    "code": "KARB",
+    "name": "Ann Arbor Municipal Airport",
+    "city": "Ann Arbor",
+    "region": "MI",
+    "lat": 42.223,
+    "lon": -83.7456
+   },
+   "other_time": 1796141455,
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -222,7 +232,7 @@
    "id": "KYIP-ab30d9-1796139982",
    "kind": "departure",
    "time": 1796139982,
-   "last_seen": 1796140102,
+   "last_seen": 1796142477,
    "local": true
   },
   {
@@ -255,7 +265,16 @@
    "id": "KARB-~530cfeda89-1796139606",
    "kind": "departure",
    "time": 1796139606,
-   "last_seen": 1796139862
+   "last_seen": 1796139862,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796142357
   },
   {
    "airport": "KARB",
@@ -335,7 +354,7 @@
    "id": "KARB-aae39d-1796139471",
    "kind": "departure",
    "time": 1796139471,
-   "last_seen": 1796142170,
+   "last_seen": 1796142237,
    "local": true
   },
   {
@@ -400,7 +419,7 @@
    "id": "KARB-a3a2c2-1796138668",
    "kind": "departure",
    "time": 1796139211,
-   "last_seen": 1796142170,
+   "last_seen": 1796142477,
    "local": true
   },
   {
@@ -647,7 +666,7 @@
    "id": "KYIP-~4379d959a4-1796135819",
    "kind": "departure",
    "time": 1796135819,
-   "last_seen": 1796142170,
+   "last_seen": 1796142237,
    "local": true
   },
   {

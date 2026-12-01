@@ -1,5 +1,5 @@
 {
- "updated": 1796134474,
+ "updated": 1796134710,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,22 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a75757",
+   "reg": "N572RJ",
+   "callsign": "N572RJ",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a75757-1796134710",
+   "kind": "ground",
+   "time": 1796134710,
+   "last_seen": 1796134710
+  },
+  {
    "airport": "KYIP",
    "hex": "~10b4f0d3a1",
    "reg": "",
@@ -32,7 +48,7 @@
    "id": "KYIP-~10b4f0d3a1-1796134474",
    "kind": "arrival",
    "time": 1796134474,
-   "last_seen": 1796134474,
+   "last_seen": 1796134584,
    "other": {
     "code": "KLAN",
     "name": "Capital Region International Airport",

@@ -1,5 +1,5 @@
 {
- "updated": 1796086806,
+ "updated": 1796087106,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -236,7 +236,21 @@
    "id": "KYIP-ad2a42-1796080609",
    "kind": "departure",
    "time": 1796080609,
-   "last_seen": 1796080669
+   "last_seen": 1796080669,
+   "other": {
+    "code": "KRCR",
+    "name": "Fulton County Airport",
+    "city": "Rochester",
+    "region": "IN",
+    "lat": 41.0656,
+    "lon": -86.1817
+   },
+   "other_time": 1796087106,
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/9"
   },
   {
    "airport": "KYIP",

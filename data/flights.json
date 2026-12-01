@@ -1,5 +1,5 @@
 {
- "updated": 1796111640,
+ "updated": 1796111940,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-~454f8f03aa-1796111640",
    "kind": "arrival",
    "time": 1796111640,
-   "last_seen": 1796111640,
+   "last_seen": 1796111760,
    "other": {
     "code": "KAFJ",
     "name": "Washington County Airport",

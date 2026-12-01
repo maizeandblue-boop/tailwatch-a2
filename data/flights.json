@@ -1,5 +1,5 @@
 {
- "updated": 1796162981,
+ "updated": 1796163292,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a3c816-1796162921",
    "kind": "arrival",
    "time": 1796162921,
-   "last_seen": 1796162981,
+   "last_seen": 1796163101,
    "other": {
     "code": "KOEB",
     "name": "Branch County Memorial Airport",
@@ -58,7 +58,7 @@
    "id": "KARB-a1f528-1796162667",
    "kind": "ground",
    "time": 1796162667,
-   "last_seen": 1796162981
+   "last_seen": 1796163041
   },
   {
    "airport": "KARB",
@@ -74,7 +74,7 @@
    "id": "KARB-a09890-1796162547",
    "kind": "arrival",
    "time": 1796162547,
-   "last_seen": 1796162981,
+   "last_seen": 1796163041,
    "other": {
     "code": "KTOL",
     "name": "Eugene F. Kranz Toledo Express Airport",
@@ -174,7 +174,7 @@
    "id": "KYIP-a744f0-1796162091",
    "kind": "arrival",
    "time": 1796162091,
-   "last_seen": 1796162981
+   "last_seen": 1796163292
   },
   {
    "airport": "KYIP",
@@ -190,7 +190,7 @@
    "id": "KYIP-a372d4-1796162031",
    "kind": "departure",
    "time": 1796162031,
-   "last_seen": 1796162091
+   "last_seen": 1796163292
   },
   {
    "airport": "KARB",
@@ -447,7 +447,7 @@
    "id": "KYIP-~2607a52d48-1796158855",
    "kind": "departure",
    "time": 1796158855,
-   "last_seen": 1796162981,
+   "last_seen": 1796163292,
    "local": true
   },
   {

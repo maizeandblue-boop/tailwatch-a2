@@ -1,5 +1,5 @@
 {
- "updated": 1796102201,
+ "updated": 1796102501,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-ad2a42-1796102201",
    "kind": "arrival",
    "time": 1796102201,
-   "last_seen": 1796102201,
+   "last_seen": 1796102501,
    "other": {
     "code": "KRCR",
     "name": "Fulton County Airport",

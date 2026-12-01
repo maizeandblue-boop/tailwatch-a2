@@ -1,5 +1,5 @@
 {
- "updated": 1796156255,
+ "updated": 1796156526,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,64 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a3a2c2",
+   "reg": "N333UM",
+   "callsign": "N333UM",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3a2c2-1796156526",
+   "kind": "ground",
+   "time": 1796156526,
+   "last_seen": 1796156526
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ac6d56",
+   "reg": "N90FF",
+   "callsign": "N90FF",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ac6d56-1796156526",
+   "kind": "departure",
+   "time": 1796156526,
+   "last_seen": 1796156526
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~3f6c7ebcc4",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~3f6c7ebcc4-1796156442",
+   "kind": "arrival",
+   "time": 1796156442,
+   "last_seen": 1796156526,
+   "other": {
+    "code": "KRNP",
+    "name": "Owosso Community Airport",
+    "city": "Owosso",
+    "region": "MI",
+    "lat": 42.993,
+    "lon": -84.1389
+   },
+   "other_time": 1796154547,
+   "other_src": "tracked"
+  },
+  {
    "airport": "KYIP",
    "hex": "a1e59d",
    "reg": "N221KD",
@@ -32,7 +90,7 @@
    "id": "KYIP-a1e59d-1796156255",
    "kind": "departure",
    "time": 1796156255,
-   "last_seen": 1796156255
+   "last_seen": 1796156329
   },
   {
    "airport": "KYIP",
@@ -48,7 +106,7 @@
    "id": "KYIP-ab30d9-1796156255",
    "kind": "arrival",
    "time": 1796156255,
-   "last_seen": 1796156255
+   "last_seen": 1796156329
   },
   {
    "airport": "KARB",
@@ -106,7 +164,7 @@
    "id": "KARB-ad6d6e-1796155228",
    "kind": "departure",
    "time": 1796155673,
-   "last_seen": 1796156255
+   "last_seen": 1796156526
   },
   {
    "airport": "KYIP",
@@ -122,7 +180,7 @@
    "id": "KYIP-a6abf0-1796155673",
    "kind": "arrival",
    "time": 1796155673,
-   "last_seen": 1796156255,
+   "last_seen": 1796156526,
    "local": true
   },
   {
@@ -155,7 +213,7 @@
    "id": "KYIP-a1f1b0-1796154841",
    "kind": "departure",
    "time": 1796154841,
-   "last_seen": 1796156255
+   "last_seen": 1796156526
   },
   {
    "airport": "KYIP",
@@ -219,7 +277,7 @@
    "id": "KARB-aae39d-1796154487",
    "kind": "arrival",
    "time": 1796154487,
-   "last_seen": 1796156255
+   "last_seen": 1796156526
   },
   {
    "airport": "KYIP",
@@ -377,7 +435,8 @@
    "id": "KYIP-~3f6c7ebcc4-1796152022",
    "kind": "departure",
    "time": 1796152022,
-   "last_seen": 1796152137
+   "last_seen": 1796152137,
+   "local": true
   },
   {
    "airport": "KARB",

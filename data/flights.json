@@ -1,5 +1,5 @@
 {
- "updated": 1796109276,
+ "updated": 1796109396,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,7 +16,9 @@
    "code": "KYIP"
   }
  },
- "errors": [],
+ "errors": [
+  "track a4994f: HTTP Error 429: Too Many Requests"
+ ],
  "events": [
   {
    "airport": "KYIP",

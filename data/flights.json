@@ -1,5 +1,5 @@
 {
- "updated": 1796132144,
+ "updated": 1796132400,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,20 +19,36 @@
  "errors": [],
  "events": [
   {
-   "airport": "KARB",
-   "hex": "a4f783",
-   "reg": "N419W",
-   "callsign": "N419W",
-   "type": "P28A",
+   "airport": "KYIP",
+   "hex": "a77446",
+   "reg": "N58HH",
+   "callsign": "N58HH",
+   "type": "DV20",
    "desc": "",
    "owner": "",
    "jet": false,
    "hidden": false,
    "pia": false,
-   "id": "KARB-a4f783-1796131635",
+   "id": "KYIP-a77446-1796132400",
    "kind": "departure",
-   "time": 1796132024,
-   "last_seen": 1796132144
+   "time": 1796132400,
+   "last_seen": 1796132400
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ab30d9",
+   "reg": "N82ZZ",
+   "callsign": "N82ZZ",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab30d9-1796132340",
+   "kind": "departure",
+   "time": 1796132340,
+   "last_seen": 1796132400
   },
   {
    "airport": "KARB",
@@ -46,8 +62,67 @@
    "hidden": false,
    "pia": false,
    "id": "KARB-aa352b-1796131575",
-   "kind": "ground",
-   "time": 1796131575,
+   "kind": "departure",
+   "time": 1796132264,
+   "last_seen": 1796132400
+  },
+  {
+   "airport": "KARB",
+   "hex": "a1c9e1",
+   "reg": "N214RM",
+   "callsign": "N214RM",
+   "type": "JAB4",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a1c9e1-1796132204",
+   "kind": "arrival",
+   "time": 1796132204,
+   "last_seen": 1796132400,
+   "other": {
+    "code": "KDET",
+    "name": "Coleman A. Young Municipal Airport",
+    "city": "Detroit",
+    "region": "MI",
+    "lat": 42.4092,
+    "lon": -83.0099
+   },
+   "other_time": 1796130873,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~3f6c7ebcc4",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~3f6c7ebcc4-1796132204",
+   "kind": "arrival",
+   "time": 1796132204,
+   "last_seen": 1796132400,
+   "local": true
+  },
+  {
+   "airport": "KARB",
+   "hex": "a4f783",
+   "reg": "N419W",
+   "callsign": "N419W",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a4f783-1796131635",
+   "kind": "departure",
+   "time": 1796132024,
    "last_seen": 1796132144
   },
   {
@@ -180,7 +255,7 @@
    "id": "KYIP-~2607a52d48-1796129006",
    "kind": "departure",
    "time": 1796129006,
-   "last_seen": 1796132144,
+   "last_seen": 1796132400,
    "local": true
   },
   {
@@ -197,7 +272,8 @@
    "id": "KYIP-~3f6c7ebcc4-1796128766",
    "kind": "departure",
    "time": 1796128766,
-   "last_seen": 1796128826
+   "last_seen": 1796128826,
+   "local": true
   },
   {
    "airport": "KARB",

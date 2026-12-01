@@ -1,5 +1,5 @@
 {
- "updated": 1796145203,
+ "updated": 1796145460,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,15 +16,7 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "KARB: paused after rate limit",
-  "KYIP: paused after rate limit",
-  "wide scan: paused after rate limit",
-  "national scan: 2/2 type lookups failed",
-  "track a4c327: paused after rate limit",
-  "track a248c8: paused after rate limit",
-  "track abecff: paused after rate limit"
- ],
+ "errors": [],
  "events": [
   {
    "airport": "KARB",
@@ -40,7 +32,7 @@
    "id": "KARB-a75757-1796145143",
    "kind": "ground",
    "time": 1796145143,
-   "last_seen": 1796145143
+   "last_seen": 1796145460
   },
   {
    "airport": "KARB",
@@ -56,7 +48,7 @@
    "id": "KARB-a2d4b2-1796145059",
    "kind": "departure",
    "time": 1796145059,
-   "last_seen": 1796145143
+   "last_seen": 1796145216
   },
   {
    "airport": "KARB",
@@ -72,7 +64,7 @@
    "id": "KARB-~07be7725a8-1796144997",
    "kind": "arrival",
    "time": 1796144997,
-   "last_seen": 1796145143,
+   "last_seen": 1796145460,
    "other": {
     "code": "KLAN",
     "name": "Capital Region International Airport",
@@ -114,7 +106,7 @@
    "id": "KYIP-ab219a-1796144997",
    "kind": "arrival",
    "time": 1796144997,
-   "last_seen": 1796145143,
+   "last_seen": 1796145294,
    "local": true
   },
   {
@@ -1489,7 +1481,16 @@
    "exit": {
     "lat": 25.746,
     "lon": -100.985
-   }
+   },
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796145354
   },
   {
    "airport": "KYIP",

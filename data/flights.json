@@ -1,5 +1,5 @@
 {
- "updated": 1796117519,
+ "updated": 1796117819,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -84,7 +84,22 @@
    "id": "KYIP-ab6cc0-1796111340",
    "kind": "departure",
    "time": 1796111340,
-   "last_seen": 1796111340
+   "last_seen": 1796111340,
+   "other": {
+    "code": "KANB",
+    "name": "Anniston Regional Airport",
+    "city": "Anniston",
+    "region": "AL",
+    "lat": 33.5882,
+    "lon": -85.8581
+   },
+   "other_time": 1796116778,
+   "other_guess": true,
+   "watch": {
+    "key": "AL",
+    "state": "Alabama"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/12"
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796101901,
+ "updated": 1796102201,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,37 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ad2a42",
+   "reg": "N9475T",
+   "callsign": "N9475T",
+   "type": "PA38",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ad2a42-1796102201",
+   "kind": "arrival",
+   "time": 1796102201,
+   "last_seen": 1796102201,
+   "other": {
+    "code": "KRCR",
+    "name": "Fulton County Airport",
+    "city": "Rochester",
+    "region": "IN",
+    "lat": 41.0656,
+    "lon": -86.1817
+   },
+   "other_time": 1796087166,
+   "other_src": "tracked",
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/10"
+  },
   {
    "airport": "KARB",
    "hex": "a0e247",
@@ -90,7 +121,16 @@
    "id": "KYIP-a21cb8-1796098946",
    "kind": "departure",
    "time": 1796098946,
-   "last_seen": 1796098946
+   "last_seen": 1796098946,
+   "other": {
+    "code": "KBQR",
+    "name": "Buffalo Lancaster Regional Airport",
+    "city": "Lancaster",
+    "region": "NY",
+    "lat": 42.9223,
+    "lon": -78.6123
+   },
+   "other_time": 1796102021
   },
   {
    "airport": "KYIP",

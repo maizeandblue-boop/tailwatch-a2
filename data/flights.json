@@ -1,5 +1,5 @@
 {
- "updated": 1796130513,
+ "updated": 1796130753,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,15 +16,7 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "KARB: paused after rate limit",
-  "KYIP: paused after rate limit",
-  "wide scan: paused after rate limit",
-  "national scan: 2/2 type lookups failed",
-  "track a25e33: paused after rate limit",
-  "track a4c327: paused after rate limit",
-  "track a23ab7: paused after rate limit"
- ],
+ "errors": [],
  "events": [
   {
    "airport": "KARB",
@@ -40,7 +32,7 @@
    "id": "KARB-a19dd0-1796130027",
    "kind": "arrival",
    "time": 1796130027,
-   "last_seen": 1796130453,
+   "last_seen": 1796130693,
    "local": true
   },
   {
@@ -131,7 +123,7 @@
    "id": "KYIP-~2607a52d48-1796129006",
    "kind": "departure",
    "time": 1796129006,
-   "last_seen": 1796130453
+   "last_seen": 1796130573
   },
   {
    "airport": "KYIP",

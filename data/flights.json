@@ -1,5 +1,5 @@
 {
- "updated": 1796094578,
+ "updated": 1796094834,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a63097",
+   "reg": "N4983F",
+   "callsign": "N4983F",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a63097-1796094654",
+   "kind": "arrival",
+   "time": 1796094654,
+   "last_seen": 1796094774,
+   "other": {
+    "code": "KRMY",
+    "name": "Brooks Field",
+    "city": "Marshall",
+    "region": "MI",
+    "lat": 42.2512,
+    "lon": -84.9555
+   },
+   "other_time": 1796070659,
+   "other_src": "tracked"
+  },
   {
    "airport": "KARB",
    "hex": "a3cbcc",

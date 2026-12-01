@@ -1,5 +1,5 @@
 {
- "updated": 1796092778,
+ "updated": 1796093078,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a3cbcc",
+   "reg": "N3437M",
+   "callsign": "N3437M",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3cbcc-1796093078",
+   "kind": "arrival",
+   "time": 1796093078,
+   "last_seen": 1796093078,
+   "other": {
+    "code": "KVLL",
+    "name": "Oakland Troy Airport",
+    "city": "Troy",
+    "region": "MI",
+    "lat": 42.5429,
+    "lon": -83.1779
+   },
+   "other_time": 1796088742,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "0d0d7f",

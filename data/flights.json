@@ -1,5 +1,5 @@
 {
- "updated": 1796101361,
+ "updated": 1796101661,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a0e247",
+   "reg": "N156UM",
+   "callsign": "N156UM",
+   "type": "EC55",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0e247-1796101541",
+   "kind": "arrival",
+   "time": 1796101541,
+   "last_seen": 1796101661,
+   "other": {
+    "code": "KDUH",
+    "name": "Toledo Suburban Airport",
+    "city": "Lambertville",
+    "region": "MI",
+    "lat": 41.7359,
+    "lon": -83.6554
+   },
+   "other_time": 1796047014,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "0d0d7f",

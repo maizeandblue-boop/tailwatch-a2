@@ -1,5 +1,5 @@
 {
- "updated": 1796093078,
+ "updated": 1796093378,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a3cbcc-1796093078",
    "kind": "arrival",
    "time": 1796093078,
-   "last_seen": 1796093078,
+   "last_seen": 1796093318,
    "other": {
     "code": "KVLL",
     "name": "Oakland Troy Airport",

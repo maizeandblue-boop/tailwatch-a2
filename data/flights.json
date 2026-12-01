@@ -1,5 +1,5 @@
 {
- "updated": 1796129547,
+ "updated": 1796129787,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-~07be7725a8-1796129547",
    "kind": "departure",
    "time": 1796129547,
-   "last_seen": 1796129547
+   "last_seen": 1796129727
   },
   {
    "airport": "KYIP",
@@ -48,7 +48,7 @@
    "id": "KYIP-a98bd3-1796129427",
    "kind": "arrival",
    "time": 1796129427,
-   "last_seen": 1796129547,
+   "last_seen": 1796129787,
    "other": {
     "code": "KLAN",
     "name": "Capital Region International Airport",
@@ -106,7 +106,7 @@
    "id": "KYIP-~2607a52d48-1796129006",
    "kind": "departure",
    "time": 1796129006,
-   "last_seen": 1796129247
+   "last_seen": 1796129787
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796136457,
+ "updated": 1796136878,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,10 +16,50 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "track a4c327: <urlopen error _ssl.c:1063: The handshake operation timed out>"
- ],
+ "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "~2607a52d48",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~2607a52d48-1796136818",
+   "kind": "departure",
+   "time": 1796136818,
+   "last_seen": 1796136878
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a06094",
+   "reg": "N123TV",
+   "callsign": "N123TV",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a06094-1796136758",
+   "kind": "arrival",
+   "time": 1796136758,
+   "last_seen": 1796136878,
+   "other": {
+    "code": "KJYM",
+    "name": "Hillsdale Municipal Airport",
+    "city": "Hillsdale",
+    "region": "MI",
+    "lat": 41.9213,
+    "lon": -84.5858
+   },
+   "other_time": 1796135362,
+   "other_src": "tracked"
+  },
   {
    "airport": "KARB",
    "hex": "a5a038",
@@ -50,7 +90,7 @@
    "id": "KARB-aa352b-1796136175",
    "kind": "arrival",
    "time": 1796136175,
-   "last_seen": 1796136457,
+   "last_seen": 1796136818,
    "local": true
   },
   {
@@ -223,7 +263,7 @@
    "id": "KYIP-~10b4f0d3a1-1796134474",
    "kind": "arrival",
    "time": 1796134474,
-   "last_seen": 1796134584,
+   "last_seen": 1796136638,
    "other": {
     "code": "KLAN",
     "name": "Capital Region International Airport",
@@ -706,7 +746,12 @@
    "id": "KYIP-a4c327-1796123932",
    "kind": "departure",
    "time": 1796123932,
-   "last_seen": 1796123932
+   "last_seen": 1796123932,
+   "to_dir": "southwest",
+   "exit": {
+    "lat": 25.798,
+    "lon": -100.826
+   }
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796162367,
+ "updated": 1796162667,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,80 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1f528-1796162667",
+   "kind": "ground",
+   "time": 1796162667,
+   "last_seen": 1796162667
+  },
+  {
+   "airport": "KARB",
+   "hex": "a09890",
+   "reg": "N1377S",
+   "callsign": "N1377S",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a09890-1796162547",
+   "kind": "arrival",
+   "time": 1796162547,
+   "last_seen": 1796162667,
+   "other": {
+    "code": "KTOL",
+    "name": "Eugene F. Kranz Toledo Express Airport",
+    "city": "Toledo",
+    "region": "OH",
+    "lat": 41.5868,
+    "lon": -83.8078
+   },
+   "other_time": 1796161524,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "0d0efb",
+   "reg": "XA-VGC",
+   "callsign": "VTM599",
+   "type": "CRJ2",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0efb-1796162547",
+   "kind": "departure",
+   "time": 1796162547,
+   "last_seen": 1796162607
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a4994f",
+   "reg": "N396CK",
+   "callsign": "KFS91",
+   "type": "FA20",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4994f-1796162427",
+   "kind": "departure",
+   "time": 1796162427,
+   "last_seen": 1796162487
+  },
   {
    "airport": "KYIP",
    "hex": "~de389113fe",
@@ -74,7 +148,7 @@
    "id": "KYIP-a744f0-1796162091",
    "kind": "arrival",
    "time": 1796162091,
-   "last_seen": 1796162367
+   "last_seen": 1796162667
   },
   {
    "airport": "KYIP",
@@ -347,7 +421,7 @@
    "id": "KYIP-~2607a52d48-1796158855",
    "kind": "departure",
    "time": 1796158855,
-   "last_seen": 1796162367,
+   "last_seen": 1796162607,
    "local": true
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated": 1796158331,
+ "updated": 1796158647,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,74 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "~59aa059022",
+   "reg": "",
+   "callsign": "",
+   "type": "FA50",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~59aa059022-1796158647",
+   "kind": "arrival",
+   "time": 1796158647,
+   "last_seen": 1796158647,
+   "other": {
+    "code": "KPIT",
+    "name": "Pittsburgh International Airport",
+    "city": "Pittsburgh",
+    "region": "PA",
+    "lat": 40.4915,
+    "lon": -80.2329
+   },
+   "other_time": 1796156329,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
+   "hex": "a8493d",
+   "reg": "N633DS",
+   "callsign": "N633DS",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a8493d-1796158587",
+   "kind": "arrival",
+   "time": 1796158587,
+   "last_seen": 1796158587,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796157603,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
+   "hex": "a09890",
+   "reg": "N1377S",
+   "callsign": "N1377S",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a09890-1796158418",
+   "kind": "ground",
+   "time": 1796158418,
+   "last_seen": 1796158647
+  },
+  {
    "airport": "KARB",
    "hex": "a25894",
    "reg": "N250MC",
@@ -32,7 +100,7 @@
    "id": "KARB-a25894-1796158331",
    "kind": "arrival",
    "time": 1796158331,
-   "last_seen": 1796158331,
+   "last_seen": 1796158647,
    "local": true
   },
   {
@@ -97,7 +165,7 @@
    "id": "KYIP-ab75bc-1796157726",
    "kind": "arrival",
    "time": 1796157726,
-   "last_seen": 1796158331
+   "last_seen": 1796158587
   },
   {
    "airport": "KARB",
@@ -130,7 +198,7 @@
    "id": "KARB-a3a2c2-1796156526",
    "kind": "departure",
    "time": 1796157168,
-   "last_seen": 1796158331
+   "last_seen": 1796158647
   },
   {
    "airport": "KARB",
@@ -205,7 +273,7 @@
    "id": "KYIP-ac6d56-1796156526",
    "kind": "departure",
    "time": 1796156526,
-   "last_seen": 1796158331,
+   "last_seen": 1796158418,
    "local": true
   },
   {
@@ -2330,8 +2398,8 @@
    "last_seen": 1796131316,
    "to_dir": "west",
    "exit": {
-    "lat": 33.198,
-    "lon": -104.738
+    "lat": 41.295,
+    "lon": -86.892
    }
   },
   {

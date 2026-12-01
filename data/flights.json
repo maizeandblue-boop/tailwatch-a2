@@ -1,5 +1,5 @@
 {
- "updated": 1796139168,
+ "updated": 1796139471,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,19 +20,83 @@
  "events": [
   {
    "airport": "KARB",
-   "hex": "a6abf0",
-   "reg": "N529SC",
-   "callsign": "N529SC",
-   "type": "CRUZ",
+   "hex": "~2b53a1",
+   "reg": "",
+   "callsign": "",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-~2b53a1-1796139471",
+   "kind": "departure",
+   "time": 1796139471,
+   "last_seen": 1796139471
+  },
+  {
+   "airport": "KARB",
+   "hex": "aae39d",
+   "reg": "N800TY",
+   "callsign": "N800TY",
+   "type": "C152",
    "desc": "",
    "owner": "",
    "jet": false,
    "hidden": false,
    "pia": false,
-   "id": "KARB-a6abf0-1796139028",
+   "id": "KARB-aae39d-1796139471",
    "kind": "departure",
-   "time": 1796139028,
-   "last_seen": 1796139028
+   "time": 1796139471,
+   "last_seen": 1796139471
+  },
+  {
+   "airport": "KARB",
+   "hex": "~2b53a2",
+   "reg": "",
+   "callsign": "",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-~2b53a2-1796139471",
+   "kind": "arrival",
+   "time": 1796139471,
+   "last_seen": 1796139471
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~530cfeda89",
+   "reg": "",
+   "callsign": "",
+   "type": "C82R",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~530cfeda89-1796139411",
+   "kind": "departure",
+   "time": 1796139411,
+   "last_seen": 1796139471
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a77446",
+   "reg": "N58HH",
+   "callsign": "N58HH",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a77446-1796139351",
+   "kind": "departure",
+   "time": 1796139351,
+   "last_seen": 1796139411
   },
   {
    "airport": "KARB",
@@ -46,9 +110,25 @@
    "hidden": false,
    "pia": false,
    "id": "KARB-a3a2c2-1796138668",
-   "kind": "ground",
-   "time": 1796138668,
-   "last_seen": 1796139168
+   "kind": "departure",
+   "time": 1796139211,
+   "last_seen": 1796139411
+  },
+  {
+   "airport": "KARB",
+   "hex": "a6abf0",
+   "reg": "N529SC",
+   "callsign": "N529SC",
+   "type": "CRUZ",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6abf0-1796139028",
+   "kind": "departure",
+   "time": 1796139028,
+   "last_seen": 1796139471
   },
   {
    "airport": "KARB",
@@ -64,7 +144,7 @@
    "id": "KARB-a75757-1796138544",
    "kind": "arrival",
    "time": 1796138544,
-   "last_seen": 1796139168,
+   "last_seen": 1796139471,
    "local": true
   },
   {
@@ -81,7 +161,7 @@
    "id": "KYIP-~07be7725a8-1796138324",
    "kind": "arrival",
    "time": 1796138324,
-   "last_seen": 1796139168,
+   "last_seen": 1796139471,
    "other": {
     "code": "KLAN",
     "name": "Capital Region International Airport",
@@ -123,7 +203,7 @@
    "id": "KYIP-~2607a52d48-1796136818",
    "kind": "departure",
    "time": 1796136818,
-   "last_seen": 1796139168,
+   "last_seen": 1796139471,
    "local": true
   },
   {
@@ -215,7 +295,7 @@
    "id": "KARB-a19dd0-1796135478",
    "kind": "departure",
    "time": 1796136080,
-   "last_seen": 1796139028,
+   "last_seen": 1796139471,
    "local": true
   },
   {
@@ -275,7 +355,7 @@
    "id": "KYIP-~4379d959a4-1796135819",
    "kind": "departure",
    "time": 1796135819,
-   "last_seen": 1796139168,
+   "last_seen": 1796139471,
    "local": true
   },
   {

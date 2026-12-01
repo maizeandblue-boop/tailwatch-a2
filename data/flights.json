@@ -1,5 +1,5 @@
 {
- "updated": 1796147646,
+ "updated": 1796147958,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a77446-1796147428",
    "kind": "departure",
    "time": 1796147428,
-   "last_seen": 1796147646
+   "last_seen": 1796147958
   },
   {
    "airport": "KARB",
@@ -132,7 +132,7 @@
    "id": "KARB-a91be1-1796146115",
    "kind": "departure",
    "time": 1796146958,
-   "last_seen": 1796147646
+   "last_seen": 1796147958
   },
   {
    "airport": "KARB",
@@ -164,7 +164,8 @@
    "id": "KARB-a75757-1796145143",
    "kind": "departure",
    "time": 1796145746,
-   "last_seen": 1796145806
+   "last_seen": 1796147958,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -304,7 +305,17 @@
    "id": "KYIP-acb78e-1796144057",
    "kind": "departure",
    "time": 1796144057,
-   "last_seen": 1796144057
+   "last_seen": 1796144057,
+   "other": {
+    "code": "KRNP",
+    "name": "Owosso Community Airport",
+    "city": "Owosso",
+    "region": "MI",
+    "lat": 42.993,
+    "lon": -84.1389
+   },
+   "other_time": 1796146265,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

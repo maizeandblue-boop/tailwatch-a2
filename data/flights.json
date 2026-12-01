@@ -1,5 +1,5 @@
 {
- "updated": 1796162031,
+ "updated": 1796162367,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,64 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "~de389113fe",
+   "reg": "",
+   "callsign": "",
+   "type": "H25B",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~de389113fe-1796162187",
+   "kind": "arrival",
+   "time": 1796162187,
+   "last_seen": 1796162247,
+   "other": {
+    "code": "KIAD",
+    "name": "Washington Dulles International Airport",
+    "city": "Dulles",
+    "region": "VA",
+    "lat": 38.9445,
+    "lon": -77.4558
+   },
+   "other_time": 1796158331,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a05b6f",
+   "reg": "N122DD",
+   "callsign": "N122DD",
+   "type": "PA23",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a05b6f-1796162091",
+   "kind": "departure",
+   "time": 1796162091,
+   "last_seen": 1796162307
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a744f0",
+   "reg": "N568DC",
+   "callsign": "N568DC",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a744f0-1796162091",
+   "kind": "arrival",
+   "time": 1796162091,
+   "last_seen": 1796162367
+  },
+  {
+   "airport": "KYIP",
    "hex": "a372d4",
    "reg": "N321JE",
    "callsign": "N321JE",
@@ -32,7 +90,7 @@
    "id": "KYIP-a372d4-1796162031",
    "kind": "departure",
    "time": 1796162031,
-   "last_seen": 1796162031
+   "last_seen": 1796162091
   },
   {
    "airport": "KARB",
@@ -289,7 +347,7 @@
    "id": "KYIP-~2607a52d48-1796158855",
    "kind": "departure",
    "time": 1796158855,
-   "last_seen": 1796162031,
+   "last_seen": 1796162367,
    "local": true
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated": 1796164458,
+ "updated": 1796164698,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,22 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796164518",
+   "kind": "ground",
+   "time": 1796164518,
+   "last_seen": 1796164698
+  },
+  {
+   "airport": "KARB",
    "hex": "a19dd0",
    "reg": "N203GT",
    "callsign": "N203GT",
@@ -32,7 +48,8 @@
    "id": "KARB-a19dd0-1796164458",
    "kind": "arrival",
    "time": 1796164458,
-   "last_seen": 1796164458
+   "last_seen": 1796164698,
+   "local": true
   },
   {
    "airport": "KARB",
@@ -48,7 +65,7 @@
    "id": "KARB-a1a4f2-1796164398",
    "kind": "arrival",
    "time": 1796164398,
-   "last_seen": 1796164458,
+   "last_seen": 1796164698,
    "other": {
     "code": "KTOL",
     "name": "Eugene F. Kranz Toledo Express Airport",
@@ -90,7 +107,7 @@
    "id": "KARB-a4f783-1796164203",
    "kind": "arrival",
    "time": 1796164203,
-   "last_seen": 1796164458,
+   "last_seen": 1796164518,
    "other": {
     "code": "KMWC",
     "name": "Lawrence J Timmerman Airport",
@@ -349,7 +366,8 @@
    "id": "KARB-a19dd0-1796160780",
    "kind": "departure",
    "time": 1796161524,
-   "last_seen": 1796161669
+   "last_seen": 1796161669,
+   "local": true
   },
   {
    "airport": "KYIP",

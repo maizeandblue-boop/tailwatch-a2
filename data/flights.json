@@ -1,5 +1,5 @@
 {
- "updated": 1796111340,
+ "updated": 1796111640,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "~454f8f03aa",
+   "reg": "",
+   "callsign": "",
+   "type": "LJ31",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~454f8f03aa-1796111640",
+   "kind": "arrival",
+   "time": 1796111640,
+   "last_seen": 1796111640,
+   "other": {
+    "code": "KAFJ",
+    "name": "Washington County Airport",
+    "city": "Washington",
+    "region": "PA",
+    "lat": 40.1365,
+    "lon": -80.2902
+   },
+   "other_time": 1796109276,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "ab6cc0",

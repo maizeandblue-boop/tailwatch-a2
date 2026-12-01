@@ -1,5 +1,5 @@
 {
- "updated": 1796150995,
+ "updated": 1796151208,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,10 +16,34 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "track a2fcee: <urlopen error _ssl.c:1063: The handshake operation timed out>"
- ],
+ "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "aa352b",
+   "reg": "N757MP",
+   "callsign": "N757MP",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa352b-1796151208",
+   "kind": "arrival",
+   "time": 1796151208,
+   "last_seen": 1796151208,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796141455,
+   "other_src": "tracked"
+  },
   {
    "airport": "KARB",
    "hex": "aae39d",
@@ -135,7 +159,7 @@
    "id": "KYIP-~4379d959a4-1796149624",
    "kind": "arrival",
    "time": 1796149624,
-   "last_seen": 1796150825
+   "last_seen": 1796151208
   },
   {
    "airport": "KARB",
@@ -151,7 +175,7 @@
    "id": "KARB-a9eb01-1796149456",
    "kind": "arrival",
    "time": 1796149456,
-   "last_seen": 1796150995
+   "last_seen": 1796151208
   },
   {
    "airport": "KYIP",

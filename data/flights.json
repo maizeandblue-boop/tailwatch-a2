@@ -1,5 +1,5 @@
 {
- "updated": 1796137118,
+ "updated": 1796137418,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -48,7 +48,7 @@
    "id": "KYIP-~2607a52d48-1796136818",
    "kind": "departure",
    "time": 1796136818,
-   "last_seen": 1796137058
+   "last_seen": 1796137418
   },
   {
    "airport": "KYIP",
@@ -64,7 +64,7 @@
    "id": "KYIP-a06094-1796136758",
    "kind": "arrival",
    "time": 1796136758,
-   "last_seen": 1796137118,
+   "last_seen": 1796137358,
    "other": {
     "code": "KJYM",
     "name": "Hillsdale Municipal Airport",

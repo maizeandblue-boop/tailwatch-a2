@@ -1,5 +1,5 @@
 {
- "updated": 1796155748,
+ "updated": 1796155916,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,48 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "ab30d9",
+   "reg": "N82ZZ",
+   "callsign": "N82ZZ",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab30d9-1796155916",
+   "kind": "departure",
+   "time": 1796155916,
+   "last_seen": 1796155916
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a06094",
+   "reg": "N123TV",
+   "callsign": "N123TV",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a06094-1796155808",
+   "kind": "arrival",
+   "time": 1796155808,
+   "last_seen": 1796155916,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796149155,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
    "hex": "ad6d6e",
    "reg": "N9640V",
    "callsign": "N9640V",
@@ -32,7 +74,7 @@
    "id": "KARB-ad6d6e-1796155228",
    "kind": "departure",
    "time": 1796155673,
-   "last_seen": 1796155748
+   "last_seen": 1796155916
   },
   {
    "airport": "KYIP",
@@ -48,7 +90,7 @@
    "id": "KYIP-a6abf0-1796155673",
    "kind": "arrival",
    "time": 1796155673,
-   "last_seen": 1796155748,
+   "last_seen": 1796155916,
    "local": true
   },
   {
@@ -81,7 +123,7 @@
    "id": "KYIP-a1f1b0-1796154841",
    "kind": "departure",
    "time": 1796154841,
-   "last_seen": 1796155748
+   "last_seen": 1796155916
   },
   {
    "airport": "KYIP",
@@ -145,7 +187,7 @@
    "id": "KARB-aae39d-1796154487",
    "kind": "arrival",
    "time": 1796154487,
-   "last_seen": 1796155748
+   "last_seen": 1796155916
   },
   {
    "airport": "KYIP",
@@ -209,7 +251,7 @@
    "id": "KYIP-~2607a52d48-1796153883",
    "kind": "arrival",
    "time": 1796153883,
-   "last_seen": 1796155748,
+   "last_seen": 1796155916,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",

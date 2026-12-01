@@ -1,5 +1,5 @@
 {
- "updated": 1796165304,
+ "updated": 1796165604,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,8 @@
    "id": "KARB-a6abf0-1796165304",
    "kind": "arrival",
    "time": 1796165304,
-   "last_seen": 1796165304
+   "last_seen": 1796165604,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -64,7 +65,7 @@
    "id": "KARB-a5a038-1796164518",
    "kind": "departure",
    "time": 1796165124,
-   "last_seen": 1796165304
+   "last_seen": 1796165544
   },
   {
    "airport": "KARB",
@@ -80,7 +81,7 @@
    "id": "KARB-a2564c-1796165064",
    "kind": "arrival",
    "time": 1796165064,
-   "last_seen": 1796165304
+   "last_seen": 1796165484
   },
   {
    "airport": "KARB",
@@ -96,7 +97,7 @@
    "id": "KARB-a19dd0-1796164458",
    "kind": "arrival",
    "time": 1796164458,
-   "last_seen": 1796165304,
+   "last_seen": 1796165604,
    "local": true
   },
   {
@@ -372,7 +373,8 @@
    "id": "KARB-a6abf0-1796161669",
    "kind": "departure",
    "time": 1796161669,
-   "last_seen": 1796161791
+   "last_seen": 1796161791,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -1124,7 +1126,16 @@
    "id": "KYIP-ab6cc0-1796154063",
    "kind": "departure",
    "time": 1796154063,
-   "last_seen": 1796154063
+   "last_seen": 1796154063,
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796165424
   },
   {
    "airport": "KARB",

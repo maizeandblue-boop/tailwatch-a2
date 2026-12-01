@@ -275,5 +275,284 @@
   },
   "other_time": 1795964863,
   "other_src": "history"
+ },
+ "KARB-a83232-1796076929": {
+  "local": true
+ },
+ "KYIP-a7c6d4-1796074633": {
+  "local": true
+ },
+ "KYIP-~95f5aa2654-1796072962": {
+  "other": {
+   "code": "KCCY",
+   "name": "Northeast Iowa Regional Airport",
+   "city": "Charles City",
+   "region": "IA",
+   "lat": 43.0726,
+   "lon": -92.6108
+  },
+  "other_time": 1796078416,
+  "other_src": "history"
+ },
+ "KARB-a19dd0-1796072037": {
+  "local": true
+ },
+ "KYIP-0d0c1c-1796071841": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796062136,
+  "other_src": "history"
+ },
+ "KYIP-~2607a52d48-1796067941": {
+  "other": {
+   "code": "KLAN",
+   "name": "Capital Region International Airport",
+   "city": "Lansing",
+   "region": "MI",
+   "lat": 42.7776,
+   "lon": -84.5857
+  },
+  "other_time": 1796070291,
+  "other_src": "history"
+ },
+ "KYIP-c050d5-1796067707": {
+  "other": {
+   "code": "KVLL",
+   "name": "Oakland Troy Airport",
+   "city": "Troy",
+   "region": "MI",
+   "lat": 42.5429,
+   "lon": -83.1779
+  },
+  "other_time": 1796068455,
+  "other_src": "history"
+ },
+ "KYIP-ab30d9-1796067587": {
+  "local": true
+ },
+ "KARB-ab140d-1796067511": {
+  "other": {
+   "code": "KJXN",
+   "name": "Jackson County Airport/Reynolds Field",
+   "city": "Jackson",
+   "region": "MI",
+   "lat": 42.2605,
+   "lon": -84.463
+  },
+  "other_time": 1796065875,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-a7c6d4-1796067511": {
+  "local": true
+ },
+ "KYIP-a979f0-1796067451": {
+  "other": {
+   "code": "KSGF",
+   "name": "Springfield Branson National Airport",
+   "city": "Springfield",
+   "region": "MO",
+   "lat": 37.245,
+   "lon": -93.3886
+  },
+  "other_time": 1796073389,
+  "other_src": "history"
+ },
+ "KARB-aae39d-1796067321": {
+  "other": {
+   "code": "KADG",
+   "name": "Lenawee County Airport",
+   "city": "Adrian",
+   "region": "MI",
+   "lat": 41.8662,
+   "lon": -84.078
+  },
+  "other_time": 1796069085,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-a02d7e-1796065200": {
+  "local": true
+ },
+ "KYIP-a45bdd-1796063385": {
+  "other": {
+   "code": "KIAD",
+   "name": "Washington Dulles International Airport",
+   "city": "Dulles",
+   "region": "VA",
+   "lat": 38.9445,
+   "lon": -77.4558
+  },
+  "other_time": 1796059346,
+  "other_src": "history"
+ },
+ "KYIP-a2fcee-1796060753": {
+  "other": {
+   "code": "KSIK",
+   "name": "Sikeston Memorial Municipal Airport",
+   "city": "Sikeston",
+   "region": "MO",
+   "lat": 36.8989,
+   "lon": -89.5618
+  },
+  "other_time": 1796056721,
+  "other_src": "history"
+ },
+ "KARB-a75757-1796059232": {
+  "local": true
+ },
+ "KYIP-a7c6d4-1796057212": {
+  "local": true
+ },
+ "KYIP-ab891a-1796055601": {
+  "other": {
+   "code": "KAFW",
+   "name": "Perot Field/Fort Worth Alliance Airport",
+   "city": "Fort Worth",
+   "region": "TX",
+   "lat": 32.9904,
+   "lon": -97.3195
+  },
+  "other_time": 1796048246,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-a77446-1796053510": {
+  "local": true
+ },
+ "KYIP-a95320-1796053450": {
+  "other": {
+   "code": "KTTF",
+   "name": "Custer Airport",
+   "city": "Monroe",
+   "region": "MI",
+   "lat": 41.9399,
+   "lon": -83.4347
+  },
+  "other_time": 1796056154,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-~777c46a257-1796052197": {
+  "other": {
+   "code": "KANE",
+   "name": "Anoka County-Blaine (Janes Field) Airport",
+   "city": "Minneapolis",
+   "region": "MN",
+   "lat": 45.145,
+   "lon": -93.2114
+  },
+  "other_time": 1796046636,
+  "other_src": "history"
+ },
+ "KYIP-a72722-1796051237": {
+  "other": {
+   "code": "KTVC",
+   "name": "Cherry Capital Airport",
+   "city": "Traverse City",
+   "region": "MI",
+   "lat": 44.7414,
+   "lon": -85.5822
+  },
+  "other_time": 1796053588,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-~95f5aa2654-1796051057": {
+  "other": {
+   "code": "KCCY",
+   "name": "Northeast Iowa Regional Airport",
+   "city": "Charles City",
+   "region": "IA",
+   "lat": 43.0726,
+   "lon": -92.6108
+  },
+  "other_time": 1796046845,
+  "other_src": "history"
+ },
+ "KYIP-ac6d56-1796050168": {
+  "local": true
+ },
+ "KARB-a19dd0-1796048281": {
+  "local": true
+ },
+ "KARB-a6abf0-1796046219": {
+  "other": {
+   "code": "KPTK",
+   "name": "Oakland County International Airport",
+   "city": "Pontiac",
+   "region": "MI",
+   "lat": 42.6655,
+   "lon": -83.4201
+  },
+  "other_time": 1796045230,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-0d08d7-1796028225": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796018712,
+  "other_src": "history"
+ },
+ "KYIP-ab5de4-1796021705": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796012073,
+  "other_src": "history"
+ },
+ "KYIP-a4c327-1796005351": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1795995315,
+  "other_src": "history"
+ },
+ "KYIP-adbdee-1796003479": {
+  "other": {
+   "code": "KSRQ",
+   "name": "Sarasota Bradenton International Airport",
+   "city": "Sarasota/Bradenton",
+   "region": "FL",
+   "lat": 27.3946,
+   "lon": -82.5544
+  },
+  "other_time": 1795995176,
+  "other_src": "history"
+ },
+ "KYIP-a05bda-1796002399": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1795987734,
+  "other_src": "history"
  }
 }

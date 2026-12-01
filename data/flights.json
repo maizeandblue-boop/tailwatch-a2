@@ -1,5 +1,5 @@
 {
- "updated": 1796147157,
+ "updated": 1796147428,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,64 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a77446",
+   "reg": "N58HH",
+   "callsign": "N58HH",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a77446-1796147428",
+   "kind": "departure",
+   "time": 1796147428,
+   "last_seen": 1796147428
+  },
+  {
+   "airport": "KARB",
+   "hex": "aa352b",
+   "reg": "N757MP",
+   "callsign": "N757MP",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa352b-1796146958",
+   "kind": "departure",
+   "time": 1796147337,
+   "last_seen": 1796147428,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796141455,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a4d4b3",
+   "reg": "N410FX",
+   "callsign": "LXJ410",
+   "type": "E545",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4d4b3-1796147217",
+   "kind": "departure",
+   "time": 1796147217,
+   "last_seen": 1796147277
+  },
+  {
+   "airport": "KYIP",
    "hex": "a06094",
    "reg": "N123TV",
    "callsign": "N123TV",
@@ -32,7 +90,7 @@
    "id": "KYIP-a06094-1796147157",
    "kind": "departure",
    "time": 1796147157,
-   "last_seen": 1796147157
+   "last_seen": 1796147217
   },
   {
    "airport": "KYIP",
@@ -48,7 +106,7 @@
    "id": "KYIP-a7f740-1796147157",
    "kind": "arrival",
    "time": 1796147157,
-   "last_seen": 1796147157,
+   "last_seen": 1796147277,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -74,33 +132,7 @@
    "id": "KARB-a91be1-1796146115",
    "kind": "departure",
    "time": 1796146958,
-   "last_seen": 1796147157
-  },
-  {
-   "airport": "KARB",
-   "hex": "aa352b",
-   "reg": "N757MP",
-   "callsign": "N757MP",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-aa352b-1796146958",
-   "kind": "ground",
-   "time": 1796146958,
-   "last_seen": 1796146958,
-   "other": {
-    "code": "KOZW",
-    "name": "Livingston County Spencer J. Hardy Airport",
-    "city": "Howell",
-    "region": "MI",
-    "lat": 42.6292,
-    "lon": -83.9821
-   },
-   "other_time": 1796141455,
-   "other_src": "tracked"
+   "last_seen": 1796147428
   },
   {
    "airport": "KARB",
@@ -255,7 +287,7 @@
    "id": "KYIP-~07be7725a8-1796144406",
    "kind": "departure",
    "time": 1796144406,
-   "last_seen": 1796146670,
+   "last_seen": 1796147428,
    "local": true
   },
   {
@@ -664,7 +696,17 @@
    "id": "KYIP-a248c8-1796139546",
    "kind": "departure",
    "time": 1796139546,
-   "last_seen": 1796139606
+   "last_seen": 1796139606,
+   "other": {
+    "code": "KLUK",
+    "name": "Cincinnati Municipal Airport Lunken Field",
+    "city": "Cincinnati",
+    "region": "OH",
+    "lat": 39.1024,
+    "lon": -84.4189
+   },
+   "other_time": 1796146175,
+   "other_guess": true
   },
   {
    "airport": "KARB",

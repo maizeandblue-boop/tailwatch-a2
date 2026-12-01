@@ -1,5 +1,5 @@
 {
- "updated": 1796119107,
+ "updated": 1796119407,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -400,7 +400,16 @@
    "exit": {
     "lat": 31.88,
     "lon": -106.051
-   }
+   },
+   "other": {
+    "code": "KOKC",
+    "name": "OKC Will Rogers World Airport",
+    "city": "Oklahoma City",
+    "region": "OK",
+    "lat": 35.3934,
+    "lon": -97.5982
+   },
+   "other_time": 1796119407
   },
   {
    "airport": "KARB",

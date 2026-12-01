@@ -1,5 +1,5 @@
 {
- "updated": 1796167678,
+ "updated": 1796167918,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -904,7 +904,16 @@
    "id": "KYIP-a1a29d-1796157090",
    "kind": "departure",
    "time": 1796157090,
-   "last_seen": 1796157090
+   "last_seen": 1796157090,
+   "other": {
+    "code": "KADS",
+    "name": "Addison Airport",
+    "city": "Dallas",
+    "region": "TX",
+    "lat": 32.9686,
+    "lon": -96.8364
+   },
+   "other_time": 1796167738
   },
   {
    "airport": "KARB",

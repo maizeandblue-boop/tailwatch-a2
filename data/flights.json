@@ -1,5 +1,5 @@
 {
- "updated": 1796154904,
+ "updated": 1796155077,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a1f1b0-1796154841",
    "kind": "departure",
    "time": 1796154841,
-   "last_seen": 1796154904
+   "last_seen": 1796155077
   },
   {
    "airport": "KYIP",
@@ -48,7 +48,7 @@
    "id": "KYIP-~06fed71526-1796154781",
    "kind": "arrival",
    "time": 1796154781,
-   "last_seen": 1796154904
+   "last_seen": 1796154983
   },
   {
    "airport": "KARB",
@@ -96,7 +96,7 @@
    "id": "KARB-aae39d-1796154487",
    "kind": "arrival",
    "time": 1796154487,
-   "last_seen": 1796154904
+   "last_seen": 1796155077
   },
   {
    "airport": "KYIP",
@@ -160,7 +160,7 @@
    "id": "KYIP-~2607a52d48-1796153883",
    "kind": "arrival",
    "time": 1796153883,
-   "last_seen": 1796154904,
+   "last_seen": 1796155077,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -270,7 +270,7 @@
    "id": "KARB-a19dd0-1796151545",
    "kind": "departure",
    "time": 1796151866,
-   "last_seen": 1796154904,
+   "last_seen": 1796155077,
    "local": true
   },
   {
@@ -430,7 +430,17 @@
    "id": "KYIP-c060fd-1796149783",
    "kind": "departure",
    "time": 1796149783,
-   "last_seen": 1796149783
+   "last_seen": 1796149783,
+   "other": {
+    "code": "CPE4",
+    "name": "Cambridge / Reid's Field",
+    "city": "Cambridge",
+    "region": "ON",
+    "lat": 43.4427,
+    "lon": -80.2325
+   },
+   "other_time": 1796153883,
+   "other_guess": true
   },
   {
    "airport": "KARB",

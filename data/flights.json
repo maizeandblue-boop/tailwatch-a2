@@ -1,5 +1,5 @@
 {
- "updated": 1796153486,
+ "updated": 1796153883,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,64 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a6abf0",
+   "reg": "N529SC",
+   "callsign": "",
+   "type": "CRUZ",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6abf0-1796153883",
+   "kind": "departure",
+   "time": 1796153883,
+   "last_seen": 1796153883
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~2607a52d48",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~2607a52d48-1796153883",
+   "kind": "arrival",
+   "time": 1796153883,
+   "last_seen": 1796153883,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796152403,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
+   "hex": "a25894",
+   "reg": "N250MC",
+   "callsign": "N250MC",
+   "type": "S22T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a25894-1796153763",
+   "kind": "ground",
+   "time": 1796153763,
+   "last_seen": 1796153883
+  },
   {
    "airport": "KARB",
    "hex": "a701ec",

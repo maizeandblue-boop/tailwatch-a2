@@ -1,5 +1,5 @@
 {
- "updated": 1796104798,
+ "updated": 1796105098,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,32 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "~9cdea6affc",
+   "reg": "",
+   "callsign": "",
+   "type": "P46T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~9cdea6affc-1796104918",
+   "kind": "arrival",
+   "time": 1796104918,
+   "last_seen": 1796105098,
+   "other": {
+    "code": "KDAY",
+    "name": "James M. Cox Dayton International Airport",
+    "city": "Dayton",
+    "region": "OH",
+    "lat": 39.9024,
+    "lon": -84.2194
+   },
+   "other_time": 1796103401,
+   "other_src": "tracked"
+  },
+  {
    "airport": "KARB",
    "hex": "a0e247",
    "reg": "N156UM",
@@ -32,7 +58,7 @@
    "id": "KARB-a0e247-1796104438",
    "kind": "departure",
    "time": 1796104438,
-   "last_seen": 1796104798
+   "last_seen": 1796104858
   },
   {
    "airport": "KYIP",

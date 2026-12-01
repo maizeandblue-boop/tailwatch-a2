@@ -1,5 +1,5 @@
 {
- "updated": 1796088006,
+ "updated": 1796088306,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,32 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "ad444e",
+   "reg": "",
+   "callsign": "N954JC",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-ad444e-1796088306",
+   "kind": "arrival",
+   "time": 1796088306,
+   "last_seen": 1796088306,
+   "other": {
+    "code": "KLUK",
+    "name": "Cincinnati Municipal Airport Lunken Field",
+    "city": "Cincinnati",
+    "region": "OH",
+    "lat": 39.1024,
+    "lon": -84.4189
+   },
+   "other_time": 1796083644,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
    "hex": "a9bba9",
    "reg": "N726US",
    "callsign": "JUS726",
@@ -32,7 +58,7 @@
    "id": "KYIP-a9bba9-1796088006",
    "kind": "arrival",
    "time": 1796088006,
-   "last_seen": 1796088006
+   "last_seen": 1796088126
   },
   {
    "airport": "KYIP",

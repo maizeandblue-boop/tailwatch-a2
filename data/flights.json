@@ -1,5 +1,5 @@
 {
- "updated": 1796167378,
+ "updated": 1796167678,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -84,7 +84,16 @@
    "id": "KARB-a1f528-1796162667",
    "kind": "departure",
    "time": 1796166538,
-   "last_seen": 1796166658
+   "last_seen": 1796166658,
+   "other": {
+    "code": "KONZ",
+    "name": "Grosse Ile Municipal Airport",
+    "city": "Detroit/Grosse Ile",
+    "region": "MI",
+    "lat": 42.0991,
+    "lon": -83.1615
+   },
+   "other_time": 1796167618
   },
   {
    "airport": "KYIP",

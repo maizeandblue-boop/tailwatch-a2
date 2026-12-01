@@ -1,5 +1,5 @@
 {
- "updated": 1796105098,
+ "updated": 1796105338,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,37 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a9047f",
+   "reg": "N680PC",
+   "callsign": "PXT680",
+   "type": "C680",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a9047f-1796105218",
+   "kind": "arrival",
+   "time": 1796105218,
+   "last_seen": 1796105338,
+   "other": {
+    "code": "KNUQ",
+    "name": "Moffett Federal Airfield",
+    "city": "Mountain View",
+    "region": "CA",
+    "lat": 37.4161,
+    "lon": -122.049
+   },
+   "other_time": 1796091202,
+   "other_src": "tracked",
+   "watch": {
+    "key": "CA",
+    "state": "California"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/11"
+  },
+  {
+   "airport": "KYIP",
    "hex": "~9cdea6affc",
    "reg": "",
    "callsign": "",
@@ -32,7 +63,7 @@
    "id": "KYIP-~9cdea6affc-1796104918",
    "kind": "arrival",
    "time": 1796104918,
-   "last_seen": 1796105098,
+   "last_seen": 1796105158,
    "other": {
     "code": "KDAY",
     "name": "James M. Cox Dayton International Airport",

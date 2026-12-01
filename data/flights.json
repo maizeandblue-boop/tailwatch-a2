@@ -1,5 +1,5 @@
 {
- "updated": 1796160142,
+ "updated": 1796160328,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,22 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "ad0c69",
+   "reg": "N94SK",
+   "callsign": "",
+   "type": "CH2T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ad0c69-1796160268",
+   "kind": "arrival",
+   "time": 1796160268,
+   "last_seen": 1796160268
+  },
+  {
+   "airport": "KARB",
    "hex": "aa352b",
    "reg": "N757MP",
    "callsign": "N757MP",
@@ -32,7 +48,7 @@
    "id": "KARB-aa352b-1796158855",
    "kind": "departure",
    "time": 1796159767,
-   "last_seen": 1796160142,
+   "last_seen": 1796160328,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -99,7 +115,7 @@
    "id": "KYIP-a8493d-1796158952",
    "kind": "arrival",
    "time": 1796158952,
-   "last_seen": 1796160142,
+   "last_seen": 1796160268,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -183,7 +199,7 @@
    "id": "KARB-a25894-1796158331",
    "kind": "arrival",
    "time": 1796158331,
-   "last_seen": 1796160142,
+   "last_seen": 1796160208,
    "local": true
   },
   {
@@ -281,7 +297,7 @@
    "id": "KARB-a3a2c2-1796156526",
    "kind": "departure",
    "time": 1796157168,
-   "last_seen": 1796160142,
+   "last_seen": 1796160328,
    "local": true
   },
   {

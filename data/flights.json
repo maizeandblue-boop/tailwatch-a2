@@ -1,5 +1,5 @@
 {
- "updated": 1796083764,
+ "updated": 1796084064,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a85055-1796083764",
    "kind": "arrival",
    "time": 1796083764,
-   "last_seen": 1796083764,
+   "last_seen": 1796083944,
    "other": {
     "code": "KLNK",
     "name": "Lincoln Airport",

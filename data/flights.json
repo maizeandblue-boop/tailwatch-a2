@@ -1,5 +1,5 @@
 {
- "updated": 1796166598,
+ "updated": 1796166898,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,20 +19,30 @@
  "errors": [],
  "events": [
   {
-   "airport": "KARB",
-   "hex": "a1f528",
-   "reg": "",
-   "callsign": "N225SD",
-   "type": "",
+   "airport": "KYIP",
+   "hex": "ab0425",
+   "reg": "N809JS",
+   "callsign": "JRE809",
+   "type": "C56X",
    "desc": "",
    "owner": "",
-   "jet": false,
-   "hidden": true,
+   "jet": true,
+   "hidden": false,
    "pia": false,
-   "id": "KARB-a1f528-1796162667",
-   "kind": "departure",
-   "time": 1796166538,
-   "last_seen": 1796166598
+   "id": "KYIP-ab0425-1796166778",
+   "kind": "arrival",
+   "time": 1796166778,
+   "last_seen": 1796166838,
+   "other": {
+    "code": "KDET",
+    "name": "Coleman A. Young Municipal Airport",
+    "city": "Detroit",
+    "region": "MI",
+    "lat": 42.4092,
+    "lon": -83.0099
+   },
+   "other_time": 1796153321,
+   "other_src": "tracked"
   },
   {
    "airport": "KARB",
@@ -46,9 +56,9 @@
    "hidden": false,
    "pia": false,
    "id": "KARB-a7f068-1796166478",
-   "kind": "ground",
-   "time": 1796166478,
-   "last_seen": 1796166538,
+   "kind": "departure",
+   "time": 1796166718,
+   "last_seen": 1796166718,
    "other": {
     "code": "KFNT",
     "name": "Bishop International Airport",
@@ -59,6 +69,22 @@
    },
    "other_time": 1796149396,
    "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1f528-1796162667",
+   "kind": "departure",
+   "time": 1796166538,
+   "last_seen": 1796166658
   },
   {
    "airport": "KYIP",

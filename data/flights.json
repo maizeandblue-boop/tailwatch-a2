@@ -1,5 +1,5 @@
 {
- "updated": 1796143472,
+ "updated": 1796143755,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-ab140d-1796143397",
    "kind": "arrival",
    "time": 1796143397,
-   "last_seen": 1796143472,
+   "last_seen": 1796143610,
    "local": true
   },
   {
@@ -65,7 +65,7 @@
    "id": "KARB-aa352b-1796142797",
    "kind": "arrival",
    "time": 1796142797,
-   "last_seen": 1796143472,
+   "last_seen": 1796143755,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -165,7 +165,17 @@
    "id": "KYIP-a7f740-1796141018",
    "kind": "departure",
    "time": 1796141018,
-   "last_seen": 1796141078
+   "last_seen": 1796141078,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796141782,
+   "other_guess": true
   },
   {
    "airport": "KARB",
@@ -1057,7 +1067,12 @@
    "id": "KYIP-ab742e-1796131316",
    "kind": "departure",
    "time": 1796131316,
-   "last_seen": 1796131316
+   "last_seen": 1796131316,
+   "to_dir": "west",
+   "exit": {
+    "lat": 33.198,
+    "lon": -104.738
+   }
   },
   {
    "airport": "KARB",

@@ -1,5 +1,5 @@
 {
- "updated": 1796164143,
+ "updated": 1796164458,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,90 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a19dd0",
+   "reg": "N203GT",
+   "callsign": "N203GT",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a19dd0-1796164458",
+   "kind": "arrival",
+   "time": 1796164458,
+   "last_seen": 1796164458
+  },
+  {
+   "airport": "KARB",
+   "hex": "a1a4f2",
+   "reg": "N205DS",
+   "callsign": "N205DS",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a1a4f2-1796164398",
+   "kind": "arrival",
+   "time": 1796164398,
+   "last_seen": 1796164458,
+   "other": {
+    "code": "KTOL",
+    "name": "Eugene F. Kranz Toledo Express Airport",
+    "city": "Toledo",
+    "region": "OH",
+    "lat": 41.5868,
+    "lon": -83.8078
+   },
+   "other_time": 1796163423,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
+   "hex": "aae39d",
+   "reg": "N800TY",
+   "callsign": "",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aae39d-1796164278",
+   "kind": "arrival",
+   "time": 1796164278,
+   "last_seen": 1796164278
+  },
+  {
+   "airport": "KARB",
+   "hex": "a4f783",
+   "reg": "N419W",
+   "callsign": "N419W",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a4f783-1796164203",
+   "kind": "arrival",
+   "time": 1796164203,
+   "last_seen": 1796164458,
+   "other": {
+    "code": "KMWC",
+    "name": "Lawrence J Timmerman Airport",
+    "city": "Milwaukee",
+    "region": "WI",
+    "lat": 43.1104,
+    "lon": -88.0344
+   },
+   "other_time": 1796158258,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "a77446",
@@ -190,7 +274,7 @@
    "id": "KYIP-a744f0-1796162091",
    "kind": "arrival",
    "time": 1796162091,
-   "last_seen": 1796164143
+   "last_seen": 1796164278
   },
   {
    "airport": "KYIP",
@@ -206,7 +290,7 @@
    "id": "KYIP-a372d4-1796162031",
    "kind": "departure",
    "time": 1796162031,
-   "last_seen": 1796164143,
+   "last_seen": 1796164278,
    "local": true
   },
   {
@@ -848,7 +932,17 @@
    "id": "KYIP-0d0ddf-1796155596",
    "kind": "departure",
    "time": 1796155596,
-   "last_seen": 1796155596
+   "last_seen": 1796155596,
+   "other": {
+    "code": "KSHV",
+    "name": "Shreveport Regional Airport",
+    "city": "Shreveport",
+    "region": "LA",
+    "lat": 32.4447,
+    "lon": -93.8267
+   },
+   "other_time": 1796163101,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796092478,
+ "updated": 1796092778,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -158,7 +158,16 @@
    "id": "KYIP-0d0c1c-1796084991",
    "kind": "departure",
    "time": 1796084991,
-   "last_seen": 1796084991
+   "last_seen": 1796084991,
+   "other": {
+    "code": "KSHV",
+    "name": "Shreveport Regional Airport",
+    "city": "Shreveport",
+    "region": "LA",
+    "lat": 32.4447,
+    "lon": -93.8267
+   },
+   "other_time": 1796092598
   },
   {
    "airport": "KYIP",

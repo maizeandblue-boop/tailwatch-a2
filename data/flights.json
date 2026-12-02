@@ -1,5 +1,5 @@
 {
- "updated": 1796229821,
+ "updated": 1796230078,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,38 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a6bef0",
+   "reg": "N5337S",
+   "callsign": "N5337S",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6bef0-1796230018",
+   "kind": "departure",
+   "time": 1796230018,
+   "last_seen": 1796230078
+  },
+  {
+   "airport": "KARB",
+   "hex": "a75757",
+   "reg": "N572RJ",
+   "callsign": "N572RJ",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a75757-1796228908",
+   "kind": "departure",
+   "time": 1796229881,
+   "last_seen": 1796230078
+  },
+  {
    "airport": "KYIP",
    "hex": "a1f1b0",
    "reg": "",
@@ -32,7 +64,7 @@
    "id": "KYIP-a1f1b0-1796229821",
    "kind": "departure",
    "time": 1796229821,
-   "last_seen": 1796229821
+   "last_seen": 1796230078
   },
   {
    "airport": "KARB",
@@ -48,7 +80,7 @@
    "id": "KARB-a1f528-1796229641",
    "kind": "ground",
    "time": 1796229641,
-   "last_seen": 1796229821
+   "last_seen": 1796230078
   },
   {
    "airport": "KYIP",
@@ -81,7 +113,7 @@
    "id": "KARB-a055ab-1796229581",
    "kind": "arrival",
    "time": 1796229581,
-   "last_seen": 1796229821,
+   "last_seen": 1796230078,
    "local": true
   },
   {
@@ -115,22 +147,6 @@
    "kind": "departure",
    "time": 1796229096,
    "last_seen": 1796229156
-  },
-  {
-   "airport": "KARB",
-   "hex": "a75757",
-   "reg": "N572RJ",
-   "callsign": "N572RJ",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a75757-1796228908",
-   "kind": "ground",
-   "time": 1796228908,
-   "last_seen": 1796229821
   },
   {
    "airport": "KYIP",
@@ -287,7 +303,7 @@
    "id": "KYIP-ac6d56-1796226814",
    "kind": "departure",
    "time": 1796226814,
-   "last_seen": 1796229821,
+   "last_seen": 1796229941,
    "local": true
   },
   {
@@ -304,7 +320,7 @@
    "id": "KYIP-a372d4-1796226694",
    "kind": "departure",
    "time": 1796226694,
-   "last_seen": 1796229821,
+   "last_seen": 1796230018,
    "local": true
   },
   {
@@ -362,7 +378,7 @@
    "id": "KYIP-a95320-1796226244",
    "kind": "departure",
    "time": 1796226244,
-   "last_seen": 1796229821,
+   "last_seen": 1796230078,
    "local": true
   },
   {
@@ -411,7 +427,7 @@
    "id": "KYIP-aa3446-1796226004",
    "kind": "ground",
    "time": 1796226004,
-   "last_seen": 1796229821
+   "last_seen": 1796230078
   },
   {
    "airport": "KARB",

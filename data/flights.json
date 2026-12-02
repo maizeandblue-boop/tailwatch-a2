@@ -1,5 +1,5 @@
 {
- "updated": 1796244335,
+ "updated": 1796244575,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,71 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796244575",
+   "kind": "arrival",
+   "time": 1796244575,
+   "last_seen": 1796244575,
+   "local": true
+  },
+  {
+   "airport": "KARB",
+   "hex": "ab5b62",
+   "reg": "N8305A",
+   "callsign": "N8305A",
+   "type": "RV12",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab5b62-1796243502",
+   "kind": "departure",
+   "time": 1796244515,
+   "last_seen": 1796244575
+  },
+  {
+   "airport": "KARB",
+   "hex": "ad6d6e",
+   "reg": "N9640V",
+   "callsign": "N9640V",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ad6d6e-1796244515",
+   "kind": "ground",
+   "time": 1796244515,
+   "last_seen": 1796244575
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~2607a52d48",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~2607a52d48-1796244515",
+   "kind": "departure",
+   "time": 1796244515,
+   "last_seen": 1796244575
+  },
   {
    "airport": "KYIP",
    "hex": "~38be2ac268",
@@ -48,7 +113,7 @@
    "id": "KARB-aa352b-1796244032",
    "kind": "arrival",
    "time": 1796244032,
-   "last_seen": 1796244335,
+   "last_seen": 1796244575,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -74,7 +139,7 @@
    "id": "KARB-a08181-1796243886",
    "kind": "arrival",
    "time": 1796243886,
-   "last_seen": 1796244335,
+   "last_seen": 1796244575,
    "local": true
   },
   {
@@ -135,22 +200,6 @@
    },
    "other_time": 1796242610,
    "other_src": "tracked"
-  },
-  {
-   "airport": "KARB",
-   "hex": "ab5b62",
-   "reg": "N8305A",
-   "callsign": "N8305A",
-   "type": "RV12",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-ab5b62-1796243502",
-   "kind": "ground",
-   "time": 1796243502,
-   "last_seen": 1796243502
   },
   {
    "airport": "KARB",
@@ -763,7 +812,7 @@
    "id": "KYIP-ac6d56-1796237669",
    "kind": "arrival",
    "time": 1796237669,
-   "last_seen": 1796244335,
+   "last_seen": 1796244455,
    "local": true
   },
   {
@@ -1063,7 +1112,7 @@
    "id": "KYIP-aa3446-1796236143",
    "kind": "ground",
    "time": 1796236143,
-   "last_seen": 1796244335
+   "last_seen": 1796244575
   },
   {
    "airport": "KYIP",

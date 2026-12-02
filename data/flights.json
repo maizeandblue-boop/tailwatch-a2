@@ -1,5 +1,5 @@
 {
- "updated": 1796180260,
+ "updated": 1796180560,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -747,7 +747,21 @@
    "id": "KYIP-a9047f-1796161354",
    "kind": "departure",
    "time": 1796161354,
-   "last_seen": 1796161354
+   "last_seen": 1796161354,
+   "other": {
+    "code": "KNUQ",
+    "name": "Moffett Federal Airfield",
+    "city": "Mountain View",
+    "region": "CA",
+    "lat": 37.4161,
+    "lon": -122.049
+   },
+   "other_time": 1796180500,
+   "watch": {
+    "key": "CA",
+    "state": "California"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/14"
   },
   {
    "airport": "KARB",

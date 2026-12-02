@@ -1,5 +1,5 @@
 {
- "updated": 1796247270,
+ "updated": 1796247510,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,48 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "~4379d959a4",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~4379d959a4-1796247510",
+   "kind": "arrival",
+   "time": 1796247510,
+   "last_seen": 1796247510,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796235528,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1f528-1796246512",
+   "kind": "departure",
+   "time": 1796247450,
+   "last_seen": 1796247510
+  },
+  {
+   "airport": "KYIP",
    "hex": "~ed893ca153",
    "reg": "",
    "callsign": "",
@@ -32,7 +74,7 @@
    "id": "KYIP-~ed893ca153-1796247210",
    "kind": "arrival",
    "time": 1796247210,
-   "last_seen": 1796247270
+   "last_seen": 1796247390
   },
   {
    "airport": "KARB",
@@ -48,7 +90,7 @@
    "id": "KARB-a91be1-1796247030",
    "kind": "ground",
    "time": 1796247030,
-   "last_seen": 1796247270,
+   "last_seen": 1796247510,
    "other": {
     "code": "KTEW",
     "name": "Mason Jewett Field",
@@ -78,22 +120,6 @@
   },
   {
    "airport": "KARB",
-   "hex": "a1f528",
-   "reg": "",
-   "callsign": "N225SD",
-   "type": "",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": true,
-   "pia": false,
-   "id": "KARB-a1f528-1796246512",
-   "kind": "ground",
-   "time": 1796246512,
-   "last_seen": 1796247150
-  },
-  {
-   "airport": "KARB",
    "hex": "a19dd0",
    "reg": "N203GT",
    "callsign": "N203GT",
@@ -106,7 +132,7 @@
    "id": "KARB-a19dd0-1796245522",
    "kind": "departure",
    "time": 1796246315,
-   "last_seen": 1796247270,
+   "last_seen": 1796247450,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -280,7 +306,7 @@
    "id": "KARB-~2607a52d48-1796245004",
    "kind": "arrival",
    "time": 1796245004,
-   "last_seen": 1796247270,
+   "last_seen": 1796247330,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -323,7 +349,7 @@
    "id": "KARB-ab5b62-1796243502",
    "kind": "departure",
    "time": 1796244515,
-   "last_seen": 1796247270,
+   "last_seen": 1796247510,
    "local": true
   },
   {
@@ -415,7 +441,7 @@
    "id": "KYIP-a77446-1796243886",
    "kind": "arrival",
    "time": 1796243886,
-   "last_seen": 1796247270,
+   "last_seen": 1796247510,
    "local": true
   },
   {
@@ -453,7 +479,7 @@
    "id": "KARB-a3a2c2-1796243502",
    "kind": "arrival",
    "time": 1796243502,
-   "last_seen": 1796247210,
+   "last_seen": 1796247510,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -537,7 +563,17 @@
    "id": "KYIP-~ab077fa0fb-1796242893",
    "kind": "departure",
    "time": 1796242893,
-   "last_seen": 1796242893
+   "last_seen": 1796242893,
+   "other": {
+    "code": "KMDW",
+    "name": "Chicago Midway International Airport",
+    "city": "Chicago",
+    "region": "IL",
+    "lat": 41.786,
+    "lon": -87.7524
+   },
+   "other_time": 1796245256,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

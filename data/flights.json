@@ -1,5 +1,5 @@
 {
- "updated": 1796214880,
+ "updated": 1796215131,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,9 +16,7 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "track 0d0a7d: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "events": [
   {
    "airport": "KARB",
@@ -50,7 +48,7 @@
    "id": "KYIP-a0d967-1796214820",
    "kind": "arrival",
    "time": 1796214820,
-   "last_seen": 1796214880,
+   "last_seen": 1796215131,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -76,7 +74,7 @@
    "id": "KYIP-aa3446-1796214040",
    "kind": "ground",
    "time": 1796214040,
-   "last_seen": 1796214880
+   "last_seen": 1796215131
   },
   {
    "airport": "KYIP",

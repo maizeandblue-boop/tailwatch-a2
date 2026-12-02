@@ -1,5 +1,5 @@
 {
- "updated": 1796226934,
+ "updated": 1796227174,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,16 +16,40 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "KARB: paused after rate limit",
-  "KYIP: paused after rate limit",
-  "wide scan: paused after rate limit",
-  "national scan: 2/2 type lookups failed",
-  "track 0d0a7d: paused after rate limit",
-  "track a055ab: paused after rate limit",
-  "track a66202: paused after rate limit"
- ],
+ "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a31120",
+   "reg": "N297SW",
+   "callsign": "BYA297",
+   "type": "E120",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a31120-1796227054",
+   "kind": "departure",
+   "time": 1796227054,
+   "last_seen": 1796227114
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ab30d9",
+   "reg": "N82ZZ",
+   "callsign": "N82ZZ",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab30d9-1796226994",
+   "kind": "departure",
+   "time": 1796226994,
+   "last_seen": 1796227114
+  },
   {
    "airport": "KYIP",
    "hex": "ac6d56",
@@ -104,7 +128,7 @@
    "id": "KYIP-a95320-1796226244",
    "kind": "departure",
    "time": 1796226244,
-   "last_seen": 1796226874
+   "last_seen": 1796227114
   },
   {
    "airport": "KARB",
@@ -152,7 +176,7 @@
    "id": "KYIP-aa3446-1796226004",
    "kind": "ground",
    "time": 1796226004,
-   "last_seen": 1796226874
+   "last_seen": 1796227174
   },
   {
    "airport": "KARB",
@@ -237,7 +261,7 @@
    "id": "KYIP-~4379d959a4-1796224143",
    "kind": "departure",
    "time": 1796224143,
-   "last_seen": 1796226874,
+   "last_seen": 1796227114,
    "local": true
   },
   {
@@ -694,7 +718,12 @@
    "id": "KYIP-0d08d7-1796212224",
    "kind": "departure",
    "time": 1796212224,
-   "last_seen": 1796212224
+   "last_seen": 1796212224,
+   "to_dir": "southwest",
+   "exit": {
+    "lat": 21.669,
+    "lon": -101.19
+   }
   },
   {
    "airport": "KYIP",

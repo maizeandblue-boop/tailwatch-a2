@@ -1,5 +1,5 @@
 {
- "updated": 1796225038,
+ "updated": 1796225333,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,91 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a91be1",
+   "reg": "N6860H",
+   "callsign": "N6860H",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a91be1-1796225333",
+   "kind": "arrival",
+   "time": 1796225333,
+   "last_seen": 1796225333,
+   "other": {
+    "code": "KTEW",
+    "name": "Mason Jewett Field",
+    "city": "Mason",
+    "region": "MI",
+    "lat": 42.5658,
+    "lon": -84.4232
+   },
+   "other_time": 1796224400,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
+   "hex": "~cf735974aa",
+   "reg": "",
+   "callsign": "",
+   "type": "B430",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KARB-~cf735974aa-1796225267",
+   "kind": "arrival",
+   "time": 1796225267,
+   "last_seen": 1796225333,
+   "other": {
+    "code": "KDET",
+    "name": "Coleman A. Young Municipal Airport",
+    "city": "Detroit",
+    "region": "MI",
+    "lat": 42.4092,
+    "lon": -83.0099
+   },
+   "other_time": 1796224400,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
+   "hex": "~4379d959a4",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KARB-~4379d959a4-1796225207",
+   "kind": "arrival",
+   "time": 1796225207,
+   "last_seen": 1796225333,
+   "local": true
+  },
+  {
+   "airport": "KARB",
+   "hex": "a055ab",
+   "reg": "N120WE",
+   "callsign": "N120WE",
+   "type": "C82T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a055ab-1796225147",
+   "kind": "ground",
+   "time": 1796225147,
+   "last_seen": 1796225333
+  },
+  {
    "airport": "KYIP",
    "hex": "~4379d959a4",
    "reg": "",
@@ -32,7 +117,8 @@
    "id": "KYIP-~4379d959a4-1796224143",
    "kind": "departure",
    "time": 1796224143,
-   "last_seen": 1796224143
+   "last_seen": 1796224143,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -112,7 +198,7 @@
    "id": "KYIP-a5310d-1796222339",
    "kind": "arrival",
    "time": 1796222339,
-   "last_seen": 1796225038
+   "last_seen": 1796225333
   },
   {
    "airport": "KYIP",
@@ -144,7 +230,7 @@
    "id": "KARB-a75757-1796221096",
    "kind": "departure",
    "time": 1796221835,
-   "last_seen": 1796225038,
+   "last_seen": 1796225333,
    "local": true
   },
   {

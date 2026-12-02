@@ -1,5 +1,5 @@
 {
- "updated": 1796239685,
+ "updated": 1796239986,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,64 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a91be1",
+   "reg": "N6860H",
+   "callsign": "N6860H",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a91be1-1796239986",
+   "kind": "arrival",
+   "time": 1796239986,
+   "last_seen": 1796239986,
+   "other": {
+    "code": "KTEW",
+    "name": "Mason Jewett Field",
+    "city": "Mason",
+    "region": "MI",
+    "lat": 42.5658,
+    "lon": -84.4232
+   },
+   "other_time": 1796224400,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ad1619",
+   "reg": "N942RM",
+   "callsign": "N942RM",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ad1619-1796239865",
+   "kind": "departure",
+   "time": 1796239865,
+   "last_seen": 1796239986
+  },
+  {
+   "airport": "KARB",
+   "hex": "a08181",
+   "reg": "N13115",
+   "callsign": "N13115",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a08181-1796239745",
+   "kind": "ground",
+   "time": 1796239745,
+   "last_seen": 1796239986
+  },
+  {
    "airport": "KYIP",
    "hex": "a47227",
    "reg": "N386FX",
@@ -32,7 +90,7 @@
    "id": "KYIP-a47227-1796239625",
    "kind": "arrival",
    "time": 1796239625,
-   "last_seen": 1796239685,
+   "last_seen": 1796239865,
    "other": {
     "code": "KPIT",
     "name": "Pittsburgh International Airport",
@@ -190,7 +248,7 @@
    "id": "KARB-a19dd0-1796237489",
    "kind": "arrival",
    "time": 1796237489,
-   "last_seen": 1796239685,
+   "last_seen": 1796239805,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -268,7 +326,7 @@
    "id": "KARB-a3a2c2-1796236956",
    "kind": "arrival",
    "time": 1796236956,
-   "last_seen": 1796237549,
+   "last_seen": 1796239986,
    "other": {
     "code": "KADG",
     "name": "Lenawee County Airport",
@@ -405,7 +463,7 @@
    "id": "KARB-a1f528-1796236323",
    "kind": "arrival",
    "time": 1796236323,
-   "last_seen": 1796237549,
+   "last_seen": 1796239986,
    "local": true
   },
   {
@@ -473,7 +531,7 @@
    "id": "KYIP-aa3446-1796236143",
    "kind": "ground",
    "time": 1796236143,
-   "last_seen": 1796239625
+   "last_seen": 1796239986
   },
   {
    "airport": "KYIP",
@@ -867,7 +925,7 @@
    "id": "KYIP-~07be7725a8-1796232835",
    "kind": "departure",
    "time": 1796232835,
-   "last_seen": 1796239321,
+   "last_seen": 1796239986,
    "local": true
   },
   {

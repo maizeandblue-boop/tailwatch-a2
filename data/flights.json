@@ -1,5 +1,5 @@
 {
- "updated": 1796249928,
+ "updated": 1796250228,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,22 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "~2b47d6",
+   "reg": "",
+   "callsign": "",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-~2b47d6-1796250048",
+   "kind": "arrival",
+   "time": 1796250048,
+   "last_seen": 1796250108
+  },
+  {
    "airport": "KARB",
    "hex": "a22976",
    "reg": "N2386V",
@@ -32,7 +48,7 @@
    "id": "KARB-a22976-1796249928",
    "kind": "arrival",
    "time": 1796249928,
-   "last_seen": 1796249928
+   "last_seen": 1796250228
   },
   {
    "airport": "KYIP",
@@ -48,7 +64,7 @@
    "id": "KYIP-~2607a52d48-1796249670",
    "kind": "arrival",
    "time": 1796249670,
-   "last_seen": 1796249928,
+   "last_seen": 1796250108,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -197,7 +213,7 @@
    "id": "KARB-a91be1-1796247030",
    "kind": "departure",
    "time": 1796248290,
-   "last_seen": 1796249928,
+   "last_seen": 1796250228,
    "other": {
     "code": "KTEW",
     "name": "Mason Jewett Field",
@@ -281,7 +297,7 @@
    "id": "KYIP-a744f0-1796247570",
    "kind": "departure",
    "time": 1796247570,
-   "last_seen": 1796249928,
+   "last_seen": 1796250228,
    "local": true
   },
   {
@@ -373,7 +389,7 @@
    "id": "KARB-a19dd0-1796245522",
    "kind": "departure",
    "time": 1796246315,
-   "last_seen": 1796249928,
+   "last_seen": 1796250228,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -683,7 +699,7 @@
    "id": "KYIP-a77446-1796243886",
    "kind": "arrival",
    "time": 1796243886,
-   "last_seen": 1796249928,
+   "last_seen": 1796250228,
    "local": true
   },
   {
@@ -2520,7 +2536,16 @@
    "exit": {
     "lat": 42.89,
     "lon": -84.989
-   }
+   },
+   "other": {
+    "code": "KDVT",
+    "name": "Phoenix Deer Valley Airport",
+    "city": "Phoenix",
+    "region": "AZ",
+    "lat": 33.6883,
+    "lon": -112.083
+   },
+   "other_time": 1796250168
   },
   {
    "airport": "KYIP",

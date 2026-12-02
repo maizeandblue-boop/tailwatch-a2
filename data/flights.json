@@ -1,5 +1,5 @@
 {
- "updated": 1796230330,
+ "updated": 1796230630,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,38 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "~4379d959a4",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~4379d959a4-1796230570",
+   "kind": "departure",
+   "time": 1796230570,
+   "last_seen": 1796230630
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a5310d",
+   "reg": "N4333J",
+   "callsign": "N4333J",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a5310d-1796230450",
+   "kind": "departure",
+   "time": 1796230450,
+   "last_seen": 1796230630
+  },
+  {
+   "airport": "KYIP",
    "hex": "~2607a52d48",
    "reg": "",
    "callsign": "",
@@ -32,7 +64,7 @@
    "id": "KYIP-~2607a52d48-1796230270",
    "kind": "departure",
    "time": 1796230270,
-   "last_seen": 1796230330
+   "last_seen": 1796230390
   },
   {
    "airport": "KARB",
@@ -48,7 +80,7 @@
    "id": "KARB-ab1fd3-1796230138",
    "kind": "arrival",
    "time": 1796230138,
-   "last_seen": 1796230330,
+   "last_seen": 1796230570,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -106,7 +138,7 @@
    "id": "KYIP-a1f1b0-1796229821",
    "kind": "departure",
    "time": 1796229821,
-   "last_seen": 1796230330
+   "last_seen": 1796230630
   },
   {
    "airport": "KARB",
@@ -122,7 +154,7 @@
    "id": "KARB-a1f528-1796229641",
    "kind": "ground",
    "time": 1796229641,
-   "last_seen": 1796230330
+   "last_seen": 1796230450
   },
   {
    "airport": "KYIP",
@@ -469,7 +501,7 @@
    "id": "KYIP-aa3446-1796226004",
    "kind": "ground",
    "time": 1796226004,
-   "last_seen": 1796230330
+   "last_seen": 1796230630
   },
   {
    "airport": "KARB",
@@ -485,7 +517,7 @@
    "id": "KARB-a91be1-1796225333",
    "kind": "arrival",
    "time": 1796225333,
-   "last_seen": 1796230330,
+   "last_seen": 1796230630,
    "other": {
     "code": "KTEW",
     "name": "Mason Jewett Field",

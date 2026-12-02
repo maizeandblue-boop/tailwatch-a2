@@ -1,5 +1,5 @@
 {
- "updated": 1796241005,
+ "updated": 1796241305,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,38 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a8e0de",
+   "reg": "N671QS",
+   "callsign": "EJA671",
+   "type": "C68A",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a8e0de-1796241245",
+   "kind": "arrival",
+   "time": 1796241245,
+   "last_seen": 1796241305
+  },
+  {
+   "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796240466",
+   "kind": "departure",
+   "time": 1796241125,
+   "last_seen": 1796241305
+  },
+  {
    "airport": "KARB",
    "hex": "~4abfad33be",
    "reg": "",
@@ -32,7 +64,7 @@
    "id": "KARB-~4abfad33be-1796241005",
    "kind": "ground",
    "time": 1796241005,
-   "last_seen": 1796241005
+   "last_seen": 1796241245
   },
   {
    "airport": "KYIP",
@@ -90,7 +122,7 @@
    "id": "KARB-a75757-1796240526",
    "kind": "arrival",
    "time": 1796240526,
-   "last_seen": 1796241005,
+   "last_seen": 1796241125,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -149,22 +181,6 @@
    "kind": "departure",
    "time": 1796240466,
    "last_seen": 1796240646
-  },
-  {
-   "airport": "KARB",
-   "hex": "a5a038",
-   "reg": "N4614B",
-   "callsign": "N4614B",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a5a038-1796240466",
-   "kind": "ground",
-   "time": 1796240466,
-   "last_seen": 1796241005
   },
   {
    "airport": "KYIP",
@@ -238,7 +254,7 @@
    "id": "KYIP-ad1619-1796239865",
    "kind": "departure",
    "time": 1796239865,
-   "last_seen": 1796241005
+   "last_seen": 1796241305
   },
   {
    "airport": "KYIP",
@@ -695,7 +711,7 @@
    "id": "KYIP-aa3446-1796236143",
    "kind": "ground",
    "time": 1796236143,
-   "last_seen": 1796241005
+   "last_seen": 1796241305
   },
   {
    "airport": "KYIP",
@@ -1089,7 +1105,7 @@
    "id": "KYIP-~07be7725a8-1796232835",
    "kind": "departure",
    "time": 1796232835,
-   "last_seen": 1796241005,
+   "last_seen": 1796241185,
    "local": true
   },
   {

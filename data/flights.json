@@ -1,5 +1,5 @@
 {
- "updated": 1796235000,
+ "updated": 1796235240,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,22 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "ab6cc0",
+   "reg": "N835US",
+   "callsign": "JUS403",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab6cc0-1796235180",
+   "kind": "departure",
+   "time": 1796235180,
+   "last_seen": 1796235180
+  },
+  {
    "airport": "KARB",
    "hex": "a6bef0",
    "reg": "N5337S",
@@ -32,7 +48,7 @@
    "id": "KARB-a6bef0-1796234875",
    "kind": "arrival",
    "time": 1796234875,
-   "last_seen": 1796235000,
+   "last_seen": 1796235240,
    "other": {
     "code": "KTOL",
     "name": "Eugene F. Kranz Toledo Express Airport",
@@ -58,7 +74,7 @@
    "id": "KYIP-a5310d-1796234437",
    "kind": "arrival",
    "time": 1796234437,
-   "last_seen": 1796235000,
+   "last_seen": 1796235240,
    "local": true
   },
   {
@@ -92,7 +108,7 @@
    "id": "KYIP-a77446-1796234226",
    "kind": "arrival",
    "time": 1796234226,
-   "last_seen": 1796234935,
+   "last_seen": 1796235240,
    "local": true
   },
   {
@@ -369,7 +385,16 @@
    "id": "KYIP-a50350-1796232504",
    "kind": "departure",
    "time": 1796232504,
-   "last_seen": 1796232504
+   "last_seen": 1796232504,
+   "other": {
+    "code": "KMKE",
+    "name": "General Mitchell International Airport",
+    "city": "Milwaukee",
+    "region": "WI",
+    "lat": 42.9472,
+    "lon": -87.8966
+   },
+   "other_time": 1796235060
   },
   {
    "airport": "KARB",

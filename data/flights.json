@@ -1,5 +1,5 @@
 {
- "updated": 1796225333,
+ "updated": 1796225585,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a91be1-1796225333",
    "kind": "arrival",
    "time": 1796225333,
-   "last_seen": 1796225333,
+   "last_seen": 1796225585,
    "other": {
     "code": "KTEW",
     "name": "Mason Jewett Field",
@@ -58,7 +58,7 @@
    "id": "KARB-~cf735974aa-1796225267",
    "kind": "arrival",
    "time": 1796225267,
-   "last_seen": 1796225333,
+   "last_seen": 1796225454,
    "other": {
     "code": "KDET",
     "name": "Coleman A. Young Municipal Airport",
@@ -84,7 +84,7 @@
    "id": "KARB-~4379d959a4-1796225207",
    "kind": "arrival",
    "time": 1796225207,
-   "last_seen": 1796225333,
+   "last_seen": 1796225585,
    "local": true
   },
   {
@@ -101,7 +101,7 @@
    "id": "KARB-a055ab-1796225147",
    "kind": "ground",
    "time": 1796225147,
-   "last_seen": 1796225333
+   "last_seen": 1796225585
   },
   {
    "airport": "KYIP",
@@ -182,7 +182,8 @@
    "id": "KARB-a91be1-1796221715",
    "kind": "departure",
    "time": 1796222459,
-   "last_seen": 1796222605
+   "last_seen": 1796222605,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -198,7 +199,7 @@
    "id": "KYIP-a5310d-1796222339",
    "kind": "arrival",
    "time": 1796222339,
-   "last_seen": 1796225333
+   "last_seen": 1796225585
   },
   {
    "airport": "KYIP",
@@ -230,7 +231,7 @@
    "id": "KARB-a75757-1796221096",
    "kind": "departure",
    "time": 1796221835,
-   "last_seen": 1796225333,
+   "last_seen": 1796225585,
    "local": true
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated": 1796237669,
+ "updated": 1796238024,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,22 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "aa352b",
+   "reg": "N757MP",
+   "callsign": "N757MP",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa352b-1796237781",
+   "kind": "ground",
+   "time": 1796237781,
+   "last_seen": 1796238024
+  },
+  {
    "airport": "KYIP",
    "hex": "ac6d56",
    "reg": "N90FF",
@@ -32,7 +48,7 @@
    "id": "KYIP-ac6d56-1796237669",
    "kind": "arrival",
    "time": 1796237669,
-   "last_seen": 1796237669
+   "last_seen": 1796237841
   },
   {
    "airport": "KARB",
@@ -48,7 +64,7 @@
    "id": "KARB-a19dd0-1796237489",
    "kind": "arrival",
    "time": 1796237489,
-   "last_seen": 1796237669,
+   "last_seen": 1796238024,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -297,7 +313,7 @@
    "id": "KYIP-a9eb01-1796236323",
    "kind": "departure",
    "time": 1796236323,
-   "last_seen": 1796237669
+   "last_seen": 1796238024
   },
   {
    "airport": "KYIP",
@@ -330,7 +346,7 @@
    "id": "KYIP-aa3446-1796236143",
    "kind": "ground",
    "time": 1796236143,
-   "last_seen": 1796237669
+   "last_seen": 1796238024
   },
   {
    "airport": "KYIP",
@@ -715,7 +731,7 @@
    "id": "KYIP-~07be7725a8-1796232835",
    "kind": "departure",
    "time": 1796232835,
-   "last_seen": 1796237549,
+   "last_seen": 1796238024,
    "local": true
   },
   {
@@ -789,7 +805,8 @@
    "id": "KARB-a19dd0-1796231674",
    "kind": "departure",
    "time": 1796232158,
-   "last_seen": 1796232218
+   "last_seen": 1796232218,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -805,7 +822,17 @@
    "id": "KYIP-a6de3c-1796232084",
    "kind": "departure",
    "time": 1796232084,
-   "last_seen": 1796232218
+   "last_seen": 1796232218,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796236203,
+   "other_guess": true
   },
   {
    "airport": "KARB",
@@ -889,7 +916,17 @@
    "id": "KYIP-~4379d959a4-1796230570",
    "kind": "departure",
    "time": 1796230570,
-   "last_seen": 1796230690
+   "last_seen": 1796230690,
+   "other": {
+    "code": "KDTW",
+    "name": "Detroit Metropolitan Wayne County Airport",
+    "city": "Detroit",
+    "region": "MI",
+    "lat": 42.2138,
+    "lon": -83.3538
+   },
+   "other_time": 1796236956,
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -1179,7 +1216,12 @@
    "id": "KYIP-~3451327350-1796227466",
    "kind": "departure",
    "time": 1796227466,
-   "last_seen": 1796227466
+   "last_seen": 1796227466,
+   "to_dir": "south",
+   "exit": {
+    "lat": 26.02,
+    "lon": -80.076
+   }
   },
   {
    "airport": "KYIP",

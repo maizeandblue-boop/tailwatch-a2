@@ -1,5 +1,5 @@
 {
- "updated": 1796239097,
+ "updated": 1796239321,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,38 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a6abf0",
+   "reg": "N529SC",
+   "callsign": "N529SC",
+   "type": "CRUZ",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6abf0-1796239321",
+   "kind": "departure",
+   "time": 1796239321,
+   "last_seen": 1796239321
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a2b2a9",
+   "reg": "N273LP",
+   "callsign": "KFS19",
+   "type": "LJ45",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a2b2a9-1796239321",
+   "kind": "departure",
+   "time": 1796239321,
+   "last_seen": 1796239321
+  },
+  {
    "airport": "KYIP",
    "hex": "a05b6f",
    "reg": "N122DD",
@@ -32,7 +64,7 @@
    "id": "KYIP-a05b6f-1796239037",
    "kind": "arrival",
    "time": 1796239037,
-   "last_seen": 1796239097,
+   "last_seen": 1796239159,
    "other": {
     "code": "KLAN",
     "name": "Capital Region International Airport",
@@ -132,7 +164,7 @@
    "id": "KARB-a19dd0-1796237489",
    "kind": "arrival",
    "time": 1796237489,
-   "last_seen": 1796239097,
+   "last_seen": 1796239321,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -415,7 +447,7 @@
    "id": "KYIP-aa3446-1796236143",
    "kind": "ground",
    "time": 1796236143,
-   "last_seen": 1796239097
+   "last_seen": 1796239321
   },
   {
    "airport": "KYIP",
@@ -800,7 +832,7 @@
    "id": "KYIP-~07be7725a8-1796232835",
    "kind": "departure",
    "time": 1796232835,
-   "last_seen": 1796239097,
+   "last_seen": 1796239321,
    "local": true
   },
   {

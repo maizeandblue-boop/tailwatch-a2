@@ -1,5 +1,5 @@
 {
- "updated": 1796241613,
+ "updated": 1796241853,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,48 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "~4abfad33be",
+   "reg": "",
+   "callsign": "",
+   "type": "LNC4",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KARB-~4abfad33be-1796241005",
+   "kind": "departure",
+   "time": 1796241853,
+   "last_seen": 1796241853
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a0d967",
+   "reg": "N154DS",
+   "callsign": "N154DS",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a0d967-1796241853",
+   "kind": "arrival",
+   "time": 1796241853,
+   "last_seen": 1796241853,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796240821,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "~4379d959a4",
@@ -65,22 +107,6 @@
    "kind": "departure",
    "time": 1796241125,
    "last_seen": 1796241305
-  },
-  {
-   "airport": "KARB",
-   "hex": "~4abfad33be",
-   "reg": "",
-   "callsign": "",
-   "type": "LNC4",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": true,
-   "pia": true,
-   "id": "KARB-~4abfad33be-1796241005",
-   "kind": "ground",
-   "time": 1796241005,
-   "last_seen": 1796241245
   },
   {
    "airport": "KYIP",
@@ -270,7 +296,8 @@
    "id": "KYIP-ad1619-1796239865",
    "kind": "departure",
    "time": 1796239865,
-   "last_seen": 1796241613
+   "last_seen": 1796241853,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -412,7 +439,12 @@
    "id": "KYIP-~883824e558-1796238197",
    "kind": "departure",
    "time": 1796238197,
-   "last_seen": 1796238197
+   "last_seen": 1796238197,
+   "to_dir": "northwest",
+   "exit": {
+    "lat": 43.592,
+    "lon": -88.178
+   }
   },
   {
    "airport": "KYIP",
@@ -727,7 +759,7 @@
    "id": "KYIP-aa3446-1796236143",
    "kind": "ground",
    "time": 1796236143,
-   "last_seen": 1796241613
+   "last_seen": 1796241853
   },
   {
    "airport": "KYIP",
@@ -1121,7 +1153,7 @@
    "id": "KYIP-~07be7725a8-1796232835",
    "kind": "departure",
    "time": 1796232835,
-   "last_seen": 1796241613,
+   "last_seen": 1796241853,
    "local": true
   },
   {

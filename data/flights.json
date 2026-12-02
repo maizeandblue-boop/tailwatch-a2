@@ -1,5 +1,5 @@
 {
- "updated": 1796251068,
+ "updated": 1796251308,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -74,7 +74,7 @@
    "id": "KARB-a3a2c2-1796250588",
    "kind": "arrival",
    "time": 1796250588,
-   "last_seen": 1796251068,
+   "last_seen": 1796251308,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -100,7 +100,7 @@
    "id": "KARB-a1f528-1796250468",
    "kind": "arrival",
    "time": 1796250468,
-   "last_seen": 1796251068,
+   "last_seen": 1796251308,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -324,7 +324,7 @@
    "id": "KARB-a91be1-1796247030",
    "kind": "departure",
    "time": 1796248290,
-   "last_seen": 1796251068,
+   "last_seen": 1796251308,
    "other": {
     "code": "KTEW",
     "name": "Mason Jewett Field",
@@ -452,7 +452,8 @@
    "id": "KARB-a1f528-1796246512",
    "kind": "departure",
    "time": 1796247450,
-   "last_seen": 1796247570
+   "last_seen": 1796247570,
+   "local": true
   },
   {
    "airport": "KYIP",

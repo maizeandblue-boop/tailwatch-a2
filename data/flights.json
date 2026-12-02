@@ -1,5 +1,5 @@
 {
- "updated": 1796249670,
+ "updated": 1796249928,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,22 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a22976",
+   "reg": "N2386V",
+   "callsign": "N2386V",
+   "type": "C72R",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a22976-1796249928",
+   "kind": "arrival",
+   "time": 1796249928,
+   "last_seen": 1796249928
+  },
+  {
    "airport": "KYIP",
    "hex": "~2607a52d48",
    "reg": "",
@@ -32,7 +48,7 @@
    "id": "KYIP-~2607a52d48-1796249670",
    "kind": "arrival",
    "time": 1796249670,
-   "last_seen": 1796249670,
+   "last_seen": 1796249928,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -58,7 +74,7 @@
    "id": "KYIP-a72c46-1796249610",
    "kind": "arrival",
    "time": 1796249610,
-   "last_seen": 1796249670
+   "last_seen": 1796249868
   },
   {
    "airport": "KYIP",
@@ -132,7 +148,7 @@
    "id": "KYIP-a5310d-1796249010",
    "kind": "arrival",
    "time": 1796249010,
-   "last_seen": 1796249670,
+   "last_seen": 1796249928,
    "local": true
   },
   {
@@ -181,7 +197,7 @@
    "id": "KARB-a91be1-1796247030",
    "kind": "departure",
    "time": 1796248290,
-   "last_seen": 1796249670,
+   "last_seen": 1796249928,
    "other": {
     "code": "KTEW",
     "name": "Mason Jewett Field",
@@ -265,7 +281,7 @@
    "id": "KYIP-a744f0-1796247570",
    "kind": "departure",
    "time": 1796247570,
-   "last_seen": 1796249670,
+   "last_seen": 1796249928,
    "local": true
   },
   {
@@ -357,7 +373,7 @@
    "id": "KARB-a19dd0-1796245522",
    "kind": "departure",
    "time": 1796246315,
-   "last_seen": 1796249670,
+   "last_seen": 1796249928,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -667,7 +683,7 @@
    "id": "KYIP-a77446-1796243886",
    "kind": "arrival",
    "time": 1796243886,
-   "last_seen": 1796249670,
+   "last_seen": 1796249928,
    "local": true
   },
   {

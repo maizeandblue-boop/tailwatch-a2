@@ -1,5 +1,5 @@
 {
- "updated": 1796189065,
+ "updated": 1796189305,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,22 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a1b7cd",
+   "reg": "N21GP",
+   "callsign": "KCR21",
+   "type": "SW4",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a1b7cd-1796189185",
+   "kind": "departure",
+   "time": 1796189185,
+   "last_seen": 1796189245
+  },
+  {
    "airport": "KARB",
    "hex": "aa5f4c",
    "reg": "N768AM",
@@ -32,7 +48,7 @@
    "id": "KARB-aa5f4c-1796186833",
    "kind": "arrival",
    "time": 1796186833,
-   "last_seen": 1796186893,
+   "last_seen": 1796189245,
    "other": {
     "code": "KGRR",
     "name": "Gerald R. Ford International Airport",

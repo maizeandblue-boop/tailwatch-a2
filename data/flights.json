@@ -1,5 +1,5 @@
 {
- "updated": 1796250528,
+ "updated": 1796250768,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,74 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a7c6d4",
+   "reg": "N60VU",
+   "callsign": "N60VU",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a7c6d4-1796250648",
+   "kind": "arrival",
+   "time": 1796250648,
+   "last_seen": 1796250768,
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1796249550,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a4c327",
+   "reg": "N406CK",
+   "callsign": "KII406",
+   "type": "B734",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4c327-1796250648",
+   "kind": "arrival",
+   "time": 1796250648,
+   "last_seen": 1796250768
+  },
+  {
+   "airport": "KARB",
+   "hex": "a3a2c2",
+   "reg": "N333UM",
+   "callsign": "N333UM",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3a2c2-1796250588",
+   "kind": "arrival",
+   "time": 1796250588,
+   "last_seen": 1796250768,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796242610,
+   "other_src": "tracked"
+  },
   {
    "airport": "KARB",
    "hex": "a1f528",
@@ -58,7 +126,7 @@
    "id": "KYIP-a95320-1796250408",
    "kind": "arrival",
    "time": 1796250408,
-   "last_seen": 1796250528,
+   "last_seen": 1796250648,
    "local": true
   },
   {
@@ -91,7 +159,7 @@
    "id": "KARB-a22976-1796249928",
    "kind": "arrival",
    "time": 1796249928,
-   "last_seen": 1796250528
+   "last_seen": 1796250648
   },
   {
    "airport": "KYIP",
@@ -256,7 +324,7 @@
    "id": "KARB-a91be1-1796247030",
    "kind": "departure",
    "time": 1796248290,
-   "last_seen": 1796250528,
+   "last_seen": 1796250768,
    "other": {
     "code": "KTEW",
     "name": "Mason Jewett Field",
@@ -432,7 +500,7 @@
    "id": "KARB-a19dd0-1796245522",
    "kind": "departure",
    "time": 1796246315,
-   "last_seen": 1796250528,
+   "last_seen": 1796250768,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -1315,7 +1383,16 @@
    "id": "KYIP-a2b2a9-1796239321",
    "kind": "departure",
    "time": 1796239321,
-   "last_seen": 1796239321
+   "last_seen": 1796239321,
+   "other": {
+    "code": "KSAT",
+    "name": "San Antonio International Airport",
+    "city": "San Antonio",
+    "region": "TX",
+    "lat": 29.5337,
+    "lon": -98.4698
+   },
+   "other_time": 1796250708
   },
   {
    "airport": "KYIP",

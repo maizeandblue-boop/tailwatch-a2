@@ -1,5 +1,5 @@
 {
- "updated": 1796201888,
+ "updated": 1796202147,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "~9cdea6affc",
+   "reg": "",
+   "callsign": "",
+   "type": "P46T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~9cdea6affc-1796202087",
+   "kind": "arrival",
+   "time": 1796202087,
+   "last_seen": 1796202147,
+   "other": {
+    "code": "KMDW",
+    "name": "Chicago Midway International Airport",
+    "city": "Chicago",
+    "region": "IL",
+    "lat": 41.786,
+    "lon": -87.7524
+   },
+   "other_time": 1796188525,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "a9703f",

@@ -1,5 +1,5 @@
 {
- "updated": 1796216973,
+ "updated": 1796217213,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -99,7 +99,7 @@
    "id": "KYIP-aa3446-1796214040",
    "kind": "ground",
    "time": 1796214040,
-   "last_seen": 1796216973
+   "last_seen": 1796217213
   },
   {
    "airport": "KYIP",

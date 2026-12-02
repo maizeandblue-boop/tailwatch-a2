@@ -1,5 +1,5 @@
 {
- "updated": 1796243704,
+ "updated": 1796244032,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,82 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "aa352b",
+   "reg": "N757MP",
+   "callsign": "N757MP",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa352b-1796244032",
+   "kind": "arrival",
+   "time": 1796244032,
+   "last_seen": 1796244032,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796242161,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
+   "hex": "a08181",
+   "reg": "N13115",
+   "callsign": "N13115",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a08181-1796243886",
+   "kind": "arrival",
+   "time": 1796243886,
+   "last_seen": 1796244032,
+   "local": true
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a77446",
+   "reg": "N58HH",
+   "callsign": "N58HH",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a77446-1796243886",
+   "kind": "arrival",
+   "time": 1796243886,
+   "last_seen": 1796244032,
+   "local": true
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a47227",
+   "reg": "N386FX",
+   "callsign": "LXJ386",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a47227-1796243826",
+   "kind": "departure",
+   "time": 1796243826,
+   "last_seen": 1796243826
+  },
+  {
+   "airport": "KARB",
    "hex": "a3a2c2",
    "reg": "N333UM",
    "callsign": "N333UM",
@@ -32,7 +108,7 @@
    "id": "KARB-a3a2c2-1796243502",
    "kind": "arrival",
    "time": 1796243502,
-   "last_seen": 1796243704,
+   "last_seen": 1796244032,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -74,7 +150,7 @@
    "id": "KARB-a6abf0-1796243193",
    "kind": "arrival",
    "time": 1796243193,
-   "last_seen": 1796243502,
+   "last_seen": 1796244032,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -148,7 +224,7 @@
    "id": "KYIP-a1f1b0-1796242730",
    "kind": "departure",
    "time": 1796242730,
-   "last_seen": 1796243704
+   "last_seen": 1796244032
   },
   {
    "airport": "KARB",
@@ -444,7 +520,7 @@
    "id": "KYIP-a744f0-1796240106",
    "kind": "departure",
    "time": 1796240106,
-   "last_seen": 1796243704,
+   "last_seen": 1796244032,
    "local": true
   },
   {
@@ -668,7 +744,7 @@
    "id": "KYIP-ac6d56-1796237669",
    "kind": "arrival",
    "time": 1796237669,
-   "last_seen": 1796243644,
+   "last_seen": 1796244032,
    "local": true
   },
   {
@@ -968,7 +1044,7 @@
    "id": "KYIP-aa3446-1796236143",
    "kind": "ground",
    "time": 1796236143,
-   "last_seen": 1796243704
+   "last_seen": 1796244032
   },
   {
    "airport": "KYIP",
@@ -2631,8 +2707,8 @@
    "last_seen": 1796212224,
    "to_dir": "southwest",
    "exit": {
-    "lat": 21.669,
-    "lon": -101.19
+    "lat": 23.332,
+    "lon": -100.956
    }
   },
   {

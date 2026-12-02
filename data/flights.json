@@ -1,5 +1,5 @@
 {
- "updated": 1796240286,
+ "updated": 1796240586,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,96 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a75757",
+   "reg": "N572RJ",
+   "callsign": "N572RJ",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a75757-1796240526",
+   "kind": "arrival",
+   "time": 1796240526,
+   "last_seen": 1796240586,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796239625,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a77446",
+   "reg": "N58HH",
+   "callsign": "N58HH",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a77446-1796240526",
+   "kind": "departure",
+   "time": 1796240526,
+   "last_seen": 1796240586
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ab619b",
+   "reg": "N832US",
+   "callsign": "JUS356",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab619b-1796240526",
+   "kind": "arrival",
+   "time": 1796240526,
+   "last_seen": 1796240586
+  },
+  {
+   "airport": "KARB",
+   "hex": "a08181",
+   "reg": "N13115",
+   "callsign": "N13115",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a08181-1796239745",
+   "kind": "departure",
+   "time": 1796240466,
+   "last_seen": 1796240586
+  },
+  {
+   "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796240466",
+   "kind": "ground",
+   "time": 1796240466,
+   "last_seen": 1796240586
+  },
   {
    "airport": "KYIP",
    "hex": "a744f0",
@@ -64,7 +154,7 @@
    "id": "KARB-a91be1-1796239986",
    "kind": "arrival",
    "time": 1796239986,
-   "last_seen": 1796240286,
+   "last_seen": 1796240586,
    "other": {
     "code": "KTEW",
     "name": "Mason Jewett Field",
@@ -91,22 +181,6 @@
    "kind": "departure",
    "time": 1796239865,
    "last_seen": 1796240046
-  },
-  {
-   "airport": "KARB",
-   "hex": "a08181",
-   "reg": "N13115",
-   "callsign": "N13115",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a08181-1796239745",
-   "kind": "ground",
-   "time": 1796239745,
-   "last_seen": 1796240106
   },
   {
    "airport": "KYIP",
@@ -358,7 +432,7 @@
    "id": "KARB-a3a2c2-1796236956",
    "kind": "arrival",
    "time": 1796236956,
-   "last_seen": 1796240106,
+   "last_seen": 1796240586,
    "other": {
     "code": "KADG",
     "name": "Lenawee County Airport",
@@ -495,7 +569,7 @@
    "id": "KARB-a1f528-1796236323",
    "kind": "arrival",
    "time": 1796236323,
-   "last_seen": 1796240226,
+   "last_seen": 1796240586,
    "local": true
   },
   {
@@ -563,7 +637,7 @@
    "id": "KYIP-aa3446-1796236143",
    "kind": "ground",
    "time": 1796236143,
-   "last_seen": 1796240286
+   "last_seen": 1796240586
   },
   {
    "airport": "KYIP",

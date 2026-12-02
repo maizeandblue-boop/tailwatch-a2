@@ -1,5 +1,5 @@
 {
- "updated": 1796236323,
+ "updated": 1796236648,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,32 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a91be1",
+   "reg": "N6860H",
+   "callsign": "N6860H",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a91be1-1796235751",
+   "kind": "departure",
+   "time": 1796236588,
+   "last_seen": 1796236648,
+   "other": {
+    "code": "KTEW",
+    "name": "Mason Jewett Field",
+    "city": "Mason",
+    "region": "MI",
+    "lat": 42.5658,
+    "lon": -84.4232
+   },
+   "other_time": 1796224400,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
    "hex": "a1f528",
    "reg": "",
    "callsign": "N225SD",
@@ -32,7 +58,7 @@
    "id": "KARB-a1f528-1796236323",
    "kind": "arrival",
    "time": 1796236323,
-   "last_seen": 1796236323,
+   "last_seen": 1796236648,
    "local": true
   },
   {
@@ -49,7 +75,7 @@
    "id": "KYIP-ab30d9-1796236323",
    "kind": "arrival",
    "time": 1796236323,
-   "last_seen": 1796236323,
+   "last_seen": 1796236648,
    "local": true
   },
   {
@@ -66,7 +92,7 @@
    "id": "KYIP-a9eb01-1796236323",
    "kind": "departure",
    "time": 1796236323,
-   "last_seen": 1796236323
+   "last_seen": 1796236648
   },
   {
    "airport": "KYIP",
@@ -82,7 +108,7 @@
    "id": "KYIP-a95320-1796236263",
    "kind": "arrival",
    "time": 1796236263,
-   "last_seen": 1796236323,
+   "last_seen": 1796236648,
    "local": true
   },
   {
@@ -99,7 +125,7 @@
    "id": "KYIP-aa3446-1796236143",
    "kind": "ground",
    "time": 1796236143,
-   "last_seen": 1796236323
+   "last_seen": 1796236648
   },
   {
    "airport": "KYIP",
@@ -125,32 +151,6 @@
     "lon": -83.9821
    },
    "other_time": 1796232653,
-   "other_src": "tracked"
-  },
-  {
-   "airport": "KARB",
-   "hex": "a91be1",
-   "reg": "N6860H",
-   "callsign": "N6860H",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a91be1-1796235751",
-   "kind": "ground",
-   "time": 1796235751,
-   "last_seen": 1796236263,
-   "other": {
-    "code": "KTEW",
-    "name": "Mason Jewett Field",
-    "city": "Mason",
-    "region": "MI",
-    "lat": 42.5658,
-    "lon": -84.4232
-   },
-   "other_time": 1796224400,
    "other_src": "tracked"
   },
   {
@@ -418,7 +418,7 @@
    "id": "KYIP-ad1619-1796233344",
    "kind": "departure",
    "time": 1796233344,
-   "last_seen": 1796236323,
+   "last_seen": 1796236648,
    "local": true
   },
   {
@@ -492,7 +492,8 @@
    "id": "KYIP-ab30d9-1796232895",
    "kind": "departure",
    "time": 1796232895,
-   "last_seen": 1796232958
+   "last_seen": 1796232958,
+   "local": true
   },
   {
    "airport": "KYIP",

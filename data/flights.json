@@ -1,5 +1,5 @@
 {
- "updated": 1796236888,
+ "updated": 1796237160,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,84 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "~4379d959a4",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~4379d959a4-1796237160",
+   "kind": "arrival",
+   "time": 1796237160,
+   "last_seen": 1796237160,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796235528,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a7c6d4",
+   "reg": "N60VU",
+   "callsign": "N60VU",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a7c6d4-1796237016",
+   "kind": "arrival",
+   "time": 1796237016,
+   "last_seen": 1796237160,
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1796235903,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
+   "hex": "a3a2c2",
+   "reg": "N333UM",
+   "callsign": "N333UM",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3a2c2-1796236956",
+   "kind": "arrival",
+   "time": 1796236956,
+   "last_seen": 1796237160,
+   "other": {
+    "code": "KADG",
+    "name": "Lenawee County Airport",
+    "city": "Adrian",
+    "region": "MI",
+    "lat": 41.8662,
+    "lon": -84.078
+   },
+   "other_time": 1796235528,
+   "other_src": "tracked"
+  },
+  {
    "airport": "KARB",
    "hex": "a0e829",
    "reg": "N158CR",
@@ -32,7 +110,7 @@
    "id": "KARB-a0e829-1796236888",
    "kind": "arrival",
    "time": 1796236888,
-   "last_seen": 1796236888,
+   "last_seen": 1796237160,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -58,7 +136,7 @@
    "id": "KYIP-a6de3c-1796236888",
    "kind": "arrival",
    "time": 1796236888,
-   "last_seen": 1796236888,
+   "last_seen": 1796237016,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -84,7 +162,7 @@
    "id": "KYIP-a779db-1796236828",
    "kind": "departure",
    "time": 1796236828,
-   "last_seen": 1796236888
+   "last_seen": 1796236956
   },
   {
    "airport": "KARB",
@@ -100,7 +178,7 @@
    "id": "KARB-a5a038-1796236768",
    "kind": "arrival",
    "time": 1796236768,
-   "last_seen": 1796236888,
+   "last_seen": 1796237160,
    "local": true
   },
   {
@@ -143,7 +221,7 @@
    "id": "KARB-a1f528-1796236323",
    "kind": "arrival",
    "time": 1796236323,
-   "last_seen": 1796236888,
+   "last_seen": 1796237160,
    "local": true
   },
   {
@@ -160,7 +238,7 @@
    "id": "KYIP-ab30d9-1796236323",
    "kind": "arrival",
    "time": 1796236323,
-   "last_seen": 1796236888,
+   "last_seen": 1796237160,
    "local": true
   },
   {
@@ -177,7 +255,7 @@
    "id": "KYIP-a9eb01-1796236323",
    "kind": "departure",
    "time": 1796236323,
-   "last_seen": 1796236888
+   "last_seen": 1796237160
   },
   {
    "airport": "KYIP",
@@ -193,7 +271,7 @@
    "id": "KYIP-a95320-1796236263",
    "kind": "arrival",
    "time": 1796236263,
-   "last_seen": 1796236888,
+   "last_seen": 1796236956,
    "local": true
   },
   {
@@ -210,7 +288,7 @@
    "id": "KYIP-aa3446-1796236143",
    "kind": "ground",
    "time": 1796236143,
-   "last_seen": 1796236888
+   "last_seen": 1796237160
   },
   {
    "airport": "KYIP",
@@ -520,7 +598,8 @@
    "id": "KARB-a5a038-1796232384",
    "kind": "departure",
    "time": 1796233078,
-   "last_seen": 1796233224
+   "last_seen": 1796233224,
+   "local": true
   },
   {
    "airport": "KYIP",

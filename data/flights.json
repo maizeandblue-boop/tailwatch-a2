@@ -1,5 +1,5 @@
 {
- "updated": 1796247750,
+ "updated": 1796248050,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -22,7 +22,7 @@
    "airport": "KYIP",
    "hex": "a7c6d4",
    "reg": "N60VU",
-   "callsign": "",
+   "callsign": "N60VU",
    "type": "DV20",
    "desc": "",
    "owner": "",
@@ -32,7 +32,7 @@
    "id": "KYIP-a7c6d4-1796247750",
    "kind": "departure",
    "time": 1796247750,
-   "last_seen": 1796247750
+   "last_seen": 1796247930
   },
   {
    "airport": "KYIP",
@@ -48,7 +48,7 @@
    "id": "KYIP-a372d4-1796247750",
    "kind": "arrival",
    "time": 1796247750,
-   "last_seen": 1796247750,
+   "last_seen": 1796247870,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -74,7 +74,7 @@
    "id": "KYIP-a744f0-1796247570",
    "kind": "departure",
    "time": 1796247570,
-   "last_seen": 1796247750
+   "last_seen": 1796248050
   },
   {
    "airport": "KYIP",
@@ -90,7 +90,7 @@
    "id": "KYIP-~4379d959a4-1796247510",
    "kind": "arrival",
    "time": 1796247510,
-   "last_seen": 1796247750,
+   "last_seen": 1796248050,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -148,7 +148,7 @@
    "id": "KARB-a91be1-1796247030",
    "kind": "ground",
    "time": 1796247030,
-   "last_seen": 1796247750,
+   "last_seen": 1796247810,
    "other": {
     "code": "KTEW",
     "name": "Mason Jewett Field",
@@ -306,7 +306,8 @@
    "id": "KARB-ad6d6e-1796244515",
    "kind": "departure",
    "time": 1796245522,
-   "last_seen": 1796245707
+   "last_seen": 1796248050,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -407,7 +408,7 @@
    "id": "KARB-ab5b62-1796243502",
    "kind": "departure",
    "time": 1796244515,
-   "last_seen": 1796247750,
+   "last_seen": 1796248050,
    "local": true
   },
   {
@@ -499,7 +500,7 @@
    "id": "KYIP-a77446-1796243886",
    "kind": "arrival",
    "time": 1796243886,
-   "last_seen": 1796247750,
+   "last_seen": 1796248050,
    "local": true
   },
   {
@@ -647,7 +648,7 @@
    "id": "KYIP-a1f1b0-1796242730",
    "kind": "departure",
    "time": 1796242730,
-   "last_seen": 1796247750,
+   "last_seen": 1796248050,
    "local": true
   },
   {

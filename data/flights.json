@@ -1,5 +1,5 @@
 {
- "updated": 1796235751,
+ "updated": 1796236083,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,10 +19,36 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a779d1",
+   "reg": "N581C",
+   "callsign": "N581C",
+   "type": "SR20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a779d1-1796235829",
+   "kind": "arrival",
+   "time": 1796235829,
+   "last_seen": 1796236023,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796232653,
+   "other_src": "tracked"
+  },
+  {
    "airport": "KARB",
    "hex": "a91be1",
    "reg": "N6860H",
-   "callsign": "",
+   "callsign": "N6860H",
    "type": "C172",
    "desc": "",
    "owner": "",
@@ -32,7 +58,7 @@
    "id": "KARB-a91be1-1796235751",
    "kind": "ground",
    "time": 1796235751,
-   "last_seen": 1796235751,
+   "last_seen": 1796236083,
    "other": {
     "code": "KTEW",
     "name": "Mason Jewett Field",
@@ -58,7 +84,7 @@
    "id": "KYIP-~2607a52d48-1796235588",
    "kind": "arrival",
    "time": 1796235588,
-   "last_seen": 1796235751,
+   "last_seen": 1796235829,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -235,7 +261,7 @@
    "id": "KARB-aae39d-1796233404",
    "kind": "departure",
    "time": 1796233404,
-   "last_seen": 1796235751,
+   "last_seen": 1796236083,
    "local": true
   },
   {
@@ -284,7 +310,16 @@
    "id": "KARB-a2b143-1796233344",
    "kind": "departure",
    "time": 1796233344,
-   "last_seen": 1796233344
+   "last_seen": 1796233344,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796235903
   },
   {
    "airport": "KYIP",
@@ -300,7 +335,8 @@
    "id": "KYIP-ad1619-1796233344",
    "kind": "departure",
    "time": 1796233344,
-   "last_seen": 1796233344
+   "last_seen": 1796236083,
+   "local": true
   },
   {
    "airport": "KARB",
@@ -881,7 +917,16 @@
    "exit": {
     "lat": 39.705,
     "lon": -87.873
-   }
+   },
+   "other": {
+    "code": "KSTL",
+    "name": "St. Louis Lambert International Airport",
+    "city": "St Louis",
+    "region": "MO",
+    "lat": 38.7487,
+    "lon": -90.37
+   },
+   "other_time": 1796236083
   },
   {
    "airport": "KYIP",

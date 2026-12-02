@@ -1,5 +1,5 @@
 {
- "updated": 1796251608,
+ "updated": 1796251908,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -74,7 +74,7 @@
    "id": "KARB-a3a2c2-1796250588",
    "kind": "arrival",
    "time": 1796250588,
-   "last_seen": 1796251608,
+   "last_seen": 1796251728,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -324,7 +324,7 @@
    "id": "KARB-a91be1-1796247030",
    "kind": "departure",
    "time": 1796248290,
-   "last_seen": 1796251608,
+   "last_seen": 1796251668,
    "other": {
     "code": "KTEW",
     "name": "Mason Jewett Field",

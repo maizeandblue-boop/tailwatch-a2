@@ -1,5 +1,5 @@
 {
- "updated": 1796252887,
+ "updated": 1796253187,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,48 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "aa352b",
+   "reg": "N757MP",
+   "callsign": "N757MP",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa352b-1796252628",
+   "kind": "departure",
+   "time": 1796253187,
+   "last_seen": 1796253187,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796242161,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a5affa",
+   "reg": "N466AW",
+   "callsign": "AWI7148",
+   "type": "CRJ2",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a5affa-1796253127",
+   "kind": "arrival",
+   "time": 1796253127,
+   "last_seen": 1796253187
+  },
+  {
    "airport": "KYIP",
    "hex": "~a9e5d7e2ed",
    "reg": "",
@@ -32,7 +74,7 @@
    "id": "KYIP-~a9e5d7e2ed-1796252767",
    "kind": "arrival",
    "time": 1796252767,
-   "last_seen": 1796252887,
+   "last_seen": 1796252947,
    "other": {
     "code": "KBUF",
     "name": "Buffalo Niagara International Airport",
@@ -42,32 +84,6 @@
     "lon": -78.7322
    },
    "other_time": 1796248590,
-   "other_src": "tracked"
-  },
-  {
-   "airport": "KARB",
-   "hex": "aa352b",
-   "reg": "N757MP",
-   "callsign": "N757MP",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-aa352b-1796252628",
-   "kind": "ground",
-   "time": 1796252628,
-   "last_seen": 1796252887,
-   "other": {
-    "code": "KOZW",
-    "name": "Livingston County Spencer J. Hardy Airport",
-    "city": "Howell",
-    "region": "MI",
-    "lat": 42.6292,
-    "lon": -83.9821
-   },
-   "other_time": 1796242161,
    "other_src": "tracked"
   },
   {

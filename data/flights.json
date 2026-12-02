@@ -1,5 +1,5 @@
 {
- "updated": 1796170964,
+ "updated": 1796171264,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a1f528-1796170709",
    "kind": "arrival",
    "time": 1796170709,
-   "last_seen": 1796170964,
+   "last_seen": 1796171144,
    "other": {
     "code": "KDET",
     "name": "Coleman A. Young Municipal Airport",
@@ -74,7 +74,7 @@
    "id": "KYIP-a783fc-1796169178",
    "kind": "arrival",
    "time": 1796169178,
-   "last_seen": 1796170904
+   "last_seen": 1796171144
   },
   {
    "airport": "KYIP",

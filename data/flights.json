@@ -1,5 +1,5 @@
 {
- "updated": 1796243313,
+ "updated": 1796243562,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,48 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a3a2c2",
+   "reg": "N333UM",
+   "callsign": "N333UM",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3a2c2-1796243502",
+   "kind": "arrival",
+   "time": 1796243502,
+   "last_seen": 1796243562,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796242610,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
+   "hex": "ab5b62",
+   "reg": "N8305A",
+   "callsign": "N8305A",
+   "type": "RV12",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab5b62-1796243502",
+   "kind": "ground",
+   "time": 1796243502,
+   "last_seen": 1796243502
+  },
+  {
+   "airport": "KARB",
    "hex": "a6abf0",
    "reg": "N529SC",
    "callsign": "N529SC",
@@ -32,7 +74,7 @@
    "id": "KARB-a6abf0-1796243193",
    "kind": "arrival",
    "time": 1796243193,
-   "last_seen": 1796243313,
+   "last_seen": 1796243502,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -285,7 +327,7 @@
    "id": "KYIP-a95320-1796240821",
    "kind": "departure",
    "time": 1796240821,
-   "last_seen": 1796243313,
+   "last_seen": 1796243442,
    "local": true
   },
   {
@@ -402,7 +444,7 @@
    "id": "KYIP-a744f0-1796240106",
    "kind": "departure",
    "time": 1796240106,
-   "last_seen": 1796243253,
+   "last_seen": 1796243562,
    "local": true
   },
   {
@@ -419,7 +461,7 @@
    "id": "KYIP-a7c6d4-1796240106",
    "kind": "departure",
    "time": 1796240106,
-   "last_seen": 1796243313,
+   "last_seen": 1796243373,
    "local": true
   },
   {
@@ -626,7 +668,7 @@
    "id": "KYIP-ac6d56-1796237669",
    "kind": "arrival",
    "time": 1796237669,
-   "last_seen": 1796243313,
+   "last_seen": 1796243562,
    "local": true
   },
   {
@@ -926,7 +968,7 @@
    "id": "KYIP-aa3446-1796236143",
    "kind": "ground",
    "time": 1796236143,
-   "last_seen": 1796243313
+   "last_seen": 1796243562
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796237489,
+ "updated": 1796237669,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,22 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "ac6d56",
+   "reg": "N90FF",
+   "callsign": "N90FF",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ac6d56-1796237669",
+   "kind": "arrival",
+   "time": 1796237669,
+   "last_seen": 1796237669
+  },
+  {
    "airport": "KARB",
    "hex": "a19dd0",
    "reg": "N203GT",
@@ -32,7 +48,7 @@
    "id": "KARB-a19dd0-1796237489",
    "kind": "arrival",
    "time": 1796237489,
-   "last_seen": 1796237489,
+   "last_seen": 1796237669,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -110,7 +126,7 @@
    "id": "KARB-a3a2c2-1796236956",
    "kind": "arrival",
    "time": 1796236956,
-   "last_seen": 1796237489,
+   "last_seen": 1796237549,
    "other": {
     "code": "KADG",
     "name": "Lenawee County Airport",
@@ -247,7 +263,7 @@
    "id": "KARB-a1f528-1796236323",
    "kind": "arrival",
    "time": 1796236323,
-   "last_seen": 1796237489,
+   "last_seen": 1796237549,
    "local": true
   },
   {
@@ -281,7 +297,7 @@
    "id": "KYIP-a9eb01-1796236323",
    "kind": "departure",
    "time": 1796236323,
-   "last_seen": 1796237489
+   "last_seen": 1796237669
   },
   {
    "airport": "KYIP",
@@ -314,7 +330,7 @@
    "id": "KYIP-aa3446-1796236143",
    "kind": "ground",
    "time": 1796236143,
-   "last_seen": 1796237489
+   "last_seen": 1796237669
   },
   {
    "airport": "KYIP",
@@ -699,7 +715,7 @@
    "id": "KYIP-~07be7725a8-1796232835",
    "kind": "departure",
    "time": 1796232835,
-   "last_seen": 1796237489,
+   "last_seen": 1796237549,
    "local": true
   },
   {

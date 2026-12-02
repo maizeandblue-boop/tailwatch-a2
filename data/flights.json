@@ -1,5 +1,5 @@
 {
- "updated": 1796249190,
+ "updated": 1796249490,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,64 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "~2b479d",
+   "reg": "",
+   "callsign": "",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-~2b479d-1796249490",
+   "kind": "departure",
+   "time": 1796249490,
+   "last_seen": 1796249490
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a56b90",
+   "reg": "N4486S",
+   "callsign": "N4486S",
+   "type": "BE35",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a56b90-1796249490",
+   "kind": "arrival",
+   "time": 1796249490,
+   "last_seen": 1796249490,
+   "other": {
+    "code": "KJYM",
+    "name": "Hillsdale Municipal Airport",
+    "city": "Hillsdale",
+    "region": "MI",
+    "lat": 41.9213,
+    "lon": -84.5858
+   },
+   "other_time": 1796247630,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
+   "hex": "a72c46",
+   "reg": "N561SW",
+   "callsign": "BYA561",
+   "type": "E120",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a72c46-1796249430",
+   "kind": "arrival",
+   "time": 1796249430,
+   "last_seen": 1796249430
+  },
+  {
    "airport": "KARB",
    "hex": "a6abf0",
    "reg": "N529SC",
@@ -32,7 +90,7 @@
    "id": "KARB-a6abf0-1796249070",
    "kind": "departure",
    "time": 1796249070,
-   "last_seen": 1796249190
+   "last_seen": 1796249250
   },
   {
    "airport": "KYIP",
@@ -48,7 +106,7 @@
    "id": "KYIP-a5310d-1796249010",
    "kind": "arrival",
    "time": 1796249010,
-   "last_seen": 1796249190,
+   "last_seen": 1796249490,
    "local": true
   },
   {
@@ -181,7 +239,8 @@
    "id": "KYIP-a744f0-1796247570",
    "kind": "departure",
    "time": 1796247570,
-   "last_seen": 1796249190
+   "last_seen": 1796249490,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -255,7 +314,7 @@
    "id": "KYIP-ab30d9-1796246910",
    "kind": "departure",
    "time": 1796246910,
-   "last_seen": 1796249190,
+   "last_seen": 1796249430,
    "local": true
   },
   {
@@ -272,7 +331,7 @@
    "id": "KARB-a19dd0-1796245522",
    "kind": "departure",
    "time": 1796246315,
-   "last_seen": 1796249190,
+   "last_seen": 1796249490,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -582,7 +641,7 @@
    "id": "KYIP-a77446-1796243886",
    "kind": "arrival",
    "time": 1796243886,
-   "last_seen": 1796249010,
+   "last_seen": 1796249490,
    "local": true
   },
   {
@@ -672,7 +731,8 @@
    "id": "KYIP-a56b90-1796243133",
    "kind": "departure",
    "time": 1796243133,
-   "last_seen": 1796243253
+   "last_seen": 1796243253,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -730,7 +790,7 @@
    "id": "KYIP-a1f1b0-1796242730",
    "kind": "departure",
    "time": 1796242730,
-   "last_seen": 1796249190,
+   "last_seen": 1796249250,
    "local": true
   },
   {

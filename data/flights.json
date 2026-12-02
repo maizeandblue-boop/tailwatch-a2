@@ -1,5 +1,5 @@
 {
- "updated": 1796172779,
+ "updated": 1796173079,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a5760f",
+   "reg": "N451CK",
+   "callsign": "KFS171",
+   "type": "LJ45",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a5760f-1796172899",
+   "kind": "arrival",
+   "time": 1796172899,
+   "last_seen": 1796172959,
+   "other": {
+    "code": "KBOS",
+    "name": "Boston Logan International Airport",
+    "city": "Boston",
+    "region": "MA",
+    "lat": 42.362,
+    "lon": -71.0079
+   },
+   "other_time": 1796166598,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "a3bc3d",

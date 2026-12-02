@@ -1,5 +1,5 @@
 {
- "updated": 1796230630,
+ "updated": 1796230853,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,55 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1f528-1796229641",
+   "kind": "departure",
+   "time": 1796230759,
+   "last_seen": 1796230853
+  },
+  {
+   "airport": "KARB",
+   "hex": "ad6d6e",
+   "reg": "N9640V",
+   "callsign": "N9640V",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ad6d6e-1796230690",
+   "kind": "ground",
+   "time": 1796230690,
+   "last_seen": 1796230853
+  },
+  {
+   "airport": "KARB",
+   "hex": "a5310d",
+   "reg": "N4333J",
+   "callsign": "N4333J",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5310d-1796230690",
+   "kind": "arrival",
+   "time": 1796230690,
+   "last_seen": 1796230853,
+   "local": true
+  },
+  {
    "airport": "KYIP",
    "hex": "~4379d959a4",
    "reg": "",
@@ -32,7 +81,7 @@
    "id": "KYIP-~4379d959a4-1796230570",
    "kind": "departure",
    "time": 1796230570,
-   "last_seen": 1796230630
+   "last_seen": 1796230690
   },
   {
    "airport": "KYIP",
@@ -138,23 +187,7 @@
    "id": "KYIP-a1f1b0-1796229821",
    "kind": "departure",
    "time": 1796229821,
-   "last_seen": 1796230630
-  },
-  {
-   "airport": "KARB",
-   "hex": "a1f528",
-   "reg": "",
-   "callsign": "N225SD",
-   "type": "",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": true,
-   "pia": false,
-   "id": "KARB-a1f528-1796229641",
-   "kind": "ground",
-   "time": 1796229641,
-   "last_seen": 1796230450
+   "last_seen": 1796230853
   },
   {
    "airport": "KYIP",
@@ -295,7 +328,12 @@
    "id": "KYIP-a7425a-1796227894",
    "kind": "departure",
    "time": 1796227894,
-   "last_seen": 1796227894
+   "last_seen": 1796227894,
+   "to_dir": "northwest",
+   "exit": {
+    "lat": 42.89,
+    "lon": -84.989
+   }
   },
   {
    "airport": "KYIP",
@@ -501,7 +539,7 @@
    "id": "KYIP-aa3446-1796226004",
    "kind": "ground",
    "time": 1796226004,
-   "last_seen": 1796230630
+   "last_seen": 1796230853
   },
   {
    "airport": "KARB",
@@ -517,7 +555,7 @@
    "id": "KARB-a91be1-1796225333",
    "kind": "arrival",
    "time": 1796225333,
-   "last_seen": 1796230630,
+   "last_seen": 1796230853,
    "other": {
     "code": "KTEW",
     "name": "Mason Jewett Field",

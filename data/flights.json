@@ -1,5 +1,5 @@
 {
- "updated": 1796222075,
+ "updated": 1796222399,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,22 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a5310d",
+   "reg": "N4333J",
+   "callsign": "N4333J",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a5310d-1796222339",
+   "kind": "arrival",
+   "time": 1796222339,
+   "last_seen": 1796222399
+  },
+  {
+   "airport": "KYIP",
    "hex": "~883824e558",
    "reg": "",
    "callsign": "",
@@ -32,7 +48,7 @@
    "id": "KYIP-~883824e558-1796222075",
    "kind": "arrival",
    "time": 1796222075,
-   "last_seen": 1796222075
+   "last_seen": 1796222279
   },
   {
    "airport": "KARB",
@@ -64,7 +80,7 @@
    "id": "KARB-a91be1-1796221715",
    "kind": "ground",
    "time": 1796221715,
-   "last_seen": 1796222075
+   "last_seen": 1796222399
   },
   {
    "airport": "KYIP",
@@ -128,7 +144,7 @@
    "id": "KYIP-a06094-1796220206",
    "kind": "departure",
    "time": 1796220206,
-   "last_seen": 1796222075,
+   "last_seen": 1796222399,
    "local": true
   },
   {
@@ -188,7 +204,7 @@
    "id": "KYIP-a95320-1796219637",
    "kind": "departure",
    "time": 1796219637,
-   "last_seen": 1796222075,
+   "last_seen": 1796222399,
    "local": true
   },
   {
@@ -205,7 +221,7 @@
    "id": "KYIP-ad1619-1796219517",
    "kind": "departure",
    "time": 1796219517,
-   "last_seen": 1796222075,
+   "last_seen": 1796222279,
    "local": true
   },
   {
@@ -222,7 +238,7 @@
    "id": "KARB-aa352b-1796218555",
    "kind": "departure",
    "time": 1796219366,
-   "last_seen": 1796222075,
+   "last_seen": 1796222399,
    "local": true
   },
   {
@@ -239,7 +255,7 @@
    "id": "KYIP-a7c6d4-1796218979",
    "kind": "departure",
    "time": 1796218979,
-   "last_seen": 1796222075,
+   "last_seen": 1796222279,
    "local": true
   },
   {
@@ -349,7 +365,7 @@
    "id": "KYIP-aa3446-1796214040",
    "kind": "ground",
    "time": 1796214040,
-   "last_seen": 1796222075
+   "last_seen": 1796222399
   },
   {
    "airport": "KYIP",

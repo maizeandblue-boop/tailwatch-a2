@@ -554,5 +554,297 @@
   },
   "other_time": 1795987734,
   "other_src": "history"
+ },
+ "KYIP-a783fc-1796169178": {
+  "other": {
+   "code": "KBJJ",
+   "name": "Wayne County Airport",
+   "city": "Wooster",
+   "region": "OH",
+   "lat": 40.8748,
+   "lon": -81.8883
+  },
+  "other_time": 1796164563,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KARB-a2564c-1796165064": {
+  "other": {
+   "code": "KOZW",
+   "name": "Livingston County Spencer J. Hardy Airport",
+   "city": "Howell",
+   "region": "MI",
+   "lat": 42.6292,
+   "lon": -83.9821
+  },
+  "other_time": 1796164007,
+  "other_src": "history"
+ },
+ "KARB-aae39d-1796164278": {
+  "local": true
+ },
+ "KYIP-a77446-1796163543": {
+  "local": true
+ },
+ "KYIP-a81b85-1796158855": {
+  "other": {
+   "code": "KCEF",
+   "name": "Westover Metropolitan Airport / Westover Air Reserve Base",
+   "city": "Chicopee",
+   "region": "MA",
+   "lat": 42.194,
+   "lon": -72.5348
+  },
+  "other_time": 1796152915,
+  "other_src": "history"
+ },
+ "KYIP-ab5de4-1796158198": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796148222,
+  "other_src": "history"
+ },
+ "KYIP-ab742e-1796158116": {
+  "other": {
+   "code": "KELP",
+   "name": "El Paso International Airport",
+   "city": "El Paso",
+   "region": "TX",
+   "lat": 31.8099,
+   "lon": -106.3756
+  },
+  "other_time": 1796148046,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-a744f0-1796157875": {
+  "local": true
+ },
+ "KYIP-ab30d9-1796156255": {
+  "local": true
+ },
+ "KYIP-~06fed71526-1796154781": {
+  "other": {
+   "code": "KJYO",
+   "name": "Leesburg Executive Airport",
+   "city": "Leesburg",
+   "region": "VA",
+   "lat": 39.078,
+   "lon": -77.5575
+  },
+  "other_time": 1796149236,
+  "other_src": "history"
+ },
+ "KARB-a6abf0-1796153883": {
+  "local": true
+ },
+ "KYIP-ad1619-1796151626": {
+  "other": {
+   "code": "KOZW",
+   "name": "Livingston County Spencer J. Hardy Airport",
+   "city": "Howell",
+   "region": "MI",
+   "lat": 42.6292,
+   "lon": -83.9821
+  },
+  "other_time": 1796150803,
+  "other_src": "history"
+ },
+ "KYIP-a6784c-1796148828": {
+  "other": {
+   "code": "KHPN",
+   "name": "Westchester County Airport",
+   "city": "White Plains",
+   "region": "NY",
+   "lat": 41.067,
+   "lon": -73.7076
+  },
+  "other_time": 1796143696,
+  "other_src": "history"
+ },
+ "KYIP-a06094-1796147157": {
+  "other": {
+   "code": "KOZW",
+   "name": "Livingston County Spencer J. Hardy Airport",
+   "city": "Howell",
+   "region": "MI",
+   "lat": 42.6292,
+   "lon": -83.9821
+  },
+  "other_time": 1796148087,
+  "other_src": "history"
+ },
+ "KYIP-~2607a52d48-1796144997": {
+  "local": true
+ },
+ "KYIP-ab6cc0-1796143995": {
+  "other": {
+   "code": "KMCI",
+   "name": "Kansas City International Airport",
+   "city": "Kansas City",
+   "region": "MO",
+   "lat": 39.3017,
+   "lon": -94.7139
+  },
+  "other_time": 1796139246,
+  "other_src": "history"
+ },
+ "KYIP-a77446-1796142857": {
+  "other": {
+   "code": "KADG",
+   "name": "Lenawee County Airport",
+   "city": "Adrian",
+   "region": "MI",
+   "lat": 41.8662,
+   "lon": -84.078
+  },
+  "other_time": 1796142455,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-aa1b27-1796142110": {
+  "other": {
+   "code": "CYUL",
+   "name": "Montreal / Pierre Elliott Trudeau International Airport",
+   "city": "Montr\u00e9al",
+   "region": "QC",
+   "lat": 45.4678,
+   "lon": -73.7423
+  },
+  "other_time": 1796136244,
+  "other_src": "history"
+ },
+ "KYIP-aab61a-1796141395": {
+  "other": {
+   "code": "KFXE",
+   "name": "Fort Lauderdale Executive Airport",
+   "city": "Fort Lauderdale",
+   "region": "FL",
+   "lat": 26.1973,
+   "lon": -80.1707
+  },
+  "other_time": 1796132294,
+  "other_src": "history"
+ },
+ "KYIP-~530cfeda89-1796139411": {
+  "other": {
+   "code": "KJXN",
+   "name": "Jackson County Airport/Reynolds Field",
+   "city": "Jackson",
+   "region": "MI",
+   "lat": 42.2605,
+   "lon": -84.463
+  },
+  "other_time": 1796142364,
+  "other_src": "history"
+ },
+ "KYIP-a77446-1796139351": {
+  "local": true
+ },
+ "KARB-a75757-1796134710": {
+  "local": true
+ },
+ "KARB-aae39d-1796135242": {
+  "local": true
+ },
+ "KYIP-a95320-1796133293": {
+  "local": true
+ },
+ "KYIP-a77446-1796132400": {
+  "local": true
+ },
+ "KYIP-ab30d9-1796132340": {
+  "local": true
+ },
+ "KARB-a4f783-1796131635": {
+  "other": {
+   "code": "KMWC",
+   "name": "Lawrence J Timmerman Airport",
+   "city": "Milwaukee",
+   "region": "WI",
+   "lat": 43.1104,
+   "lon": -88.0344
+  },
+  "other_time": 1796138293,
+  "other_src": "history"
+ },
+ "KYIP-a4994f-1796129066": {
+  "other": {
+   "code": "KOKC",
+   "name": "OKC Will Rogers World Airport",
+   "city": "Oklahoma City",
+   "region": "OK",
+   "lat": 35.3934,
+   "lon": -97.5982
+  },
+  "other_time": 1796122644,
+  "other_src": "history"
+ },
+ "KYIP-ab6909-1796103341": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796093563,
+  "other_src": "history"
+ },
+ "KYIP-~ab077fa0fb-1796100821": {
+  "other": {
+   "code": "KCPS",
+   "name": "St Louis Downtown Airport",
+   "city": "Cahokia/St Louis",
+   "region": "IL",
+   "lat": 38.5707,
+   "lon": -90.1562
+  },
+  "other_time": 1796097335,
+  "other_src": "history"
+ },
+ "KYIP-ab6cc0-1796097174": {
+  "other": {
+   "code": "MMIO",
+   "name": "Plan de Guadalupe International Airport",
+   "city": "Saltillo",
+   "region": "Mexico",
+   "lat": 25.5379,
+   "lon": -100.9283
+  },
+  "other_time": 1796086133,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-a9bba9-1796088006": {
+  "other": {
+   "code": "KMCI",
+   "name": "Kansas City International Airport",
+   "city": "Kansas City",
+   "region": "MO",
+   "lat": 39.3017,
+   "lon": -94.7139
+  },
+  "other_time": 1796083359,
+  "other_src": "history"
+ },
+ "KYIP-0d0d7f-1796091382": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796081468,
+  "other_src": "history"
  }
 }

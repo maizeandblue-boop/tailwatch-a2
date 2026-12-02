@@ -1,5 +1,5 @@
 {
- "updated": 1796236648,
+ "updated": 1796236888,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,91 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a0e829",
+   "reg": "N158CR",
+   "callsign": "N158CR",
+   "type": "R44",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0e829-1796236888",
+   "kind": "arrival",
+   "time": 1796236888,
+   "last_seen": 1796236888,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796235903,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a6de3c",
+   "reg": "N54115",
+   "callsign": "N54115",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6de3c-1796236888",
+   "kind": "arrival",
+   "time": 1796236888,
+   "last_seen": 1796236888,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796235963,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a779db",
+   "reg": "N581CK",
+   "callsign": "KFS10",
+   "type": "BE58",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a779db-1796236828",
+   "kind": "departure",
+   "time": 1796236828,
+   "last_seen": 1796236888
+  },
+  {
+   "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796236768",
+   "kind": "arrival",
+   "time": 1796236768,
+   "last_seen": 1796236888,
+   "local": true
+  },
+  {
+   "airport": "KARB",
    "hex": "a91be1",
    "reg": "N6860H",
    "callsign": "N6860H",
@@ -32,7 +117,7 @@
    "id": "KARB-a91be1-1796235751",
    "kind": "departure",
    "time": 1796236588,
-   "last_seen": 1796236648,
+   "last_seen": 1796236768,
    "other": {
     "code": "KTEW",
     "name": "Mason Jewett Field",
@@ -58,7 +143,7 @@
    "id": "KARB-a1f528-1796236323",
    "kind": "arrival",
    "time": 1796236323,
-   "last_seen": 1796236648,
+   "last_seen": 1796236888,
    "local": true
   },
   {
@@ -75,7 +160,7 @@
    "id": "KYIP-ab30d9-1796236323",
    "kind": "arrival",
    "time": 1796236323,
-   "last_seen": 1796236648,
+   "last_seen": 1796236888,
    "local": true
   },
   {
@@ -92,7 +177,7 @@
    "id": "KYIP-a9eb01-1796236323",
    "kind": "departure",
    "time": 1796236323,
-   "last_seen": 1796236648
+   "last_seen": 1796236888
   },
   {
    "airport": "KYIP",
@@ -108,7 +193,7 @@
    "id": "KYIP-a95320-1796236263",
    "kind": "arrival",
    "time": 1796236263,
-   "last_seen": 1796236648,
+   "last_seen": 1796236888,
    "local": true
   },
   {
@@ -125,7 +210,7 @@
    "id": "KYIP-aa3446-1796236143",
    "kind": "ground",
    "time": 1796236143,
-   "last_seen": 1796236648
+   "last_seen": 1796236888
   },
   {
    "airport": "KYIP",
@@ -418,7 +503,7 @@
    "id": "KYIP-ad1619-1796233344",
    "kind": "departure",
    "time": 1796233344,
-   "last_seen": 1796236648,
+   "last_seen": 1796236888,
    "local": true
   },
   {

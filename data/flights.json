@@ -1,5 +1,5 @@
 {
- "updated": 1796234697,
+ "updated": 1796235000,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,32 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a6bef0",
+   "reg": "N5337S",
+   "callsign": "N5337S",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6bef0-1796234875",
+   "kind": "arrival",
+   "time": 1796234875,
+   "last_seen": 1796235000,
+   "other": {
+    "code": "KTOL",
+    "name": "Eugene F. Kranz Toledo Express Airport",
+    "city": "Toledo",
+    "region": "OH",
+    "lat": 41.5868,
+    "lon": -83.8078
+   },
+   "other_time": 1796233958,
+   "other_src": "tracked"
+  },
+  {
    "airport": "KYIP",
    "hex": "a5310d",
    "reg": "N4333J",
@@ -32,7 +58,7 @@
    "id": "KYIP-a5310d-1796234437",
    "kind": "arrival",
    "time": 1796234437,
-   "last_seen": 1796234697,
+   "last_seen": 1796235000,
    "local": true
   },
   {
@@ -66,7 +92,7 @@
    "id": "KYIP-a77446-1796234226",
    "kind": "arrival",
    "time": 1796234226,
-   "last_seen": 1796234697,
+   "last_seen": 1796234935,
    "local": true
   },
   {
@@ -294,7 +320,7 @@
    "id": "KYIP-~07be7725a8-1796232835",
    "kind": "departure",
    "time": 1796232835,
-   "last_seen": 1796234697,
+   "last_seen": 1796234875,
    "local": true
   },
   {
@@ -391,7 +417,7 @@
    "id": "KARB-ad6d6e-1796230690",
    "kind": "departure",
    "time": 1796231928,
-   "last_seen": 1796234697,
+   "last_seen": 1796235000,
    "local": true
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated": 1796228249,
+ "updated": 1796228433,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,23 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "~07be7725a8",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~07be7725a8-1796228309",
+   "kind": "arrival",
+   "time": 1796228309,
+   "last_seen": 1796228433,
+   "local": true
+  },
+  {
+   "airport": "KYIP",
    "hex": "~06fed71526",
    "reg": "",
    "callsign": "",
@@ -32,7 +49,7 @@
    "id": "KYIP-~06fed71526-1796228249",
    "kind": "departure",
    "time": 1796228249,
-   "last_seen": 1796228249
+   "last_seen": 1796228309
   },
   {
    "airport": "KYIP",
@@ -80,7 +97,7 @@
    "id": "KYIP-ad1619-1796227313",
    "kind": "departure",
    "time": 1796227313,
-   "last_seen": 1796228249
+   "last_seen": 1796228433
   },
   {
    "airport": "KYIP",
@@ -160,7 +177,16 @@
    "id": "KYIP-a06094-1796226424",
    "kind": "departure",
    "time": 1796226424,
-   "last_seen": 1796226511
+   "last_seen": 1796226511,
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1796228369
   },
   {
    "airport": "KYIP",
@@ -192,7 +218,7 @@
    "id": "KYIP-a95320-1796226244",
    "kind": "departure",
    "time": 1796226244,
-   "last_seen": 1796228249,
+   "last_seen": 1796228433,
    "local": true
   },
   {
@@ -241,7 +267,7 @@
    "id": "KYIP-aa3446-1796226004",
    "kind": "ground",
    "time": 1796226004,
-   "last_seen": 1796228249
+   "last_seen": 1796228433
   },
   {
    "airport": "KARB",
@@ -257,7 +283,7 @@
    "id": "KARB-a91be1-1796225333",
    "kind": "arrival",
    "time": 1796225333,
-   "last_seen": 1796228074,
+   "last_seen": 1796228433,
    "other": {
     "code": "KTEW",
     "name": "Mason Jewett Field",

@@ -1,5 +1,5 @@
 {
- "updated": 1796252628,
+ "updated": 1796252887,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,32 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "~a9e5d7e2ed",
+   "reg": "",
+   "callsign": "",
+   "type": "BE10",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~a9e5d7e2ed-1796252767",
+   "kind": "arrival",
+   "time": 1796252767,
+   "last_seen": 1796252887,
+   "other": {
+    "code": "KBUF",
+    "name": "Buffalo Niagara International Airport",
+    "city": "Buffalo",
+    "region": "NY",
+    "lat": 42.9405,
+    "lon": -78.7322
+   },
+   "other_time": 1796248590,
+   "other_src": "tracked"
+  },
+  {
    "airport": "KARB",
    "hex": "aa352b",
    "reg": "N757MP",
@@ -32,7 +58,7 @@
    "id": "KARB-aa352b-1796252628",
    "kind": "ground",
    "time": 1796252628,
-   "last_seen": 1796252628,
+   "last_seen": 1796252887,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -58,7 +84,7 @@
    "id": "KYIP-0d0af2-1796252628",
    "kind": "departure",
    "time": 1796252628,
-   "last_seen": 1796252628
+   "last_seen": 1796252647
   },
   {
    "airport": "KYIP",
@@ -628,7 +654,21 @@
    "id": "KYIP-ad2a42-1796245888",
    "kind": "departure",
    "time": 1796245888,
-   "last_seen": 1796246008
+   "last_seen": 1796246008,
+   "other": {
+    "code": "KRCR",
+    "name": "Fulton County Airport",
+    "city": "Rochester",
+    "region": "IN",
+    "lat": 41.0656,
+    "lon": -86.1817
+   },
+   "other_time": 1796252767,
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/16"
   },
   {
    "airport": "KARB",

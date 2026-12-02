@@ -1,5 +1,5 @@
 {
- "updated": 1796234018,
+ "updated": 1796234377,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,23 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a77446",
+   "reg": "N58HH",
+   "callsign": "N58HH",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a77446-1796234226",
+   "kind": "arrival",
+   "time": 1796234226,
+   "last_seen": 1796234377,
+   "local": true
+  },
   {
    "airport": "KYIP",
    "hex": "a05b6f",
@@ -48,7 +65,7 @@
    "id": "KARB-a779d1-1796233958",
    "kind": "arrival",
    "time": 1796233958,
-   "last_seen": 1796234018,
+   "last_seen": 1796234166,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -186,7 +203,16 @@
    "id": "KYIP-a7c6d4-1796233078",
    "kind": "departure",
    "time": 1796233078,
-   "last_seen": 1796233078
+   "last_seen": 1796233078,
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1796234377
   },
   {
    "airport": "KYIP",
@@ -234,7 +260,7 @@
    "id": "KYIP-~07be7725a8-1796232835",
    "kind": "departure",
    "time": 1796232835,
-   "last_seen": 1796233885
+   "last_seen": 1796234377
   },
   {
    "airport": "KARB",
@@ -330,7 +356,8 @@
    "id": "KARB-ad6d6e-1796230690",
    "kind": "departure",
    "time": 1796231928,
-   "last_seen": 1796232024
+   "last_seen": 1796234377,
+   "local": true
   },
   {
    "airport": "KARB",
@@ -380,7 +407,7 @@
    "id": "KARB-a5310d-1796230690",
    "kind": "arrival",
    "time": 1796230690,
-   "last_seen": 1796234018,
+   "last_seen": 1796234295,
    "local": true
   },
   {

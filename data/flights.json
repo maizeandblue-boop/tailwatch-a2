@@ -1,5 +1,5 @@
 {
- "updated": 1796253427,
+ "updated": 1796253727,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,32 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a6abf0",
+   "reg": "N529SC",
+   "callsign": "N529SC",
+   "type": "CRUZ",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6abf0-1796253607",
+   "kind": "arrival",
+   "time": 1796253607,
+   "last_seen": 1796253727,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796250168,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
    "hex": "ad6d6e",
    "reg": "N9640V",
    "callsign": "N9640V",
@@ -32,7 +58,7 @@
    "id": "KARB-ad6d6e-1796253427",
    "kind": "ground",
    "time": 1796253427,
-   "last_seen": 1796253427
+   "last_seen": 1796253727
   },
   {
    "airport": "KARB",
@@ -634,7 +660,7 @@
    "id": "KARB-a19dd0-1796245522",
    "kind": "departure",
    "time": 1796246315,
-   "last_seen": 1796253427,
+   "last_seen": 1796253667,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",

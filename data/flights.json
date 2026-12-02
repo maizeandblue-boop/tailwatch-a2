@@ -1,5 +1,5 @@
 {
- "updated": 1796245827,
+ "updated": 1796246068,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,48 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "~4abfad33be",
+   "reg": "",
+   "callsign": "",
+   "type": "LNC4",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KARB-~4abfad33be-1796245888",
+   "kind": "arrival",
+   "time": 1796245888,
+   "last_seen": 1796246068,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796245402,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ad2a42",
+   "reg": "N9475T",
+   "callsign": "N9475T",
+   "type": "PA38",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ad2a42-1796245888",
+   "kind": "departure",
+   "time": 1796245888,
+   "last_seen": 1796246008
+  },
+  {
+   "airport": "KARB",
    "hex": "a0e247",
    "reg": "N156UM",
    "callsign": "N156UM",
@@ -32,7 +74,7 @@
    "id": "KARB-a0e247-1796245827",
    "kind": "departure",
    "time": 1796245827,
-   "last_seen": 1796245827
+   "last_seen": 1796245888
   },
   {
    "airport": "KYIP",
@@ -48,7 +90,7 @@
    "id": "KYIP-a5310d-1796245827",
    "kind": "departure",
    "time": 1796245827,
-   "last_seen": 1796245827
+   "last_seen": 1796245888
   },
   {
    "airport": "KARB",
@@ -96,7 +138,7 @@
    "id": "KARB-a19dd0-1796245522",
    "kind": "ground",
    "time": 1796245522,
-   "last_seen": 1796245827,
+   "last_seen": 1796245888,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -164,7 +206,7 @@
    "id": "KARB-~2607a52d48-1796245004",
    "kind": "arrival",
    "time": 1796245004,
-   "last_seen": 1796245827,
+   "last_seen": 1796246068,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -190,7 +232,7 @@
    "id": "KARB-a5a038-1796244575",
    "kind": "arrival",
    "time": 1796244575,
-   "last_seen": 1796245827,
+   "last_seen": 1796246068,
    "local": true
   },
   {

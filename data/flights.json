@@ -1,5 +1,5 @@
 {
- "updated": 1796227954,
+ "updated": 1796228249,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,22 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "~06fed71526",
+   "reg": "",
+   "callsign": "",
+   "type": "BE30",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~06fed71526-1796228249",
+   "kind": "departure",
+   "time": 1796228249,
+   "last_seen": 1796228249
+  },
   {
    "airport": "KYIP",
    "hex": "a7425a",
@@ -64,7 +80,7 @@
    "id": "KYIP-ad1619-1796227313",
    "kind": "departure",
    "time": 1796227313,
-   "last_seen": 1796227954
+   "last_seen": 1796228249
   },
   {
    "airport": "KYIP",
@@ -176,7 +192,8 @@
    "id": "KYIP-a95320-1796226244",
    "kind": "departure",
    "time": 1796226244,
-   "last_seen": 1796227954
+   "last_seen": 1796228249,
+   "local": true
   },
   {
    "airport": "KARB",
@@ -224,7 +241,7 @@
    "id": "KYIP-aa3446-1796226004",
    "kind": "ground",
    "time": 1796226004,
-   "last_seen": 1796227894
+   "last_seen": 1796228249
   },
   {
    "airport": "KARB",
@@ -240,7 +257,7 @@
    "id": "KARB-a91be1-1796225333",
    "kind": "arrival",
    "time": 1796225333,
-   "last_seen": 1796227954,
+   "last_seen": 1796228074,
    "other": {
     "code": "KTEW",
     "name": "Mason Jewett Field",
@@ -445,7 +462,17 @@
    "id": "KYIP-a3ff0a-1796221715",
    "kind": "departure",
    "time": 1796221715,
-   "last_seen": 1796221775
+   "last_seen": 1796221775,
+   "other": {
+    "code": "KISW",
+    "name": "Alexander Field South Wood County Airport",
+    "city": "Wisconsin Rapids",
+    "region": "WI",
+    "lat": 44.3603,
+    "lon": -89.839
+   },
+   "other_time": 1796227234,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

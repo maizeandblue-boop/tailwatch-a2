@@ -1,5 +1,5 @@
 {
- "updated": 1796186713,
+ "updated": 1796187013,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "aa5f4c",
+   "reg": "N768AM",
+   "callsign": "N768AM",
+   "type": "S76",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa5f4c-1796186833",
+   "kind": "arrival",
+   "time": 1796186833,
+   "last_seen": 1796186893,
+   "other": {
+    "code": "KGRR",
+    "name": "Gerald R. Ford International Airport",
+    "city": "Grand Rapids",
+    "region": "MI",
+    "lat": 42.8808,
+    "lon": -85.5228
+   },
+   "other_time": 1796184553,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "ab6cc0",
@@ -612,8 +638,8 @@
    "last_seen": 1796162607,
    "to_dir": "southwest",
    "exit": {
-    "lat": 21.578,
-    "lon": -101.258
+    "lat": 25.743,
+    "lon": -100.939
    }
   },
   {

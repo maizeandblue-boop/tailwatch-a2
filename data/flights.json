@@ -1,5 +1,5 @@
 {
- "updated": 1796239986,
+ "updated": 1796240286,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,38 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a744f0",
+   "reg": "N568DC",
+   "callsign": "N568DC",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a744f0-1796240106",
+   "kind": "departure",
+   "time": 1796240106,
+   "last_seen": 1796240166
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a7c6d4",
+   "reg": "N60VU",
+   "callsign": "N60VU",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a7c6d4-1796240106",
+   "kind": "departure",
+   "time": 1796240106,
+   "last_seen": 1796240226
+  },
+  {
    "airport": "KARB",
    "hex": "a91be1",
    "reg": "N6860H",
@@ -32,7 +64,7 @@
    "id": "KARB-a91be1-1796239986",
    "kind": "arrival",
    "time": 1796239986,
-   "last_seen": 1796239986,
+   "last_seen": 1796240286,
    "other": {
     "code": "KTEW",
     "name": "Mason Jewett Field",
@@ -58,7 +90,7 @@
    "id": "KYIP-ad1619-1796239865",
    "kind": "departure",
    "time": 1796239865,
-   "last_seen": 1796239986
+   "last_seen": 1796240046
   },
   {
    "airport": "KARB",
@@ -74,7 +106,7 @@
    "id": "KARB-a08181-1796239745",
    "kind": "ground",
    "time": 1796239745,
-   "last_seen": 1796239986
+   "last_seen": 1796240106
   },
   {
    "airport": "KYIP",
@@ -232,7 +264,7 @@
    "id": "KYIP-ac6d56-1796237669",
    "kind": "arrival",
    "time": 1796237669,
-   "last_seen": 1796237841
+   "last_seen": 1796240286
   },
   {
    "airport": "KARB",
@@ -326,7 +358,7 @@
    "id": "KARB-a3a2c2-1796236956",
    "kind": "arrival",
    "time": 1796236956,
-   "last_seen": 1796239986,
+   "last_seen": 1796240106,
    "other": {
     "code": "KADG",
     "name": "Lenawee County Airport",
@@ -463,7 +495,7 @@
    "id": "KARB-a1f528-1796236323",
    "kind": "arrival",
    "time": 1796236323,
-   "last_seen": 1796239986,
+   "last_seen": 1796240226,
    "local": true
   },
   {
@@ -531,7 +563,7 @@
    "id": "KYIP-aa3446-1796236143",
    "kind": "ground",
    "time": 1796236143,
-   "last_seen": 1796239986
+   "last_seen": 1796240286
   },
   {
    "airport": "KYIP",
@@ -925,7 +957,7 @@
    "id": "KYIP-~07be7725a8-1796232835",
    "kind": "departure",
    "time": 1796232835,
-   "last_seen": 1796239986,
+   "last_seen": 1796240226,
    "local": true
   },
   {

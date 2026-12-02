@@ -1,5 +1,5 @@
 {
- "updated": 1796172539,
+ "updated": 1796172779,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a3bc3d",
+   "reg": "N34PC",
+   "callsign": "N34PC",
+   "type": "F2TH",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a3bc3d-1796172659",
+   "kind": "arrival",
+   "time": 1796172659,
+   "last_seen": 1796172779,
+   "other": {
+    "code": "KUES",
+    "name": "Waukesha County Airport",
+    "city": "Waukesha",
+    "region": "WI",
+    "lat": 43.041,
+    "lon": -88.2371
+   },
+   "other_time": 1796170580,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "a779d1",

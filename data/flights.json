@@ -1,5 +1,5 @@
 {
- "updated": 1796229276,
+ "updated": 1796229581,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,23 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a055ab",
+   "reg": "N120WE",
+   "callsign": "N120WE",
+   "type": "C82T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a055ab-1796229581",
+   "kind": "arrival",
+   "time": 1796229581,
+   "last_seen": 1796229581,
+   "local": true
+  },
   {
    "airport": "KYIP",
    "hex": "a77446",
@@ -64,7 +81,7 @@
    "id": "KARB-a75757-1796228908",
    "kind": "ground",
    "time": 1796228908,
-   "last_seen": 1796229276
+   "last_seen": 1796229401
   },
   {
    "airport": "KYIP",
@@ -171,7 +188,7 @@
    "id": "KYIP-ad1619-1796227313",
    "kind": "departure",
    "time": 1796227313,
-   "last_seen": 1796229276,
+   "last_seen": 1796229461,
    "local": true
   },
   {
@@ -221,7 +238,7 @@
    "id": "KYIP-ac6d56-1796226814",
    "kind": "departure",
    "time": 1796226814,
-   "last_seen": 1796229276,
+   "last_seen": 1796229581,
    "local": true
   },
   {
@@ -238,7 +255,8 @@
    "id": "KYIP-a372d4-1796226694",
    "kind": "departure",
    "time": 1796226694,
-   "last_seen": 1796227710
+   "last_seen": 1796229581,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -254,7 +272,7 @@
    "id": "KYIP-a06094-1796226424",
    "kind": "departure",
    "time": 1796226424,
-   "last_seen": 1796229276,
+   "last_seen": 1796229341,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -295,7 +313,7 @@
    "id": "KYIP-a95320-1796226244",
    "kind": "departure",
    "time": 1796226244,
-   "last_seen": 1796229216,
+   "last_seen": 1796229581,
    "local": true
   },
   {
@@ -344,7 +362,7 @@
    "id": "KYIP-aa3446-1796226004",
    "kind": "ground",
    "time": 1796226004,
-   "last_seen": 1796229276
+   "last_seen": 1796229581
   },
   {
    "airport": "KARB",

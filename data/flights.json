@@ -1,5 +1,5 @@
 {
- "updated": 1796255407,
+ "updated": 1796255587,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -48,7 +48,7 @@
    "id": "KARB-a372d4-1796255227",
    "kind": "arrival",
    "time": 1796255227,
-   "last_seen": 1796255407,
+   "last_seen": 1796255467,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -116,7 +116,7 @@
    "id": "KYIP-a77446-1796255167",
    "kind": "departure",
    "time": 1796255167,
-   "last_seen": 1796255407
+   "last_seen": 1796255587
   },
   {
    "airport": "KYIP",
@@ -164,7 +164,7 @@
    "id": "KYIP-a19dd0-1796254327",
    "kind": "departure",
    "time": 1796254327,
-   "last_seen": 1796255407
+   "last_seen": 1796255587
   },
   {
    "airport": "KARB",
@@ -196,7 +196,8 @@
    "id": "KYIP-a372d4-1796254087",
    "kind": "departure",
    "time": 1796254087,
-   "last_seen": 1796254267
+   "last_seen": 1796254267,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -305,7 +306,7 @@
    "id": "KYIP-~a9e5d7e2ed-1796252767",
    "kind": "arrival",
    "time": 1796252767,
-   "last_seen": 1796252947,
+   "last_seen": 1796255587,
    "other": {
     "code": "KBUF",
     "name": "Buffalo Niagara International Airport",

@@ -1,5 +1,5 @@
 {
- "updated": 1796248350,
+ "updated": 1796248650,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,22 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "ad3292",
+   "reg": "N95CT",
+   "callsign": "N95CT",
+   "type": "C25C",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ad3292-1796248470",
+   "kind": "departure",
+   "time": 1796248470,
+   "last_seen": 1796248470
+  },
+  {
    "airport": "KARB",
    "hex": "a91be1",
    "reg": "N6860H",
@@ -32,7 +48,7 @@
    "id": "KARB-a91be1-1796247030",
    "kind": "departure",
    "time": 1796248290,
-   "last_seen": 1796248350,
+   "last_seen": 1796248470,
    "other": {
     "code": "KTEW",
     "name": "Mason Jewett Field",
@@ -116,7 +132,7 @@
    "id": "KYIP-a744f0-1796247570",
    "kind": "departure",
    "time": 1796247570,
-   "last_seen": 1796248350
+   "last_seen": 1796248470
   },
   {
    "airport": "KYIP",
@@ -206,7 +222,7 @@
    "id": "KARB-a19dd0-1796245522",
    "kind": "departure",
    "time": 1796246315,
-   "last_seen": 1796248350,
+   "last_seen": 1796248650,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -322,7 +338,7 @@
    "id": "KARB-ad6d6e-1796244515",
    "kind": "departure",
    "time": 1796245522,
-   "last_seen": 1796248350,
+   "last_seen": 1796248650,
    "local": true
   },
   {
@@ -516,7 +532,7 @@
    "id": "KYIP-a77446-1796243886",
    "kind": "arrival",
    "time": 1796243886,
-   "last_seen": 1796248350,
+   "last_seen": 1796248590,
    "local": true
   },
   {

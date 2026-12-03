@@ -1,5 +1,5 @@
 {
- "updated": 1796320462,
+ "updated": 1796320692,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,38 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "aa352b",
+   "reg": "N757MP",
+   "callsign": "N757MP",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa352b-1796319208",
+   "kind": "departure",
+   "time": 1796320542,
+   "last_seen": 1796320692
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a372d4",
+   "reg": "N321JE",
+   "callsign": "N321JE",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a372d4-1796320542",
+   "kind": "departure",
+   "time": 1796320542,
+   "last_seen": 1796320602
+  },
+  {
+   "airport": "KARB",
    "hex": "a6d88d",
    "reg": "N540GL",
    "callsign": "N540GL",
@@ -32,7 +64,7 @@
    "id": "KARB-a6d88d-1796320312",
    "kind": "arrival",
    "time": 1796320312,
-   "last_seen": 1796320462
+   "last_seen": 1796320692
   },
   {
    "airport": "KYIP",
@@ -74,7 +106,7 @@
    "id": "KARB-ab5b62-1796320252",
    "kind": "ground",
    "time": 1796320252,
-   "last_seen": 1796320462
+   "last_seen": 1796320692
   },
   {
    "airport": "KARB",
@@ -90,7 +122,7 @@
    "id": "KARB-a6803b-1796320132",
    "kind": "arrival",
    "time": 1796320132,
-   "last_seen": 1796320462,
+   "last_seen": 1796320542,
    "local": true
   },
   {
@@ -230,22 +262,6 @@
    },
    "other_time": 1796317341,
    "other_src": "tracked"
-  },
-  {
-   "airport": "KARB",
-   "hex": "aa352b",
-   "reg": "N757MP",
-   "callsign": "N757MP",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-aa352b-1796319208",
-   "kind": "ground",
-   "time": 1796319208,
-   "last_seen": 1796320462
   },
   {
    "airport": "KYIP",
@@ -573,7 +589,7 @@
    "id": "KARB-a19dd0-1796315602",
    "kind": "departure",
    "time": 1796316481,
-   "last_seen": 1796320462,
+   "last_seen": 1796320692,
    "local": true
   },
   {

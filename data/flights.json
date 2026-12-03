@@ -1,5 +1,5 @@
 {
- "updated": 1796315388,
+ "updated": 1796315602,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,22 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a19dd0",
+   "reg": "N203GT",
+   "callsign": "N203GT",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a19dd0-1796315602",
+   "kind": "ground",
+   "time": 1796315602,
+   "last_seen": 1796315602
+  },
+  {
+   "airport": "KARB",
    "hex": "a6abf0",
    "reg": "N529SC",
    "callsign": "N529SC",
@@ -32,7 +48,7 @@
    "id": "KARB-a6abf0-1796315177",
    "kind": "arrival",
    "time": 1796315177,
-   "last_seen": 1796315388,
+   "last_seen": 1796315448,
    "local": true
   },
   {
@@ -193,7 +209,7 @@
    "id": "KARB-a91be1-1796313542",
    "kind": "arrival",
    "time": 1796313542,
-   "last_seen": 1796314040,
+   "last_seen": 1796315448,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -235,7 +251,7 @@
    "id": "KYIP-a744f0-1796312490",
    "kind": "departure",
    "time": 1796312490,
-   "last_seen": 1796315388,
+   "last_seen": 1796315602,
    "local": true
   },
   {
@@ -269,7 +285,7 @@
    "id": "KYIP-ab5884-1796312299",
    "kind": "departure",
    "time": 1796312299,
-   "last_seen": 1796315388,
+   "last_seen": 1796315602,
    "local": true
   },
   {
@@ -562,7 +578,7 @@
    "id": "KARB-aa352b-1796308531",
    "kind": "arrival",
    "time": 1796308531,
-   "last_seen": 1796315388,
+   "last_seen": 1796315602,
    "local": true
   },
   {

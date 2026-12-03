@@ -1,5 +1,5 @@
 {
- "updated": 1796256681,
+ "updated": 1796256981,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,48 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a5affa",
+   "reg": "N466AW",
+   "callsign": "AWI7248",
+   "type": "CRJ2",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a5affa-1796256981",
+   "kind": "departure",
+   "time": 1796256981,
+   "last_seen": 1796256981
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a50350",
+   "reg": "N422CS",
+   "callsign": "N422CS",
+   "type": "H25B",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a50350-1796256741",
+   "kind": "arrival",
+   "time": 1796256741,
+   "last_seen": 1796256861,
+   "other": {
+    "code": "KBLM",
+    "name": "Monmouth Executive Airport",
+    "city": "Belmar/Farmingdale",
+    "region": "NJ",
+    "lat": 40.1869,
+    "lon": -74.1249
+   },
+   "other_time": 1796247690,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "ab5884",
@@ -48,7 +90,7 @@
    "id": "KYIP-aa3446-1796256021",
    "kind": "ground",
    "time": 1796256021,
-   "last_seen": 1796256681
+   "last_seen": 1796256861
   },
   {
    "airport": "KARB",
@@ -191,7 +233,8 @@
    "id": "KYIP-a77446-1796255167",
    "kind": "departure",
    "time": 1796255167,
-   "last_seen": 1796256681
+   "last_seen": 1796256981,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -272,7 +315,7 @@
    "id": "KYIP-a372d4-1796254087",
    "kind": "departure",
    "time": 1796254087,
-   "last_seen": 1796256681,
+   "last_seen": 1796256741,
    "local": true
   },
   {

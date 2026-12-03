@@ -1,5 +1,5 @@
 {
- "updated": 1796334397,
+ "updated": 1796334637,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,32 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a779d1",
+   "reg": "N581C",
+   "callsign": "N581C",
+   "type": "SR20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a779d1-1796334517",
+   "kind": "arrival",
+   "time": 1796334517,
+   "last_seen": 1796334637,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796333315,
+   "other_src": "tracked"
+  },
+  {
    "airport": "KARB",
    "hex": "a1012c",
    "reg": "",
@@ -32,7 +58,7 @@
    "id": "KARB-a1012c-1796334337",
    "kind": "arrival",
    "time": 1796334337,
-   "last_seen": 1796334397
+   "last_seen": 1796334637
   },
   {
    "airport": "KYIP",
@@ -48,7 +74,7 @@
    "id": "KYIP-a1f1b0-1796334217",
    "kind": "departure",
    "time": 1796334217,
-   "last_seen": 1796334397
+   "last_seen": 1796334637
   },
   {
    "airport": "KYIP",
@@ -64,7 +90,7 @@
    "id": "KYIP-ad1619-1796334037",
    "kind": "departure",
    "time": 1796334037,
-   "last_seen": 1796334397
+   "last_seen": 1796334637
   },
   {
    "airport": "KARB",
@@ -80,7 +106,7 @@
    "id": "KARB-a19dd0-1796333917",
    "kind": "arrival",
    "time": 1796333917,
-   "last_seen": 1796334397,
+   "last_seen": 1796334577,
    "local": true
   },
   {
@@ -235,7 +261,8 @@
    "id": "KYIP-a6803b-1796332676",
    "kind": "departure",
    "time": 1796332676,
-   "last_seen": 1796332736
+   "last_seen": 1796334637,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -267,7 +294,7 @@
    "id": "KARB-a61b43-1796332057",
    "kind": "arrival",
    "time": 1796332057,
-   "last_seen": 1796334397,
+   "last_seen": 1796334577,
    "other": {
     "code": "KCMH",
     "name": "John Glenn Columbus International Airport",

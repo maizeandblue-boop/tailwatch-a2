@@ -1,5 +1,5 @@
 {
- "updated": 1796304815,
+ "updated": 1796305115,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,38 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "aa352b",
+   "reg": "N757MP",
+   "callsign": "N757MP",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa352b-1796304395",
+   "kind": "departure",
+   "time": 1796305115,
+   "last_seen": 1796305115
+  },
+  {
+   "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796304032",
+   "kind": "departure",
+   "time": 1796304995,
+   "last_seen": 1796305115
+  },
+  {
    "airport": "KYIP",
    "hex": "~cf735974aa",
    "reg": "",
@@ -32,23 +64,7 @@
    "id": "KYIP-~cf735974aa-1796304815",
    "kind": "arrival",
    "time": 1796304815,
-   "last_seen": 1796304815
-  },
-  {
-   "airport": "KARB",
-   "hex": "aa352b",
-   "reg": "N757MP",
-   "callsign": "N757MP",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-aa352b-1796304395",
-   "kind": "ground",
-   "time": 1796304395,
-   "last_seen": 1796304695
+   "last_seen": 1796305055
   },
   {
    "airport": "KARB",
@@ -75,22 +91,6 @@
    },
    "other_time": 1796301451,
    "other_src": "tracked"
-  },
-  {
-   "airport": "KARB",
-   "hex": "a5a038",
-   "reg": "N4614B",
-   "callsign": "N4614B",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a5a038-1796304032",
-   "kind": "ground",
-   "time": 1796304032,
-   "last_seen": 1796304395
   },
   {
    "airport": "KYIP",
@@ -190,7 +190,7 @@
    "id": "KYIP-~07be7725a8-1796301091",
    "kind": "departure",
    "time": 1796301091,
-   "last_seen": 1796304815,
+   "last_seen": 1796305115,
    "local": true
   },
   {

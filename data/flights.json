@@ -1,5 +1,5 @@
 {
- "updated": 1796320829,
+ "updated": 1796321162,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,9 +16,7 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "wide scan: <urlopen error _ssl.c:1063: The handshake operation timed out>"
- ],
+ "errors": [],
  "events": [
   {
    "airport": "KYIP",
@@ -50,7 +48,7 @@
    "id": "KARB-aa352b-1796319208",
    "kind": "departure",
    "time": 1796320542,
-   "last_seen": 1796320829
+   "last_seen": 1796321162
   },
   {
    "airport": "KYIP",
@@ -124,7 +122,7 @@
    "id": "KARB-ab5b62-1796320252",
    "kind": "ground",
    "time": 1796320252,
-   "last_seen": 1796320829
+   "last_seen": 1796321162
   },
   {
    "airport": "KARB",
@@ -607,7 +605,7 @@
    "id": "KARB-a19dd0-1796315602",
    "kind": "departure",
    "time": 1796316481,
-   "last_seen": 1796320829,
+   "last_seen": 1796321162,
    "local": true
   },
   {

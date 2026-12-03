@@ -1,5 +1,5 @@
 {
- "updated": 1796341366,
+ "updated": 1796341666,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,22 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "~2b53e0",
+   "reg": "",
+   "callsign": "",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-~2b53e0-1796341486",
+   "kind": "arrival",
+   "time": 1796341486,
+   "last_seen": 1796341486
+  },
   {
    "airport": "KYIP",
    "hex": "0d0b9a",
@@ -48,7 +64,7 @@
    "id": "KYIP-ad1619-1796341366",
    "kind": "departure",
    "time": 1796341366,
-   "last_seen": 1796341366
+   "last_seen": 1796341666
   },
   {
    "airport": "KYIP",
@@ -64,7 +80,7 @@
    "id": "KYIP-a9d267-1796340826",
    "kind": "arrival",
    "time": 1796340826,
-   "last_seen": 1796341006,
+   "last_seen": 1796341606,
    "other": {
     "code": "KBIV",
     "name": "West Michigan Regional Airport",
@@ -90,7 +106,8 @@
    "id": "KYIP-~2607a52d48-1796339686",
    "kind": "departure",
    "time": 1796339686,
-   "last_seen": 1796341126
+   "last_seen": 1796341666,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -1487,7 +1504,16 @@
    "exit": {
     "lat": 36.554,
     "lon": -86.96
-   }
+   },
+   "other": {
+    "code": "KISM",
+    "name": "Kissimmee Gateway Airport",
+    "city": "Orlando",
+    "region": "FL",
+    "lat": 28.2898,
+    "lon": -81.4371
+   },
+   "other_time": 1796341426
   },
   {
    "airport": "KARB",

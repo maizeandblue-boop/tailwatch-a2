@@ -1,5 +1,5 @@
 {
- "updated": 1796318968,
+ "updated": 1796319208,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,48 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "ad69c8",
+   "reg": "N9631B",
+   "callsign": "N9631B",
+   "type": "C72R",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ad69c8-1796319208",
+   "kind": "arrival",
+   "time": 1796319208,
+   "last_seen": 1796319208,
+   "other": {
+    "code": "KOEB",
+    "name": "Branch County Memorial Airport",
+    "city": "Coldwater",
+    "region": "MI",
+    "lat": 41.9334,
+    "lon": -85.0526
+   },
+   "other_time": 1796317341,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
+   "hex": "aa352b",
+   "reg": "N757MP",
+   "callsign": "N757MP",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa352b-1796319208",
+   "kind": "ground",
+   "time": 1796319208,
+   "last_seen": 1796319208
+  },
+  {
    "airport": "KYIP",
    "hex": "a744f0",
    "reg": "N568DC",
@@ -32,7 +74,7 @@
    "id": "KYIP-a744f0-1796318848",
    "kind": "arrival",
    "time": 1796318848,
-   "last_seen": 1796318968,
+   "last_seen": 1796319088,
    "local": true
   },
   {
@@ -187,7 +229,16 @@
    "id": "KARB-ad6d6e-1796317341",
    "kind": "departure",
    "time": 1796318021,
-   "last_seen": 1796318141
+   "last_seen": 1796318141,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796319028
   },
   {
    "airport": "KYIP",
@@ -229,7 +280,7 @@
    "id": "KYIP-a1f36d-1796317773",
    "kind": "arrival",
    "time": 1796317773,
-   "last_seen": 1796318968
+   "last_seen": 1796319208
   },
   {
    "airport": "KYIP",
@@ -325,7 +376,8 @@
    "id": "KARB-a19dd0-1796315602",
    "kind": "departure",
    "time": 1796316481,
-   "last_seen": 1796316481
+   "last_seen": 1796319208,
+   "local": true
   },
   {
    "airport": "KARB",
@@ -341,7 +393,7 @@
    "id": "KARB-a5a038-1796316315",
    "kind": "arrival",
    "time": 1796316315,
-   "last_seen": 1796318968,
+   "last_seen": 1796319208,
    "local": true
   },
   {
@@ -596,7 +648,7 @@
    "id": "KARB-a91be1-1796313542",
    "kind": "arrival",
    "time": 1796313542,
-   "last_seen": 1796316662,
+   "last_seen": 1796319208,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",

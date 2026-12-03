@@ -1,5 +1,5 @@
 {
- "updated": 1796322445,
+ "updated": 1796322697,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a57060-1796322385",
    "kind": "arrival",
    "time": 1796322385,
-   "last_seen": 1796322445
+   "last_seen": 1796322697
   },
   {
    "airport": "KYIP",
@@ -65,7 +65,7 @@
    "id": "KARB-a5a038-1796322233",
    "kind": "ground",
    "time": 1796322233,
-   "last_seen": 1796322445
+   "last_seen": 1796322505
   },
   {
    "airport": "KARB",
@@ -81,7 +81,7 @@
    "id": "KARB-a75757-1796322173",
    "kind": "ground",
    "time": 1796322173,
-   "last_seen": 1796322445
+   "last_seen": 1796322505
   },
   {
    "airport": "KYIP",
@@ -97,7 +97,7 @@
    "id": "KYIP-~3f6c7ebcc4-1796322051",
    "kind": "arrival",
    "time": 1796322051,
-   "last_seen": 1796322445,
+   "last_seen": 1796322697,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -149,7 +149,7 @@
    "id": "KYIP-a77446-1796321907",
    "kind": "arrival",
    "time": 1796321907,
-   "last_seen": 1796322445,
+   "last_seen": 1796322697,
    "local": true
   },
   {
@@ -166,7 +166,16 @@
    "id": "KARB-a65f5e-1796321218",
    "kind": "departure",
    "time": 1796321787,
-   "last_seen": 1796321787
+   "last_seen": 1796321787,
+   "other": {
+    "code": "KFNT",
+    "name": "Bishop International Airport",
+    "city": "Flint",
+    "region": "MI",
+    "lat": 42.9693,
+    "lon": -83.7434
+   },
+   "other_time": 1796322697
   },
   {
    "airport": "KARB",
@@ -182,7 +191,7 @@
    "id": "KARB-a83bab-1796321639",
    "kind": "ground",
    "time": 1796321639,
-   "last_seen": 1796322445
+   "last_seen": 1796322505
   },
   {
    "airport": "KYIP",
@@ -214,7 +223,7 @@
    "id": "KARB-aa352b-1796319208",
    "kind": "departure",
    "time": 1796320542,
-   "last_seen": 1796322445,
+   "last_seen": 1796322697,
    "local": true
   },
   {
@@ -480,7 +489,8 @@
    "id": "KYIP-a77446-1796318788",
    "kind": "departure",
    "time": 1796318788,
-   "last_seen": 1796318908
+   "last_seen": 1796318908,
+   "local": true
   },
   {
    "airport": "KARB",

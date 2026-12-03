@@ -1,5 +1,5 @@
 {
- "updated": 1796320692,
+ "updated": 1796320829,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,8 +16,26 @@
    "code": "KYIP"
   }
  },
- "errors": [],
+ "errors": [
+  "wide scan: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+ ],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ac6025",
+   "reg": "N897JH",
+   "callsign": "WUP684",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ac6025-1796320829",
+   "kind": "arrival",
+   "time": 1796320829,
+   "last_seen": 1796320829
+  },
   {
    "airport": "KARB",
    "hex": "aa352b",
@@ -32,7 +50,7 @@
    "id": "KARB-aa352b-1796319208",
    "kind": "departure",
    "time": 1796320542,
-   "last_seen": 1796320692
+   "last_seen": 1796320829
   },
   {
    "airport": "KYIP",
@@ -106,7 +124,7 @@
    "id": "KARB-ab5b62-1796320252",
    "kind": "ground",
    "time": 1796320252,
-   "last_seen": 1796320692
+   "last_seen": 1796320829
   },
   {
    "airport": "KARB",
@@ -589,7 +607,7 @@
    "id": "KARB-a19dd0-1796315602",
    "kind": "departure",
    "time": 1796316481,
-   "last_seen": 1796320692,
+   "last_seen": 1796320829,
    "local": true
   },
   {

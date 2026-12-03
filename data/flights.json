@@ -1,5 +1,5 @@
 {
- "updated": 1796327619,
+ "updated": 1796327940,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,48 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a7c6d4",
+   "reg": "N60VU",
+   "callsign": "N60VU",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a7c6d4-1796327880",
+   "kind": "departure",
+   "time": 1796327880,
+   "last_seen": 1796327940
+  },
+  {
+   "airport": "KARB",
+   "hex": "ad6d6e",
+   "reg": "N9640V",
+   "callsign": "N9640V",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ad6d6e-1796327700",
+   "kind": "arrival",
+   "time": 1796327700,
+   "last_seen": 1796327940,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796326758,
+   "other_src": "tracked"
+  },
+  {
    "airport": "KARB",
    "hex": "a5a038",
    "reg": "N4614B",
@@ -32,7 +74,7 @@
    "id": "KARB-a5a038-1796327342",
    "kind": "arrival",
    "time": 1796327342,
-   "last_seen": 1796327619,
+   "last_seen": 1796327940,
    "local": true
   },
   {
@@ -49,7 +91,7 @@
    "id": "KYIP-a95320-1796327222",
    "kind": "arrival",
    "time": 1796327222,
-   "last_seen": 1796327619
+   "last_seen": 1796327940
   },
   {
    "airport": "KARB",
@@ -65,7 +107,7 @@
    "id": "KARB-a75757-1796327142",
    "kind": "arrival",
    "time": 1796327142,
-   "last_seen": 1796327619,
+   "last_seen": 1796327700,
    "local": true
   },
   {
@@ -466,7 +508,16 @@
    "id": "KYIP-a3576b-1796322887",
    "kind": "departure",
    "time": 1796322887,
-   "last_seen": 1796322947
+   "last_seen": 1796322947,
+   "other": {
+    "code": "KFRG",
+    "name": "Republic Airport",
+    "city": "East Farmingdale",
+    "region": "NY",
+    "lat": 40.7286,
+    "lon": -73.4143
+   },
+   "other_time": 1796327760
   },
   {
    "airport": "KYIP",

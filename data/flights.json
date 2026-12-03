@@ -1,5 +1,5 @@
 {
- "updated": 1796340766,
+ "updated": 1796341066,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,32 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a9d267",
+   "reg": "N7319T",
+   "callsign": "N7319T",
+   "type": "C82R",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a9d267-1796340826",
+   "kind": "arrival",
+   "time": 1796340826,
+   "last_seen": 1796341006,
+   "other": {
+    "code": "KBIV",
+    "name": "West Michigan Regional Airport",
+    "city": "Holland",
+    "region": "MI",
+    "lat": 42.7429,
+    "lon": -86.1074
+   },
+   "other_time": 1796337563,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
    "hex": "~2607a52d48",
    "reg": "",
    "callsign": "",
@@ -32,7 +58,7 @@
    "id": "KYIP-~2607a52d48-1796339686",
    "kind": "departure",
    "time": 1796339686,
-   "last_seen": 1796340766
+   "last_seen": 1796341066
   },
   {
    "airport": "KYIP",

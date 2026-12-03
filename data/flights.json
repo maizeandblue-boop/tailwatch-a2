@@ -1,5 +1,5 @@
 {
- "updated": 1796341966,
+ "updated": 1796342224,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -48,7 +48,7 @@
    "id": "KYIP-~3451327350-1796341726",
    "kind": "arrival",
    "time": 1796341726,
-   "last_seen": 1796341966,
+   "last_seen": 1796342044,
    "other": {
     "code": "KTMB",
     "name": "Miami Executive Airport",
@@ -106,7 +106,7 @@
    "id": "KYIP-ad1619-1796341366",
    "kind": "departure",
    "time": 1796341366,
-   "last_seen": 1796341966
+   "last_seen": 1796342224
   },
   {
    "airport": "KYIP",
@@ -791,7 +791,17 @@
    "id": "KYIP-0d0b30-1796333255",
    "kind": "departure",
    "time": 1796333255,
-   "last_seen": 1796333315
+   "last_seen": 1796333315,
+   "other": {
+    "code": "KSHV",
+    "name": "Shreveport Regional Airport",
+    "city": "Shreveport",
+    "region": "LA",
+    "lat": 32.4447,
+    "lon": -93.8267
+   },
+   "other_time": 1796341306,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

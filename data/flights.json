@@ -1,5 +1,5 @@
 {
- "updated": 1796329358,
+ "updated": 1796329605,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,55 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a19dd0",
+   "reg": "N203GT",
+   "callsign": "N203GT",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a19dd0-1796329605",
+   "kind": "ground",
+   "time": 1796329605,
+   "last_seen": 1796329605
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a744f0",
+   "reg": "N568DC",
+   "callsign": "N568DC",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a744f0-1796329545",
+   "kind": "departure",
+   "time": 1796329545,
+   "last_seen": 1796329605
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a77446",
+   "reg": "N58HH",
+   "callsign": "N58HH",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a77446-1796329418",
+   "kind": "arrival",
+   "time": 1796329418,
+   "last_seen": 1796329605,
+   "local": true
+  },
+  {
+   "airport": "KARB",
    "hex": "a3a2c2",
    "reg": "N333UM",
    "callsign": "N333UM",
@@ -32,7 +81,7 @@
    "id": "KARB-a3a2c2-1796329196",
    "kind": "ground",
    "time": 1796329196,
-   "last_seen": 1796329358
+   "last_seen": 1796329418
   },
   {
    "airport": "KYIP",
@@ -64,7 +113,7 @@
    "id": "KYIP-a9eb01-1796328181",
    "kind": "departure",
    "time": 1796328181,
-   "last_seen": 1796329358
+   "last_seen": 1796329605
   },
   {
    "airport": "KYIP",
@@ -139,7 +188,7 @@
    "id": "KYIP-a95320-1796327222",
    "kind": "arrival",
    "time": 1796327222,
-   "last_seen": 1796329358
+   "last_seen": 1796329481
   },
   {
    "airport": "KARB",
@@ -172,7 +221,7 @@
    "id": "KYIP-ac6d56-1796327062",
    "kind": "departure",
    "time": 1796327062,
-   "last_seen": 1796329298,
+   "last_seen": 1796329545,
    "local": true
   },
   {
@@ -205,7 +254,7 @@
    "id": "KARB-a91be1-1796326151",
    "kind": "departure",
    "time": 1796326878,
-   "last_seen": 1796329358,
+   "last_seen": 1796329605,
    "other": {
     "code": "KDTW",
     "name": "Detroit Metropolitan Wayne County Airport",

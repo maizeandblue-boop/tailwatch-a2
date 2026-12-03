@@ -1,5 +1,5 @@
 {
- "updated": 1796318081,
+ "updated": 1796318141,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,12 +16,24 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "track ad6d6e: HTTP Error 429: Too Many Requests",
-  "track a5310d: paused after rate limit",
-  "track ad69c8: paused after rate limit"
- ],
+ "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1f528-1796317162",
+   "kind": "departure",
+   "time": 1796318141,
+   "last_seen": 1796318141
+  },
   {
    "airport": "KARB",
    "hex": "ad6d6e",
@@ -36,7 +48,7 @@
    "id": "KARB-ad6d6e-1796317341",
    "kind": "departure",
    "time": 1796318021,
-   "last_seen": 1796318081
+   "last_seen": 1796318141
   },
   {
    "airport": "KYIP",
@@ -52,7 +64,7 @@
    "id": "KYIP-a91be1-1796317961",
    "kind": "arrival",
    "time": 1796317961,
-   "last_seen": 1796318081,
+   "last_seen": 1796318141,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -78,7 +90,7 @@
    "id": "KARB-a0cbd2-1796317901",
    "kind": "ground",
    "time": 1796317901,
-   "last_seen": 1796318081,
+   "last_seen": 1796318141,
    "other": {
     "code": "KOSU",
     "name": "The Ohio State University Airport - Don Scott Field",
@@ -104,7 +116,7 @@
    "id": "KYIP-a1f36d-1796317773",
    "kind": "arrival",
    "time": 1796317773,
-   "last_seen": 1796318081
+   "last_seen": 1796318141
   },
   {
    "airport": "KYIP",
@@ -136,23 +148,7 @@
    "id": "KARB-acdd86-1796317281",
    "kind": "ground",
    "time": 1796317281,
-   "last_seen": 1796318021
-  },
-  {
-   "airport": "KARB",
-   "hex": "a1f528",
-   "reg": "",
-   "callsign": "N225SD",
-   "type": "",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": true,
-   "pia": false,
-   "id": "KARB-a1f528-1796317162",
-   "kind": "ground",
-   "time": 1796317162,
-   "last_seen": 1796318081
+   "last_seen": 1796318141
   },
   {
    "airport": "KYIP",

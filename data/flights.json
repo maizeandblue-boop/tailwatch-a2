@@ -1,5 +1,5 @@
 {
- "updated": 1796322947,
+ "updated": 1796323201,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,22 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796322233",
+   "kind": "departure",
+   "time": 1796323021,
+   "last_seen": 1796323141
+  },
+  {
+   "airport": "KARB",
    "hex": "a75757",
    "reg": "N572RJ",
    "callsign": "N572RJ",
@@ -32,7 +48,7 @@
    "id": "KARB-a75757-1796322173",
    "kind": "departure",
    "time": 1796322887,
-   "last_seen": 1796322947
+   "last_seen": 1796323021
   },
   {
    "airport": "KYIP",
@@ -64,7 +80,7 @@
    "id": "KYIP-~4379d959a4-1796322817",
    "kind": "arrival",
    "time": 1796322817,
-   "last_seen": 1796322947,
+   "last_seen": 1796323021,
    "other": {
     "code": "KTEW",
     "name": "Mason Jewett Field",
@@ -110,22 +126,6 @@
    "local": true
   },
   {
-   "airport": "KARB",
-   "hex": "a5a038",
-   "reg": "N4614B",
-   "callsign": "N4614B",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a5a038-1796322233",
-   "kind": "ground",
-   "time": 1796322233,
-   "last_seen": 1796322947
-  },
-  {
    "airport": "KYIP",
    "hex": "~3f6c7ebcc4",
    "reg": "",
@@ -139,7 +139,7 @@
    "id": "KYIP-~3f6c7ebcc4-1796322051",
    "kind": "arrival",
    "time": 1796322051,
-   "last_seen": 1796322947,
+   "last_seen": 1796323201,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -191,7 +191,7 @@
    "id": "KYIP-a77446-1796321907",
    "kind": "arrival",
    "time": 1796321907,
-   "last_seen": 1796322947,
+   "last_seen": 1796323141,
    "local": true
   },
   {
@@ -265,7 +265,7 @@
    "id": "KARB-aa352b-1796319208",
    "kind": "departure",
    "time": 1796320542,
-   "last_seen": 1796322887,
+   "last_seen": 1796323201,
    "local": true
   },
   {
@@ -574,7 +574,8 @@
    "id": "KYIP-~3f6c7ebcc4-1796318495",
    "kind": "departure",
    "time": 1796318495,
-   "last_seen": 1796318495
+   "last_seen": 1796318495,
+   "local": true
   },
   {
    "airport": "KARB",

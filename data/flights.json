@@ -1,5 +1,5 @@
 {
- "updated": 1796330912,
+ "updated": 1796331152,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,63 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a6de3c",
+   "reg": "N54115",
+   "callsign": "N54115",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6de3c-1796331032",
+   "kind": "arrival",
+   "time": 1796331032,
+   "last_seen": 1796331152,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796329358,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
+   "hex": "a0e247",
+   "reg": "N156UM",
+   "callsign": "N156UM",
+   "type": "EC55",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0e247-1796330972",
+   "kind": "arrival",
+   "time": 1796330972,
+   "last_seen": 1796331092,
+   "other": {
+    "code": "KPPO",
+    "name": "La Porte Municipal Airport",
+    "city": "La Porte",
+    "region": "IN",
+    "lat": 41.5725,
+    "lon": -86.7345
+   },
+   "other_time": 1796327142,
+   "other_src": "tracked",
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/23"
+  },
+  {
+   "airport": "KYIP",
    "hex": "ab30d9",
    "reg": "N82ZZ",
    "callsign": "N82ZZ",
@@ -33,32 +90,6 @@
    "kind": "arrival",
    "time": 1796330792,
    "last_seen": 1796330852
-  },
-  {
-   "airport": "KARB",
-   "hex": "a6de3c",
-   "reg": "N54115",
-   "callsign": "N54115",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a6de3c-1796330672",
-   "kind": "arrival",
-   "time": 1796330672,
-   "last_seen": 1796330912,
-   "other": {
-    "code": "KJXN",
-    "name": "Jackson County Airport/Reynolds Field",
-    "city": "Jackson",
-    "region": "MI",
-    "lat": 42.2605,
-    "lon": -84.463
-   },
-   "other_time": 1796329358,
-   "other_src": "tracked"
   },
   {
    "airport": "KYIP",
@@ -263,7 +294,16 @@
    "id": "KYIP-a779d1-1796328588",
    "kind": "departure",
    "time": 1796328588,
-   "last_seen": 1796328648
+   "last_seen": 1796328648,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796331032
   },
   {
    "airport": "KYIP",
@@ -296,7 +336,7 @@
    "id": "KYIP-a7c6d4-1796327880",
    "kind": "departure",
    "time": 1796327880,
-   "last_seen": 1796330912,
+   "last_seen": 1796330972,
    "local": true
   },
   {
@@ -339,7 +379,7 @@
    "id": "KARB-a5a038-1796327342",
    "kind": "arrival",
    "time": 1796327342,
-   "last_seen": 1796330912,
+   "last_seen": 1796331152,
    "local": true
   },
   {
@@ -422,7 +462,7 @@
    "id": "KARB-a91be1-1796326151",
    "kind": "departure",
    "time": 1796326878,
-   "last_seen": 1796330912,
+   "last_seen": 1796331152,
    "other": {
     "code": "KDTW",
     "name": "Detroit Metropolitan Wayne County Airport",
@@ -474,7 +514,17 @@
    "id": "KYIP-a77446-1796326393",
    "kind": "departure",
    "time": 1796326393,
-   "last_seen": 1796326453
+   "last_seen": 1796326453,
+   "other": {
+    "code": "KARB",
+    "name": "Ann Arbor Municipal Airport",
+    "city": "Ann Arbor",
+    "region": "MI",
+    "lat": 42.223,
+    "lon": -83.7456
+   },
+   "other_time": 1796329076,
+   "other_guess": true
   },
   {
    "airport": "KARB",
@@ -629,7 +679,12 @@
    "id": "KYIP-ac6025-1796324821",
    "kind": "departure",
    "time": 1796324821,
-   "last_seen": 1796324821
+   "last_seen": 1796324821,
+   "to_dir": "southwest",
+   "exit": {
+    "lat": 36.554,
+    "lon": -86.96
+   }
   },
   {
    "airport": "KARB",

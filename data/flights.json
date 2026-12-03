@@ -1,5 +1,5 @@
 {
- "updated": 1796338223,
+ "updated": 1796338523,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796337743",
+   "kind": "departure",
+   "time": 1796338523,
+   "last_seen": 1796338523
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ad2a42",
+   "reg": "N9475T",
+   "callsign": "N9475T",
+   "type": "PA38",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ad2a42-1796338283",
+   "kind": "departure",
+   "time": 1796338283,
+   "last_seen": 1796338403
+  },
   {
    "airport": "KYIP",
    "hex": "a21cb8",
@@ -81,22 +113,6 @@
    "kind": "departure",
    "time": 1796337863,
    "last_seen": 1796337983
-  },
-  {
-   "airport": "KARB",
-   "hex": "a5a038",
-   "reg": "N4614B",
-   "callsign": "N4614B",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a5a038-1796337743",
-   "kind": "ground",
-   "time": 1796337743,
-   "last_seen": 1796338163
   },
   {
    "airport": "KARB",
@@ -270,7 +286,7 @@
    "id": "KARB-a75757-1796334999",
    "kind": "departure",
    "time": 1796335663,
-   "last_seen": 1796338223,
+   "last_seen": 1796338523,
    "local": true
   },
   {

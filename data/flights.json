@@ -1,5 +1,5 @@
 {
- "updated": 1796265625,
+ "updated": 1796265925,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -298,7 +298,17 @@
    "id": "KYIP-a5affa-1796256981",
    "kind": "departure",
    "time": 1796256981,
-   "last_seen": 1796256981
+   "last_seen": 1796256981,
+   "other": {
+    "code": "KAEX",
+    "name": "Alexandria International Airport",
+    "city": "Alexandria",
+    "region": "LA",
+    "lat": 31.3258,
+    "lon": -92.5467
+   },
+   "other_time": 1796264965,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

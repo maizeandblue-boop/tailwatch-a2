@@ -1,5 +1,5 @@
 {
- "updated": 1796331392,
+ "updated": 1796331632,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -395,7 +395,7 @@
    "id": "KARB-a5a038-1796327342",
    "kind": "arrival",
    "time": 1796327342,
-   "last_seen": 1796331392,
+   "last_seen": 1796331632,
    "local": true
   },
   {
@@ -478,7 +478,7 @@
    "id": "KARB-a91be1-1796326151",
    "kind": "departure",
    "time": 1796326878,
-   "last_seen": 1796331392,
+   "last_seen": 1796331632,
    "other": {
     "code": "KDTW",
     "name": "Detroit Metropolitan Wayne County Airport",

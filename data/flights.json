@@ -1,5 +1,5 @@
 {
- "updated": 1796326393,
+ "updated": 1796326698,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -22,7 +22,7 @@
    "airport": "KYIP",
    "hex": "a77446",
    "reg": "N58HH",
-   "callsign": "",
+   "callsign": "N58HH",
    "type": "DV20",
    "desc": "",
    "owner": "",
@@ -32,7 +32,7 @@
    "id": "KYIP-a77446-1796326393",
    "kind": "departure",
    "time": 1796326393,
-   "last_seen": 1796326393
+   "last_seen": 1796326453
   },
   {
    "airport": "KARB",
@@ -48,7 +48,7 @@
    "id": "KARB-a1f528-1796326271",
    "kind": "arrival",
    "time": 1796326271,
-   "last_seen": 1796326393,
+   "last_seen": 1796326698,
    "other": {
     "code": "KAZO",
     "name": "Kalamazoo/Battle Creek International Airport",
@@ -74,7 +74,7 @@
    "id": "KARB-a6abf0-1796326151",
    "kind": "departure",
    "time": 1796326151,
-   "last_seen": 1796326393
+   "last_seen": 1796326698
   },
   {
    "airport": "KARB",
@@ -90,7 +90,7 @@
    "id": "KARB-a91be1-1796326151",
    "kind": "ground",
    "time": 1796326151,
-   "last_seen": 1796326393,
+   "last_seen": 1796326518,
    "other": {
     "code": "KDTW",
     "name": "Detroit Metropolitan Wayne County Airport",
@@ -132,7 +132,7 @@
    "id": "KARB-ab5b62-1796324701",
    "kind": "departure",
    "time": 1796325661,
-   "last_seen": 1796326393
+   "last_seen": 1796326638
   },
   {
    "airport": "KARB",
@@ -148,7 +148,7 @@
    "id": "KARB-a1f36d-1796325399",
    "kind": "arrival",
    "time": 1796325399,
-   "last_seen": 1796326393
+   "last_seen": 1796326698
   },
   {
    "airport": "KYIP",

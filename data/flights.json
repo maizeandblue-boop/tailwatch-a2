@@ -1,5 +1,5 @@
 {
- "updated": 1796304275,
+ "updated": 1796304575,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,48 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "aa352b",
+   "reg": "N757MP",
+   "callsign": "N757MP",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa352b-1796304395",
+   "kind": "ground",
+   "time": 1796304395,
+   "last_seen": 1796304575
+  },
+  {
+   "airport": "KARB",
+   "hex": "a055ab",
+   "reg": "N120WE",
+   "callsign": "N120WE",
+   "type": "C82T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a055ab-1796304335",
+   "kind": "arrival",
+   "time": 1796304335,
+   "last_seen": 1796304575,
+   "other": {
+    "code": "KLAN",
+    "name": "Capital Region International Airport",
+    "city": "Lansing",
+    "region": "MI",
+    "lat": 42.7776,
+    "lon": -84.5857
+   },
+   "other_time": 1796301451,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
    "hex": "a5a038",
    "reg": "N4614B",
    "callsign": "N4614B",
@@ -32,7 +74,7 @@
    "id": "KARB-a5a038-1796304032",
    "kind": "ground",
    "time": 1796304032,
-   "last_seen": 1796304275
+   "last_seen": 1796304395
   },
   {
    "airport": "KYIP",
@@ -49,32 +91,6 @@
    "kind": "departure",
    "time": 1796303401,
    "last_seen": 1796303401
-  },
-  {
-   "airport": "KYIP",
-   "hex": "a055ab",
-   "reg": "N120WE",
-   "callsign": "N120WE",
-   "type": "C82T",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KYIP-a055ab-1796303281",
-   "kind": "arrival",
-   "time": 1796303281,
-   "last_seen": 1796303606,
-   "other": {
-    "code": "KLAN",
-    "name": "Capital Region International Airport",
-    "city": "Lansing",
-    "region": "MI",
-    "lat": 42.7776,
-    "lon": -84.5857
-   },
-   "other_time": 1796301451,
-   "other_src": "tracked"
   },
   {
    "airport": "KARB",
@@ -158,7 +174,7 @@
    "id": "KYIP-~07be7725a8-1796301091",
    "kind": "departure",
    "time": 1796301091,
-   "last_seen": 1796304275,
+   "last_seen": 1796304575,
    "local": true
   },
   {

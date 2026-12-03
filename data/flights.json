@@ -1,5 +1,5 @@
 {
- "updated": 1796341066,
+ "updated": 1796341366,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "0d0b9a",
+   "reg": "XA-VCX",
+   "callsign": "VTM304",
+   "type": "CRJ2",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0b9a-1796341366",
+   "kind": "departure",
+   "time": 1796341366,
+   "last_seen": 1796341366
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ad1619",
+   "reg": "N942RM",
+   "callsign": "N942RM",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ad1619-1796341366",
+   "kind": "departure",
+   "time": 1796341366,
+   "last_seen": 1796341366
+  },
   {
    "airport": "KYIP",
    "hex": "a9d267",
@@ -58,7 +90,7 @@
    "id": "KYIP-~2607a52d48-1796339686",
    "kind": "departure",
    "time": 1796339686,
-   "last_seen": 1796341066
+   "last_seen": 1796341126
   },
   {
    "airport": "KYIP",
@@ -90,7 +122,16 @@
    "id": "KARB-a5a038-1796337743",
    "kind": "departure",
    "time": 1796338523,
-   "last_seen": 1796338703
+   "last_seen": 1796338703,
+   "other": {
+    "code": "KFDY",
+    "name": "Findlay Airport",
+    "city": "Findlay",
+    "region": "OH",
+    "lat": 41.0135,
+    "lon": -83.6687
+   },
+   "other_time": 1796341306
   },
   {
    "airport": "KYIP",

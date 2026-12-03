@@ -1,5 +1,5 @@
 {
- "updated": 1796336023,
+ "updated": 1796336303,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -48,7 +48,7 @@
    "id": "KYIP-~2b4d96-1796336023",
    "kind": "arrival",
    "time": 1796336023,
-   "last_seen": 1796336023
+   "last_seen": 1796336063
   },
   {
    "airport": "KYIP",
@@ -64,7 +64,7 @@
    "id": "KYIP-a05bda-1796336023",
    "kind": "arrival",
    "time": 1796336023,
-   "last_seen": 1796336023
+   "last_seen": 1796336123
   },
   {
    "airport": "KARB",
@@ -96,7 +96,7 @@
    "id": "KYIP-a744f0-1796335543",
    "kind": "arrival",
    "time": 1796335543,
-   "last_seen": 1796336023
+   "last_seen": 1796336303
   },
   {
    "airport": "KYIP",
@@ -154,7 +154,7 @@
    "id": "KYIP-a00db6-1796334939",
    "kind": "departure",
    "time": 1796334939,
-   "last_seen": 1796334999
+   "last_seen": 1796336303
   },
   {
    "airport": "KYIP",
@@ -186,7 +186,7 @@
    "id": "KYIP-a779d1-1796334517",
    "kind": "arrival",
    "time": 1796334517,
-   "last_seen": 1796336023,
+   "last_seen": 1796336303,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -228,7 +228,7 @@
    "id": "KYIP-a1f1b0-1796334217",
    "kind": "departure",
    "time": 1796334217,
-   "last_seen": 1796336023,
+   "last_seen": 1796336303,
    "local": true
   },
   {
@@ -245,7 +245,7 @@
    "id": "KYIP-ad1619-1796334037",
    "kind": "departure",
    "time": 1796334037,
-   "last_seen": 1796336023,
+   "last_seen": 1796336303,
    "local": true
   },
   {
@@ -279,7 +279,8 @@
    "id": "KYIP-ab5884-1796333917",
    "kind": "departure",
    "time": 1796333917,
-   "last_seen": 1796334097
+   "last_seen": 1796336303,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -311,7 +312,7 @@
    "id": "KYIP-ac6d56-1796333797",
    "kind": "departure",
    "time": 1796333797,
-   "last_seen": 1796336023,
+   "last_seen": 1796336303,
    "local": true
   },
   {
@@ -344,7 +345,8 @@
    "id": "KARB-a6abf0-1796333495",
    "kind": "departure",
    "time": 1796333495,
-   "last_seen": 1796333617
+   "last_seen": 1796336303,
+   "local": true
   },
   {
    "airport": "KYIP",

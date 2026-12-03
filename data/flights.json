@@ -1,5 +1,5 @@
 {
- "updated": 1796302726,
+ "updated": 1796302968,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,58 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "aa13ff",
+   "reg": "N749AF",
+   "callsign": "CNS33",
+   "type": "PC12",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-aa13ff-1796302848",
+   "kind": "arrival",
+   "time": 1796302848,
+   "last_seen": 1796302848,
+   "other": {
+    "code": "KCMH",
+    "name": "John Glenn Columbus International Airport",
+    "city": "Columbus",
+    "region": "OH",
+    "lat": 39.998,
+    "lon": -82.8919
+   },
+   "other_time": 1796300049,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ab5884",
+   "reg": "N830BS",
+   "callsign": "N830BS",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab5884-1796302788",
+   "kind": "arrival",
+   "time": 1796302788,
+   "last_seen": 1796302968,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796301819,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "0d0c1c",
@@ -48,7 +100,8 @@
    "id": "KYIP-~07be7725a8-1796301091",
    "kind": "departure",
    "time": 1796301091,
-   "last_seen": 1796302726
+   "last_seen": 1796302968,
+   "local": true
   },
   {
    "airport": "KYIP",

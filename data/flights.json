@@ -1,5 +1,5 @@
 {
- "updated": 1796341666,
+ "updated": 1796341966,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,48 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a9d267",
+   "reg": "N7319T",
+   "callsign": "N7319T",
+   "type": "C82R",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a9d267-1796341726",
+   "kind": "departure",
+   "time": 1796341726,
+   "last_seen": 1796341726
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~3451327350",
+   "reg": "",
+   "callsign": "",
+   "type": "H25B",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~3451327350-1796341726",
+   "kind": "arrival",
+   "time": 1796341726,
+   "last_seen": 1796341966,
+   "other": {
+    "code": "KTMB",
+    "name": "Miami Executive Airport",
+    "city": "Miami",
+    "region": "FL",
+    "lat": 25.6479,
+    "lon": -80.4328
+   },
+   "other_time": 1796332200,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "~2b53e0",
@@ -64,7 +106,7 @@
    "id": "KYIP-ad1619-1796341366",
    "kind": "departure",
    "time": 1796341366,
-   "last_seen": 1796341666
+   "last_seen": 1796341966
   },
   {
    "airport": "KYIP",
@@ -106,7 +148,7 @@
    "id": "KYIP-~2607a52d48-1796339686",
    "kind": "departure",
    "time": 1796339686,
-   "last_seen": 1796341666,
+   "last_seen": 1796341846,
    "local": true
   },
   {
@@ -196,7 +238,17 @@
    "id": "KYIP-a50350-1796338103",
    "kind": "departure",
    "time": 1796338103,
-   "last_seen": 1796338103
+   "last_seen": 1796338103,
+   "other": {
+    "code": "KPWK",
+    "name": "Chicago Executive Airport",
+    "city": "Chicago/Prospect Heights/Wheeling",
+    "region": "IL",
+    "lat": 42.1142,
+    "lon": -87.9015
+   },
+   "other_time": 1796340586,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

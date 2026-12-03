@@ -1,5 +1,5 @@
 {
- "updated": 1796280753,
+ "updated": 1796281053,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,22 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a0e247",
+   "reg": "N156UM",
+   "callsign": "N156UM",
+   "type": "EC55",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0e247-1796280993",
+   "kind": "departure",
+   "time": 1796281053,
+   "last_seen": 1796281053
+  },
   {
    "airport": "KYIP",
    "hex": "ad2a42",

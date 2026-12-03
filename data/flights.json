@@ -1,5 +1,5 @@
 {
- "updated": 1796300911,
+ "updated": 1796301211,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,22 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "~07be7725a8",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~07be7725a8-1796301091",
+   "kind": "departure",
+   "time": 1796301091,
+   "last_seen": 1796301211
+  },
   {
    "airport": "KYIP",
    "hex": "ab5884",
@@ -57,7 +73,8 @@
    "id": "KYIP-ad1619-1796298729",
    "kind": "departure",
    "time": 1796298729,
-   "last_seen": 1796298849
+   "last_seen": 1796301211,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -73,7 +90,16 @@
    "id": "KYIP-~9cdea6affc-1796297169",
    "kind": "departure",
    "time": 1796297169,
-   "last_seen": 1796297169
+   "last_seen": 1796297169,
+   "other": {
+    "code": "KPHL",
+    "name": "Philadelphia International Airport",
+    "city": "Philadelphia",
+    "region": "PA",
+    "lat": 39.8719,
+    "lon": -75.2411
+   },
+   "other_time": 1796300971
   },
   {
    "airport": "KARB",

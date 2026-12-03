@@ -1,5 +1,5 @@
 {
- "updated": 1796337083,
+ "updated": 1796337323,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a39544-1796336963",
    "kind": "arrival",
    "time": 1796336963,
-   "last_seen": 1796337083,
+   "last_seen": 1796337143,
    "other": {
     "code": "KPWK",
     "name": "Chicago Executive Airport",
@@ -84,7 +84,7 @@
    "id": "KYIP-a56b90-1796336723",
    "kind": "arrival",
    "time": 1796336723,
-   "last_seen": 1796337083,
+   "last_seen": 1796337323,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -174,7 +174,7 @@
    "id": "KARB-a75757-1796334999",
    "kind": "departure",
    "time": 1796335663,
-   "last_seen": 1796337083
+   "last_seen": 1796337323
   },
   {
    "airport": "KYIP",
@@ -190,7 +190,7 @@
    "id": "KYIP-a744f0-1796335543",
    "kind": "arrival",
    "time": 1796335543,
-   "last_seen": 1796337083
+   "last_seen": 1796337323
   },
   {
    "airport": "KYIP",
@@ -264,7 +264,8 @@
    "id": "KYIP-a95320-1796334879",
    "kind": "departure",
    "time": 1796334879,
-   "last_seen": 1796334999
+   "last_seen": 1796337323,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -280,7 +281,7 @@
    "id": "KYIP-a779d1-1796334517",
    "kind": "arrival",
    "time": 1796334517,
-   "last_seen": 1796337083,
+   "last_seen": 1796337143,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -339,7 +340,7 @@
    "id": "KYIP-ad1619-1796334037",
    "kind": "departure",
    "time": 1796334037,
-   "last_seen": 1796336963,
+   "last_seen": 1796337323,
    "local": true
   },
   {
@@ -407,7 +408,7 @@
    "id": "KYIP-ac6d56-1796333797",
    "kind": "departure",
    "time": 1796333797,
-   "last_seen": 1796337083,
+   "last_seen": 1796337143,
    "local": true
   },
   {
@@ -591,7 +592,12 @@
    "id": "KYIP-a01f1e-1796331212",
    "kind": "departure",
    "time": 1796331212,
-   "last_seen": 1796331212
+   "last_seen": 1796331212,
+   "to_dir": "south",
+   "exit": {
+    "lat": 37.807,
+    "lon": -83.04
+   }
   },
   {
    "airport": "KYIP",

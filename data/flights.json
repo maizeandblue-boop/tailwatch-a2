@@ -1,5 +1,5 @@
 {
- "updated": 1796315755,
+ "updated": 1796316221,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,65 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a3a2c2",
+   "reg": "N333UM",
+   "callsign": "N333UM",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3a2c2-1796315981",
+   "kind": "departure",
+   "time": 1796316041,
+   "last_seen": 1796316221
+  },
+  {
+   "airport": "KARB",
+   "hex": "a08181",
+   "reg": "N13115",
+   "callsign": "N13115",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a08181-1796316041",
+   "kind": "arrival",
+   "time": 1796316041,
+   "last_seen": 1796316221,
+   "local": true
+  },
+  {
+   "airport": "KARB",
+   "hex": "a636aa",
+   "reg": "N5QP",
+   "callsign": "N5QP",
+   "type": "B06",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a636aa-1796315981",
+   "kind": "arrival",
+   "time": 1796315981,
+   "last_seen": 1796316221,
+   "other": {
+    "code": "KVLL",
+    "name": "Oakland Troy Airport",
+    "city": "Troy",
+    "region": "MI",
+    "lat": 42.5429,
+    "lon": -83.1779
+   },
+   "other_time": 1796314375,
+   "other_src": "tracked"
+  },
+  {
    "airport": "KYIP",
    "hex": "a06094",
    "reg": "N123TV",
@@ -32,7 +91,7 @@
    "id": "KYIP-a06094-1796315755",
    "kind": "arrival",
    "time": 1796315755,
-   "last_seen": 1796315755,
+   "last_seen": 1796315981,
    "local": true
   },
   {
@@ -49,7 +108,7 @@
    "id": "KARB-a19dd0-1796315602",
    "kind": "ground",
    "time": 1796315602,
-   "last_seen": 1796315755
+   "last_seen": 1796316161
   },
   {
    "airport": "KARB",
@@ -65,7 +124,7 @@
    "id": "KARB-a6abf0-1796315177",
    "kind": "arrival",
    "time": 1796315177,
-   "last_seen": 1796315448,
+   "last_seen": 1796316161,
    "local": true
   },
   {
@@ -252,7 +311,8 @@
    "id": "KARB-a08181-1796311536",
    "kind": "departure",
    "time": 1796312771,
-   "last_seen": 1796312891
+   "last_seen": 1796312891,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -268,7 +328,7 @@
    "id": "KYIP-a744f0-1796312490",
    "kind": "departure",
    "time": 1796312490,
-   "last_seen": 1796315674,
+   "last_seen": 1796315981,
    "local": true
   },
   {
@@ -302,7 +362,7 @@
    "id": "KYIP-ab5884-1796312299",
    "kind": "departure",
    "time": 1796312299,
-   "last_seen": 1796315755,
+   "last_seen": 1796316041,
    "local": true
   },
   {
@@ -951,7 +1011,16 @@
    "exit": {
     "lat": 38.653,
     "lon": -86.645
-   }
+   },
+   "other": {
+    "code": "KLIT",
+    "name": "Bill & Hillary Clinton National Airport/Adams Field",
+    "city": "Little Rock",
+    "region": "AR",
+    "lat": 34.7292,
+    "lon": -92.2236
+   },
+   "other_time": 1796316221
   },
   {
    "airport": "KARB",

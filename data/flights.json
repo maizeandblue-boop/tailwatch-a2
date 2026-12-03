@@ -1,5 +1,5 @@
 {
- "updated": 1796320192,
+ "updated": 1796320462,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,64 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a6d88d",
+   "reg": "N540GL",
+   "callsign": "N540GL",
+   "type": "GLAS",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6d88d-1796320312",
+   "kind": "arrival",
+   "time": 1796320312,
+   "last_seen": 1796320462
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a4c0a3",
+   "reg": "N405QS",
+   "callsign": "EJA405",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4c0a3-1796320312",
+   "kind": "arrival",
+   "time": 1796320312,
+   "last_seen": 1796320381,
+   "other": {
+    "code": "CYYZ",
+    "name": "Toronto Pearson International Airport",
+    "city": "Toronto",
+    "region": "ON",
+    "lat": 43.6759,
+    "lon": -79.6294
+   },
+   "other_time": 1796317461,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
+   "hex": "ab5b62",
+   "reg": "N8305A",
+   "callsign": "N8305A",
+   "type": "RV12",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab5b62-1796320252",
+   "kind": "ground",
+   "time": 1796320252,
+   "last_seen": 1796320462
+  },
+  {
+   "airport": "KARB",
    "hex": "a6803b",
    "reg": "N518MA",
    "callsign": "N518MA",
@@ -32,7 +90,7 @@
    "id": "KARB-a6803b-1796320132",
    "kind": "arrival",
    "time": 1796320132,
-   "last_seen": 1796320192,
+   "last_seen": 1796320462,
    "local": true
   },
   {
@@ -187,7 +245,7 @@
    "id": "KARB-aa352b-1796319208",
    "kind": "ground",
    "time": 1796319208,
-   "last_seen": 1796320192
+   "last_seen": 1796320462
   },
   {
    "airport": "KYIP",
@@ -425,7 +483,7 @@
    "id": "KYIP-a1f1b0-1796317593",
    "kind": "departure",
    "time": 1796317593,
-   "last_seen": 1796320192,
+   "last_seen": 1796320252,
    "local": true
   },
   {
@@ -515,7 +573,7 @@
    "id": "KARB-a19dd0-1796315602",
    "kind": "departure",
    "time": 1796316481,
-   "last_seen": 1796320192,
+   "last_seen": 1796320462,
    "local": true
   },
   {

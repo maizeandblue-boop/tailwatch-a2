@@ -1,5 +1,5 @@
 {
- "updated": 1796329882,
+ "updated": 1796330040,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,8 @@
    "id": "KYIP-~07be7725a8-1796329882",
    "kind": "arrival",
    "time": 1796329882,
-   "last_seen": 1796329882
+   "last_seen": 1796330040,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -74,7 +75,7 @@
    "id": "KARB-a3a2c2-1796329196",
    "kind": "departure",
    "time": 1796329785,
-   "last_seen": 1796329882
+   "last_seen": 1796329942
   },
   {
    "airport": "KARB",
@@ -90,7 +91,7 @@
    "id": "KARB-ab5b62-1796329725",
    "kind": "arrival",
    "time": 1796329725,
-   "last_seen": 1796329882,
+   "last_seen": 1796330040,
    "local": true
   },
   {
@@ -123,7 +124,7 @@
    "id": "KARB-a19dd0-1796329605",
    "kind": "ground",
    "time": 1796329605,
-   "last_seen": 1796329882
+   "last_seen": 1796330040
   },
   {
    "airport": "KYIP",
@@ -139,7 +140,7 @@
    "id": "KYIP-a744f0-1796329545",
    "kind": "departure",
    "time": 1796329545,
-   "last_seen": 1796329882
+   "last_seen": 1796330040
   },
   {
    "airport": "KYIP",
@@ -155,7 +156,7 @@
    "id": "KYIP-a77446-1796329418",
    "kind": "arrival",
    "time": 1796329418,
-   "last_seen": 1796329882,
+   "last_seen": 1796330040,
    "local": true
   },
   {
@@ -188,7 +189,8 @@
    "id": "KYIP-a9eb01-1796328181",
    "kind": "departure",
    "time": 1796328181,
-   "last_seen": 1796329882
+   "last_seen": 1796330040,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -246,7 +248,7 @@
    "id": "KARB-a5a038-1796327342",
    "kind": "arrival",
    "time": 1796327342,
-   "last_seen": 1796329882,
+   "last_seen": 1796329942,
    "local": true
   },
   {
@@ -296,7 +298,7 @@
    "id": "KYIP-ac6d56-1796327062",
    "kind": "departure",
    "time": 1796327062,
-   "last_seen": 1796329882,
+   "last_seen": 1796330040,
    "local": true
   },
   {
@@ -329,7 +331,7 @@
    "id": "KARB-a91be1-1796326151",
    "kind": "departure",
    "time": 1796326878,
-   "last_seen": 1796329882,
+   "last_seen": 1796330040,
    "other": {
     "code": "KDTW",
     "name": "Detroit Metropolitan Wayne County Airport",

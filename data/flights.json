@@ -1,5 +1,5 @@
 {
- "updated": 1796325601,
+ "updated": 1796325901,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,38 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a744f0",
+   "reg": "N568DC",
+   "callsign": "N568DC",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a744f0-1796325901",
+   "kind": "departure",
+   "time": 1796325901,
+   "last_seen": 1796325901
+  },
+  {
+   "airport": "KARB",
+   "hex": "ab5b62",
+   "reg": "N8305A",
+   "callsign": "N8305A",
+   "type": "RV12",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab5b62-1796324701",
+   "kind": "departure",
+   "time": 1796325661,
+   "last_seen": 1796325901
+  },
+  {
    "airport": "KARB",
    "hex": "a1f36d",
    "reg": "N22487",
@@ -32,7 +64,7 @@
    "id": "KARB-a1f36d-1796325399",
    "kind": "arrival",
    "time": 1796325399,
-   "last_seen": 1796325601
+   "last_seen": 1796325901
   },
   {
    "airport": "KYIP",
@@ -130,22 +162,6 @@
    "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/22"
   },
   {
-   "airport": "KARB",
-   "hex": "ab5b62",
-   "reg": "N8305A",
-   "callsign": "N8305A",
-   "type": "RV12",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-ab5b62-1796324701",
-   "kind": "ground",
-   "time": 1796324701,
-   "last_seen": 1796325153
-  },
-  {
    "airport": "KYIP",
    "hex": "~2b7c4d",
    "reg": "",
@@ -175,7 +191,7 @@
    "id": "KARB-aae39d-1796324419",
    "kind": "arrival",
    "time": 1796324419,
-   "last_seen": 1796325601
+   "last_seen": 1796325841
   },
   {
    "airport": "KYIP",

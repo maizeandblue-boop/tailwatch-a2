@@ -1,5 +1,5 @@
 {
- "updated": 1796262670,
+ "updated": 1796262970,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -48,7 +48,7 @@
    "id": "KYIP-aa3446-1796262310",
    "kind": "ground",
    "time": 1796262310,
-   "last_seen": 1796262670
+   "last_seen": 1796262970
   },
   {
    "airport": "KYIP",
@@ -1679,7 +1679,22 @@
    "exit": {
     "lat": 41.926,
     "lon": -94.515
-   }
+   },
+   "other": {
+    "code": "KVIS",
+    "name": "Visalia Municipal Airport",
+    "city": "Visalia",
+    "region": "CA",
+    "lat": 36.3187,
+    "lon": -119.393
+   },
+   "other_time": 1796261830,
+   "other_guess": true,
+   "watch": {
+    "key": "CA",
+    "state": "California"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/18"
   },
   {
    "airport": "KYIP",

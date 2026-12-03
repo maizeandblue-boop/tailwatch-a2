@@ -1,5 +1,5 @@
 {
- "updated": 1796326940,
+ "updated": 1796327062,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,38 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "ac6d56",
+   "reg": "N90FF",
+   "callsign": "N90FF",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ac6d56-1796327062",
+   "kind": "departure",
+   "time": 1796327062,
+   "last_seen": 1796327062
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ab30d9",
+   "reg": "N82ZZ",
+   "callsign": "N82ZZ",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab30d9-1796327002",
+   "kind": "departure",
+   "time": 1796327002,
+   "last_seen": 1796327062
+  },
+  {
    "airport": "KARB",
    "hex": "a91be1",
    "reg": "N6860H",
@@ -32,7 +64,7 @@
    "id": "KARB-a91be1-1796326151",
    "kind": "departure",
    "time": 1796326878,
-   "last_seen": 1796326940,
+   "last_seen": 1796327002,
    "other": {
     "code": "KDTW",
     "name": "Detroit Metropolitan Wayne County Airport",
@@ -58,7 +90,7 @@
    "id": "KARB-a701ec-1796326878",
    "kind": "arrival",
    "time": 1796326878,
-   "last_seen": 1796326940,
+   "last_seen": 1796327062,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -126,7 +158,7 @@
    "id": "KARB-a6abf0-1796326151",
    "kind": "departure",
    "time": 1796326151,
-   "last_seen": 1796326940
+   "last_seen": 1796327062
   },
   {
    "airport": "KYIP",
@@ -174,7 +206,7 @@
    "id": "KARB-a1f36d-1796325399",
    "kind": "arrival",
    "time": 1796325399,
-   "last_seen": 1796326940
+   "last_seen": 1796327062
   },
   {
    "airport": "KYIP",

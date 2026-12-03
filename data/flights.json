@@ -1,5 +1,5 @@
 {
- "updated": 1796288444,
+ "updated": 1796288744,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,22 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "0d0b30",
+   "reg": "XA-VCB",
+   "callsign": "VTM293",
+   "type": "MD83",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0b30-1796288684",
+   "kind": "arrival",
+   "time": 1796288684,
+   "last_seen": 1796288744
+  },
+  {
+   "airport": "KYIP",
    "hex": "0d0b9a",
    "reg": "XA-VCX",
    "callsign": "VTM304",
@@ -32,7 +48,7 @@
    "id": "KYIP-0d0b9a-1796288444",
    "kind": "arrival",
    "time": 1796288444,
-   "last_seen": 1796288444,
+   "last_seen": 1796288624,
    "other": {
     "code": "KLRD",
     "name": "Laredo International Airport",

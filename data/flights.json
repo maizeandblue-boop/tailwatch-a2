@@ -1,5 +1,5 @@
 {
- "updated": 1796319504,
+ "updated": 1796319885,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,54 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a06094",
+   "reg": "N123TV",
+   "callsign": "N123TV",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a06094-1796319885",
+   "kind": "departure",
+   "time": 1796319885,
+   "last_seen": 1796319885
+  },
+  {
+   "airport": "KARB",
+   "hex": "aae39d",
+   "reg": "N800TY",
+   "callsign": "N800TY",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aae39d-1796319618",
+   "kind": "arrival",
+   "time": 1796319618,
+   "last_seen": 1796319885
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a3576b",
+   "reg": "N314TW",
+   "callsign": "AJI99",
+   "type": "FA20",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a3576b-1796319618",
+   "kind": "ground",
+   "time": 1796319618,
+   "last_seen": 1796319885
+  },
   {
    "airport": "KYIP",
    "hex": "a7c6d4",
@@ -80,7 +128,7 @@
    "id": "KARB-ad69c8-1796319208",
    "kind": "arrival",
    "time": 1796319208,
-   "last_seen": 1796319504,
+   "last_seen": 1796319751,
    "other": {
     "code": "KOEB",
     "name": "Branch County Memorial Airport",
@@ -106,7 +154,7 @@
    "id": "KARB-aa352b-1796319208",
    "kind": "ground",
    "time": 1796319208,
-   "last_seen": 1796319268
+   "last_seen": 1796319885
   },
   {
    "airport": "KYIP",
@@ -328,7 +376,7 @@
    "id": "KYIP-a1f36d-1796317773",
    "kind": "arrival",
    "time": 1796317773,
-   "last_seen": 1796319504
+   "last_seen": 1796319885
   },
   {
    "airport": "KYIP",
@@ -424,7 +472,7 @@
    "id": "KARB-a19dd0-1796315602",
    "kind": "departure",
    "time": 1796316481,
-   "last_seen": 1796319504,
+   "last_seen": 1796319885,
    "local": true
   },
   {

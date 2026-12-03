@@ -1,5 +1,5 @@
 {
- "updated": 1796321512,
+ "updated": 1796321787,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -30,9 +30,25 @@
    "hidden": false,
    "pia": false,
    "id": "KARB-a65f5e-1796321218",
+   "kind": "departure",
+   "time": 1796321787,
+   "last_seen": 1796321787
+  },
+  {
+   "airport": "KARB",
+   "hex": "a83bab",
+   "reg": "N63CX",
+   "callsign": "N63CX",
+   "type": "C414",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a83bab-1796321639",
    "kind": "ground",
-   "time": 1796321218,
-   "last_seen": 1796321512
+   "time": 1796321639,
+   "last_seen": 1796321787
   },
   {
    "airport": "KYIP",
@@ -64,7 +80,7 @@
    "id": "KARB-aa352b-1796319208",
    "kind": "departure",
    "time": 1796320542,
-   "last_seen": 1796321512
+   "last_seen": 1796321639
   },
   {
    "airport": "KYIP",
@@ -138,7 +154,7 @@
    "id": "KARB-ab5b62-1796320252",
    "kind": "ground",
    "time": 1796320252,
-   "last_seen": 1796321512
+   "last_seen": 1796321787
   },
   {
    "airport": "KARB",
@@ -187,7 +203,8 @@
    "id": "KYIP-a06094-1796319885",
    "kind": "departure",
    "time": 1796319885,
-   "last_seen": 1796320024
+   "last_seen": 1796321787,
+   "local": true
   },
   {
    "airport": "KARB",
@@ -235,7 +252,7 @@
    "id": "KYIP-a7c6d4-1796319504",
    "kind": "departure",
    "time": 1796319504,
-   "last_seen": 1796321512,
+   "last_seen": 1796321787,
    "local": true
   },
   {
@@ -268,7 +285,7 @@
    "id": "KYIP-a6803b-1796319444",
    "kind": "departure",
    "time": 1796319444,
-   "last_seen": 1796321512,
+   "last_seen": 1796321639,
    "local": true
   },
   {
@@ -311,7 +328,7 @@
    "id": "KYIP-a744f0-1796318848",
    "kind": "arrival",
    "time": 1796318848,
-   "last_seen": 1796319088,
+   "last_seen": 1796321787,
    "local": true
   },
   {
@@ -623,7 +640,7 @@
    "id": "KARB-a19dd0-1796315602",
    "kind": "departure",
    "time": 1796316481,
-   "last_seen": 1796321512,
+   "last_seen": 1796321787,
    "local": true
   },
   {

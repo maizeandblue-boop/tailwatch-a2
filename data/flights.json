@@ -1,5 +1,5 @@
 {
- "updated": 1796263510,
+ "updated": 1796263810,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,22 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "0d0c1c",
+   "reg": "XA-VDR",
+   "callsign": "VTM122",
+   "type": "MD83",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0c1c-1796263630",
+   "kind": "arrival",
+   "time": 1796263630,
+   "last_seen": 1796263750
+  },
+  {
    "airport": "KARB",
    "hex": "aa3bcd",
    "reg": "N759DK",
@@ -32,7 +48,7 @@
    "id": "KARB-aa3bcd-1796263330",
    "kind": "arrival",
    "time": 1796263330,
-   "last_seen": 1796263510,
+   "last_seen": 1796263810,
    "other": {
     "code": "KADG",
     "name": "Lenawee County Airport",
@@ -74,7 +90,7 @@
    "id": "KYIP-aa3446-1796262310",
    "kind": "ground",
    "time": 1796262310,
-   "last_seen": 1796263510
+   "last_seen": 1796263810
   },
   {
    "airport": "KYIP",
@@ -106,7 +122,16 @@
    "id": "KYIP-ad1619-1796261590",
    "kind": "departure",
    "time": 1796261590,
-   "last_seen": 1796261710
+   "last_seen": 1796261710,
+   "other": {
+    "code": "KJYM",
+    "name": "Hillsdale Municipal Airport",
+    "city": "Hillsdale",
+    "region": "MI",
+    "lat": 41.9213,
+    "lon": -84.5858
+   },
+   "other_time": 1796263690
   },
   {
    "airport": "KYIP",

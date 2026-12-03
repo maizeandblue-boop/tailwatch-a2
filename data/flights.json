@@ -1,5 +1,5 @@
 {
- "updated": 1796327940,
+ "updated": 1796328270,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,22 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a9eb01",
+   "reg": "N738YZ",
+   "callsign": "N738YZ",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a9eb01-1796328181",
+   "kind": "departure",
+   "time": 1796328181,
+   "last_seen": 1796328270
+  },
   {
    "airport": "KYIP",
    "hex": "a7c6d4",
@@ -48,7 +64,7 @@
    "id": "KARB-ad6d6e-1796327700",
    "kind": "arrival",
    "time": 1796327700,
-   "last_seen": 1796327940,
+   "last_seen": 1796328181,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -91,7 +107,7 @@
    "id": "KYIP-a95320-1796327222",
    "kind": "arrival",
    "time": 1796327222,
-   "last_seen": 1796327940
+   "last_seen": 1796328270
   },
   {
    "airport": "KARB",
@@ -909,7 +925,16 @@
    "id": "KYIP-0d0d7f-1796319504",
    "kind": "departure",
    "time": 1796319504,
-   "last_seen": 1796319504
+   "last_seen": 1796319504,
+   "other": {
+    "code": "KSHV",
+    "name": "Shreveport Regional Airport",
+    "city": "Shreveport",
+    "region": "LA",
+    "lat": 32.4447,
+    "lon": -93.8267
+   },
+   "other_time": 1796328181
   },
   {
    "airport": "KYIP",

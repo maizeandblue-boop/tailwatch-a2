@@ -1,5 +1,5 @@
 {
- "updated": 1796260612,
+ "updated": 1796260912,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-ab5884-1796260612",
    "kind": "arrival",
    "time": 1796260612,
-   "last_seen": 1796260612,
+   "last_seen": 1796260792,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -409,7 +409,22 @@
    "id": "KYIP-a9bba9-1796254807",
    "kind": "departure",
    "time": 1796254807,
-   "last_seen": 1796254867
+   "last_seen": 1796254867,
+   "other": {
+    "code": "KHUA",
+    "name": "Redstone Army Air Field",
+    "city": "Redstone Arsnl Huntsville",
+    "region": "AL",
+    "lat": 34.6787,
+    "lon": -86.6848
+   },
+   "other_time": 1796259712,
+   "other_guess": true,
+   "watch": {
+    "key": "AL",
+    "state": "Alabama"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/17"
   },
   {
    "airport": "KYIP",

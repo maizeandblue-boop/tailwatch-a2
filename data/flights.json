@@ -1,5 +1,5 @@
 {
- "updated": 1796311069,
+ "updated": 1796311249,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,48 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a0cbd2",
+   "reg": "N150SU",
+   "callsign": "OSU15",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0cbd2-1796311249",
+   "kind": "arrival",
+   "time": 1796311249,
+   "last_seen": 1796311249,
+   "other": {
+    "code": "KOSU",
+    "name": "The Ohio State University Airport - Don Scott Field",
+    "city": "Columbus",
+    "region": "OH",
+    "lat": 40.0798,
+    "lon": -83.073
+   },
+   "other_time": 1796304455,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a4fbb4",
+   "reg": "N420AW",
+   "callsign": "AWI7533",
+   "type": "CRJ2",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4fbb4-1796311249",
+   "kind": "arrival",
+   "time": 1796311249,
+   "last_seen": 1796311249
+  },
+  {
+   "airport": "KARB",
    "hex": "a65f5e",
    "reg": "N51CX",
    "callsign": "N51CX",
@@ -32,7 +74,7 @@
    "id": "KARB-a65f5e-1796311069",
    "kind": "arrival",
    "time": 1796311069,
-   "last_seen": 1796311069
+   "last_seen": 1796311249
   },
   {
    "airport": "KARB",
@@ -48,33 +90,7 @@
    "id": "KARB-aae39d-1796310815",
    "kind": "arrival",
    "time": 1796310815,
-   "last_seen": 1796310959
-  },
-  {
-   "airport": "KYIP",
-   "hex": "a0cbd2",
-   "reg": "N150SU",
-   "callsign": "OSU15",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KYIP-a0cbd2-1796310815",
-   "kind": "arrival",
-   "time": 1796310815,
-   "last_seen": 1796310815,
-   "other": {
-    "code": "KOSU",
-    "name": "The Ohio State University Airport - Don Scott Field",
-    "city": "Columbus",
-    "region": "OH",
-    "lat": 40.0798,
-    "lon": -83.073
-   },
-   "other_time": 1796304455,
-   "other_src": "tracked"
+   "last_seen": 1796311249
   },
   {
    "airport": "KARB",
@@ -106,7 +122,7 @@
    "id": "KYIP-a1f1b0-1796310104",
    "kind": "arrival",
    "time": 1796310104,
-   "last_seen": 1796311069
+   "last_seen": 1796311249
   },
   {
    "airport": "KYIP",
@@ -188,7 +204,7 @@
    "id": "KYIP-~4379d959a4-1796309160",
    "kind": "departure",
    "time": 1796309160,
-   "last_seen": 1796311069,
+   "last_seen": 1796311249,
    "local": true
   },
   {
@@ -297,7 +313,7 @@
    "id": "KYIP-a5310d-1796306671",
    "kind": "departure",
    "time": 1796306671,
-   "last_seen": 1796311069,
+   "last_seen": 1796311249,
    "local": true
   },
   {

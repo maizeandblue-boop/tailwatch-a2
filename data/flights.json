@@ -1,5 +1,5 @@
 {
- "updated": 1796326151,
+ "updated": 1796326393,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,10 +16,50 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "track a3576b: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a77446",
+   "reg": "N58HH",
+   "callsign": "",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a77446-1796326393",
+   "kind": "departure",
+   "time": 1796326393,
+   "last_seen": 1796326393
+  },
+  {
+   "airport": "KARB",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1f528-1796326271",
+   "kind": "arrival",
+   "time": 1796326271,
+   "last_seen": 1796326393,
+   "other": {
+    "code": "KAZO",
+    "name": "Kalamazoo/Battle Creek International Airport",
+    "city": "Kalamazoo",
+    "region": "MI",
+    "lat": 42.2321,
+    "lon": -85.5496
+   },
+   "other_time": 1796324179,
+   "other_src": "tracked"
+  },
   {
    "airport": "KARB",
    "hex": "a6abf0",
@@ -34,7 +74,7 @@
    "id": "KARB-a6abf0-1796326151",
    "kind": "departure",
    "time": 1796326151,
-   "last_seen": 1796326151
+   "last_seen": 1796326393
   },
   {
    "airport": "KARB",
@@ -50,7 +90,7 @@
    "id": "KARB-a91be1-1796326151",
    "kind": "ground",
    "time": 1796326151,
-   "last_seen": 1796326151,
+   "last_seen": 1796326393,
    "other": {
     "code": "KDTW",
     "name": "Detroit Metropolitan Wayne County Airport",
@@ -92,7 +132,7 @@
    "id": "KARB-ab5b62-1796324701",
    "kind": "departure",
    "time": 1796325661,
-   "last_seen": 1796326151
+   "last_seen": 1796326393
   },
   {
    "airport": "KARB",
@@ -108,7 +148,7 @@
    "id": "KARB-a1f36d-1796325399",
    "kind": "arrival",
    "time": 1796325399,
-   "last_seen": 1796326151
+   "last_seen": 1796326393
   },
   {
    "airport": "KYIP",

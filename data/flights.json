@@ -1,5 +1,5 @@
 {
- "updated": 1796324701,
+ "updated": 1796325003,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,36 +19,36 @@
  "errors": [],
  "events": [
   {
-   "airport": "KARB",
-   "hex": "ab5b62",
-   "reg": "N8305A",
-   "callsign": "",
-   "type": "RV12",
+   "airport": "KYIP",
+   "hex": "a6de3c",
+   "reg": "N54115",
+   "callsign": "N54115",
+   "type": "C172",
    "desc": "",
    "owner": "",
    "jet": false,
    "hidden": false,
    "pia": false,
-   "id": "KARB-ab5b62-1796324701",
-   "kind": "ground",
-   "time": 1796324701,
-   "last_seen": 1796324701
+   "id": "KYIP-a6de3c-1796325003",
+   "kind": "departure",
+   "time": 1796325003,
+   "last_seen": 1796325003
   },
   {
    "airport": "KYIP",
-   "hex": "~2b7c4d",
-   "reg": "",
-   "callsign": "",
-   "type": "",
+   "hex": "ac6025",
+   "reg": "N897JH",
+   "callsign": "WUP684",
+   "type": "E55P",
    "desc": "",
    "owner": "",
-   "jet": false,
-   "hidden": true,
+   "jet": true,
+   "hidden": false,
    "pia": false,
-   "id": "KYIP-~2b7c4d-1796324641",
-   "kind": "arrival",
-   "time": 1796324641,
-   "last_seen": 1796324701
+   "id": "KYIP-ac6025-1796324821",
+   "kind": "departure",
+   "time": 1796324821,
+   "last_seen": 1796324821
   },
   {
    "airport": "KARB",
@@ -62,9 +62,9 @@
    "hidden": false,
    "pia": false,
    "id": "KARB-ad9eb0-1796324479",
-   "kind": "ground",
-   "time": 1796324479,
-   "last_seen": 1796324581,
+   "kind": "departure",
+   "time": 1796324761,
+   "last_seen": 1796324881,
    "other": {
     "code": "KGYY",
     "name": "Gary/Chicago International Airport",
@@ -83,6 +83,38 @@
   },
   {
    "airport": "KARB",
+   "hex": "ab5b62",
+   "reg": "N8305A",
+   "callsign": "N8305A",
+   "type": "RV12",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab5b62-1796324701",
+   "kind": "ground",
+   "time": 1796324701,
+   "last_seen": 1796325003
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~2b7c4d",
+   "reg": "",
+   "callsign": "",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-~2b7c4d-1796324641",
+   "kind": "arrival",
+   "time": 1796324641,
+   "last_seen": 1796324881
+  },
+  {
+   "airport": "KARB",
    "hex": "aae39d",
    "reg": "N800TY",
    "callsign": "N800TY",
@@ -95,7 +127,7 @@
    "id": "KARB-aae39d-1796324419",
    "kind": "arrival",
    "time": 1796324419,
-   "last_seen": 1796324419
+   "last_seen": 1796324821
   },
   {
    "airport": "KYIP",

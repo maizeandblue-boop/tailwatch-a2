@@ -1,5 +1,5 @@
 {
- "updated": 1796305364,
+ "updated": 1796305637,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,54 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a7c6d4",
+   "reg": "N60VU",
+   "callsign": "N60VU",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a7c6d4-1796305637",
+   "kind": "departure",
+   "time": 1796305637,
+   "last_seen": 1796305637
+  },
+  {
+   "airport": "KARB",
+   "hex": "a83d65",
+   "reg": "N63WP",
+   "callsign": "N63WP",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a83d65-1796305558",
+   "kind": "ground",
+   "time": 1796305558,
+   "last_seen": 1796305637
+  },
+  {
+   "airport": "KARB",
+   "hex": "a701ec",
+   "reg": "N5501F",
+   "callsign": "N5501F",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a701ec-1796305364",
+   "kind": "departure",
+   "time": 1796305491,
+   "last_seen": 1796305558
+  },
+  {
    "airport": "KARB",
    "hex": "a0e247",
    "reg": "N156UM",
@@ -30,9 +78,9 @@
    "hidden": false,
    "pia": false,
    "id": "KARB-a0e247-1796305364",
-   "kind": "ground",
-   "time": 1796305364,
-   "last_seen": 1796305364,
+   "kind": "departure",
+   "time": 1796305431,
+   "last_seen": 1796305431,
    "other": {
     "code": "KJYM",
     "name": "Hillsdale Municipal Airport",
@@ -45,26 +93,26 @@
    "other_src": "tracked"
   },
   {
-   "airport": "KARB",
-   "hex": "a701ec",
-   "reg": "N5501F",
-   "callsign": "",
-   "type": "P28A",
+   "airport": "KYIP",
+   "hex": "ad1619",
+   "reg": "N942RM",
+   "callsign": "N942RM",
+   "type": "DV20",
    "desc": "",
    "owner": "",
    "jet": false,
    "hidden": false,
    "pia": false,
-   "id": "KARB-a701ec-1796305364",
-   "kind": "ground",
-   "time": 1796305364,
-   "last_seen": 1796305364
+   "id": "KYIP-ad1619-1796305431",
+   "kind": "departure",
+   "time": 1796305431,
+   "last_seen": 1796305637
   },
   {
    "airport": "KYIP",
    "hex": "a06094",
    "reg": "N123TV",
-   "callsign": "",
+   "callsign": "N123TV",
    "type": "DA40",
    "desc": "",
    "owner": "",
@@ -74,7 +122,7 @@
    "id": "KYIP-a06094-1796305364",
    "kind": "departure",
    "time": 1796305364,
-   "last_seen": 1796305364
+   "last_seen": 1796305431
   },
   {
    "airport": "KYIP",
@@ -90,7 +138,7 @@
    "id": "KYIP-a95320-1796305295",
    "kind": "departure",
    "time": 1796305295,
-   "last_seen": 1796305364
+   "last_seen": 1796305431
   },
   {
    "airport": "KARB",

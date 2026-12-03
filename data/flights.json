@@ -1,5 +1,5 @@
 {
- "updated": 1796313900,
+ "updated": 1796314217,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,58 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "~3f6c7ebcc4",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~3f6c7ebcc4-1796314132",
+   "kind": "arrival",
+   "time": 1796314132,
+   "last_seen": 1796314217,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796313602,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a2cbbf",
+   "reg": "N28BD",
+   "callsign": "N28BD",
+   "type": "B350",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a2cbbf-1796314040",
+   "kind": "arrival",
+   "time": 1796314040,
+   "last_seen": 1796314132,
+   "other": {
+    "code": "KMWC",
+    "name": "Lawrence J Timmerman Airport",
+    "city": "Milwaukee",
+    "region": "WI",
+    "lat": 43.1104,
+    "lon": -88.0344
+   },
+   "other_time": 1796311249,
+   "other_src": "tracked"
+  },
   {
    "airport": "KARB",
    "hex": "ad69c8",
@@ -65,7 +117,7 @@
    "id": "KARB-a91be1-1796313542",
    "kind": "arrival",
    "time": 1796313542,
-   "last_seen": 1796313900,
+   "last_seen": 1796314040,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -246,7 +298,16 @@
    "id": "KARB-ab1c27-1796309924",
    "kind": "departure",
    "time": 1796310284,
-   "last_seen": 1796310284
+   "last_seen": 1796310284,
+   "other": {
+    "code": "KLUK",
+    "name": "Cincinnati Municipal Airport Lunken Field",
+    "city": "Cincinnati",
+    "region": "OH",
+    "lat": 39.1024,
+    "lon": -84.4189
+   },
+   "other_time": 1796314040
   },
   {
    "airport": "KYIP",
@@ -278,7 +339,8 @@
    "id": "KYIP-~3f6c7ebcc4-1796309564",
    "kind": "departure",
    "time": 1796309564,
-   "last_seen": 1796309624
+   "last_seen": 1796309624,
+   "local": true
   },
   {
    "airport": "KARB",
@@ -420,7 +482,7 @@
    "id": "KARB-aa352b-1796308531",
    "kind": "arrival",
    "time": 1796308531,
-   "last_seen": 1796313900,
+   "last_seen": 1796314217,
    "local": true
   },
   {

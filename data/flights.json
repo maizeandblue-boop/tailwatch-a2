@@ -1,5 +1,5 @@
 {
- "updated": 1796293141,
+ "updated": 1796293381,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-~c8a435ff15-1796293141",
    "kind": "arrival",
    "time": 1796293141,
-   "last_seen": 1796293141,
+   "last_seen": 1796293261,
    "other": {
     "code": "KPIT",
     "name": "Pittsburgh International Airport",

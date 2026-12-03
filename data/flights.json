@@ -1,5 +1,5 @@
 {
- "updated": 1796330612,
+ "updated": 1796330912,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,64 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ab30d9",
+   "reg": "N82ZZ",
+   "callsign": "N82ZZ",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab30d9-1796330792",
+   "kind": "arrival",
+   "time": 1796330792,
+   "last_seen": 1796330852
+  },
+  {
+   "airport": "KARB",
+   "hex": "a6de3c",
+   "reg": "N54115",
+   "callsign": "N54115",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6de3c-1796330672",
+   "kind": "arrival",
+   "time": 1796330672,
+   "last_seen": 1796330912,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796329358,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a222d5",
+   "reg": "N237DJ",
+   "callsign": "N237DJ",
+   "type": "B47G",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a222d5-1796330672",
+   "kind": "arrival",
+   "time": 1796330672,
+   "last_seen": 1796330732
+  },
   {
    "airport": "KARB",
    "hex": "a19dd0",
@@ -172,7 +230,7 @@
    "id": "KYIP-a744f0-1796329545",
    "kind": "departure",
    "time": 1796329545,
-   "last_seen": 1796330612
+   "last_seen": 1796330912
   },
   {
    "airport": "KYIP",
@@ -188,7 +246,7 @@
    "id": "KYIP-a77446-1796329418",
    "kind": "arrival",
    "time": 1796329418,
-   "last_seen": 1796330612,
+   "last_seen": 1796330732,
    "local": true
   },
   {
@@ -221,7 +279,7 @@
    "id": "KYIP-a9eb01-1796328181",
    "kind": "departure",
    "time": 1796328181,
-   "last_seen": 1796330612,
+   "last_seen": 1796330912,
    "local": true
   },
   {
@@ -238,7 +296,7 @@
    "id": "KYIP-a7c6d4-1796327880",
    "kind": "departure",
    "time": 1796327880,
-   "last_seen": 1796330612,
+   "last_seen": 1796330912,
    "local": true
   },
   {
@@ -281,7 +339,7 @@
    "id": "KARB-a5a038-1796327342",
    "kind": "arrival",
    "time": 1796327342,
-   "last_seen": 1796330612,
+   "last_seen": 1796330912,
    "local": true
   },
   {
@@ -364,7 +422,7 @@
    "id": "KARB-a91be1-1796326151",
    "kind": "departure",
    "time": 1796326878,
-   "last_seen": 1796330612,
+   "last_seen": 1796330912,
    "other": {
     "code": "KDTW",
     "name": "Detroit Metropolitan Wayne County Airport",

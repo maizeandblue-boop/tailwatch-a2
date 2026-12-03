@@ -1,5 +1,5 @@
 {
- "updated": 1796268822,
+ "updated": 1796269122,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "0d0af3",
+   "reg": "XA-UZX",
+   "callsign": "VTM289",
+   "type": "MD83",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0af3-1796269122",
+   "kind": "arrival",
+   "time": 1796269122,
+   "last_seen": 1796269122,
+   "other": {
+    "code": "KIAG",
+    "name": "Niagara Falls International Airport",
+    "city": "Niagara Falls",
+    "region": "NY",
+    "lat": 43.1073,
+    "lon": -78.9462
+   },
+   "other_time": 1796266585,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "ab742e",

@@ -1,5 +1,5 @@
 {
- "updated": 1796337923,
+ "updated": 1796338223,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,54 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a21cb8",
+   "reg": "N235SW",
+   "callsign": "BYA235",
+   "type": "E120",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a21cb8-1796338223",
+   "kind": "departure",
+   "time": 1796338223,
+   "last_seen": 1796338223
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a50350",
+   "reg": "N422CS",
+   "callsign": "N422CS",
+   "type": "H25B",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a50350-1796338103",
+   "kind": "departure",
+   "time": 1796338103,
+   "last_seen": 1796338103
+  },
+  {
+   "airport": "KYIP",
+   "hex": "0d0af3",
+   "reg": "XA-UZX",
+   "callsign": "VTM289",
+   "type": "MD83",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0af3-1796337983",
+   "kind": "departure",
+   "time": 1796337983,
+   "last_seen": 1796337983
+  },
+  {
+   "airport": "KYIP",
    "hex": "a77446",
    "reg": "N58HH",
    "callsign": "N58HH",
@@ -32,7 +80,7 @@
    "id": "KYIP-a77446-1796337863",
    "kind": "departure",
    "time": 1796337863,
-   "last_seen": 1796337923
+   "last_seen": 1796337983
   },
   {
    "airport": "KARB",
@@ -48,7 +96,7 @@
    "id": "KARB-a5a038-1796337743",
    "kind": "ground",
    "time": 1796337743,
-   "last_seen": 1796337803
+   "last_seen": 1796338163
   },
   {
    "airport": "KARB",
@@ -222,7 +270,7 @@
    "id": "KARB-a75757-1796334999",
    "kind": "departure",
    "time": 1796335663,
-   "last_seen": 1796337923,
+   "last_seen": 1796338223,
    "local": true
   },
   {
@@ -474,7 +522,16 @@
    "id": "KYIP-a4c0a3-1796333797",
    "kind": "departure",
    "time": 1796333797,
-   "last_seen": 1796333797
+   "last_seen": 1796333797,
+   "other": {
+    "code": "KTEB",
+    "name": "Teterboro Airport",
+    "city": "Teterboro",
+    "region": "NJ",
+    "lat": 40.8501,
+    "lon": -74.0608
+   },
+   "other_time": 1796338103
   },
   {
    "airport": "KARB",

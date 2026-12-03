@@ -1,5 +1,5 @@
 {
- "updated": 1796334097,
+ "updated": 1796334397,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,38 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a1012c",
+   "reg": "",
+   "callsign": "DCM2151",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1012c-1796334337",
+   "kind": "arrival",
+   "time": 1796334337,
+   "last_seen": 1796334397
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a1f1b0",
+   "reg": "",
+   "callsign": "N224US",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-a1f1b0-1796334217",
+   "kind": "departure",
+   "time": 1796334217,
+   "last_seen": 1796334397
+  },
+  {
    "airport": "KYIP",
    "hex": "ad1619",
    "reg": "N942RM",
@@ -32,7 +64,7 @@
    "id": "KYIP-ad1619-1796334037",
    "kind": "departure",
    "time": 1796334037,
-   "last_seen": 1796334097
+   "last_seen": 1796334397
   },
   {
    "airport": "KARB",
@@ -48,7 +80,7 @@
    "id": "KARB-a19dd0-1796333917",
    "kind": "arrival",
    "time": 1796333917,
-   "last_seen": 1796334097,
+   "last_seen": 1796334397,
    "local": true
   },
   {
@@ -235,7 +267,7 @@
    "id": "KARB-a61b43-1796332057",
    "kind": "arrival",
    "time": 1796332057,
-   "last_seen": 1796332676,
+   "last_seen": 1796334397,
    "other": {
     "code": "KCMH",
     "name": "John Glenn Columbus International Airport",
@@ -473,7 +505,7 @@
    "id": "KARB-a3a2c2-1796329196",
    "kind": "departure",
    "time": 1796329785,
-   "last_seen": 1796334097,
+   "last_seen": 1796334157,
    "local": true
   },
   {

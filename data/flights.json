@@ -1,5 +1,5 @@
 {
- "updated": 1796267125,
+ "updated": 1796267425,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -802,7 +802,16 @@
    "id": "KYIP-a9703f-1796252328",
    "kind": "departure",
    "time": 1796252328,
-   "last_seen": 1796252328
+   "last_seen": 1796252328,
+   "other": {
+    "code": "KAUS",
+    "name": "Austin Bergstrom International Airport",
+    "city": "Austin",
+    "region": "TX",
+    "lat": 30.1975,
+    "lon": -97.662
+   },
+   "other_time": 1796267365
   },
   {
    "airport": "KYIP",

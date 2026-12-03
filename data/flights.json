@@ -1,5 +1,5 @@
 {
- "updated": 1796303341,
+ "updated": 1796303606,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,22 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a72c46",
+   "reg": "N561SW",
+   "callsign": "BYA561",
+   "type": "E120",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a72c46-1796303401",
+   "kind": "departure",
+   "time": 1796303401,
+   "last_seen": 1796303401
+  },
+  {
+   "airport": "KYIP",
    "hex": "a055ab",
    "reg": "N120WE",
    "callsign": "N120WE",
@@ -32,7 +48,7 @@
    "id": "KYIP-a055ab-1796303281",
    "kind": "arrival",
    "time": 1796303281,
-   "last_seen": 1796303341,
+   "last_seen": 1796303606,
    "other": {
     "code": "KLAN",
     "name": "Capital Region International Airport",
@@ -58,33 +74,7 @@
    "id": "KARB-aa13ff-1796303101",
    "kind": "arrival",
    "time": 1796303101,
-   "last_seen": 1796303341,
-   "other": {
-    "code": "KCMH",
-    "name": "John Glenn Columbus International Airport",
-    "city": "Columbus",
-    "region": "OH",
-    "lat": 39.998,
-    "lon": -82.8919
-   },
-   "other_time": 1796300049,
-   "other_src": "tracked"
-  },
-  {
-   "airport": "KYIP",
-   "hex": "aa13ff",
-   "reg": "N749AF",
-   "callsign": "CNS33",
-   "type": "PC12",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KYIP-aa13ff-1796302848",
-   "kind": "arrival",
-   "time": 1796302848,
-   "last_seen": 1796302848,
+   "last_seen": 1796303546,
    "other": {
     "code": "KCMH",
     "name": "John Glenn Columbus International Airport",
@@ -152,7 +142,7 @@
    "id": "KYIP-~07be7725a8-1796301091",
    "kind": "departure",
    "time": 1796301091,
-   "last_seen": 1796303341,
+   "last_seen": 1796303606,
    "local": true
   },
   {

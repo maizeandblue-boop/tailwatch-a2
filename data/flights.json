@@ -1,5 +1,5 @@
 {
- "updated": 1796292841,
+ "updated": 1796293141,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "~c8a435ff15",
+   "reg": "",
+   "callsign": "",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~c8a435ff15-1796293141",
+   "kind": "arrival",
+   "time": 1796293141,
+   "last_seen": 1796293141,
+   "other": {
+    "code": "KPIT",
+    "name": "Pittsburgh International Airport",
+    "city": "Pittsburgh",
+    "region": "PA",
+    "lat": 40.4915,
+    "lon": -80.2329
+   },
+   "other_time": 1796290784,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "a21cb8",

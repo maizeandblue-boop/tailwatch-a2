@@ -1,5 +1,5 @@
 {
- "updated": 1796297889,
+ "updated": 1796298129,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -48,7 +48,16 @@
    "id": "KARB-a055ab-1796295279",
    "kind": "departure",
    "time": 1796296239,
-   "last_seen": 1796296299
+   "last_seen": 1796296299,
+   "other": {
+    "code": "KFNT",
+    "name": "Bishop International Airport",
+    "city": "Flint",
+    "region": "MI",
+    "lat": 42.9693,
+    "lon": -83.7434
+   },
+   "other_time": 1796298009
   },
   {
    "airport": "KYIP",

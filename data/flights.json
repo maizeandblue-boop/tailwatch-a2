@@ -1,5 +1,5 @@
 {
- "updated": 1796322111,
+ "updated": 1796322445,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,71 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a57060",
+   "reg": "N45GG",
+   "callsign": "N45GG",
+   "type": "SA30",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a57060-1796322385",
+   "kind": "arrival",
+   "time": 1796322385,
+   "last_seen": 1796322445
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a5310d",
+   "reg": "N4333J",
+   "callsign": "N4333J",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a5310d-1796322293",
+   "kind": "arrival",
+   "time": 1796322293,
+   "last_seen": 1796322445,
+   "local": true
+  },
+  {
+   "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796322233",
+   "kind": "ground",
+   "time": 1796322233,
+   "last_seen": 1796322445
+  },
+  {
+   "airport": "KARB",
+   "hex": "a75757",
+   "reg": "N572RJ",
+   "callsign": "N572RJ",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a75757-1796322173",
+   "kind": "ground",
+   "time": 1796322173,
+   "last_seen": 1796322445
+  },
+  {
    "airport": "KYIP",
    "hex": "~3f6c7ebcc4",
    "reg": "",
@@ -32,7 +97,7 @@
    "id": "KYIP-~3f6c7ebcc4-1796322051",
    "kind": "arrival",
    "time": 1796322051,
-   "last_seen": 1796322111,
+   "last_seen": 1796322445,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -58,7 +123,7 @@
    "id": "KYIP-~2607a52d48-1796321991",
    "kind": "arrival",
    "time": 1796321991,
-   "last_seen": 1796322111,
+   "last_seen": 1796322173,
    "other": {
     "code": "KLAN",
     "name": "Capital Region International Airport",
@@ -84,7 +149,7 @@
    "id": "KYIP-a77446-1796321907",
    "kind": "arrival",
    "time": 1796321907,
-   "last_seen": 1796322111,
+   "last_seen": 1796322445,
    "local": true
   },
   {
@@ -117,7 +182,7 @@
    "id": "KARB-a83bab-1796321639",
    "kind": "ground",
    "time": 1796321639,
-   "last_seen": 1796321907
+   "last_seen": 1796322445
   },
   {
    "airport": "KYIP",
@@ -149,7 +214,8 @@
    "id": "KARB-aa352b-1796319208",
    "kind": "departure",
    "time": 1796320542,
-   "last_seen": 1796322111
+   "last_seen": 1796322445,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -321,7 +387,7 @@
    "id": "KYIP-a7c6d4-1796319504",
    "kind": "departure",
    "time": 1796319504,
-   "last_seen": 1796322051,
+   "last_seen": 1796322445,
    "local": true
   },
   {
@@ -354,7 +420,7 @@
    "id": "KYIP-a6803b-1796319444",
    "kind": "departure",
    "time": 1796319444,
-   "last_seen": 1796321639,
+   "last_seen": 1796322445,
    "local": true
   },
   {
@@ -472,7 +538,17 @@
    "id": "KARB-acdd86-1796317281",
    "kind": "departure",
    "time": 1796318366,
-   "last_seen": 1796318495
+   "last_seen": 1796318495,
+   "other": {
+    "code": "KRMY",
+    "name": "Brooks Field",
+    "city": "Marshall",
+    "region": "MI",
+    "lat": 42.2512,
+    "lon": -84.9555
+   },
+   "other_time": 1796320381,
+   "other_guess": true
   },
   {
    "airport": "KARB",

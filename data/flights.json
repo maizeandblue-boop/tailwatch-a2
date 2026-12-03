@@ -1,5 +1,5 @@
 {
- "updated": 1796336783,
+ "updated": 1796337083,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,32 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a39544",
+   "reg": "N33UM",
+   "callsign": "N33UM",
+   "type": "C25B",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a39544-1796336963",
+   "kind": "arrival",
+   "time": 1796336963,
+   "last_seen": 1796337083,
+   "other": {
+    "code": "KPWK",
+    "name": "Chicago Executive Airport",
+    "city": "Chicago/Prospect Heights/Wheeling",
+    "region": "IL",
+    "lat": 42.1142,
+    "lon": -87.9015
+   },
+   "other_time": 1796334397,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
    "hex": "ad5cc2",
    "reg": "N960GF",
    "callsign": "N960GF",
@@ -32,7 +58,7 @@
    "id": "KYIP-ad5cc2-1796336783",
    "kind": "arrival",
    "time": 1796336783,
-   "last_seen": 1796336783,
+   "last_seen": 1796336963,
    "other": {
     "code": "KVLL",
     "name": "Oakland Troy Airport",
@@ -58,7 +84,7 @@
    "id": "KYIP-a56b90-1796336723",
    "kind": "arrival",
    "time": 1796336723,
-   "last_seen": 1796336783,
+   "last_seen": 1796337083,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -84,7 +110,7 @@
    "id": "KARB-a0e247-1796336543",
    "kind": "departure",
    "time": 1796336543,
-   "last_seen": 1796336783
+   "last_seen": 1796336843
   },
   {
    "airport": "KARB",
@@ -148,7 +174,7 @@
    "id": "KARB-a75757-1796334999",
    "kind": "departure",
    "time": 1796335663,
-   "last_seen": 1796335783
+   "last_seen": 1796337083
   },
   {
    "airport": "KYIP",
@@ -164,7 +190,7 @@
    "id": "KYIP-a744f0-1796335543",
    "kind": "arrival",
    "time": 1796335543,
-   "last_seen": 1796336783
+   "last_seen": 1796337083
   },
   {
    "airport": "KYIP",
@@ -254,7 +280,7 @@
    "id": "KYIP-a779d1-1796334517",
    "kind": "arrival",
    "time": 1796334517,
-   "last_seen": 1796336783,
+   "last_seen": 1796337083,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -296,7 +322,7 @@
    "id": "KYIP-a1f1b0-1796334217",
    "kind": "departure",
    "time": 1796334217,
-   "last_seen": 1796336783,
+   "last_seen": 1796336903,
    "local": true
   },
   {
@@ -313,7 +339,7 @@
    "id": "KYIP-ad1619-1796334037",
    "kind": "departure",
    "time": 1796334037,
-   "last_seen": 1796336783,
+   "last_seen": 1796336963,
    "local": true
   },
   {
@@ -364,7 +390,7 @@
    "id": "KYIP-a372d4-1796333857",
    "kind": "departure",
    "time": 1796333857,
-   "last_seen": 1796336663,
+   "last_seen": 1796336903,
    "local": true
   },
   {
@@ -381,7 +407,7 @@
    "id": "KYIP-ac6d56-1796333797",
    "kind": "departure",
    "time": 1796333797,
-   "last_seen": 1796336783,
+   "last_seen": 1796337083,
    "local": true
   },
   {
@@ -431,7 +457,8 @@
    "id": "KYIP-a56b90-1796333435",
    "kind": "departure",
    "time": 1796333435,
-   "last_seen": 1796333495
+   "last_seen": 1796333495,
+   "local": true
   },
   {
    "airport": "KYIP",

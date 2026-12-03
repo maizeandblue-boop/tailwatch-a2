@@ -1,5 +1,5 @@
 {
- "updated": 1796318141,
+ "updated": 1796318426,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,70 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "acdd86",
+   "reg": "N928SV",
+   "callsign": "N928SV",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-acdd86-1796317281",
+   "kind": "departure",
+   "time": 1796318366,
+   "last_seen": 1796318426
+  },
+  {
+   "airport": "KARB",
+   "hex": "a0e247",
+   "reg": "N156UM",
+   "callsign": "N156UM",
+   "type": "EC55",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0e247-1796318366",
+   "kind": "departure",
+   "time": 1796318366,
+   "last_seen": 1796318426
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~d3be4c4ea0",
+   "reg": "",
+   "callsign": "",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~d3be4c4ea0-1796318366",
+   "kind": "arrival",
+   "time": 1796318366,
+   "last_seen": 1796318426
+  },
+  {
+   "airport": "KYIP",
+   "hex": "0d0c9e",
+   "reg": "XA-TBC",
+   "callsign": "VTM948",
+   "type": "MD83",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0c9e-1796318244",
+   "kind": "arrival",
+   "time": 1796318244,
+   "last_seen": 1796318426
+  },
+  {
+   "airport": "KARB",
    "hex": "a1f528",
    "reg": "",
    "callsign": "N225SD",
@@ -32,7 +96,7 @@
    "id": "KARB-a1f528-1796317162",
    "kind": "departure",
    "time": 1796318141,
-   "last_seen": 1796318141
+   "last_seen": 1796318244
   },
   {
    "airport": "KARB",
@@ -64,7 +128,7 @@
    "id": "KYIP-a91be1-1796317961",
    "kind": "arrival",
    "time": 1796317961,
-   "last_seen": 1796318141,
+   "last_seen": 1796318244,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -116,7 +180,7 @@
    "id": "KYIP-a1f36d-1796317773",
    "kind": "arrival",
    "time": 1796317773,
-   "last_seen": 1796318141
+   "last_seen": 1796318426
   },
   {
    "airport": "KYIP",
@@ -133,22 +197,6 @@
    "kind": "departure",
    "time": 1796317593,
    "last_seen": 1796317773
-  },
-  {
-   "airport": "KARB",
-   "hex": "acdd86",
-   "reg": "N928SV",
-   "callsign": "N928SV",
-   "type": "",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-acdd86-1796317281",
-   "kind": "ground",
-   "time": 1796317281,
-   "last_seen": 1796318141
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796318426,
+ "updated": 1796318728,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,48 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a0cbd2",
+   "reg": "N150SU",
+   "callsign": "OSU15",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0cbd2-1796317901",
+   "kind": "departure",
+   "time": 1796318575,
+   "last_seen": 1796318728,
+   "other": {
+    "code": "KOSU",
+    "name": "The Ohio State University Airport - Don Scott Field",
+    "city": "Columbus",
+    "region": "OH",
+    "lat": 40.0798,
+    "lon": -83.073
+   },
+   "other_time": 1796304455,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~3f6c7ebcc4",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~3f6c7ebcc4-1796318495",
+   "kind": "departure",
+   "time": 1796318495,
+   "last_seen": 1796318495
+  },
+  {
+   "airport": "KARB",
    "hex": "acdd86",
    "reg": "N928SV",
    "callsign": "N928SV",
@@ -32,7 +74,7 @@
    "id": "KARB-acdd86-1796317281",
    "kind": "departure",
    "time": 1796318366,
-   "last_seen": 1796318426
+   "last_seen": 1796318495
   },
   {
    "airport": "KARB",
@@ -48,7 +90,7 @@
    "id": "KARB-a0e247-1796318366",
    "kind": "departure",
    "time": 1796318366,
-   "last_seen": 1796318426
+   "last_seen": 1796318495
   },
   {
    "airport": "KYIP",
@@ -64,7 +106,7 @@
    "id": "KYIP-~d3be4c4ea0-1796318366",
    "kind": "arrival",
    "time": 1796318366,
-   "last_seen": 1796318426
+   "last_seen": 1796318495
   },
   {
    "airport": "KYIP",
@@ -141,32 +183,6 @@
    "other_src": "tracked"
   },
   {
-   "airport": "KARB",
-   "hex": "a0cbd2",
-   "reg": "N150SU",
-   "callsign": "OSU15",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a0cbd2-1796317901",
-   "kind": "ground",
-   "time": 1796317901,
-   "last_seen": 1796318141,
-   "other": {
-    "code": "KOSU",
-    "name": "The Ohio State University Airport - Don Scott Field",
-    "city": "Columbus",
-    "region": "OH",
-    "lat": 40.0798,
-    "lon": -83.073
-   },
-   "other_time": 1796304455,
-   "other_src": "tracked"
-  },
-  {
    "airport": "KYIP",
    "hex": "a1f36d",
    "reg": "N22487",
@@ -180,7 +196,7 @@
    "id": "KYIP-a1f36d-1796317773",
    "kind": "arrival",
    "time": 1796317773,
-   "last_seen": 1796318426
+   "last_seen": 1796318728
   },
   {
    "airport": "KYIP",

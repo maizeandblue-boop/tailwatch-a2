@@ -1,5 +1,5 @@
 {
- "updated": 1796263810,
+ "updated": 1796264110,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-0d0c1c-1796263630",
    "kind": "arrival",
    "time": 1796263630,
-   "last_seen": 1796263750
+   "last_seen": 1796263870
   },
   {
    "airport": "KARB",
@@ -48,7 +48,7 @@
    "id": "KARB-aa3bcd-1796263330",
    "kind": "arrival",
    "time": 1796263330,
-   "last_seen": 1796263810,
+   "last_seen": 1796264050,
    "other": {
     "code": "KADG",
     "name": "Lenawee County Airport",
@@ -90,7 +90,7 @@
    "id": "KYIP-aa3446-1796262310",
    "kind": "ground",
    "time": 1796262310,
-   "last_seen": 1796263810
+   "last_seen": 1796264110
   },
   {
    "airport": "KYIP",

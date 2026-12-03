@@ -1,5 +1,5 @@
 {
- "updated": 1796287588,
+ "updated": 1796287828,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,32 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a0e247",
+   "reg": "N156UM",
+   "callsign": "N156UM",
+   "type": "EC55",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0e247-1796287768",
+   "kind": "arrival",
+   "time": 1796287768,
+   "last_seen": 1796287828,
+   "other": {
+    "code": "KJYM",
+    "name": "Hillsdale Municipal Airport",
+    "city": "Hillsdale",
+    "region": "MI",
+    "lat": 41.9213,
+    "lon": -84.5858
+   },
+   "other_time": 1796286808,
+   "other_src": "tracked"
+  },
+  {
    "airport": "KYIP",
    "hex": "aa3446",
    "reg": "N757CK",
@@ -32,7 +58,7 @@
    "id": "KYIP-aa3446-1796286268",
    "kind": "ground",
    "time": 1796286268,
-   "last_seen": 1796287588
+   "last_seen": 1796287828
   },
   {
    "airport": "KARB",

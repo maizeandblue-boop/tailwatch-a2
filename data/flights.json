@@ -1,5 +1,5 @@
 {
- "updated": 1796329605,
+ "updated": 1796329882,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,97 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "~07be7725a8",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~07be7725a8-1796329882",
+   "kind": "arrival",
+   "time": 1796329882,
+   "last_seen": 1796329882
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~cf735974aa",
+   "reg": "",
+   "callsign": "",
+   "type": "B430",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~cf735974aa-1796329882",
+   "kind": "arrival",
+   "time": 1796329882,
+   "last_seen": 1796329882,
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1796329298,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KARB",
+   "hex": "a3a2c2",
+   "reg": "N333UM",
+   "callsign": "N333UM",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3a2c2-1796329196",
+   "kind": "departure",
+   "time": 1796329785,
+   "last_seen": 1796329882
+  },
+  {
+   "airport": "KARB",
+   "hex": "ab5b62",
+   "reg": "N8305A",
+   "callsign": "N8305A",
+   "type": "RV12",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab5b62-1796329725",
+   "kind": "arrival",
+   "time": 1796329725,
+   "last_seen": 1796329882,
+   "local": true
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ad87aa",
+   "reg": "N971DC",
+   "callsign": "LYM978",
+   "type": "E145",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ad87aa-1796329665",
+   "kind": "arrival",
+   "time": 1796329665,
+   "last_seen": 1796329882
+  },
+  {
    "airport": "KARB",
    "hex": "a19dd0",
    "reg": "N203GT",
@@ -32,7 +123,7 @@
    "id": "KARB-a19dd0-1796329605",
    "kind": "ground",
    "time": 1796329605,
-   "last_seen": 1796329605
+   "last_seen": 1796329882
   },
   {
    "airport": "KYIP",
@@ -48,7 +139,7 @@
    "id": "KYIP-a744f0-1796329545",
    "kind": "departure",
    "time": 1796329545,
-   "last_seen": 1796329605
+   "last_seen": 1796329882
   },
   {
    "airport": "KYIP",
@@ -64,24 +155,8 @@
    "id": "KYIP-a77446-1796329418",
    "kind": "arrival",
    "time": 1796329418,
-   "last_seen": 1796329605,
+   "last_seen": 1796329882,
    "local": true
-  },
-  {
-   "airport": "KARB",
-   "hex": "a3a2c2",
-   "reg": "N333UM",
-   "callsign": "N333UM",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a3a2c2-1796329196",
-   "kind": "ground",
-   "time": 1796329196,
-   "last_seen": 1796329418
   },
   {
    "airport": "KYIP",
@@ -113,7 +188,7 @@
    "id": "KYIP-a9eb01-1796328181",
    "kind": "departure",
    "time": 1796328181,
-   "last_seen": 1796329605
+   "last_seen": 1796329882
   },
   {
    "airport": "KYIP",
@@ -171,7 +246,7 @@
    "id": "KARB-a5a038-1796327342",
    "kind": "arrival",
    "time": 1796327342,
-   "last_seen": 1796327940,
+   "last_seen": 1796329882,
    "local": true
   },
   {
@@ -221,7 +296,7 @@
    "id": "KYIP-ac6d56-1796327062",
    "kind": "departure",
    "time": 1796327062,
-   "last_seen": 1796329545,
+   "last_seen": 1796329882,
    "local": true
   },
   {
@@ -254,7 +329,7 @@
    "id": "KARB-a91be1-1796326151",
    "kind": "departure",
    "time": 1796326878,
-   "last_seen": 1796329605,
+   "last_seen": 1796329882,
    "other": {
     "code": "KDTW",
     "name": "Detroit Metropolitan Wayne County Airport",

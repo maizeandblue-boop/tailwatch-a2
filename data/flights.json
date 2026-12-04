@@ -1,5 +1,5 @@
 {
- "updated": 1796376000,
+ "updated": 1796376300,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -48,7 +48,7 @@
    "id": "KYIP-a0957d-1796374302",
    "kind": "arrival",
    "time": 1796374302,
-   "last_seen": 1796374482,
+   "last_seen": 1796376240,
    "other": {
     "code": "KHHG",
     "name": "Huntington Municipal Airport",

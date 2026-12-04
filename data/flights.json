@@ -1,5 +1,5 @@
 {
- "updated": 1796374542,
+ "updated": 1796374800,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,9 +16,7 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "track a89ba6: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "events": [
   {
    "airport": "KYIP",
@@ -180,7 +178,16 @@
    "id": "KYIP-ab5de4-1796363333",
    "kind": "departure",
    "time": 1796363333,
-   "last_seen": 1796363333
+   "last_seen": 1796363333,
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796374740
   },
   {
    "airport": "KYIP",

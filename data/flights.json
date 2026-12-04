@@ -1,5 +1,5 @@
 {
- "updated": 1796344398,
+ "updated": 1796344698,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a5a038-1796344218",
    "kind": "arrival",
    "time": 1796344218,
-   "last_seen": 1796344398,
+   "last_seen": 1796344698,
    "other": {
     "code": "KFDY",
     "name": "Findlay Airport",
@@ -174,7 +174,7 @@
    "id": "KYIP-ad1619-1796341366",
    "kind": "departure",
    "time": 1796341366,
-   "last_seen": 1796344398,
+   "last_seen": 1796344698,
    "local": true
   },
   {
@@ -217,7 +217,7 @@
    "id": "KYIP-~2607a52d48-1796339686",
    "kind": "departure",
    "time": 1796339686,
-   "last_seen": 1796344098,
+   "last_seen": 1796344698,
    "local": true
   },
   {

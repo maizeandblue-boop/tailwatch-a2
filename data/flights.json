@@ -1,5 +1,5 @@
 {
- "updated": 1796418585,
+ "updated": 1796418885,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,22 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "aab61a",
+   "reg": "N79EK",
+   "callsign": "N79EK",
+   "type": "BE40",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-aab61a-1796418825",
+   "kind": "departure",
+   "time": 1796418825,
+   "last_seen": 1796418825
+  },
+  {
+   "airport": "KYIP",
    "hex": "a4c327",
    "reg": "N406CK",
    "callsign": "KII406",
@@ -30,9 +46,9 @@
    "hidden": false,
    "pia": false,
    "id": "KYIP-a4c327-1796418345",
-   "kind": "ground",
-   "time": 1796418345,
-   "last_seen": 1796418405,
+   "kind": "departure",
+   "time": 1796418645,
+   "last_seen": 1796418645,
    "other": {
     "code": "CYXU",
     "name": "London International Airport",

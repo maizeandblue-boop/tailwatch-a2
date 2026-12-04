@@ -1,5 +1,5 @@
 {
- "updated": 1796381322,
+ "updated": 1796381622,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a055ab-1796381022",
    "kind": "ground",
    "time": 1796381022,
-   "last_seen": 1796381322
+   "last_seen": 1796381622
   },
   {
    "airport": "KYIP",
@@ -185,7 +185,16 @@
    "id": "KYIP-a89ba6-1796369787",
    "kind": "departure",
    "time": 1796369787,
-   "last_seen": 1796369787
+   "last_seen": 1796369787,
+   "other": {
+    "code": "KTUL",
+    "name": "Tulsa International Airport",
+    "city": "Tulsa",
+    "region": "OK",
+    "lat": 36.1971,
+    "lon": -95.8862
+   },
+   "other_time": 1796381442
   },
   {
    "airport": "KYIP",

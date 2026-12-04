@@ -1,5 +1,5 @@
 {
- "updated": 1796406327,
+ "updated": 1796406567,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -480,7 +480,16 @@
    "id": "KYIP-a05bda-1796389151",
    "kind": "departure",
    "time": 1796389151,
-   "last_seen": 1796389151
+   "last_seen": 1796389151,
+   "other": {
+    "code": "KSAT",
+    "name": "San Antonio International Airport",
+    "city": "San Antonio",
+    "region": "TX",
+    "lat": 29.5337,
+    "lon": -98.4698
+   },
+   "other_time": 1796406447
   },
   {
    "airport": "KARB",

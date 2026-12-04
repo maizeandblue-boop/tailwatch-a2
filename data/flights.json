@@ -1,5 +1,5 @@
 {
- "updated": 1796407962,
+ "updated": 1796408262,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -48,7 +48,16 @@
    "id": "KYIP-~6475f83c22-1796405186",
    "kind": "departure",
    "time": 1796405186,
-   "last_seen": 1796405246
+   "last_seen": 1796405246,
+   "other": {
+    "code": "KCMI",
+    "name": "University of Illinois Willard Airport",
+    "city": "Savoy",
+    "region": "IL",
+    "lat": 40.0398,
+    "lon": -88.2762
+   },
+   "other_time": 1796408202
   },
   {
    "airport": "KYIP",

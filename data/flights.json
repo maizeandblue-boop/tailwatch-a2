@@ -1,5 +1,5 @@
 {
- "updated": 1796409102,
+ "updated": 1796409402,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,17 @@
    "id": "KYIP-a37651-1796405366",
    "kind": "departure",
    "time": 1796405366,
-   "last_seen": 1796405366
+   "last_seen": 1796405366,
+   "other": {
+    "code": "KITH",
+    "name": "Ithaca Tompkins Regional Airport",
+    "city": "Ithaca",
+    "region": "NY",
+    "lat": 42.491,
+    "lon": -76.4584
+   },
+   "other_time": 1796408442,
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -73,7 +83,16 @@
    "id": "KYIP-a6feac-1796405066",
    "kind": "departure",
    "time": 1796405066,
-   "last_seen": 1796405066
+   "last_seen": 1796405066,
+   "other": {
+    "code": "KCMI",
+    "name": "University of Illinois Willard Airport",
+    "city": "Savoy",
+    "region": "IL",
+    "lat": 40.0398,
+    "lon": -88.2762
+   },
+   "other_time": 1796409222
   },
   {
    "airport": "KYIP",

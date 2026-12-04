@@ -1,5 +1,5 @@
 {
- "updated": 1796420651,
+ "updated": 1796420951,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -424,7 +424,16 @@
    "exit": {
     "lat": 26.913,
     "lon": -77.418
-   }
+   },
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796420771
   },
   {
    "airport": "KYIP",

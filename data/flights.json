@@ -1,5 +1,5 @@
 {
- "updated": 1796376900,
+ "updated": 1796377200,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a06348-1796376600",
    "kind": "arrival",
    "time": 1796376600,
-   "last_seen": 1796376600,
+   "last_seen": 1796377200,
    "other": {
     "code": "KMKE",
     "name": "General Mitchell International Airport",

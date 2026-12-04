@@ -1,5 +1,5 @@
 {
- "updated": 1796347940,
+ "updated": 1796348196,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "~f890734357",
+   "reg": "",
+   "callsign": "",
+   "type": "B430",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~f890734357-1796348196",
+   "kind": "arrival",
+   "time": 1796348196,
+   "last_seen": 1796348196,
+   "other": {
+    "code": "KLPR",
+    "name": "Lorain County Regional Airport",
+    "city": "Lorain/Elyria",
+    "region": "OH",
+    "lat": 41.3443,
+    "lon": -82.1776
+   },
+   "other_time": 1796345780,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "0d1077",
@@ -48,7 +74,7 @@
    "id": "KYIP-a79f25-1796346800",
    "kind": "arrival",
    "time": 1796346800,
-   "last_seen": 1796346920,
+   "last_seen": 1796348196,
    "other": {
     "code": "KIND",
     "name": "Indianapolis International Airport",

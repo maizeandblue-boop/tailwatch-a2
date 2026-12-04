@@ -1,5 +1,5 @@
 {
- "updated": 1796399093,
+ "updated": 1796399393,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,23 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "~3f6c7ebcc4",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~3f6c7ebcc4-1796399333",
+   "kind": "arrival",
+   "time": 1796399333,
+   "last_seen": 1796399393,
+   "local": true
+  },
   {
    "airport": "KARB",
    "hex": "ae26ae",
@@ -148,7 +165,8 @@
    "id": "KYIP-~3f6c7ebcc4-1796393927",
    "kind": "departure",
    "time": 1796393927,
-   "last_seen": 1796394167
+   "last_seen": 1796394167,
+   "local": true
   },
   {
    "airport": "KYIP",

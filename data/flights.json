@@ -1,5 +1,5 @@
 {
- "updated": 1796345540,
+ "updated": 1796345840,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a34f8c-1796345420",
    "kind": "arrival",
    "time": 1796345420,
-   "last_seen": 1796345540,
+   "last_seen": 1796345600,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -168,7 +168,16 @@
    "id": "KARB-a9d267-1796341726",
    "kind": "departure",
    "time": 1796341726,
-   "last_seen": 1796341726
+   "last_seen": 1796341726,
+   "other": {
+    "code": "KMKG",
+    "name": "Muskegon County Airport",
+    "city": "Muskegon",
+    "region": "MI",
+    "lat": 43.1695,
+    "lon": -86.2382
+   },
+   "other_time": 1796345840
   },
   {
    "airport": "KYIP",
@@ -401,7 +410,16 @@
    "id": "KYIP-0d0af3-1796337983",
    "kind": "departure",
    "time": 1796337983,
-   "last_seen": 1796337983
+   "last_seen": 1796337983,
+   "other": {
+    "code": "KSHV",
+    "name": "Shreveport Regional Airport",
+    "city": "Shreveport",
+    "region": "LA",
+    "lat": 32.4447,
+    "lon": -93.8267
+   },
+   "other_time": 1796345780
   },
   {
    "airport": "KYIP",

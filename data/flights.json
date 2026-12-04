@@ -1,5 +1,5 @@
 {
- "updated": 1796344098,
+ "updated": 1796344398,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796344218",
+   "kind": "arrival",
+   "time": 1796344218,
+   "last_seen": 1796344398,
+   "other": {
+    "code": "KFDY",
+    "name": "Findlay Airport",
+    "city": "Findlay",
+    "region": "OH",
+    "lat": 41.0135,
+    "lon": -83.6687
+   },
+   "other_time": 1796341366,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "a52711",
@@ -148,7 +174,7 @@
    "id": "KYIP-ad1619-1796341366",
    "kind": "departure",
    "time": 1796341366,
-   "last_seen": 1796344098,
+   "last_seen": 1796344398,
    "local": true
   },
   {
@@ -530,7 +556,16 @@
    "id": "KYIP-a94de3-1796335303",
    "kind": "departure",
    "time": 1796335303,
-   "last_seen": 1796335303
+   "last_seen": 1796335303,
+   "other": {
+    "code": "KICT",
+    "name": "Wichita Dwight D. Eisenhower National Airport",
+    "city": "Wichita",
+    "region": "KS",
+    "lat": 37.6503,
+    "lon": -97.4286
+   },
+   "other_time": 1796344278
   },
   {
    "airport": "KARB",

@@ -1,5 +1,5 @@
 {
- "updated": 1796354707,
+ "updated": 1796355007,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-~ab077fa0fb-1796354707",
    "kind": "arrival",
    "time": 1796354707,
-   "last_seen": 1796354707,
+   "last_seen": 1796354947,
    "other": {
     "code": "KMDW",
     "name": "Chicago Midway International Airport",

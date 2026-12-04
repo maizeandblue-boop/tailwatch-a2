@@ -1,5 +1,5 @@
 {
- "updated": 1796345240,
+ "updated": 1796345540,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,32 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a34f8c",
+   "reg": "N312PH",
+   "callsign": "N312PH",
+   "type": "EC35",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a34f8c-1796345420",
+   "kind": "arrival",
+   "time": 1796345420,
+   "last_seen": 1796345540,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796344758,
+   "other_src": "tracked"
+  },
+  {
    "airport": "KYIP",
    "hex": "0d0b73",
    "reg": "XA-VCS",
@@ -32,7 +58,7 @@
    "id": "KYIP-0d0b73-1796345240",
    "kind": "arrival",
    "time": 1796345240,
-   "last_seen": 1796345240
+   "last_seen": 1796345360
   },
   {
    "airport": "KYIP",
@@ -74,7 +100,7 @@
    "id": "KARB-a5a038-1796344218",
    "kind": "arrival",
    "time": 1796344218,
-   "last_seen": 1796345240,
+   "last_seen": 1796345300,
    "other": {
     "code": "KFDY",
     "name": "Findlay Airport",

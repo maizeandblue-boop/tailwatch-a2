@@ -1,5 +1,5 @@
 {
- "updated": 1796397921,
+ "updated": 1796398221,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "ae26ae",
+   "reg": "6588",
+   "callsign": "C6588",
+   "type": "AS65",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ae26ae-1796398221",
+   "kind": "arrival",
+   "time": 1796398221,
+   "last_seen": 1796398221,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796396841,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "adbdee",
@@ -90,7 +116,7 @@
    "id": "KYIP-aa3446-1796395698",
    "kind": "ground",
    "time": 1796395698,
-   "last_seen": 1796397921
+   "last_seen": 1796398101
   },
   {
    "airport": "KARB",

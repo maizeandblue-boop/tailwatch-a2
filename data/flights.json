@@ -1,5 +1,5 @@
 {
- "updated": 1796384579,
+ "updated": 1796384879,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,22 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "0d0dc4",
+   "reg": "XA-ADS",
+   "callsign": "VTM300",
+   "type": "CRJ2",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0dc4-1796384879",
+   "kind": "departure",
+   "time": 1796384879,
+   "last_seen": 1796384879
+  },
+  {
+   "airport": "KYIP",
    "hex": "ab3117",
    "reg": "N820CK",
    "callsign": "KFS91",
@@ -32,7 +48,7 @@
    "id": "KYIP-ab3117-1796384579",
    "kind": "arrival",
    "time": 1796384579,
-   "last_seen": 1796384579,
+   "last_seen": 1796384759,
    "other": {
     "code": "CYQG",
     "name": "Windsor International Airport",

@@ -1,5 +1,5 @@
 {
- "updated": 1796399393,
+ "updated": 1796399693,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,32 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a6feac",
+   "reg": "N55SK",
+   "callsign": "N55SK",
+   "type": "C25A",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6feac-1796399513",
+   "kind": "arrival",
+   "time": 1796399513,
+   "last_seen": 1796399633,
+   "other": {
+    "code": "KRVS",
+    "name": "Tulsa Riverside Airport",
+    "city": "Tulsa",
+    "region": "OK",
+    "lat": 36.0396,
+    "lon": -95.9846
+   },
+   "other_time": 1796392288,
+   "other_src": "tracked"
+  },
+  {
+   "airport": "KYIP",
    "hex": "~3f6c7ebcc4",
    "reg": "",
    "callsign": "",
@@ -32,7 +58,7 @@
    "id": "KYIP-~3f6c7ebcc4-1796399333",
    "kind": "arrival",
    "time": 1796399333,
-   "last_seen": 1796399393,
+   "last_seen": 1796399513,
    "local": true
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated": 1796344698,
+ "updated": 1796344938,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,32 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a3b13f",
+   "reg": "N337QS",
+   "callsign": "EJA337",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a3b13f-1796344878",
+   "kind": "arrival",
+   "time": 1796344878,
+   "last_seen": 1796344938,
+   "other": {
+    "code": "KORD",
+    "name": "Chicago O'Hare International Airport",
+    "city": "Chicago",
+    "region": "IL",
+    "lat": 41.9786,
+    "lon": -87.9048
+   },
+   "other_time": 1796342704,
+   "other_src": "tracked"
+  },
+  {
    "airport": "KARB",
    "hex": "a5a038",
    "reg": "N4614B",
@@ -32,7 +58,7 @@
    "id": "KARB-a5a038-1796344218",
    "kind": "arrival",
    "time": 1796344218,
-   "last_seen": 1796344698,
+   "last_seen": 1796344938,
    "other": {
     "code": "KFDY",
     "name": "Findlay Airport",
@@ -217,7 +243,7 @@
    "id": "KYIP-~2607a52d48-1796339686",
    "kind": "departure",
    "time": 1796339686,
-   "last_seen": 1796344698,
+   "last_seen": 1796344938,
    "local": true
   },
   {

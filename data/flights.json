@@ -1,5 +1,5 @@
 {
- "updated": 1796353252,
+ "updated": 1796353552,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,17 @@
    "id": "KYIP-a4c327-1796350656",
    "kind": "departure",
    "time": 1796350972,
-   "last_seen": 1796351032
+   "last_seen": 1796351032,
+   "other": {
+    "code": "CYXU",
+    "name": "London International Airport",
+    "city": "London",
+    "region": "ON",
+    "lat": 43.0328,
+    "lon": -81.149
+   },
+   "other_time": 1796352532,
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -272,7 +282,16 @@
    "id": "KYIP-a52711-1796343858",
    "kind": "departure",
    "time": 1796343858,
-   "last_seen": 1796343858
+   "last_seen": 1796343858,
+   "other": {
+    "code": "KFTW",
+    "name": "Fort Worth Meacham International Airport",
+    "city": "Fort Worth",
+    "region": "TX",
+    "lat": 32.8199,
+    "lon": -97.3608
+   },
+   "other_time": 1796353372
   },
   {
    "airport": "KYIP",

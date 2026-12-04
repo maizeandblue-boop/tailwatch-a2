@@ -1,5 +1,5 @@
 {
- "updated": 1796392547,
+ "updated": 1796392847,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,22 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a701ec",
+   "reg": "N5501F",
+   "callsign": "N5501F",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a701ec-1796392607",
+   "kind": "departure",
+   "time": 1796392847,
+   "last_seen": 1796392847
+  },
+  {
+   "airport": "KARB",
    "hex": "a372d4",
    "reg": "N321JE",
    "callsign": "N321JE",
@@ -32,7 +48,7 @@
    "id": "KARB-a372d4-1796392288",
    "kind": "arrival",
    "time": 1796392288,
-   "last_seen": 1796392547,
+   "last_seen": 1796392667,
    "other": {
     "code": "KLAN",
     "name": "Capital Region International Airport",

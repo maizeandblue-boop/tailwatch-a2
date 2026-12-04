@@ -1,5 +1,5 @@
 {
- "updated": 1796402351,
+ "updated": 1796402651,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-ab1c27-1796402171",
    "kind": "arrival",
    "time": 1796402171,
-   "last_seen": 1796402351,
+   "last_seen": 1796402471,
    "other": {
     "code": "KLUK",
     "name": "Cincinnati Municipal Airport Lunken Field",
@@ -265,7 +265,16 @@
    "id": "KYIP-~846b2fd4f8-1796393747",
    "kind": "departure",
    "time": 1796393747,
-   "last_seen": 1796393747
+   "last_seen": 1796393747,
+   "other": {
+    "code": "KNEW",
+    "name": "Lakefront Airport",
+    "city": "New Orleans",
+    "region": "LA",
+    "lat": 30.0424,
+    "lon": -90.0283
+   },
+   "other_time": 1796402531
   },
   {
    "airport": "KYIP",

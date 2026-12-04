@@ -1,5 +1,5 @@
 {
- "updated": 1796418345,
+ "updated": 1796418585,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a4c327-1796418345",
    "kind": "ground",
    "time": 1796418345,
-   "last_seen": 1796418345,
+   "last_seen": 1796418405,
    "other": {
     "code": "CYXU",
     "name": "London International Airport",

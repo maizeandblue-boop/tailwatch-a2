@@ -1,5 +1,5 @@
 {
- "updated": 1796367609,
+ "updated": 1796367909,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,32 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a372d4",
+   "reg": "N321JE",
+   "callsign": "N321JE",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a372d4-1796367729",
+   "kind": "arrival",
+   "time": 1796367729,
+   "last_seen": 1796367849,
+   "other": {
+    "code": "KLAN",
+    "name": "Capital Region International Airport",
+    "city": "Lansing",
+    "region": "MI",
+    "lat": 42.7776,
+    "lon": -84.5857
+   },
+   "other_time": 1796366109,
+   "other_src": "tracked"
+  },
   {
    "airport": "KYIP",
    "hex": "a89ba6",

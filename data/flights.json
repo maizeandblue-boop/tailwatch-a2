@@ -1,5 +1,5 @@
 {
- "updated": 1796374242,
+ "updated": 1796374482,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,37 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a0957d",
+   "reg": "N137D",
+   "callsign": "N137D",
+   "type": "C310",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a0957d-1796374302",
+   "kind": "arrival",
+   "time": 1796374302,
+   "last_seen": 1796374482,
+   "other": {
+    "code": "KHHG",
+    "name": "Huntington Municipal Airport",
+    "city": "Huntington",
+    "region": "IN",
+    "lat": 40.8529,
+    "lon": -85.4571
+   },
+   "other_time": 1796349516,
+   "other_src": "tracked",
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/26"
+  },
+  {
+   "airport": "KYIP",
    "hex": "a52711",
    "reg": "N431CK",
    "callsign": "KFS33",
@@ -32,7 +63,7 @@
    "id": "KYIP-a52711-1796374182",
    "kind": "arrival",
    "time": 1796374182,
-   "last_seen": 1796374242
+   "last_seen": 1796374302
   },
   {
    "airport": "KYIP",

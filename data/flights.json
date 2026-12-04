@@ -1,5 +1,5 @@
 {
- "updated": 1796366229,
+ "updated": 1796366529,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -64,7 +64,16 @@
    "id": "KYIP-a4994f-1796364533",
    "kind": "departure",
    "time": 1796364533,
-   "last_seen": 1796364533
+   "last_seen": 1796364533,
+   "other": {
+    "code": "KDAY",
+    "name": "James M. Cox Dayton International Airport",
+    "city": "Dayton",
+    "region": "OH",
+    "lat": 39.9024,
+    "lon": -84.2194
+   },
+   "other_time": 1796366349
   },
   {
    "airport": "KYIP",

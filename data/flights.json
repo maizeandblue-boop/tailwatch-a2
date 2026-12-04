@@ -1,5 +1,5 @@
 {
- "updated": 1796396118,
+ "updated": 1796396418,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a27fd5-1796396058",
    "kind": "arrival",
    "time": 1796396058,
-   "last_seen": 1796396118,
+   "last_seen": 1796396238,
    "other": {
     "code": "KGRR",
     "name": "Gerald R. Ford International Airport",
@@ -58,7 +58,7 @@
    "id": "KYIP-aa3446-1796395698",
    "kind": "ground",
    "time": 1796395698,
-   "last_seen": 1796396118
+   "last_seen": 1796396418
   },
   {
    "airport": "KARB",

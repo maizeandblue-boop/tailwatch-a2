@@ -1,5 +1,5 @@
 {
- "updated": 1796360021,
+ "updated": 1796360321,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -536,7 +536,17 @@
    "id": "KYIP-ab742e-1796339266",
    "kind": "arrival",
    "time": 1796339266,
-   "last_seen": 1796339506
+   "last_seen": 1796339506,
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796329583,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -669,7 +679,8 @@
    "id": "KYIP-a77446-1796337863",
    "kind": "departure",
    "time": 1796337863,
-   "last_seen": 1796339506
+   "last_seen": 1796339506,
+   "local": true
   },
   {
    "airport": "KARB",
@@ -795,7 +806,18 @@
    "id": "KARB-aae39d-1796336023",
    "kind": "arrival",
    "time": 1796336023,
-   "last_seen": 1796336023
+   "last_seen": 1796336023,
+   "other": {
+    "code": "KADG",
+    "name": "Lenawee County Airport",
+    "city": "Adrian",
+    "region": "MI",
+    "lat": 41.8662,
+    "lon": -84.078
+   },
+   "other_time": 1796335541,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -827,7 +849,17 @@
    "id": "KYIP-a05bda-1796336023",
    "kind": "arrival",
    "time": 1796336023,
-   "last_seen": 1796336123
+   "last_seen": 1796336123,
+   "other": {
+    "code": "KSAT",
+    "name": "San Antonio International Airport",
+    "city": "San Antonio",
+    "region": "TX",
+    "lat": 29.5337,
+    "lon": -98.4698
+   },
+   "other_time": 1796324273,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -986,7 +1018,17 @@
    "id": "KARB-a1012c-1796334337",
    "kind": "arrival",
    "time": 1796334337,
-   "last_seen": 1796335543
+   "last_seen": 1796335543,
+   "other": {
+    "code": "KJZI",
+    "name": "Charleston Executive Airport",
+    "city": "Johns Island",
+    "region": "SC",
+    "lat": 32.6982,
+    "lon": -80.0057
+   },
+   "other_time": 1796327908,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1295,7 +1337,17 @@
    "exit": {
     "lat": 37.807,
     "lon": -83.04
-   }
+   },
+   "other": {
+    "code": "KGMU",
+    "name": "Greenville Downtown Airport",
+    "city": "Greenville",
+    "region": "SC",
+    "lat": 34.8479,
+    "lon": -82.3502
+   },
+   "other_time": 1796336678,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1368,7 +1420,8 @@
    "id": "KYIP-ab30d9-1796330792",
    "kind": "arrival",
    "time": 1796330792,
-   "last_seen": 1796330852
+   "last_seen": 1796330852,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -1400,7 +1453,8 @@
    "id": "KARB-a19dd0-1796329605",
    "kind": "departure",
    "time": 1796330365,
-   "last_seen": 1796330485
+   "last_seen": 1796330485,
+   "local": true
   },
   {
    "airport": "KARB",
@@ -1525,7 +1579,17 @@
    "id": "KYIP-ad87aa-1796329665",
    "kind": "arrival",
    "time": 1796329665,
-   "last_seen": 1796332421
+   "last_seen": 1796332421,
+   "other": {
+    "code": "KMSN",
+    "name": "Dane County Regional Truax Field",
+    "city": "Madison",
+    "region": "WI",
+    "lat": 43.1399,
+    "lon": -89.3375
+   },
+   "other_time": 1796327024,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1726,7 +1790,8 @@
    "id": "KYIP-ab30d9-1796327002",
    "kind": "departure",
    "time": 1796327002,
-   "last_seen": 1796327062
+   "last_seen": 1796327062,
+   "local": true
   },
   {
    "airport": "KARB",
@@ -1863,7 +1928,8 @@
    "id": "KYIP-a744f0-1796325901",
    "kind": "departure",
    "time": 1796325901,
-   "last_seen": 1796326021
+   "last_seen": 1796326021,
+   "local": true
   },
   {
    "airport": "KARB",
@@ -1879,7 +1945,8 @@
    "id": "KARB-ab5b62-1796324701",
    "kind": "departure",
    "time": 1796325661,
-   "last_seen": 1796326638
+   "last_seen": 1796326638,
+   "local": true
   },
   {
    "airport": "KARB",
@@ -1927,7 +1994,17 @@
    "id": "KARB-a6de3c-1796325339",
    "kind": "departure",
    "time": 1796325339,
-   "last_seen": 1796325459
+   "last_seen": 1796325459,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796327147,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1943,7 +2020,17 @@
    "id": "KYIP-a6de3c-1796325003",
    "kind": "departure",
    "time": 1796325003,
-   "last_seen": 1796325153
+   "last_seen": 1796325153,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796327147,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -2052,7 +2139,8 @@
    "id": "KYIP-~07be7725a8-1796323798",
    "kind": "departure",
    "time": 1796323798,
-   "last_seen": 1796323858
+   "last_seen": 1796323858,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -2170,7 +2258,18 @@
    "id": "KARB-a57060-1796322385",
    "kind": "arrival",
    "time": 1796322385,
-   "last_seen": 1796322697
+   "last_seen": 1796322697,
+   "other": {
+    "code": "KADG",
+    "name": "Lenawee County Airport",
+    "city": "Adrian",
+    "region": "MI",
+    "lat": 41.8662,
+    "lon": -84.078
+   },
+   "other_time": 1796322114,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -2313,7 +2412,17 @@
    "id": "KYIP-ac6025-1796320829",
    "kind": "arrival",
    "time": 1796320829,
-   "last_seen": 1796320829
+   "last_seen": 1796320829,
+   "other": {
+    "code": "KVRB",
+    "name": "Vero Beach Regional Airport",
+    "city": "Vero Beach",
+    "region": "FL",
+    "lat": 27.6556,
+    "lon": -80.4179
+   },
+   "other_time": 1796311561,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -2438,7 +2547,17 @@
    "id": "KYIP-a01f1e-1796320024",
    "kind": "arrival",
    "time": 1796320024,
-   "last_seen": 1796320132
+   "last_seen": 1796320132,
+   "other": {
+    "code": "KGYH",
+    "name": "Donaldson Field Airport",
+    "city": "Greenville",
+    "region": "SC",
+    "lat": 34.7583,
+    "lon": -82.3764
+   },
+   "other_time": 1796314275,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -2691,7 +2810,22 @@
    "id": "KARB-a0e247-1796318366",
    "kind": "departure",
    "time": 1796318366,
-   "last_seen": 1796318495
+   "last_seen": 1796318495,
+   "other": {
+    "code": "KEKM",
+    "name": "Elkhart Municipal Airport",
+    "city": "Elkhart",
+    "region": "IN",
+    "lat": 41.7194,
+    "lon": -86.0032
+   },
+   "other_time": 1796321371,
+   "other_src": "history",
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/25"
   },
   {
    "airport": "KYIP",
@@ -2707,7 +2841,17 @@
    "id": "KYIP-~d3be4c4ea0-1796318366",
    "kind": "arrival",
    "time": 1796318366,
-   "last_seen": 1796318495
+   "last_seen": 1796318495,
+   "other": {
+    "code": "KCPS",
+    "name": "St Louis Downtown Airport",
+    "city": "Cahokia/St Louis",
+    "region": "IL",
+    "lat": 38.5707,
+    "lon": -90.1562
+   },
+   "other_time": 1796314906,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -2723,7 +2867,17 @@
    "id": "KYIP-0d0c9e-1796318244",
    "kind": "arrival",
    "time": 1796318244,
-   "last_seen": 1796318426
+   "last_seen": 1796318426,
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796308962,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -2739,7 +2893,17 @@
    "id": "KARB-a1f528-1796317162",
    "kind": "departure",
    "time": 1796318141,
-   "last_seen": 1796318244
+   "last_seen": 1796318244,
+   "other": {
+    "code": "KAZO",
+    "name": "Kalamazoo/Battle Creek International Airport",
+    "city": "Kalamazoo",
+    "region": "MI",
+    "lat": 42.2321,
+    "lon": -85.5496
+   },
+   "other_time": 1796320946,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -2839,7 +3003,17 @@
    "id": "KYIP-abecff-1796317064",
    "kind": "arrival",
    "time": 1796317064,
-   "last_seen": 1796317281
+   "last_seen": 1796317281,
+   "other": {
+    "code": "KTMB",
+    "name": "Miami Executive Airport",
+    "city": "Miami",
+    "region": "FL",
+    "lat": 25.6479,
+    "lon": -80.4328
+   },
+   "other_time": 1796308678,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -2855,7 +3029,8 @@
    "id": "KYIP-a5310d-1796316947",
    "kind": "departure",
    "time": 1796316947,
-   "last_seen": 1796317064
+   "last_seen": 1796317064,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -3152,7 +3327,17 @@
    "id": "KARB-ad69c8-1796313686",
    "kind": "departure",
    "time": 1796313686,
-   "last_seen": 1796313840
+   "last_seen": 1796313840,
+   "other": {
+    "code": "KOEB",
+    "name": "Branch County Memorial Airport",
+    "city": "Coldwater",
+    "region": "MI",
+    "lat": 41.9334,
+    "lon": -85.0526
+   },
+   "other_time": 1796317321,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -3322,7 +3507,17 @@
    "id": "KYIP-a4fbb4-1796311249",
    "kind": "arrival",
    "time": 1796311249,
-   "last_seen": 1796311416
+   "last_seen": 1796311416,
+   "other": {
+    "code": "KMIA",
+    "name": "Miami International Airport",
+    "city": "Miami",
+    "region": "FL",
+    "lat": 25.796,
+    "lon": -80.2898
+   },
+   "other_time": 1796301734,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -3338,7 +3533,17 @@
    "id": "KARB-a65f5e-1796311069",
    "kind": "arrival",
    "time": 1796311069,
-   "last_seen": 1796311416
+   "last_seen": 1796311416,
+   "other": {
+    "code": "KPHN",
+    "name": "St Clair County International Airport",
+    "city": "Port Huron",
+    "region": "MI",
+    "lat": 42.911,
+    "lon": -82.5289
+   },
+   "other_time": 1796309593,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -3513,7 +3718,8 @@
    "id": "KYIP-a744f0-1796308777",
    "kind": "arrival",
    "time": 1796308777,
-   "last_seen": 1796309068
+   "last_seen": 1796309068,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -3672,7 +3878,8 @@
    "id": "KYIP-a744f0-1796305885",
    "kind": "departure",
    "time": 1796305885,
-   "last_seen": 1796305885
+   "last_seen": 1796305885,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -3714,7 +3921,8 @@
    "id": "KYIP-a7c6d4-1796305637",
    "kind": "departure",
    "time": 1796305637,
-   "last_seen": 1796305779
+   "last_seen": 1796305779,
+   "local": true
   },
   {
    "airport": "KARB",
@@ -3782,7 +3990,8 @@
    "id": "KYIP-ad1619-1796305431",
    "kind": "departure",
    "time": 1796305431,
-   "last_seen": 1796305637
+   "last_seen": 1796305637,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -3848,7 +4057,8 @@
    "id": "KARB-a5a038-1796304032",
    "kind": "departure",
    "time": 1796304995,
-   "last_seen": 1796305175
+   "last_seen": 1796305175,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -4144,7 +4354,17 @@
    "id": "KYIP-a21cb8-1796289764",
    "kind": "arrival",
    "time": 1796289764,
-   "last_seen": 1796289944
+   "last_seen": 1796289944,
+   "other": {
+    "code": "KSAT",
+    "name": "San Antonio International Airport",
+    "city": "San Antonio",
+    "region": "TX",
+    "lat": 29.5337,
+    "lon": -98.4698
+   },
+   "other_time": 1796277787,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -4160,7 +4380,17 @@
    "id": "KYIP-0d0b30-1796288684",
    "kind": "arrival",
    "time": 1796288684,
-   "last_seen": 1796289044
+   "last_seen": 1796289044,
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796279549,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -4356,7 +4586,17 @@
    "id": "KYIP-0d0d7f-1796277012",
    "kind": "arrival",
    "time": 1796277012,
-   "last_seen": 1796277072
+   "last_seen": 1796277072,
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796268003,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -4372,7 +4612,22 @@
    "id": "KYIP-a9bf60-1796274651",
    "kind": "arrival",
    "time": 1796274651,
-   "last_seen": 1796275191
+   "last_seen": 1796275191,
+   "other": {
+    "code": "KHSV",
+    "name": "Huntsville International Airport",
+    "city": "Huntsville",
+    "region": "AL",
+    "lat": 34.6362,
+    "lon": -86.7744
+   },
+   "other_time": 1796270335,
+   "other_src": "history",
+   "watch": {
+    "key": "AL",
+    "state": "Alabama"
+   },
+   "alerted": "skipped"
   },
   {
    "airport": "KYIP",
@@ -4481,7 +4736,22 @@
    "id": "KYIP-0d0b20-1796264845",
    "kind": "arrival",
    "time": 1796264845,
-   "last_seen": 1796265025
+   "last_seen": 1796265025,
+   "other": {
+    "code": "KFWA",
+    "name": "Fort Wayne International Airport",
+    "city": "Fort Wayne",
+    "region": "IN",
+    "lat": 40.9789,
+    "lon": -85.1945
+   },
+   "other_time": 1796263087,
+   "other_src": "history",
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "skipped"
   },
   {
    "airport": "KYIP",
@@ -4497,7 +4767,17 @@
    "id": "KYIP-0d0c1c-1796263630",
    "kind": "arrival",
    "time": 1796263630,
-   "last_seen": 1796263870
+   "last_seen": 1796263870,
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796254059,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -4572,7 +4852,17 @@
    "id": "KYIP-ab742e-1796261710",
    "kind": "arrival",
    "time": 1796261710,
-   "last_seen": 1796261950
+   "last_seen": 1796261950,
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796252171,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -4714,7 +5004,18 @@
    "id": "KYIP-~2b51dd-1796258255",
    "kind": "departure",
    "time": 1796258255,
-   "last_seen": 1796258315
+   "last_seen": 1796258315,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796259689,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KYIP",

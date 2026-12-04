@@ -1,5 +1,5 @@
 {
- "updated": 1796342464,
+ "updated": 1796342764,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-~38be2ac268-1796342284",
    "kind": "arrival",
    "time": 1796342284,
-   "last_seen": 1796342464,
+   "last_seen": 1796342644,
    "other": {
     "code": "KBIV",
     "name": "West Michigan Regional Airport",
@@ -132,7 +132,7 @@
    "id": "KYIP-ad1619-1796341366",
    "kind": "departure",
    "time": 1796341366,
-   "last_seen": 1796342464
+   "last_seen": 1796342584
   },
   {
    "airport": "KYIP",
@@ -174,7 +174,7 @@
    "id": "KYIP-~2607a52d48-1796339686",
    "kind": "departure",
    "time": 1796339686,
-   "last_seen": 1796342464,
+   "last_seen": 1796342704,
    "local": true
   },
   {

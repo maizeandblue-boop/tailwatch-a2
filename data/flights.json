@@ -1,5 +1,5 @@
 {
- "updated": 1796360621,
+ "updated": 1796360861,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,16 @@
    "id": "KYIP-a372d4-1796359403",
    "kind": "departure",
    "time": 1796359403,
-   "last_seen": 1796359463
+   "last_seen": 1796359463,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796360741
   },
   {
    "airport": "KYIP",

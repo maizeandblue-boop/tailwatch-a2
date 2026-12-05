@@ -65,8 +65,12 @@ svg.map{display:block;width:100%;height:auto;background:var(--water)}
 .tag.cat.g-charter{color:var(--dep);box-shadow:inset 0 0 0 1px var(--dep)}
 .tag.cat.g-cargo{color:var(--watch);box-shadow:inset 0 0 0 1px var(--watch)}
 .tag.cat.g-airline,.tag.cat.g-medical{color:var(--arr);box-shadow:inset 0 0 0 1px var(--arr)}
-select.tog{font:inherit;font-size:13px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:5px 11px;cursor:pointer}
-select.tog:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.kinds{display:flex;flex-wrap:wrap;gap:6px;align-items:center;flex-basis:100%}
+.kinds .kl{font-size:12px;color:var(--muted);margin-right:2px}
+.kinds label.tog:has(input:checked){background:var(--ink);color:var(--panel);border-color:var(--ink)}
+.kinds input{accent-color:var(--accent)}
+.kclear{font:inherit;font-size:13px;background:none;border:0;color:var(--accent);text-decoration:underline;cursor:pointer;padding:4px}
+@media (max-width:600px){.kinds label.tog{padding:5px 9px}}
 .flight.watch{box-shadow:inset 3px 0 0 var(--watch)}
 .watchbar{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;background:var(--watch-soft);color:var(--ink);border-radius:10px;padding:9px 14px;font-size:14px}
 .watchbar b{color:var(--watch)}
@@ -252,18 +256,19 @@ body{margin:0}
           </div>
           <label class="tog"><input type="checkbox" id="f-jet"> Jets only</label>
           <label class="tog" title="Flights to or from California, Indiana, Alabama or North Carolina"><input type="checkbox" id="f-watch"> Watch list</label>
-          <select class="tog" id="f-cat" aria-label="Kind of flight" title="From the call sign, the FAA owner record and the aircraft type. Flights with no clear evidence are left untagged.">
-            <option value="all">All kinds</option>
-            <option value="private">Private</option>
-            <option value="company">Company-owned</option>
-            <option value="charter">Charter / fractional</option>
-            <option value="cargo">Cargo</option>
-            <option value="airline">Airline</option>
-            <option value="school">Flight school / club</option>
-            <option value="medical">Medical</option>
-            <option value="government">Government / military</option>
-            <option value="none">Not tagged</option>
-          </select>
+          <div class="kinds" role="group" aria-label="Kind of flight (pick any)" id="f-cat" title="From the call sign, the FAA owner record and the aircraft type. Flights with no clear evidence are left untagged.">
+            <span class="kl">Kind</span>
+            <label class="tog"><input type="checkbox" value="private"> Private</label>
+            <label class="tog"><input type="checkbox" value="company"> Company-owned</label>
+            <label class="tog"><input type="checkbox" value="charter"> Charter / fractional</label>
+            <label class="tog"><input type="checkbox" value="cargo"> Cargo</label>
+            <label class="tog"><input type="checkbox" value="airline"> Airline</label>
+            <label class="tog"><input type="checkbox" value="school"> Flight school / club</label>
+            <label class="tog"><input type="checkbox" value="medical"> Medical</label>
+            <label class="tog"><input type="checkbox" value="government"> Government / military</label>
+            <label class="tog"><input type="checkbox" value="none"> Not tagged</label>
+            <button type="button" class="kclear" id="f-cat-clear" hidden>Clear</button>
+          </div>
         </div>
       <div id="pane-table" role="tabpanel" aria-labelledby="tab-table" hidden>
         <div class="tablecard">
@@ -305,7 +310,7 @@ body{margin:0}
   var fD=new Intl.DateTimeFormat("en-US",{timeZone:tz,weekday:"long",month:"short",day:"numeric"});
   var NS="http://www.w3.org/2000/svg";
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var state={ap:"all",kind:"all",range:7,jet:false,watch:false,cat:"all",sel:null};
+  var state={ap:"all",kind:"all",range:7,jet:false,watch:false,cats:[],sel:null};
   // filter groups for each category the collector assigns
   var CATG={optout:"private",private:"private",company:"company",trust:"company",org:"company",fractional:"charter",charter:"charter",mixed:"charter",
     cargo:"cargo",airline:"airline",school:"school",medical:"medical",government:"government",military:"government"};
@@ -343,7 +348,7 @@ body{margin:0}
 
   function visible(){
     var now=Date.now();
-    return F.filter(function(f){return (state.ap==="all"||f.airport===state.ap)&&(state.kind==="all"||f.kind===state.kind)&&(!state.jet||f.jet)&&(!state.watch||f.watch)&&(state.cat==="all"||catGroup(f)===state.cat)&&now-f.t<state.range*86400e3;});
+    return F.filter(function(f){return (state.ap==="all"||f.airport===state.ap)&&(state.kind==="all"||f.kind===state.kind)&&(!state.jet||f.jet)&&(!state.watch||f.watch)&&(!state.cats.length||state.cats.indexOf(catGroup(f))>=0)&&now-f.t<state.range*86400e3;});
   }
 
   function drawMap(v){
@@ -572,7 +577,10 @@ body{margin:0}
   document.getElementById("t-q").addEventListener("input",function(e){tq=e.target.value;renderTable(visible());});
   document.getElementById("t-csv").addEventListener("click",csv);
   document.getElementById("f-watch").addEventListener("change",function(e){state.watch=e.target.checked;render();if(!state.sel)fly(null);});
-  document.getElementById("f-cat").addEventListener("change",function(e){state.cat=e.target.value;render();if(!state.sel)fly(null);});
+  function syncCats(){var box=document.getElementById("f-cat");state.cats=[].slice.call(box.querySelectorAll("input:checked")).map(function(i){return i.value;});
+    document.getElementById("f-cat-clear").hidden=!state.cats.length;render();if(!state.sel)fly(null);}
+  document.getElementById("f-cat").addEventListener("change",syncCats);
+  document.getElementById("f-cat-clear").addEventListener("click",function(){document.querySelectorAll("#f-cat input").forEach(function(i){i.checked=false;});syncCats();});
 
   render(); loadFlights(); startFirebase();
   setInterval(loadFlights,3*60e3); setInterval(setStatus,60e3);

@@ -1,5 +1,5 @@
 {
- "updated": 1796488136,
+ "updated": 1796488436,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,28 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a6cce2",
+   "reg": "N53703",
+   "callsign": "N53703",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6cce2-1796488256",
+   "kind": "ground",
+   "time": 1796488256,
+   "last_seen": 1796488436,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "ae5f4d",
    "reg": "169564",
@@ -32,7 +54,7 @@
    "id": "KYIP-ae5f4d-1796488136",
    "kind": "arrival",
    "time": 1796488136,
-   "last_seen": 1796488136,
+   "last_seen": 1796488316,
    "cat": {
     "k": "military",
     "label": "Military",

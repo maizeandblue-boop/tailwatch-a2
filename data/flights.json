@@ -1,5 +1,5 @@
 {
- "updated": 1796497296,
+ "updated": 1796497657,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,38 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a2303b",
+   "reg": "N240CK",
+   "callsign": "KFS88",
+   "type": "FA20",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a2303b-1796497657",
+   "kind": "arrival",
+   "time": 1796497657,
+   "last_seen": 1796497657,
+   "other": {
+    "code": "KPHL",
+    "name": "Philadelphia International Airport",
+    "city": "Philadelphia",
+    "region": "PA",
+    "lat": 39.8719,
+    "lon": -75.2411
+   },
+   "other_time": 1796492835,
+   "other_src": "tracked",
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS88 belongs to Kalitta Charters"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a14a1c",
    "reg": "N182WP",
@@ -32,7 +64,7 @@
    "id": "KARB-a14a1c-1796497164",
    "kind": "arrival",
    "time": 1796497164,
-   "last_seen": 1796497296,
+   "last_seen": 1796497401,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -95,7 +127,7 @@
    "id": "KYIP-a1f528-1796495192",
    "kind": "arrival",
    "time": 1796495192,
-   "last_seen": 1796497296,
+   "last_seen": 1796497401,
    "local": true,
    "cat": {
     "k": "company",

@@ -1,5 +1,5 @@
 {
- "updated": 1796491395,
+ "updated": 1796491695,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,69 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "~ffec05fd0d",
+   "reg": "",
+   "callsign": "",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~ffec05fd0d-1796491635",
+   "kind": "arrival",
+   "time": 1796491635,
+   "last_seen": 1796491695,
+   "other": {
+    "code": "KTYS",
+    "name": "McGhee Tyson Airport",
+    "city": "Knoxville/Maryville",
+    "region": "TN",
+    "lat": 35.811,
+    "lon": -83.994
+   },
+   "other_time": 1796487896,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a2892c",
+   "reg": "N2623",
+   "callsign": "00001200",
+   "type": "CL60",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a2892c-1796491575",
+   "kind": "arrival",
+   "time": 1796491575,
+   "last_seen": 1796491575,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796491035,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "World Air & Sea LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "~59aa059022",
    "reg": "",
    "callsign": "",
@@ -37,7 +100,16 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796491455
   },
   {
    "airport": "KYIP",

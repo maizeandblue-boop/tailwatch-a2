@@ -1,5 +1,5 @@
 {
- "updated": 1796487836,
+ "updated": 1796488136,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,27 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "ae5f4d",
+   "reg": "169564",
+   "callsign": "",
+   "type": "P8",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ae5f4d-1796488136",
+   "kind": "arrival",
+   "time": 1796488136,
+   "last_seen": 1796488136,
+   "cat": {
+    "k": "military",
+    "label": "Military",
+    "why": "Transponder code is in the US military block"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "ad1dd4",
    "reg": "N944UP",
    "callsign": "WUP944",
@@ -32,7 +53,7 @@
    "id": "KYIP-ad1dd4-1796487836",
    "kind": "arrival",
    "time": 1796487836,
-   "last_seen": 1796487836,
+   "last_seen": 1796488016,
    "cat": {
     "k": "fractional",
     "label": "Charter / fractional",

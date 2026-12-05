@@ -1,5 +1,5 @@
 {
- "updated": 1796497957,
+ "updated": 1796498257,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,51 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a6cce2",
+   "reg": "N53703",
+   "callsign": "N53703",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6cce2-1796498257",
+   "kind": "arrival",
+   "time": 1796498257,
+   "last_seen": 1796498257,
+   "local": true,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a3ff0a",
+   "reg": "N357CK",
+   "callsign": "KFS169",
+   "type": "LJ35",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a3ff0a-1796498077",
+   "kind": "departure",
+   "time": 1796498077,
+   "last_seen": 1796498077,
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS169 belongs to Kalitta Charters"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a2303b",

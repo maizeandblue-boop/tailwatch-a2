@@ -1,5 +1,5 @@
 {
- "updated": 1796451489,
+ "updated": 1796451749,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,37 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "~ffec05fd0d",
+   "reg": "",
+   "callsign": "",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KARB-~ffec05fd0d-1796451689",
+   "kind": "arrival",
+   "time": 1796451689,
+   "last_seen": 1796451689,
+   "other": {
+    "code": "KIND",
+    "name": "Indianapolis International Airport",
+    "city": "Indianapolis",
+    "region": "IN",
+    "lat": 39.7173,
+    "lon": -86.2944
+   },
+   "other_time": 1796442877,
+   "other_src": "tracked",
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/29"
+  },
   {
    "airport": "KYIP",
    "hex": "a0c5b5",

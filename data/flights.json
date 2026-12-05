@@ -1,5 +1,5 @@
 {
- "updated": 1796429297,
+ "updated": 1796429597,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-ac22a8-1796429177",
    "kind": "arrival",
    "time": 1796429177,
-   "last_seen": 1796429297
+   "last_seen": 1796429357
   },
   {
    "airport": "KYIP",
@@ -159,7 +159,16 @@
    "id": "KYIP-aab61a-1796418825",
    "kind": "departure",
    "time": 1796418825,
-   "last_seen": 1796418825
+   "last_seen": 1796418825,
+   "other": {
+    "code": "KFXE",
+    "name": "Fort Lauderdale Executive Airport",
+    "city": "Fort Lauderdale",
+    "region": "FL",
+    "lat": 26.1973,
+    "lon": -80.1707
+   },
+   "other_time": 1796429357
   },
   {
    "airport": "KYIP",

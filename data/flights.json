@@ -1,5 +1,5 @@
 {
- "updated": 1796480706,
+ "updated": 1796481006,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,50 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a032be",
+   "reg": "N1113U",
+   "callsign": "N1113U",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a032be-1796480946",
+   "kind": "ground",
+   "time": 1796480946,
+   "last_seen": 1796480946,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Left Base Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "0d0b14",
+   "reg": "XA-VAD",
+   "callsign": "VTM392",
+   "type": "CRJ2",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0b14-1796480886",
+   "kind": "departure",
+   "time": 1796480886,
+   "last_seen": 1796480886,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Aeronaves TSM",
+    "why": "Call sign VTM392 belongs to Aeronaves TSM"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~ffec05fd0d",

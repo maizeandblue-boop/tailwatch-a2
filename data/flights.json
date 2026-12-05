@@ -1,5 +1,5 @@
 {
- "updated": 1796486379,
+ "updated": 1796486679,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,29 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a032be",
+   "reg": "N1113U",
+   "callsign": "N1113U",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a032be-1796486439",
+   "kind": "arrival",
+   "time": 1796486439,
+   "last_seen": 1796486679,
+   "local": true,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Left Base Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "ab619b",
@@ -60,7 +83,8 @@
     "label": "Company-owned",
     "op": "Left Base Aviation LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

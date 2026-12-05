@@ -1,5 +1,5 @@
 {
- "updated": 1796459770,
+ "updated": 1796460070,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-ab5de4-1796459710",
    "kind": "arrival",
    "time": 1796459710,
-   "last_seen": 1796459770
+   "last_seen": 1796459950
   },
   {
    "airport": "KYIP",
@@ -64,7 +64,16 @@
    "id": "KYIP-a2303b-1796455972",
    "kind": "departure",
    "time": 1796455972,
-   "last_seen": 1796456032
+   "last_seen": 1796456032,
+   "other": {
+    "code": "KSTL",
+    "name": "St. Louis Lambert International Airport",
+    "city": "St Louis",
+    "region": "MO",
+    "lat": 38.7487,
+    "lon": -90.37
+   },
+   "other_time": 1796459950
   },
   {
    "airport": "KYIP",

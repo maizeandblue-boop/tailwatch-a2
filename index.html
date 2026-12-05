@@ -255,7 +255,7 @@ body{margin:0}
             <button type="button" data-v="30" aria-pressed="false">30 days</button>
           </div>
           <label class="tog"><input type="checkbox" id="f-jet"> Jets only</label>
-          <label class="tog" title="Flights to or from California, Indiana, Alabama or North Carolina"><input type="checkbox" id="f-watch"> Watch list</label>
+          <label class="tog" title="Flights to or from California, Indiana, Alabama, North Carolina, or the Evanston area (Chicago Executive, O&#39;Hare, Midway, Waukegan, DuPage; airline and cargo flights there are left out)"><input type="checkbox" id="f-watch"> Watch list</label>
           <div class="kinds" role="group" aria-label="Kind of flight (pick any)" id="f-cat" title="From the call sign, the FAA owner record and the aircraft type. Flights with no clear evidence are left untagged.">
             <span class="kl">Kind</span>
             <label class="tog"><input type="checkbox" value="private"> Private</label>
@@ -500,7 +500,7 @@ body{margin:0}
     var bar=document.getElementById("watchbar"), now=Date.now();
     var w=F.filter(function(f){return f.watch&&now-f.t<7*86400e3;});
     bar.replaceChildren(); bar.hidden=false;
-    if(!w.length){ bar.appendChild(el("span",null,"Watch list: no flights to or from California, Indiana, Alabama or North Carolina in the last 7 days.")); return; }
+    if(!w.length){ bar.appendChild(el("span",null,"Watch list: no flights to or from California, Indiana, Alabama, North Carolina or the Evanston area in the last 7 days.")); return; }
     var f=w[0];
     bar.appendChild(el("b",null,"Watch list"));
     bar.appendChild(el("span",null,(f.reg||(f.pia?"Private (owner opt-out)":"Hidden tail"))+" "+(f.kind==="departure"?"left for ":"came in from ")+cityOf(f.other)+", "+rel(f.t)+(w.length>1?". "+w.length+" watch-list flights this week.":".")));

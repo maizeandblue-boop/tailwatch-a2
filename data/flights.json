@@ -1,5 +1,5 @@
 {
- "updated": 1796498257,
+ "updated": 1796498557,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,22 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "ab920d",
+   "reg": "N8447L",
+   "callsign": "N726DF",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab920d-1796498557",
+   "kind": "ground",
+   "time": 1796498557,
+   "last_seen": 1796498557
+  },
+  {
+   "airport": "KARB",
    "hex": "a6cce2",
    "reg": "N53703",
    "callsign": "N53703",
@@ -32,7 +48,7 @@
    "id": "KARB-a6cce2-1796498257",
    "kind": "arrival",
    "time": 1796498257,
-   "last_seen": 1796498257,
+   "last_seen": 1796498557,
    "local": true,
    "cat": {
     "k": "school",
@@ -314,7 +330,16 @@
     "label": "Cargo",
     "op": "Ameristar",
     "why": "Call sign AJI111 belongs to Ameristar"
-   }
+   },
+   "other": {
+    "code": "KPVD",
+    "name": "Rhode Island T. F. Green International Airport",
+    "city": "Providence/Warwick",
+    "region": "RI",
+    "lat": 41.725,
+    "lon": -71.4257
+   },
+   "other_time": 1796498497
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796487536,
+ "updated": 1796487836,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ad1dd4",
+   "reg": "N944UP",
+   "callsign": "WUP944",
+   "type": "CL30",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ad1dd4-1796487836",
+   "kind": "arrival",
+   "time": 1796487836,
+   "last_seen": 1796487836,
+   "cat": {
+    "k": "fractional",
+    "label": "Charter / fractional",
+    "op": "Wheels Up",
+    "why": "Call sign WUP944 belongs to Wheels Up"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a032be",

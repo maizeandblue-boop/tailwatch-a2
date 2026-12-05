@@ -1,5 +1,5 @@
 {
- "updated": 1796492895,
+ "updated": 1796493152,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1f528-1796492912",
+   "kind": "ground",
+   "time": 1796492912,
+   "last_seen": 1796493152,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Cirrus Design Corp",
+    "why": "Owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a0e9a5",

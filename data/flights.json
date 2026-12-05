@@ -1,5 +1,5 @@
 {
- "updated": 1796505945,
+ "updated": 1796506245,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -69,7 +69,16 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KCLE",
+    "name": "Cleveland Hopkins International Airport",
+    "city": "Cleveland",
+    "region": "OH",
+    "lat": 41.4117,
+    "lon": -81.8498
+   },
+   "other_time": 1796506065
   },
   {
    "airport": "KARB",
@@ -91,7 +100,16 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796506125
   },
   {
    "airport": "KYIP",

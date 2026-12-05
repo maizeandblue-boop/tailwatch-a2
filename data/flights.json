@@ -1,5 +1,5 @@
 {
- "updated": 1796452049,
+ "updated": 1796452349,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-~ffec05fd0d-1796451989",
    "kind": "arrival",
    "time": 1796451989,
-   "last_seen": 1796452049,
+   "last_seen": 1796452229,
    "other": {
     "code": "KIND",
     "name": "Indianapolis International Airport",

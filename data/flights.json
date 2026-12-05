@@ -1,5 +1,5 @@
 {
- "updated": 1796506245,
+ "updated": 1796506545,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -280,7 +280,16 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS169 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KDJT",
+    "name": "President Donald J. Trump International Airport",
+    "city": "West Palm Beach",
+    "region": "FL",
+    "lat": 26.6832,
+    "lon": -80.0956
+   },
+   "other_time": 1796506545
   },
   {
    "airport": "KYIP",

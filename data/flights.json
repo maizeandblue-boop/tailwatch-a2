@@ -1,5 +1,5 @@
 {
- "updated": 1796495132,
+ "updated": 1796495372,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,29 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-a1f528-1796495192",
+   "kind": "arrival",
+   "time": 1796495192,
+   "last_seen": 1796495372,
+   "local": true,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Cirrus Design Corp",
+    "why": "Owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a6cce2",
    "reg": "N53703",
    "callsign": "N53703",
@@ -32,7 +55,7 @@
    "id": "KYIP-a6cce2-1796495072",
    "kind": "arrival",
    "time": 1796495072,
-   "last_seen": 1796495132,
+   "last_seen": 1796495372,
    "local": true,
    "cat": {
     "k": "school",
@@ -105,7 +128,8 @@
     "label": "Company-owned",
     "op": "Cirrus Design Corp",
     "why": "Owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",
@@ -127,7 +151,8 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

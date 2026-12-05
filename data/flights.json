@@ -1,5 +1,5 @@
 {
- "updated": 1796483062,
+ "updated": 1796483362,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -90,7 +90,16 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KTYS",
+    "name": "McGhee Tyson Airport",
+    "city": "Knoxville/Maryville",
+    "region": "TN",
+    "lat": 35.811,
+    "lon": -83.994
+   },
+   "other_time": 1796483302
   },
   {
    "airport": "KARB",

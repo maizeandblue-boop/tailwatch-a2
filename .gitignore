@@ -1,2 +1,3 @@
 __pycache__/
 data/state.json
+data/aircraft-db.csv.gz

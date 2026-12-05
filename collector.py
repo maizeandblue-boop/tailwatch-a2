@@ -23,6 +23,8 @@ import urllib.parse
 import urllib.error
 import urllib.request
 
+import categories
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
 FLIGHTS = os.path.join(DATA, "flights.json")
@@ -476,7 +478,8 @@ def send_alerts(now, events, errors):
         body = (f"**{tail}**{' (' + e['type'] + ')' if e.get('type') else ''} {verb} {field} {dirw} "
                 f"**{city}** ({o.get('code')}, {o.get('name', '')}) at {when}.\n\n"
                 f"Flagged because it flew {dirw} {w['state']}, one of the watch-list states.\n\n"
-                f"Operator: {e.get('owner') or e.get('callsign') or 'not broadcast'}\n\n"
+                f"Operator: {(e.get('cat') or {}).get('op') or e.get('owner') or e.get('callsign') or 'not broadcast'}\n\n"
+                f"Category: {(e.get('cat') or {}).get('label') or 'not known'}\n\n"
                 f"Site: https://maizeandblue-boop.github.io/tailwatch-a2/")
         req = urllib.request.Request(
             f"https://api.github.com/repos/{repo}/issues", method="POST",
@@ -564,6 +567,10 @@ def cycle(state, flights):
         if e.get("pia"):
             e.update(reg="", callsign="", owner="", hidden=True)
     tag_watch(events)
+    try:   # private / charter / cargo / airline ... from call sign, owner record and aircraft type
+        categories.tag_all(events, lambda h: real_hex(h, state), log=lambda m: errors.append(m))
+    except Exception as exc:
+        errors.append(f"categories: {exc}")
     send_alerts(now, events, errors)
     events[:] = [e for e in events if e.get("kind")]
     # A plane that dips low over one home field and lands at the other a few minutes later only arrived at the second.

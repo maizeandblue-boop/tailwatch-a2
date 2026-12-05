@@ -1,5 +1,5 @@
 {
- "updated": 1796491695,
+ "updated": 1796491995,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,37 +20,6 @@
  "events": [
   {
    "airport": "KYIP",
-   "hex": "~ffec05fd0d",
-   "reg": "",
-   "callsign": "",
-   "type": "E55P",
-   "desc": "",
-   "owner": "",
-   "jet": true,
-   "hidden": true,
-   "pia": true,
-   "id": "KYIP-~ffec05fd0d-1796491635",
-   "kind": "arrival",
-   "time": 1796491635,
-   "last_seen": 1796491695,
-   "other": {
-    "code": "KTYS",
-    "name": "McGhee Tyson Airport",
-    "city": "Knoxville/Maryville",
-    "region": "TN",
-    "lat": 35.811,
-    "lon": -83.994
-   },
-   "other_time": 1796487896,
-   "other_src": "tracked",
-   "cat": {
-    "k": "optout",
-    "label": "Private (owner opt-out)",
-    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
-  },
-  {
-   "airport": "KARB",
    "hex": "a2892c",
    "reg": "N2623",
    "callsign": "00001200",
@@ -60,10 +29,10 @@
    "jet": true,
    "hidden": false,
    "pia": false,
-   "id": "KARB-a2892c-1796491575",
+   "id": "KYIP-a2892c-1796491875",
    "kind": "arrival",
-   "time": 1796491575,
-   "last_seen": 1796491575,
+   "time": 1796491875,
+   "last_seen": 1796491995,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -79,6 +48,37 @@
     "label": "Company-owned",
     "op": "World Air & Sea LLC",
     "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~ffec05fd0d",
+   "reg": "",
+   "callsign": "",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~ffec05fd0d-1796491635",
+   "kind": "arrival",
+   "time": 1796491635,
+   "last_seen": 1796491815,
+   "other": {
+    "code": "KTYS",
+    "name": "McGhee Tyson Airport",
+    "city": "Knoxville/Maryville",
+    "region": "TN",
+    "lat": 35.811,
+    "lon": -83.994
+   },
+   "other_time": 1796487896,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
    }
   },
   {

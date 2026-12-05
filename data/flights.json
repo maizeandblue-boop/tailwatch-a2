@@ -1,5 +1,5 @@
 {
- "updated": 1796483662,
+ "updated": 1796483962,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ab619b",
+   "reg": "N832US",
+   "callsign": "JUS712",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab619b-1796483962",
+   "kind": "departure",
+   "time": 1796483962,
+   "last_seen": 1796483962,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "Call sign JUS712 belongs to USA Jet Airlines"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a032be",

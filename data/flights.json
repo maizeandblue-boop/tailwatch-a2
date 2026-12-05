@@ -1,5 +1,5 @@
 {
- "updated": 1796512001,
+ "updated": 1796512301,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -366,7 +366,16 @@
     "label": "Cargo",
     "op": "Ameristar",
     "why": "Call sign AJI112 belongs to Ameristar"
-   }
+   },
+   "other": {
+    "code": "KGKY",
+    "name": "Arlington Municipal Airport",
+    "city": "Arlington",
+    "region": "TX",
+    "lat": 32.6639,
+    "lon": -97.0943
+   },
+   "other_time": 1796512241
   },
   {
    "airport": "KARB",

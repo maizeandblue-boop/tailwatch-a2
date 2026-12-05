@@ -1,5 +1,5 @@
 {
- "updated": 1796489636,
+ "updated": 1796489936,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,27 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "~9acd2d1b9e",
+   "reg": "",
+   "callsign": "",
+   "type": "E550",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~9acd2d1b9e-1796489876",
+   "kind": "arrival",
+   "time": 1796489876,
+   "last_seen": 1796489936,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a98815",
    "reg": "N713KB",
@@ -32,7 +53,7 @@
    "id": "KARB-a98815-1796489396",
    "kind": "arrival",
    "time": 1796489396,
-   "last_seen": 1796489636,
+   "last_seen": 1796489756,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -85,7 +106,7 @@
    "id": "KARB-a6cce2-1796488256",
    "kind": "departure",
    "time": 1796489036,
-   "last_seen": 1796489216,
+   "last_seen": 1796489936,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

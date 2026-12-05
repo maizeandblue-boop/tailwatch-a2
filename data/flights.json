@@ -1,5 +1,5 @@
 {
- "updated": 1796497044,
+ "updated": 1796497296,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a14a1c",
+   "reg": "N182WP",
+   "callsign": "N182WP",
+   "type": "C182",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a14a1c-1796497164",
+   "kind": "arrival",
+   "time": 1796497164,
+   "last_seen": 1796497296,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796495613,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Whiskey Papa Partners LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~3f6c7ebcc4",
@@ -63,7 +95,7 @@
    "id": "KYIP-a1f528-1796495192",
    "kind": "arrival",
    "time": 1796495192,
-   "last_seen": 1796497044,
+   "last_seen": 1796497296,
    "local": true,
    "cat": {
     "k": "company",

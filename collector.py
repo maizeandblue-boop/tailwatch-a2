@@ -441,6 +441,10 @@ WATCH = [
     {"key": "IN", "name": "Indiana"},
     {"key": "AL", "name": "Alabama"},
     {"key": "NC", "name": "North Carolina"},
+    # Area entries: specific airports instead of a whole state. "skip" = kinds of flight to ignore there
+    # (O'Hare and Midway are busy; only business/private/charter traffic matters).
+    {"key": "EVN", "name": "Evanston area", "airports": {"KPWK", "KORD", "KMDW", "KUGN", "KDPA"},
+     "skip": {"airline", "cargo"}},
 ]
 ALERT_MAX_AGE = 12 * 3600       # never alert about flights older than this (e.g. ones filled in days later)
 
@@ -448,7 +452,13 @@ ALERT_MAX_AGE = 12 * 3600       # never alert about flights older than this (e.g
 def tag_watch(events):
     for e in events:
         o = e.get("other") or {}
-        w = next((w for w in WATCH if o.get("region") == w["key"] and str(o.get("code", "")).startswith("K")), None)
+        k = (e.get("cat") or {}).get("k")
+
+        def hit(w):
+            if "airports" in w:
+                return o.get("code") in w["airports"] and k not in w.get("skip", ())
+            return o.get("region") == w["key"] and str(o.get("code", "")).startswith("K")
+        w = next((w for w in WATCH if hit(w)), None)
         if not w:
             e.pop("watch", None)
             continue
@@ -477,7 +487,7 @@ def send_alerts(now, events, errors):
         when = datetime.fromtimestamp(e["time"], ZoneInfo("America/Detroit")).strftime("%-I:%M %p ET on %a %b %-d")
         body = (f"**{tail}**{' (' + e['type'] + ')' if e.get('type') else ''} {verb} {field} {dirw} "
                 f"**{city}** ({o.get('code')}, {o.get('name', '')}) at {when}.\n\n"
-                f"Flagged because it flew {dirw} {w['state']}, one of the watch-list states.\n\n"
+                f"Flagged because it flew {dirw} {w['state']}, one of the watch-list places.\n\n"
                 f"Operator: {(e.get('cat') or {}).get('op') or e.get('owner') or e.get('callsign') or 'not broadcast'}\n\n"
                 f"Category: {(e.get('cat') or {}).get('label') or 'not known'}\n\n"
                 f"Site: https://maizeandblue-boop.github.io/tailwatch-a2/")
@@ -566,11 +576,11 @@ def cycle(state, flights):
     for e in events:   # owners on the FAA's LADD opt-out list: don't show who the plane is
         if e.get("pia"):
             e.update(reg="", callsign="", owner="", hidden=True)
-    tag_watch(events)
     try:   # private / charter / cargo / airline ... from call sign, owner record and aircraft type
         categories.tag_all(events, lambda h: real_hex(h, state), log=lambda m: errors.append(m))
     except Exception as exc:
         errors.append(f"categories: {exc}")
+    tag_watch(events)
     send_alerts(now, events, errors)
     events[:] = [e for e in events if e.get("kind")]
     # A plane that dips low over one home field and lands at the other a few minutes later only arrived at the second.

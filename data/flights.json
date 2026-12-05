@@ -1,5 +1,5 @@
 {
- "updated": 1796445577,
+ "updated": 1796445830,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -283,7 +283,17 @@
    "id": "KYIP-a05bda-1796422966",
    "kind": "arrival",
    "time": 1796422966,
-   "last_seen": 1796423146
+   "last_seen": 1796423146,
+   "other": {
+    "code": "KSAT",
+    "name": "San Antonio International Airport",
+    "city": "San Antonio",
+    "region": "TX",
+    "lat": 29.5337,
+    "lon": -98.4698
+   },
+   "other_time": 1796410317,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -299,7 +309,17 @@
    "id": "KYIP-aa91b5-1796421131",
    "kind": "arrival",
    "time": 1796421131,
-   "last_seen": 1796421311
+   "last_seen": 1796421311,
+   "other": {
+    "code": "KSDF",
+    "name": "Louisville Muhammad Ali International Airport",
+    "city": "Louisville",
+    "region": "KY",
+    "lat": 38.1706,
+    "lon": -85.7351
+   },
+   "other_time": 1796418061,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -315,7 +335,18 @@
    "id": "KYIP-~1c1ecf70f1-1796419751",
    "kind": "arrival",
    "time": 1796419751,
-   "last_seen": 1796419931
+   "last_seen": 1796419931,
+   "other": {
+    "code": "KYNG",
+    "name": "Youngstown Warren Regional Airport",
+    "city": "Youngstown/Warren",
+    "region": "OH",
+    "lat": 41.2607,
+    "lon": -80.6791
+   },
+   "other_time": 1796417661,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -432,7 +463,17 @@
    "id": "KYIP-a3576b-1796416660",
    "kind": "arrival",
    "time": 1796416660,
-   "last_seen": 1796419091
+   "last_seen": 1796419091,
+   "other": {
+    "code": "KPSK",
+    "name": "New River Valley Airport",
+    "city": "Dublin",
+    "region": "VA",
+    "lat": 37.1373,
+    "lon": -80.6785
+   },
+   "other_time": 1796412556,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -983,7 +1024,17 @@
    "id": "KYIP-0d08d7-1796390788",
    "kind": "arrival",
    "time": 1796390788,
-   "last_seen": 1796391028
+   "last_seen": 1796391028,
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796381248,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1113,7 +1164,17 @@
    "id": "KYIP-a94de3-1796383739",
    "kind": "arrival",
    "time": 1796383739,
-   "last_seen": 1796383859
+   "last_seen": 1796383859,
+   "other": {
+    "code": "KADS",
+    "name": "Addison Airport",
+    "city": "Dallas",
+    "region": "TX",
+    "lat": 32.9686,
+    "lon": -96.8364
+   },
+   "other_time": 1796374136,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -1154,7 +1215,17 @@
    "id": "KYIP-ab619b-1796380407",
    "kind": "arrival",
    "time": 1796380407,
-   "last_seen": 1796380662
+   "last_seen": 1796380662,
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796370981,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1170,7 +1241,17 @@
    "id": "KYIP-0d0b14-1796379807",
    "kind": "arrival",
    "time": 1796379807,
-   "last_seen": 1796379927
+   "last_seen": 1796379927,
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796370344,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1212,7 +1293,17 @@
    "id": "KYIP-0d0efd-1796376420",
    "kind": "arrival",
    "time": 1796376420,
-   "last_seen": 1796376600
+   "last_seen": 1796376600,
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796366964,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1228,7 +1319,17 @@
    "id": "KYIP-ab3117-1796375760",
    "kind": "arrival",
    "time": 1796375760,
-   "last_seen": 1796376840
+   "last_seen": 1796376840,
+   "other": {
+    "code": "KPSK",
+    "name": "New River Valley Airport",
+    "city": "Dublin",
+    "region": "VA",
+    "lat": 37.1373,
+    "lon": -80.6785
+   },
+   "other_time": 1796372458,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1275,7 +1376,17 @@
    "id": "KYIP-a52711-1796374182",
    "kind": "arrival",
    "time": 1796374182,
-   "last_seen": 1796374302
+   "last_seen": 1796374302,
+   "other": {
+    "code": "KBMI",
+    "name": "Central Illinois Regional Airport at Bloomington-Normal",
+    "city": "Bloomington/Normal",
+    "region": "IL",
+    "lat": 40.4771,
+    "lon": -88.9159
+   },
+   "other_time": 1796371543,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1342,7 +1453,17 @@
    "id": "KYIP-a89ba6-1796365869",
    "kind": "arrival",
    "time": 1796365869,
-   "last_seen": 1796365989
+   "last_seen": 1796365989,
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796351065,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1552,7 +1673,18 @@
    "id": "KYIP-0d1077-1796347400",
    "kind": "arrival",
    "time": 1796347400,
-   "last_seen": 1796347580
+   "last_seen": 1796347580,
+   "other": {
+    "code": "CYXU",
+    "name": "London International Airport",
+    "city": "London",
+    "region": "ON",
+    "lat": 43.0328,
+    "lon": -81.149
+   },
+   "other_time": 1796345496,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -1599,7 +1731,17 @@
    "id": "KYIP-0d0dc4-1796346560",
    "kind": "arrival",
    "time": 1796346560,
-   "last_seen": 1796346680
+   "last_seen": 1796346680,
+   "other": {
+    "code": "KMCI",
+    "name": "Kansas City International Airport",
+    "city": "Kansas City",
+    "region": "MO",
+    "lat": 39.3017,
+    "lon": -94.7139
+   },
+   "other_time": 1796341771,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1666,7 +1808,17 @@
    "id": "KYIP-0d0b73-1796345240",
    "kind": "arrival",
    "time": 1796345240,
-   "last_seen": 1796345360
+   "last_seen": 1796345360,
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796335720,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",

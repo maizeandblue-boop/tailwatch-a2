@@ -1,5 +1,5 @@
 {
- "updated": 1796497657,
+ "updated": 1796497957,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a2303b-1796497657",
    "kind": "arrival",
    "time": 1796497657,
-   "last_seen": 1796497657,
+   "last_seen": 1796497717,
    "other": {
     "code": "KPHL",
     "name": "Philadelphia International Airport",

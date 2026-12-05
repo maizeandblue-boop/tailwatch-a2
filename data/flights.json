@@ -1,5 +1,5 @@
 {
- "updated": 1796506545,
+ "updated": 1796506845,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,60 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "aa91b5",
+   "reg": "N780NC",
+   "callsign": "UCA1400",
+   "type": "E170",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-aa91b5-1796506725",
+   "kind": "departure",
+   "time": 1796506845,
+   "last_seen": 1796506845,
+   "cat": {
+    "k": "airline",
+    "label": "Airline",
+    "op": "CommuteAir",
+    "why": "Call sign UCA1400 belongs to CommuteAir"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "ab6909",
+   "reg": "N834US",
+   "callsign": "JUS641",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab6909-1796506605",
+   "kind": "arrival",
+   "time": 1796506605,
+   "last_seen": 1796506605,
+   "other": {
+    "code": "KIAG",
+    "name": "Niagara Falls International Airport",
+    "city": "Niagara Falls",
+    "region": "NY",
+    "lat": 43.1073,
+    "lon": -78.9462
+   },
+   "other_time": 1796503760,
+   "other_src": "tracked",
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "Call sign JUS641 belongs to USA Jet Airlines"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a372d4",

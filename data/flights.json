@@ -1,5 +1,5 @@
 {
- "updated": 1796429897,
+ "updated": 1796430197,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -64,7 +64,16 @@
    "id": "KYIP-a05bda-1796426941",
    "kind": "departure",
    "time": 1796426941,
-   "last_seen": 1796427001
+   "last_seen": 1796427001,
+   "other": {
+    "code": "KMKE",
+    "name": "General Mitchell International Airport",
+    "city": "Milwaukee",
+    "region": "WI",
+    "lat": 42.9472,
+    "lon": -87.8966
+   },
+   "other_time": 1796430017
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796437568,
+ "updated": 1796437868,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -48,7 +48,16 @@
    "id": "KYIP-~c8a435ff15-1796435574",
    "kind": "departure",
    "time": 1796435574,
-   "last_seen": 1796435574
+   "last_seen": 1796435574,
+   "other": {
+    "code": "KLUK",
+    "name": "Cincinnati Municipal Airport Lunken Field",
+    "city": "Cincinnati",
+    "region": "OH",
+    "lat": 39.1024,
+    "lon": -84.4189
+   },
+   "other_time": 1796437748
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796514836,
+ "updated": 1796515136,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a4994f-1796514776",
    "kind": "arrival",
    "time": 1796514776,
-   "last_seen": 1796514836,
+   "last_seen": 1796515136,
    "other": {
     "code": "KMKG",
     "name": "Muskegon County Airport",

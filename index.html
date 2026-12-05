@@ -61,6 +61,12 @@ svg.map{display:block;width:100%;height:auto;background:var(--water)}
 .map .route.watch{stroke:var(--watch);opacity:.85;stroke-width:2.4}
 .map .apdot.watch{stroke:var(--watch);stroke-width:2.2}
 .tag.watch{background:var(--watch-soft);color:var(--watch)}
+.tag.cat{background:transparent;color:var(--muted);box-shadow:inset 0 0 0 1px var(--line);text-transform:none;letter-spacing:0;font-size:11px;font-weight:500;padding:0 6px}
+.tag.cat.g-charter{color:var(--dep);box-shadow:inset 0 0 0 1px var(--dep)}
+.tag.cat.g-cargo{color:var(--watch);box-shadow:inset 0 0 0 1px var(--watch)}
+.tag.cat.g-airline,.tag.cat.g-medical{color:var(--arr);box-shadow:inset 0 0 0 1px var(--arr)}
+select.tog{font:inherit;font-size:13px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:5px 11px;cursor:pointer}
+select.tog:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .flight.watch{box-shadow:inset 3px 0 0 var(--watch)}
 .watchbar{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;background:var(--watch-soft);color:var(--ink);border-radius:10px;padding:9px 14px;font-size:14px}
 .watchbar b{color:var(--watch)}
@@ -186,7 +192,7 @@ body{margin:0}
     <div class="stat"><div class="n" id="s-all">–</div><div class="l" id="s-all-l">Flights</div></div>
     <div class="stat"><div class="n" id="s-arr">–</div><div class="l">Arrivals</div></div>
     <div class="stat"><div class="n" id="s-dep">–</div><div class="l">Departures</div></div>
-    <div class="stat jet"><div class="n" id="s-jet">–</div><div class="l">Private jets</div></div>
+    <div class="stat jet"><div class="n" id="s-jet">–</div><div class="l">Business jets</div></div>
   </section>
 
   <div class="board">
@@ -246,6 +252,18 @@ body{margin:0}
           </div>
           <label class="tog"><input type="checkbox" id="f-jet"> Jets only</label>
           <label class="tog" title="Flights to or from California, Indiana, Alabama or North Carolina"><input type="checkbox" id="f-watch"> Watch list</label>
+          <select class="tog" id="f-cat" aria-label="Kind of flight" title="From the call sign, the FAA owner record and the aircraft type. Flights with no clear evidence are left untagged.">
+            <option value="all">All kinds</option>
+            <option value="private">Private</option>
+            <option value="company">Company-owned</option>
+            <option value="charter">Charter / fractional</option>
+            <option value="cargo">Cargo</option>
+            <option value="airline">Airline</option>
+            <option value="school">Flight school / club</option>
+            <option value="medical">Medical</option>
+            <option value="government">Government / military</option>
+            <option value="none">Not tagged</option>
+          </select>
         </div>
       <div id="pane-table" role="tabpanel" aria-labelledby="tab-table" hidden>
         <div class="tablecard">
@@ -266,6 +284,7 @@ body{margin:0}
     <p><b>Unofficial project.</b> Not affiliated with or endorsed by any university, athletic program or team.</p>
     <p><b>Please read:</b> Flight data comes only from public ADS-B broadcasts and public FAA records. Planes whose owners opted out through the FAA's LADD program are shown without a tail number or operator. A flight appearing here does not mean any particular person was aboard, or that any hire is happening. Cities and times are worked out automatically and may be wrong or delayed, so don't rely on them.</p>
     <p>Flight data from the free <a href="https://adsb.lol" style="color:inherit">adsb.lol</a> network (ODbL), with origins from <a href="https://opensky-network.org" style="color:inherit">OpenSky Network</a> when available. Destinations are found by following each plane until it lands.</p>
+    <p><b>How a flight's kind is decided:</b> only from records, never a guess. The airline-style call sign names the operator (for example EJA is NetJets, LXJ is Flexjet, CNS is PlaneSense, JUS is USA Jet's cargo fleet). Otherwise the public FAA owner record decides: a person (shown as "Private (individual owner)", without the name), a company or LLC, a trust, a flight school or club, a hospital or air-ambulance company, or a government agency. "Company-owned" means just that; a company jet may fly privately or be chartered out. Operators that fly both freight and passengers show as "Charter (cargo or passengers)". When the records don't settle it, the flight has no tag.</p>
     <p><b>Why a city says "Pending":</b> live tracking only sees planes within a few hundred miles of Ann Arbor, plus some jet types nationwide. When a plane first shows up already cruising, or a small plane flies too low for receivers, we don't see where it took off. Those cities come from the full flight archive, which is published once a day, late at night, so pending cities usually fill in overnight and are there by morning. A few small planes are never picked up by receivers and stay pending. Some owners hide their tail number through FAA privacy programs, so those planes show without a registration or not at all.</p>
     <p>See a problem, or want a flight removed? <a href="https://github.com/maizeandblue-boop/tailwatch-a2/issues/new" target="_blank" rel="noopener" style="color:inherit">Send a removal request</a> or use the Report button on any comment.</p>
   </footer>
@@ -286,7 +305,14 @@ body{margin:0}
   var fD=new Intl.DateTimeFormat("en-US",{timeZone:tz,weekday:"long",month:"short",day:"numeric"});
   var NS="http://www.w3.org/2000/svg";
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var state={ap:"all",kind:"all",range:7,jet:false,watch:false,sel:null};
+  var state={ap:"all",kind:"all",range:7,jet:false,watch:false,cat:"all",sel:null};
+  // filter groups for each category the collector assigns
+  var CATG={optout:"private",private:"private",company:"company",trust:"company",org:"company",fractional:"charter",charter:"charter",mixed:"charter",
+    cargo:"cargo",airline:"airline",school:"school",medical:"medical",government:"government",military:"government"};
+  function catGroup(f){return f.cat?(CATG[f.cat.k]||"none"):"none";}
+  function catLabel(f){return f.cat?f.cat.label:"";}
+  function opName(f){return (f.cat&&f.cat.op)||f.owner||f.callsign||"";}
+  function catTag(f){var t=el("span","tag cat g-"+catGroup(f),catLabel(f));if(f.cat&&f.cat.why)t.title=f.cat.why;return t;}
   var F=[], byId={}, updated=0, anim=null;
 
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
@@ -317,7 +343,7 @@ body{margin:0}
 
   function visible(){
     var now=Date.now();
-    return F.filter(function(f){return (state.ap==="all"||f.airport===state.ap)&&(state.kind==="all"||f.kind===state.kind)&&(!state.jet||f.jet)&&(!state.watch||f.watch)&&now-f.t<state.range*86400e3;});
+    return F.filter(function(f){return (state.ap==="all"||f.airport===state.ap)&&(state.kind==="all"||f.kind===state.kind)&&(!state.jet||f.jet)&&(!state.watch||f.watch)&&(state.cat==="all"||catGroup(f)===state.cat)&&now-f.t<state.range*86400e3;});
   }
 
   function drawMap(v){
@@ -373,8 +399,9 @@ body{margin:0}
       ["Aircraft",(f.reg||(f.pia?"Private (owner opt-out)":"Hidden tail"))+(f.type?" · "+f.type:"")],
       [f.kind==="departure"?"To":"From", f.other?(cityOf(f.other)+" ("+(f.other.code||"")+")"):f.local?HOME[f.airport].city+", MI (local flight)":"Pending, added overnight"],
       [f.kind==="arrival"?"Landed":f.kind==="departure"?"Took off":"Seen", fT.format(f.t)+" ET, "+fD.format(f.t).split(",")[0]],
-      ["Operator", f.owner||f.callsign||"Not broadcast"]
-    ].concat(f.watch?[["Watch list", wname(f)]]:[]):[["Showing",v.length+(v.length===1?" flight":" flights")],["Busiest field",busiest(v)],["Mapped routes",v.filter(function(x){return x.g;}).length+" of "+v.length],["Tip","Tap a flight to trace it"]];
+      ["Operator", opName(f)||"Not broadcast"],
+      ["Kind", f.cat?f.cat.label:"Not tagged (records don't settle it)"]
+    ].concat(f.cat&&f.cat.why?[["Based on", f.cat.why]]:[]).concat(f.watch?[["Watch list", wname(f)]]:[]):[["Showing",v.length+(v.length===1?" flight":" flights")],["Busiest field",busiest(v)],["Mapped routes",v.filter(function(x){return x.g;}).length+" of "+v.length],["Tip","Tap a flight to trace it"]];
     rows.forEach(function(r){var c=el("div");c.appendChild(el("span",null,r[0]));c.appendChild(el("b",null,r[1]));d.appendChild(c);});
     var L=document.getElementById("extlinks"); L.replaceChildren(); L.hidden=!f;
     if(f){
@@ -385,7 +412,7 @@ body{margin:0}
   }
   function busiest(v){var a=v.filter(function(f){return f.airport==="KARB";}).length;return v.length?(a>=v.length-a?"Ann Arbor ("+a+")":"Willow Run ("+(v.length-a)+")"):"–";}
 
-  var TCOLS=[["t","Date & time (ET)"],["field","Field"],["kind","Type of move"],["reg","Tail"],["type","Aircraft"],["from","From"],["to","To"],["watch","Watch list"],["op","Operator"]];
+  var TCOLS=[["t","Date & time (ET)"],["field","Field"],["kind","Type of move"],["reg","Tail"],["type","Aircraft"],["cat","Kind"],["from","From"],["to","To"],["watch","Watch list"],["op","Operator"]];
   var tsort={k:"t",dir:-1}, tq="";
   function tRow(f){
     var home=HOME[f.airport].city+", MI ("+f.airport+")";
@@ -393,11 +420,11 @@ body{margin:0}
     var dep=f.kind==="departure";
     return {f:f,t:f.t,field:f.airport==="KARB"?"Ann Arbor":"Willow Run",kind:{arrival:"Arrival",departure:"Departure",ground:"Parked"}[f.kind]||f.kind,
       reg:f.reg||(f.pia?"Private (owner opt-out)":"Hidden tail"),type:(f.type||"")+(f.jet?" (jet)":""),from:dep?home:oth,to:dep?oth:home,
-      watch:f.watch?wname(f):"",op:f.owner||f.callsign||""};
+      watch:f.watch?wname(f):"",cat:catLabel(f),op:opName(f)};
   }
   function tRows(v){
     var q=tq.toLowerCase();
-    var rows=v.map(tRow).filter(function(r){return !q||[r.reg,r.type,r.from,r.to,r.watch,r.op,r.field,r.kind].join(" ").toLowerCase().indexOf(q)>=0;});
+    var rows=v.map(tRow).filter(function(r){return !q||[r.reg,r.type,r.from,r.to,r.watch,r.cat,r.op,r.field,r.kind].join(" ").toLowerCase().indexOf(q)>=0;});
     rows.sort(function(a,b){var x=a[tsort.k],y=b[tsort.k];if(x===y)return b.t-a.t;if(x===""||x==null)return 1;if(y===""||y==null)return -1;return (x<y?-1:1)*tsort.dir;});
     return rows;
   }
@@ -416,6 +443,7 @@ body{margin:0}
       TCOLS.forEach(function(c){var val=c[0]==="t"?fD.format(r.t).replace(/^\w+, /,"")+", "+fT.format(r.t):r[c[0]];
         var td=el("td",(c[0]==="t"||c[0]==="reg"||c[0]==="type"?"mono":"")+(val===""?" pend":""),val===""?(c[0]==="from"||c[0]==="to"?"Pending":"–"):val);
         if(c[0]==="watch"&&val){var tg=el("span","tag watch",val);tg.style.marginLeft="0";td.replaceChildren(tg);}
+        if(c[0]==="cat"&&val){var ct=catTag(r.f);ct.style.marginLeft="0";td.replaceChildren(ct);}
         tr.appendChild(td);});
       tr.addEventListener("click",function(){state.sel=r.f.id;showTab("flights");render();fly(r.f);document.getElementById("map").scrollIntoView({behavior:reduce?"auto":"smooth",block:"nearest"});});
       tb.appendChild(tr);
@@ -440,7 +468,7 @@ body{margin:0}
     drawMap(v);
     ["KARB","KYIP"].forEach(function(k){var on=sel?sel.airport===k:state.ap===k;
       document.getElementById("rw-"+k).classList.toggle("on",on); if(k==="KYIP")document.getElementById("rw-KYIP2").classList.toggle("on",on);});
-    document.getElementById("maptitle").textContent = sel ? (sel.other ? (sel.kind==="arrival"? cityOf(sel.other)+" to "+HOME[sel.airport].name : HOME[sel.airport].name+" to "+cityOf(sel.other)) : (sel.reg||(f.pia?"Private (owner opt-out)":"Hidden tail"))+" at "+HOME[sel.airport].name) : "All routes";
+    document.getElementById("maptitle").textContent = sel ? (sel.other ? (sel.kind==="arrival"? cityOf(sel.other)+" to "+HOME[sel.airport].name : HOME[sel.airport].name+" to "+cityOf(sel.other)) : (sel.reg||(sel.pia?"Private (owner opt-out)":"Hidden tail"))+" at "+HOME[sel.airport].name) : "All routes";
     detail(sel);
 
     var list=document.getElementById("list"); list.replaceChildren();
@@ -453,6 +481,7 @@ body{margin:0}
       var w=el("div","who"); w.appendChild(el("b",null,f.reg||(f.pia?"Private (owner opt-out)":"Hidden tail")));
       if(f.jet) w.appendChild(el("span","tag","Jet"));
       if(f.watch){ w.appendChild(el("span","tag watch",wname(f))); b.classList.add("watch"); }
+      if(f.cat&&f.cat.k!=="optout") w.appendChild(catTag(f));
       w.appendChild(el("div","r"+(f.other?"":" pend"),otherText(f)+(f.desc||f.type?" · "+(f.desc||f.type):"")));
       var kindLabel={arrival:"Arrival",departure:"Departure",ground:"On ground"}[f.kind]||f.kind;
       b.append(t,w,el("span","pill "+(f.kind==="ground"?"ground":f.kind),kindLabel));
@@ -543,6 +572,7 @@ body{margin:0}
   document.getElementById("t-q").addEventListener("input",function(e){tq=e.target.value;renderTable(visible());});
   document.getElementById("t-csv").addEventListener("click",csv);
   document.getElementById("f-watch").addEventListener("change",function(e){state.watch=e.target.checked;render();if(!state.sel)fly(null);});
+  document.getElementById("f-cat").addEventListener("change",function(e){state.cat=e.target.value;render();if(!state.sel)fly(null);});
 
   render(); loadFlights(); startFirebase();
   setInterval(loadFlights,3*60e3); setInterval(setStatus,60e3);

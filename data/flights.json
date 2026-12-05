@@ -1,5 +1,5 @@
 {
- "updated": 1796434914,
+ "updated": 1796435214,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -48,7 +48,16 @@
    "id": "KYIP-~ab077fa0fb-1796430497",
    "kind": "departure",
    "time": 1796430497,
-   "last_seen": 1796430497
+   "last_seen": 1796430497,
+   "other": {
+    "code": "KBED",
+    "name": "Laurence G Hanscom Field",
+    "city": "Bedford",
+    "region": "MA",
+    "lat": 42.47,
+    "lon": -71.289
+   },
+   "other_time": 1796435034
   },
   {
    "airport": "KYIP",

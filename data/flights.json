@@ -1,5 +1,5 @@
 {
- "updated": 1796494292,
+ "updated": 1796494592,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a3576b",
+   "reg": "N314TW",
+   "callsign": "AJI108",
+   "type": "FA20",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a3576b-1796494532",
+   "kind": "ground",
+   "time": 1796494532,
+   "last_seen": 1796494592,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Ameristar",
+    "why": "Call sign AJI108 belongs to Ameristar"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a1f528",

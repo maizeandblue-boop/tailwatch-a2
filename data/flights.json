@@ -1,5 +1,5 @@
 {
- "updated": 1796438468,
+ "updated": 1796438768,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -48,7 +48,21 @@
    "id": "KYIP-a06348-1796436654",
    "kind": "departure",
    "time": 1796436654,
-   "last_seen": 1796436654
+   "last_seen": 1796436654,
+   "other": {
+    "code": "KSBN",
+    "name": "South Bend International Airport",
+    "city": "South Bend",
+    "region": "IN",
+    "lat": 41.7083,
+    "lon": -86.3169
+   },
+   "other_time": 1796438708,
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/28"
   },
   {
    "airport": "KYIP",

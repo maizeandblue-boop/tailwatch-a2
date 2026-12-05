@@ -1,5 +1,5 @@
 {
- "updated": 1796491995,
+ "updated": 1796492295,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -183,7 +183,16 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KLAN",
+    "name": "Capital Region International Airport",
+    "city": "Lansing",
+    "region": "MI",
+    "lat": 42.7776,
+    "lon": -84.5857
+   },
+   "other_time": 1796492055
   },
   {
    "airport": "KARB",

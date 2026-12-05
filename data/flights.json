@@ -1,5 +1,5 @@
 {
- "updated": 1796431958,
+ "updated": 1796432258,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -276,7 +276,16 @@
    "id": "KYIP-ab6909-1796417140",
    "kind": "departure",
    "time": 1796417140,
-   "last_seen": 1796417140
+   "last_seen": 1796417140,
+   "other": {
+    "code": "MMCU",
+    "name": "General Roberto Fierro Villalobos International Airport",
+    "city": "Chihuahua",
+    "region": "Mexico",
+    "lat": 28.7026,
+    "lon": -105.9638
+   },
+   "other_time": 1796432138
   },
   {
    "airport": "KYIP",

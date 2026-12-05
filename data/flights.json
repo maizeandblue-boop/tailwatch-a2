@@ -1,5 +1,5 @@
 {
- "updated": 1796514536,
+ "updated": 1796514836,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a4994f",
+   "reg": "N396CK",
+   "callsign": "KFS22",
+   "type": "FA20",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4994f-1796514776",
+   "kind": "arrival",
+   "time": 1796514776,
+   "last_seen": 1796514836,
+   "other": {
+    "code": "KMKG",
+    "name": "Muskegon County Airport",
+    "city": "Muskegon",
+    "region": "MI",
+    "lat": 43.1695,
+    "lon": -86.2382
+   },
+   "other_time": 1796512961,
+   "other_src": "tracked",
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS22 belongs to Kalitta Charters"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~db0ddd318d",

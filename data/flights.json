@@ -1,5 +1,5 @@
 {
- "updated": 1796482222,
+ "updated": 1796482522,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -60,7 +60,16 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM392 belongs to Aeronaves TSM"
-   }
+   },
+   "other": {
+    "code": "KGRR",
+    "name": "Gerald R. Ford International Airport",
+    "city": "Grand Rapids",
+    "region": "MI",
+    "lat": 42.8808,
+    "lon": -85.5228
+   },
+   "other_time": 1796482282
   },
   {
    "airport": "KYIP",

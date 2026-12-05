@@ -1,5 +1,5 @@
 {
- "updated": 1796494832,
+ "updated": 1796495132,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,51 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a6cce2",
+   "reg": "N53703",
+   "callsign": "N53703",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6cce2-1796495072",
+   "kind": "arrival",
+   "time": 1796495072,
+   "last_seen": 1796495132,
+   "local": true,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a2892c",
+   "reg": "N2623",
+   "callsign": "00001200",
+   "type": "CL60",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a2892c-1796495072",
+   "kind": "departure",
+   "time": 1796495072,
+   "last_seen": 1796495072,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "World Air & Sea LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a3576b",

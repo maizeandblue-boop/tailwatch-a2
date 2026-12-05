@@ -1,5 +1,5 @@
 {
- "updated": 1796502920,
+ "updated": 1796503220,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -55,7 +55,16 @@
     "label": "Company-owned",
     "op": "Capital Affairs West LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796503160
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796509801,
+ "updated": 1796510101,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -155,7 +155,16 @@
     "label": "Airline",
     "op": "CommuteAir",
     "why": "Call sign UCA1400 belongs to CommuteAir"
-   }
+   },
+   "other": {
+    "code": "KSDF",
+    "name": "Louisville Muhammad Ali International Airport",
+    "city": "Louisville",
+    "region": "KY",
+    "lat": 38.1706,
+    "lon": -85.7351
+   },
+   "other_time": 1796509861
   },
   {
    "airport": "KYIP",

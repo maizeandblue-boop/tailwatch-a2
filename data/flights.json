@@ -1,5 +1,5 @@
 {
- "updated": 1796493992,
+ "updated": 1796494292,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1f528-1796492912",
+   "kind": "departure",
+   "time": 1796494112,
+   "last_seen": 1796494292,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Cirrus Design Corp",
+    "why": "Owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a6cce2",
    "reg": "N53703",
    "callsign": "N53703",
@@ -32,34 +54,12 @@
    "id": "KARB-a6cce2-1796493212",
    "kind": "departure",
    "time": 1796493872,
-   "last_seen": 1796493992,
+   "last_seen": 1796494172,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a1f528",
-   "reg": "",
-   "callsign": "N225SD",
-   "type": "",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": true,
-   "pia": false,
-   "id": "KARB-a1f528-1796492912",
-   "kind": "ground",
-   "time": 1796492912,
-   "last_seen": 1796493992,
-   "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "Cirrus Design Corp",
-    "why": "Owner record: registered to a company"
    }
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated": 1796461525,
+ "updated": 1796461825,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,22 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ab742e",
+   "reg": "N837US",
+   "callsign": "JUS634",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab742e-1796461645",
+   "kind": "arrival",
+   "time": 1796461645,
+   "last_seen": 1796461825
+  },
   {
    "airport": "KYIP",
    "hex": "ab5de4",
@@ -48,7 +64,16 @@
    "id": "KYIP-~ab077fa0fb-1796457670",
    "kind": "departure",
    "time": 1796457670,
-   "last_seen": 1796457670
+   "last_seen": 1796457670,
+   "other": {
+    "code": "KTYS",
+    "name": "McGhee Tyson Airport",
+    "city": "Knoxville/Maryville",
+    "region": "TN",
+    "lat": 35.811,
+    "lon": -83.994
+   },
+   "other_time": 1796461645
   },
   {
    "airport": "KYIP",

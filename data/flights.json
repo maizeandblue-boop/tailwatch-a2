@@ -1,5 +1,5 @@
 {
- "updated": 1796571072,
+ "updated": 1796571539,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a55bcd",
+   "reg": "N444ZW",
+   "callsign": "AWI7258",
+   "type": "CRJ2",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a55bcd-1796571479",
+   "kind": "departure",
+   "time": 1796571479,
+   "last_seen": 1796571479,
+   "cat": {
+    "k": "airline",
+    "label": "Airline",
+    "op": "Air Wisconsin",
+    "why": "Call sign AWI7258 belongs to Air Wisconsin"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~ffec05fd0d",

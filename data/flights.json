@@ -1,5 +1,5 @@
 {
- "updated": 1796593559,
+ "updated": 1796593823,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -189,7 +189,16 @@
     "label": "Cargo",
     "op": "Kalitta Charters II",
     "why": "Call sign KII336 belongs to Kalitta Charters II"
-   }
+   },
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796593823
   },
   {
    "airport": "KARB",

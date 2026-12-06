@@ -1,5 +1,5 @@
 {
- "updated": 1796587630,
+ "updated": 1796587900,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -38,7 +38,16 @@
     "label": "Charter / fractional",
     "op": "NetJets",
     "why": "Call sign EJA989 belongs to NetJets"
-   }
+   },
+   "other": {
+    "code": "KTEB",
+    "name": "Teterboro Airport",
+    "city": "Teterboro",
+    "region": "NJ",
+    "lat": 40.8501,
+    "lon": -74.0608
+   },
+   "other_time": 1796587780
   },
   {
    "airport": "KARB",

@@ -1,5 +1,5 @@
 {
- "updated": 1796595203,
+ "updated": 1796595503,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -136,7 +136,16 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS57 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796595503
   },
   {
    "airport": "KYIP",

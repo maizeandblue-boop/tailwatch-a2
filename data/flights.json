@@ -1,5 +1,5 @@
 {
- "updated": 1796579786,
+ "updated": 1796580086,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a3ac55",
+   "reg": "N336CK",
+   "callsign": "KII336",
+   "type": "B733",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a3ac55-1796579906",
+   "kind": "ground",
+   "time": 1796579906,
+   "last_seen": 1796579966,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Kalitta Charters II",
+    "why": "Call sign KII336 belongs to Kalitta Charters II"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a4994f",
@@ -82,7 +104,16 @@
     "label": "Charter / fractional",
     "op": "Wheels Up",
     "why": "Call sign WUP944 belongs to Wheels Up"
-   }
+   },
+   "other": {
+    "code": "KBCB",
+    "name": "Virginia Tech Montgomery Executive Airport",
+    "city": "Blacksburg",
+    "region": "VA",
+    "lat": 37.2076,
+    "lon": -80.4078
+   },
+   "other_time": 1796580026
   },
   {
    "airport": "KYIP",

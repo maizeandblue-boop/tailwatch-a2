@@ -1,5 +1,5 @@
 {
- "updated": 1796575793,
+ "updated": 1796576044,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,16 +16,39 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "KARB: HTTP Error 429: Too Many Requests",
-  "KYIP: paused after rate limit",
-  "wide scan: paused after rate limit",
-  "national scan: 2/2 type lookups failed",
-  "track ad5cc2: paused after rate limit",
-  "track a2dadf: paused after rate limit",
-  "track a55bcd: paused after rate limit"
- ],
+ "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "~3eee5d5a69",
+   "reg": "",
+   "callsign": "",
+   "type": "F2TH",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~3eee5d5a69-1796575804",
+   "kind": "arrival",
+   "time": 1796575804,
+   "last_seen": 1796575924,
+   "other": {
+    "code": "MYBS",
+    "name": "South Bimini Airport",
+    "city": "South Bimini",
+    "region": "Bahamas",
+    "lat": 25.6999,
+    "lon": -79.2647
+   },
+   "other_time": 1796566482,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a55bcd",
@@ -67,7 +90,17 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KAKR",
+    "name": "Akron Fulton International Airport",
+    "city": "Akron",
+    "region": "OH",
+    "lat": 41.0374,
+    "lon": -81.4678
+   },
+   "other_time": 1796572799,
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -111,7 +144,17 @@
     "label": "Company-owned",
     "op": "BHB Aviation LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KEWR",
+    "name": "Newark Liberty International Airport",
+    "city": "Newark",
+    "region": "NJ",
+    "lat": 40.6894,
+    "lon": -74.1705
+   },
+   "other_time": 1796572799,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

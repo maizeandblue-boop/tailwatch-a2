@@ -1,5 +1,5 @@
 {
- "updated": 1796535250,
+ "updated": 1796535550,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a119ce",
+   "reg": "N170GL",
+   "callsign": "AIP1210",
+   "type": "B190",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a119ce-1796535430",
+   "kind": "departure",
+   "time": 1796535430,
+   "last_seen": 1796535430,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Alpine Air Express",
+    "why": "Call sign AIP1210 belongs to Alpine Air Express"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a119ce",

@@ -1,5 +1,5 @@
 {
- "updated": 1796581286,
+ "updated": 1796581586,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -76,7 +76,7 @@
    "id": "KYIP-a4994f-1796577184",
    "kind": "departure",
    "time": 1796577604,
-   "last_seen": 1796581286,
+   "last_seen": 1796581586,
    "cat": {
     "k": "mixed",
     "label": "Charter (cargo or passengers)",
@@ -167,7 +167,16 @@
     "label": "Airline",
     "op": "Air Wisconsin",
     "why": "Call sign AWI7258 belongs to Air Wisconsin"
-   }
+   },
+   "other": {
+    "code": "KAEX",
+    "name": "Alexandria International Airport",
+    "city": "Alexandria",
+    "region": "LA",
+    "lat": 31.3258,
+    "lon": -92.5467
+   },
+   "other_time": 1796581406
   },
   {
    "airport": "KYIP",

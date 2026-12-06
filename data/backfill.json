@@ -1897,5 +1897,117 @@
   },
   "other_time": 1796335720,
   "other_src": "history"
+ },
+ "KYIP-~db0ddd318d-1796513936": {
+  "other": {
+   "code": "KTEB",
+   "name": "Teterboro Airport",
+   "city": "Teterboro",
+   "region": "NJ",
+   "lat": 40.8501,
+   "lon": -74.0608
+  },
+  "other_time": 1796509132,
+  "other_src": "history"
+ },
+ "KYIP-~9acd2d1b9e-1796489876": {
+  "other": {
+   "code": "KGRR",
+   "name": "Gerald R. Ford International Airport",
+   "city": "Grand Rapids",
+   "region": "MI",
+   "lat": 42.8808,
+   "lon": -85.5228
+  },
+  "other_time": 1796488512,
+  "other_src": "history"
+ },
+ "KARB-a6cce2-1796488256": {
+  "local": true
+ },
+ "KYIP-ae5f4d-1796488136": {
+  "other": {
+   "code": "KNIP",
+   "name": "Jacksonville Naval Air Station (Towers Field)",
+   "city": "Jacksonville",
+   "region": "FL",
+   "lat": 30.2358,
+   "lon": -81.6806
+  },
+  "other_time": 1796481220,
+  "other_src": "history"
+ },
+ "KYIP-ad1dd4-1796487836": {
+  "other": {
+   "code": "KAPF",
+   "name": "Naples Municipal Airport",
+   "city": "Naples",
+   "region": "FL",
+   "lat": 26.1526,
+   "lon": -81.7753
+  },
+  "other_time": 1796478392,
+  "other_src": "history"
+ },
+ "KYIP-ab742e-1796461645": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796452147,
+  "other_src": "history"
+ },
+ "KYIP-ab5de4-1796459710": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796450182,
+  "other_src": "history"
+ },
+ "KYIP-a0c5b5-1796450349": {
+  "other": {
+   "code": "KGKY",
+   "name": "Arlington Municipal Airport",
+   "city": "Arlington",
+   "region": "TX",
+   "lat": 32.6639,
+   "lon": -97.0943
+  },
+  "other_time": 1796465807,
+  "other_src": "history"
+ },
+ "KYIP-a2b9a8-1796429657": {
+  "other": {
+   "code": "KMQS",
+   "name": "Chester County G O Carlson Airport",
+   "city": "Coatesville",
+   "region": "PA",
+   "lat": 39.979,
+   "lon": -75.8655
+  },
+  "other_time": 1796425047,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-ac22a8-1796429177": {
+  "other": {
+   "code": "KBHM",
+   "name": "Birmingham-Shuttlesworth International Airport",
+   "city": "Birmingham",
+   "region": "AL",
+   "lat": 33.5629,
+   "lon": -86.7507
+  },
+  "other_time": 1796424029,
+  "other_src": "history"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": 1796519852,
+ "updated": 1796520238,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -395,7 +395,16 @@
     "label": "Company-owned",
     "op": "DG + Ag LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KCOS",
+    "name": "Colorado Springs Airport",
+    "city": "Colorado Springs",
+    "region": "CO",
+    "lat": 38.8058,
+    "lon": -104.701
+   },
+   "other_time": 1796520058
   },
   {
    "airport": "KARB",

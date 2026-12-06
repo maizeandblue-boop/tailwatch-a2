@@ -1,5 +1,5 @@
 {
- "updated": 1796562148,
+ "updated": 1796562448,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a2f71f",
+   "reg": "N290SW",
+   "callsign": "BYA290",
+   "type": "E120",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a2f71f-1796562388",
+   "kind": "departure",
+   "time": 1796562388,
+   "last_seen": 1796562448,
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Berry Aviation",
+    "why": "Call sign BYA290 belongs to Berry Aviation"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~db0ddd318d",

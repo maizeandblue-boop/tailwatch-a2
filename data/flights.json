@@ -1,5 +1,5 @@
 {
- "updated": 1796570412,
+ "updated": 1796570712,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "adce02",
+   "reg": "N989QS",
+   "callsign": "EJA989",
+   "type": "C68A",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-adce02-1796570532",
+   "kind": "arrival",
+   "time": 1796570532,
+   "last_seen": 1796570652,
+   "cat": {
+    "k": "fractional",
+    "label": "Charter / fractional",
+    "op": "NetJets",
+    "why": "Call sign EJA989 belongs to NetJets"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "ad5cc2",

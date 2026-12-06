@@ -1,5 +1,5 @@
 {
- "updated": 1796530842,
+ "updated": 1796531142,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -22,7 +22,7 @@
    "airport": "KYIP",
    "hex": "ad8b61",
    "reg": "N972DC",
-   "callsign": "",
+   "callsign": "LYM173",
    "type": "E145",
    "desc": "",
    "owner": "",
@@ -30,9 +30,9 @@
    "hidden": false,
    "pia": false,
    "id": "KYIP-ad8b61-1796530842",
-   "kind": "ground",
-   "time": 1796530842,
-   "last_seen": 1796530842,
+   "kind": "departure",
+   "time": 1796531022,
+   "last_seen": 1796531082,
    "other": {
     "code": "KMKG",
     "name": "Muskegon County Airport",
@@ -44,10 +44,10 @@
    "other_time": 1796520418,
    "other_src": "tracked",
    "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "CBG LLC",
-    "why": "FAA owner record: registered to a company"
+    "k": "charter",
+    "label": "Charter",
+    "op": "Key Lime Air",
+    "why": "Call sign LYM173 belongs to Key Lime Air"
    }
   },
   {

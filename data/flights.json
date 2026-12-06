@@ -1,5 +1,5 @@
 {
- "updated": 1796595503,
+ "updated": 1796595743,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -76,7 +76,7 @@
    "id": "KYIP-a31d0d-1796593139",
    "kind": "arrival",
    "time": 1796593139,
-   "last_seen": 1796593319,
+   "last_seen": 1796595563,
    "other": {
     "code": "KHAO",
     "name": "Butler Co Regional Airport - Hogan Field",

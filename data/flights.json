@@ -1,5 +1,5 @@
 {
- "updated": 1796592839,
+ "updated": 1796593139,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a31d0d",
+   "reg": "N30AV",
+   "callsign": "N30AV",
+   "type": "C550",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a31d0d-1796593139",
+   "kind": "arrival",
+   "time": 1796593139,
+   "last_seen": 1796593139,
+   "other": {
+    "code": "KHAO",
+    "name": "Butler Co Regional Airport - Hogan Field",
+    "city": "Hamilton",
+    "region": "OH",
+    "lat": 39.3638,
+    "lon": -84.522
+   },
+   "other_time": 1796590240,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Extraordinaire Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a4921e",

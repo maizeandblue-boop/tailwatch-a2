@@ -1,5 +1,5 @@
 {
- "updated": 1796543821,
+ "updated": 1796544121,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -37,7 +37,16 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KTEB",
+    "name": "Teterboro Airport",
+    "city": "Teterboro",
+    "region": "NJ",
+    "lat": 40.8501,
+    "lon": -74.0608
+   },
+   "other_time": 1796543881
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796531997,
+ "updated": 1796532297,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a119ce-1796531937",
    "kind": "arrival",
    "time": 1796531937,
-   "last_seen": 1796531997,
+   "last_seen": 1796532057,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -321,7 +321,17 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KTEB",
+    "name": "Teterboro Airport",
+    "city": "Teterboro",
+    "region": "NJ",
+    "lat": 40.8501,
+    "lon": -74.0608
+   },
+   "other_time": 1796509132,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1154,7 +1164,17 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KGRR",
+    "name": "Gerald R. Ford International Airport",
+    "city": "Grand Rapids",
+    "region": "MI",
+    "lat": 42.8808,
+    "lon": -85.5228
+   },
+   "other_time": 1796488512,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -1238,7 +1258,8 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -1259,7 +1280,17 @@
     "k": "military",
     "label": "Military",
     "why": "Transponder code is in the US military block"
-   }
+   },
+   "other": {
+    "code": "KNIP",
+    "name": "Jacksonville Naval Air Station (Towers Field)",
+    "city": "Jacksonville",
+    "region": "FL",
+    "lat": 30.2358,
+    "lon": -81.6806
+   },
+   "other_time": 1796481220,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1281,7 +1312,17 @@
     "label": "Charter / fractional",
     "op": "Wheels Up",
     "why": "Call sign WUP944 belongs to Wheels Up"
-   }
+   },
+   "other": {
+    "code": "KAPF",
+    "name": "Naples Municipal Airport",
+    "city": "Naples",
+    "region": "FL",
+    "lat": 26.1526,
+    "lon": -81.7753
+   },
+   "other_time": 1796478392,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -1535,7 +1576,17 @@
     "label": "Cargo",
     "op": "USA Jet Airlines",
     "why": "Call sign JUS634 belongs to USA Jet Airlines"
-   }
+   },
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796452147,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1557,7 +1608,17 @@
     "label": "Cargo",
     "op": "USA Jet Airlines",
     "why": "Call sign JUS518 belongs to USA Jet Airlines"
-   }
+   },
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796450182,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1681,7 +1742,17 @@
     "label": "Cargo",
     "op": "Alpine Air Express",
     "why": "Call sign AIP1204 belongs to Alpine Air Express"
-   }
+   },
+   "other": {
+    "code": "KGKY",
+    "name": "Arlington Municipal Airport",
+    "city": "Arlington",
+    "region": "TX",
+    "lat": 32.6639,
+    "lon": -97.0943
+   },
+   "other_time": 1796465807,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1926,7 +1997,18 @@
     "label": "Company-owned",
     "op": "Cplex Aviation LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KMQS",
+    "name": "Chester County G O Carlson Airport",
+    "city": "Coatesville",
+    "region": "PA",
+    "lat": 39.979,
+    "lon": -75.8655
+   },
+   "other_time": 1796425047,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -1948,7 +2030,22 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS17 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KBHM",
+    "name": "Birmingham-Shuttlesworth International Airport",
+    "city": "Birmingham",
+    "region": "AL",
+    "lat": 33.5629,
+    "lon": -86.7507
+   },
+   "other_time": 1796424029,
+   "other_src": "history",
+   "watch": {
+    "key": "AL",
+    "state": "Alabama"
+   },
+   "alerted": "skipped"
   },
   {
    "airport": "KYIP",

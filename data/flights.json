@@ -1,5 +1,5 @@
 {
- "updated": 1796572799,
+ "updated": 1796573093,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,7 +16,14 @@
    "code": "KYIP"
   }
  },
- "errors": [],
+ "errors": [
+  "KYIP: HTTP Error 429: Too Many Requests",
+  "wide scan: paused after rate limit",
+  "national scan: 2/2 type lookups failed",
+  "track ad5cc2: paused after rate limit",
+  "track a2dadf: paused after rate limit",
+  "track a55bcd: paused after rate limit"
+ ],
  "events": [
   {
    "airport": "KYIP",

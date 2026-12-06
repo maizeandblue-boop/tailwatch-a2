@@ -1,5 +1,5 @@
 {
- "updated": 1796567156,
+ "updated": 1796567456,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ad5cc2",
+   "reg": "N960GF",
+   "callsign": "N960GF",
+   "type": "TBM9",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ad5cc2-1796567276",
+   "kind": "departure",
+   "time": 1796567276,
+   "last_seen": 1796567276,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "BHB Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a55bcd",

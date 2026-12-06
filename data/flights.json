@@ -1,5 +1,5 @@
 {
- "updated": 1796518693,
+ "updated": 1796518993,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a0e9a5-1796518693",
    "kind": "arrival",
    "time": 1796518693,
-   "last_seen": 1796518693,
+   "last_seen": 1796518873,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -176,7 +176,16 @@
     "label": "Cargo",
     "op": "USA Jet Airlines",
     "why": "Call sign JUS727 belongs to USA Jet Airlines"
-   }
+   },
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796518873
   },
   {
    "airport": "KYIP",

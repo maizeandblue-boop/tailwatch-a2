@@ -1,5 +1,5 @@
 {
- "updated": 1796526688,
+ "updated": 1796526988,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a2b9a8",
+   "reg": "N275GC",
+   "callsign": "",
+   "type": "CL60",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a2b9a8-1796526928",
+   "kind": "ground",
+   "time": 1796526928,
+   "last_seen": 1796526928,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Cplex Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "ab3117",

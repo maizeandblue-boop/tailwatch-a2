@@ -1,5 +1,5 @@
 {
- "updated": 1796552385,
+ "updated": 1796552685,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -68,7 +68,16 @@
     "label": "Cargo",
     "op": "Alpine Air Express",
     "why": "Call sign AIP1210 belongs to Alpine Air Express"
-   }
+   },
+   "other": {
+    "code": "KGPM",
+    "name": "Grand Prairie Municipal Airport",
+    "city": "Grand Prairie",
+    "region": "TX",
+    "lat": 32.6988,
+    "lon": -97.0469
+   },
+   "other_time": 1796552565
   },
   {
    "airport": "KYIP",

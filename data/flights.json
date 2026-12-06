@@ -1,5 +1,5 @@
 {
- "updated": 1796536150,
+ "updated": 1796536450,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -114,7 +114,16 @@
     "label": "Cargo",
     "op": "Ameristar",
     "why": "Call sign AJI111 belongs to Ameristar"
-   }
+   },
+   "other": {
+    "code": "KFAR",
+    "name": "Hector International Airport",
+    "city": "Fargo",
+    "region": "ND",
+    "lat": 46.9207,
+    "lon": -96.8158
+   },
+   "other_time": 1796536270
   },
   {
    "airport": "KYIP",

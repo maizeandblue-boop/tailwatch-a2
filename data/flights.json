@@ -1,5 +1,5 @@
 {
- "updated": 1796597680,
+ "updated": 1796597980,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a40dbb",
+   "reg": "N360QS",
+   "callsign": "EJA360",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a40dbb-1796597920",
+   "kind": "arrival",
+   "time": 1796597920,
+   "last_seen": 1796597980,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796597260,
+   "other_src": "tracked",
+   "cat": {
+    "k": "fractional",
+    "label": "Charter / fractional",
+    "op": "NetJets",
+    "why": "Call sign EJA360 belongs to NetJets"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "ab742e",

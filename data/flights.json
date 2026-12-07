@@ -1,5 +1,5 @@
 {
- "updated": 1796667628,
+ "updated": 1796667888,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -64,7 +64,7 @@
    "id": "KARB-a6cce2-1796667268",
    "kind": "ground",
    "time": 1796667268,
-   "last_seen": 1796667628,
+   "last_seen": 1796667888,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -219,7 +219,7 @@
    "id": "KARB-a6abf0-1796665768",
    "kind": "departure",
    "time": 1796665768,
-   "last_seen": 1796667628,
+   "last_seen": 1796667888,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -287,7 +287,7 @@
    "id": "KARB-aa352b-1796664286",
    "kind": "departure",
    "time": 1796665083,
-   "last_seen": 1796667628,
+   "last_seen": 1796667888,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -554,7 +554,17 @@
     "label": "Cargo",
     "op": "USA Jet Airlines",
     "why": "Call sign JUS210 belongs to USA Jet Airlines"
-   }
+   },
+   "other": {
+    "code": "KSHV",
+    "name": "Shreveport Regional Airport",
+    "city": "Shreveport",
+    "region": "LA",
+    "lat": 32.4447,
+    "lon": -93.8267
+   },
+   "other_time": 1796666848,
+   "other_guess": true
   },
   {
    "airport": "KARB",

@@ -1,5 +1,5 @@
 {
- "updated": 1796664903,
+ "updated": 1796665143,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "aa352b",
+   "reg": "N757MP",
+   "callsign": "N757MP",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa352b-1796664286",
+   "kind": "departure",
+   "time": 1796665083,
+   "last_seen": 1796665143,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Avcorp Holdings Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a18bf9",
@@ -54,34 +76,12 @@
    "id": "KARB-a3a2c2-1796664346",
    "kind": "ground",
    "time": 1796664346,
-   "last_seen": 1796664723,
+   "last_seen": 1796665143,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "aa352b",
-   "reg": "N757MP",
-   "callsign": "N757MP",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-aa352b-1796664286",
-   "kind": "ground",
-   "time": 1796664286,
-   "last_seen": 1796664646,
-   "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "Avcorp Holdings Inc",
-    "why": "FAA owner record: registered to a company"
    }
   },
   {

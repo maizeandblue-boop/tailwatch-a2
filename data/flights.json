@@ -1,5 +1,5 @@
 {
- "updated": 1796670108,
+ "updated": 1796670408,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,27 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "~2607a52d48",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~2607a52d48-1796670168",
+   "kind": "departure",
+   "time": 1796670168,
+   "last_seen": 1796670348,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a3a2c2",
    "reg": "N333UM",
@@ -32,7 +53,7 @@
    "id": "KARB-a3a2c2-1796669568",
    "kind": "departure",
    "time": 1796669568,
-   "last_seen": 1796670108,
+   "last_seen": 1796670408,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

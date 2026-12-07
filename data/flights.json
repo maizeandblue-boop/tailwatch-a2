@@ -1,5 +1,5 @@
 {
- "updated": 1796687511,
+ "updated": 1796687811,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,28 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a6803b",
+   "reg": "N518MA",
+   "callsign": "N518MA",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6803b-1796687631",
+   "kind": "departure",
+   "time": 1796687631,
+   "last_seen": 1796687691,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a3a2c2",
    "reg": "N333UM",
@@ -32,7 +54,7 @@
    "id": "KARB-a3a2c2-1796687511",
    "kind": "departure",
    "time": 1796687511,
-   "last_seen": 1796687511,
+   "last_seen": 1796687811,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -151,7 +173,7 @@
    "id": "KYIP-~3f6c7ebcc4-1796684848",
    "kind": "departure",
    "time": 1796684848,
-   "last_seen": 1796687511,
+   "last_seen": 1796687691,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",

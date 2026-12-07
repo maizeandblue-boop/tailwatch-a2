@@ -1,5 +1,5 @@
 {
- "updated": 1796619562,
+ "updated": 1796619862,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -188,7 +188,16 @@
     "label": "Company-owned",
     "op": "Career Aviation Co",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KLBB",
+    "name": "Lubbock Preston Smith International Airport",
+    "city": "Lubbock",
+    "region": "TX",
+    "lat": 33.6636,
+    "lon": -101.823
+   },
+   "other_time": 1796619802
   },
   {
    "airport": "KYIP",

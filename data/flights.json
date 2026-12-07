@@ -1,5 +1,5 @@
 {
- "updated": 1796685711,
+ "updated": 1796686011,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,42 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "~31ed6e4473",
+   "reg": "",
+   "callsign": "",
+   "type": "B430",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KARB-~31ed6e4473-1796685831",
+   "kind": "arrival",
+   "time": 1796685831,
+   "last_seen": 1796685951,
+   "other": {
+    "code": "KOXI",
+    "name": "Starke County Airport",
+    "city": "Knox",
+    "region": "IN",
+    "lat": 41.3301,
+    "lon": -86.6623
+   },
+   "other_time": 1796682423,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   },
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/38"
+  },
+  {
    "airport": "KYIP",
    "hex": "0d0b20",
    "reg": "XA-VBF",
@@ -32,7 +68,7 @@
    "id": "KYIP-0d0b20-1796685711",
    "kind": "arrival",
    "time": 1796685711,
-   "last_seen": 1796685711,
+   "last_seen": 1796685891,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -54,7 +90,7 @@
    "id": "KYIP-~3f6c7ebcc4-1796684848",
    "kind": "departure",
    "time": 1796684848,
-   "last_seen": 1796685711,
+   "last_seen": 1796686011,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",

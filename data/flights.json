@@ -1,5 +1,5 @@
 {
- "updated": 1796606842,
+ "updated": 1796607142,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a2303b",
+   "reg": "N240CK",
+   "callsign": "KFS88",
+   "type": "FA20",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a2303b-1796607022",
+   "kind": "departure",
+   "time": 1796607022,
+   "last_seen": 1796607022,
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS88 belongs to Kalitta Charters"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a23f17",
@@ -103,7 +125,21 @@
     "label": "Charter / fractional",
     "op": "NetJets",
     "why": "Call sign EJA360 belongs to NetJets"
-   }
+   },
+   "other": {
+    "code": "KCLT",
+    "name": "Charlotte Douglas International Airport",
+    "city": "Charlotte",
+    "region": "NC",
+    "lat": 35.214,
+    "lon": -80.9431
+   },
+   "other_time": 1796607082,
+   "watch": {
+    "key": "NC",
+    "state": "North Carolina"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/32"
   },
   {
    "airport": "KYIP",

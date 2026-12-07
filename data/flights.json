@@ -1,5 +1,5 @@
 {
- "updated": 1796656332,
+ "updated": 1796656632,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -122,7 +122,17 @@
     "label": "Medical",
     "op": "Michigan Medicine Survival Flight",
     "why": "FAA owner record: Michigan Medicine Survival Flight"
-   }
+   },
+   "other": {
+    "code": "KVLL",
+    "name": "Oakland Troy Airport",
+    "city": "Troy",
+    "region": "MI",
+    "lat": 42.5429,
+    "lon": -83.1779
+   },
+   "other_time": 1796655582,
+   "other_guess": true
   },
   {
    "airport": "KARB",

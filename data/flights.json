@@ -1,5 +1,5 @@
 {
- "updated": 1796676825,
+ "updated": 1796677125,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,10 +16,52 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "track a19dd0: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a1f36d",
+   "reg": "N22487",
+   "callsign": "N22487",
+   "type": "C150",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a1f36d-1796677065",
+   "kind": "arrival",
+   "time": 1796677065,
+   "last_seen": 1796677125,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "Skyguard Instruction LLC",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a75757",
+   "reg": "N572RJ",
+   "callsign": "N572RJ",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a75757-1796676365",
+   "kind": "departure",
+   "time": 1796677005,
+   "last_seen": 1796677065,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "0d0d52",
@@ -40,28 +82,6 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM941 belongs to Aeronaves TSM"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a75757",
-   "reg": "N572RJ",
-   "callsign": "N572RJ",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a75757-1796676365",
-   "kind": "ground",
-   "time": 1796676365,
-   "last_seen": 1796676825,
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers Inc",
-    "why": "FAA owner record: flight school or flying club"
    }
   },
   {
@@ -527,7 +547,7 @@
    "id": "KARB-a6cce2-1796671144",
    "kind": "arrival",
    "time": 1796671144,
-   "last_seen": 1796676825,
+   "last_seen": 1796677125,
    "local": true,
    "cat": {
     "k": "school",

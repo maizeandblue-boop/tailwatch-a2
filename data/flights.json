@@ -1,5 +1,5 @@
 {
- "updated": 1796679783,
+ "updated": 1796680083,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,29 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "ab140d",
+   "reg": "N81260",
+   "callsign": "N81260",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab140d-1796679903",
+   "kind": "arrival",
+   "time": 1796679903,
+   "last_seen": 1796680083,
+   "local": true,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Trusty Archer LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a397ab",
    "reg": "N330VA",
    "callsign": "N330VA",
@@ -32,7 +55,7 @@
    "id": "KARB-a397ab-1796679603",
    "kind": "arrival",
    "time": 1796679603,
-   "last_seen": 1796679783,
+   "last_seen": 1796680083,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -107,7 +130,7 @@
    "id": "KARB-a19dd0-1796678867",
    "kind": "arrival",
    "time": 1796678867,
-   "last_seen": 1796679783,
+   "last_seen": 1796680083,
    "local": true,
    "cat": {
     "k": "school",
@@ -130,7 +153,7 @@
    "id": "KYIP-a6803b-1796678207",
    "kind": "departure",
    "time": 1796678207,
-   "last_seen": 1796679783,
+   "last_seen": 1796680023,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -174,7 +197,7 @@
    "id": "KARB-a75757-1796676365",
    "kind": "departure",
    "time": 1796677005,
-   "last_seen": 1796679783,
+   "last_seen": 1796680083,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -444,7 +467,8 @@
     "label": "Company-owned",
     "op": "Trusty Archer LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

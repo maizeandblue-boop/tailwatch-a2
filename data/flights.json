@@ -1,5 +1,5 @@
 {
- "updated": 1796677125,
+ "updated": 1796677425,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a1f36d-1796677065",
    "kind": "arrival",
    "time": 1796677065,
-   "last_seen": 1796677125,
+   "last_seen": 1796677425,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -54,7 +54,7 @@
    "id": "KARB-a75757-1796676365",
    "kind": "departure",
    "time": 1796677005,
-   "last_seen": 1796677065,
+   "last_seen": 1796677185,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -531,7 +531,21 @@
    "id": "KYIP-a0fee1-1796672884",
    "kind": "departure",
    "time": 1796672884,
-   "last_seen": 1796672884
+   "last_seen": 1796672884,
+   "other": {
+    "code": "KJQF",
+    "name": "Concord-Padgett Regional Airport",
+    "city": "Concord",
+    "region": "NC",
+    "lat": 35.3878,
+    "lon": -80.7091
+   },
+   "other_time": 1796677245,
+   "watch": {
+    "key": "NC",
+    "state": "North Carolina"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/36"
   },
   {
    "airport": "KARB",
@@ -547,7 +561,7 @@
    "id": "KARB-a6cce2-1796671144",
    "kind": "arrival",
    "time": 1796671144,
-   "last_seen": 1796677125,
+   "last_seen": 1796677425,
    "local": true,
    "cat": {
     "k": "school",

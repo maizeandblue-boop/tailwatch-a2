@@ -1,5 +1,5 @@
 {
- "updated": 1796682483,
+ "updated": 1796682748,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a9b94a",
+   "reg": "N7256A",
+   "callsign": "N7256A",
+   "type": "BE36",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a9b94a-1796682688",
+   "kind": "ground",
+   "time": 1796682688,
+   "last_seen": 1796682688,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Northwoods Airlifeline LTD",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a2564c",
    "reg": "N25MV",
    "callsign": "N25MV",
@@ -32,7 +54,7 @@
    "id": "KARB-a2564c-1796682063",
    "kind": "arrival",
    "time": 1796682063,
-   "last_seen": 1796682303,
+   "last_seen": 1796682748,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -107,7 +129,7 @@
    "id": "KYIP-a95320-1796680203",
    "kind": "arrival",
    "time": 1796680203,
-   "last_seen": 1796680383,
+   "last_seen": 1796682748,
    "cat": {
     "k": "company",
     "label": "Company-owned",

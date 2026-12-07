@@ -1,5 +1,5 @@
 {
- "updated": 1796679527,
+ "updated": 1796679783,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a397ab",
+   "reg": "N330VA",
+   "callsign": "N330VA",
+   "type": "P06T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a397ab-1796679603",
+   "kind": "arrival",
+   "time": 1796679603,
+   "last_seen": 1796679783,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796678987,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "N330VA LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "ab3117",
@@ -75,7 +107,7 @@
    "id": "KARB-a19dd0-1796678867",
    "kind": "arrival",
    "time": 1796678867,
-   "last_seen": 1796679527,
+   "last_seen": 1796679783,
    "local": true,
    "cat": {
     "k": "school",
@@ -98,7 +130,7 @@
    "id": "KYIP-a6803b-1796678207",
    "kind": "departure",
    "time": 1796678207,
-   "last_seen": 1796678327,
+   "last_seen": 1796679783,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -142,7 +174,7 @@
    "id": "KARB-a75757-1796676365",
    "kind": "departure",
    "time": 1796677005,
-   "last_seen": 1796677185,
+   "last_seen": 1796679783,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -269,7 +301,7 @@
    "id": "KARB-a5a038-1796674685",
    "kind": "departure",
    "time": 1796675405,
-   "last_seen": 1796679527,
+   "last_seen": 1796679603,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

@@ -1,5 +1,5 @@
 {
- "updated": 1796664526,
+ "updated": 1796664646,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a3a2c2-1796664346",
    "kind": "ground",
    "time": 1796664346,
-   "last_seen": 1796664526,
+   "last_seen": 1796664646,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -54,7 +54,7 @@
    "id": "KARB-aa352b-1796664286",
    "kind": "ground",
    "time": 1796664286,
-   "last_seen": 1796664526,
+   "last_seen": 1796664646,
    "cat": {
     "k": "company",
     "label": "Company-owned",

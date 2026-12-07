@@ -1,5 +1,5 @@
 {
- "updated": 1796667888,
+ "updated": 1796668188,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,60 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a6cce2",
+   "reg": "N53703",
+   "callsign": "N53703",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6cce2-1796667268",
+   "kind": "departure",
+   "time": 1796667948,
+   "last_seen": 1796668128,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a09890",
+   "reg": "N1377S",
+   "callsign": "N1377S",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a09890-1796667948",
+   "kind": "arrival",
+   "time": 1796667948,
+   "last_seen": 1796668188,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796667088,
+   "other_src": "tracked",
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "0d0d52",
@@ -48,28 +102,6 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM941 belongs to Aeronaves TSM"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a6cce2",
-   "reg": "N53703",
-   "callsign": "N53703",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a6cce2-1796667268",
-   "kind": "ground",
-   "time": 1796667268,
-   "last_seen": 1796667888,
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers Inc",
-    "why": "FAA owner record: flight school or flying club"
    }
   },
   {
@@ -123,7 +155,7 @@
    "id": "KARB-a0e247-1796666428",
    "kind": "arrival",
    "time": 1796666428,
-   "last_seen": 1796666668,
+   "last_seen": 1796668008,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -219,7 +251,7 @@
    "id": "KARB-a6abf0-1796665768",
    "kind": "departure",
    "time": 1796665768,
-   "last_seen": 1796667888,
+   "last_seen": 1796668188,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -287,7 +319,7 @@
    "id": "KARB-aa352b-1796664286",
    "kind": "departure",
    "time": 1796665083,
-   "last_seen": 1796667888,
+   "last_seen": 1796668188,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -618,7 +650,16 @@
     "label": "Company-owned",
     "op": "Max Air Group LLC, Corporate Flight Inc",
     "why": "FAA owner record: registered to companies"
-   }
+   },
+   "other": {
+    "code": "KSRQ",
+    "name": "Sarasota Bradenton International Airport",
+    "city": "Sarasota/Bradenton",
+    "region": "FL",
+    "lat": 27.3946,
+    "lon": -82.5544
+   },
+   "other_time": 1796668188
   },
   {
    "airport": "KARB",

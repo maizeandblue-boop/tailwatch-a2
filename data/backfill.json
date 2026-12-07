@@ -2009,5 +2009,96 @@
   },
   "other_time": 1796424029,
   "other_src": "history"
+ },
+ "KYIP-ab742e-1796596900": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796588023,
+  "other_src": "history"
+ },
+ "KYIP-ad5cc2-1796594783": {
+  "other": {
+   "code": "KTEB",
+   "name": "Teterboro Airport",
+   "city": "Teterboro",
+   "region": "NJ",
+   "lat": 40.8501,
+   "lon": -74.0608
+  },
+  "other_time": 1796586981,
+  "other_src": "history"
+ },
+ "KYIP-a4921e-1796590979": {
+  "other": {
+   "code": "KSAV",
+   "name": "Savannah Hilton Head International Airport",
+   "city": "Savannah",
+   "region": "GA",
+   "lat": 32.1266,
+   "lon": -81.2
+  },
+  "other_time": 1796582212,
+  "other_src": "history"
+ },
+ "KYIP-ab5de4-1796588980": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796579845,
+  "other_src": "history"
+ },
+ "KARB-a4994f-1796577724": {
+  "local": true
+ },
+ "KYIP-adce02-1796570532": {
+  "other": {
+   "code": "KCLT",
+   "name": "Charlotte Douglas International Airport",
+   "city": "Charlotte",
+   "region": "NC",
+   "lat": 35.214,
+   "lon": -80.9431
+  },
+  "other_time": 1796565670,
+  "other_src": "history"
+ },
+ "KYIP-a55bcd-1796566482": {
+  "other": {
+   "code": "KYNG",
+   "name": "Youngstown Warren Regional Airport",
+   "city": "Youngstown/Warren",
+   "region": "OH",
+   "lat": 41.2607,
+   "lon": -80.6791
+  },
+  "other_time": 1796564290,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-a2f71f-1796562388": {
+  "local": true
+ },
+ "KYIP-a0e9a5-1796518693": {
+  "other": {
+   "code": "KPVD",
+   "name": "Rhode Island T. F. Green International Airport",
+   "city": "Providence/Warwick",
+   "region": "RI",
+   "lat": 41.725,
+   "lon": -71.4257
+  },
+  "other_time": 1796511145,
+  "other_src": "history"
  }
 }

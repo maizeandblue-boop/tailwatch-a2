@@ -1,5 +1,5 @@
 {
- "updated": 1796678327,
+ "updated": 1796678627,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -54,7 +54,7 @@
    "id": "KARB-a1f36d-1796677065",
    "kind": "arrival",
    "time": 1796677065,
-   "last_seen": 1796678327,
+   "last_seen": 1796678627,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -82,7 +82,16 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1796678627
   },
   {
    "airport": "KYIP",
@@ -194,7 +203,7 @@
    "id": "KARB-a5a038-1796674685",
    "kind": "departure",
    "time": 1796675405,
-   "last_seen": 1796678327,
+   "last_seen": 1796678627,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -254,7 +263,16 @@
     "label": "Company-owned",
     "op": "N330VA LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796678387
   },
   {
    "airport": "KYIP",

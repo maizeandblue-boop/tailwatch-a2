@@ -1,5 +1,5 @@
 {
- "updated": 1796674745,
+ "updated": 1796675045,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,50 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "ab140d",
+   "reg": "N81260",
+   "callsign": "N81260",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab140d-1796674985",
+   "kind": "departure",
+   "time": 1796674985,
+   "last_seen": 1796675045,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Trusty Archer LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a2f71f",
+   "reg": "N290SW",
+   "callsign": "BYA290",
+   "type": "E120",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a2f71f-1796674985",
+   "kind": "departure",
+   "time": 1796674985,
+   "last_seen": 1796675045,
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Berry Aviation",
+    "why": "Call sign BYA290 belongs to Berry Aviation"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "a579c6",
    "reg": "N452CK",
@@ -32,7 +76,7 @@
    "id": "KYIP-a579c6-1796674745",
    "kind": "arrival",
    "time": 1796674745,
-   "last_seen": 1796674745,
+   "last_seen": 1796674865,
    "cat": {
     "k": "mixed",
     "label": "Charter (cargo or passengers)",
@@ -54,7 +98,7 @@
    "id": "KARB-a5a038-1796674685",
    "kind": "ground",
    "time": 1796674685,
-   "last_seen": 1796674745,
+   "last_seen": 1796675045,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -271,7 +315,7 @@
    "id": "KARB-a6cce2-1796671144",
    "kind": "arrival",
    "time": 1796671144,
-   "last_seen": 1796674745,
+   "last_seen": 1796675045,
    "local": true,
    "cat": {
     "k": "school",

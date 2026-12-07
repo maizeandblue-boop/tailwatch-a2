@@ -1,5 +1,5 @@
 {
- "updated": 1796668968,
+ "updated": 1796669208,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a2564c",
+   "reg": "N25MV",
+   "callsign": "N25MV",
+   "type": "SR22",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a2564c-1796669088",
+   "kind": "arrival",
+   "time": 1796669088,
+   "last_seen": 1796669208,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Team Jet LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a701ec",
    "reg": "N5501F",
    "callsign": "N5501F",
@@ -32,7 +54,7 @@
    "id": "KARB-a701ec-1796668848",
    "kind": "arrival",
    "time": 1796668848,
-   "last_seen": 1796668968,
+   "last_seen": 1796669148,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -186,7 +208,7 @@
    "id": "KARB-a0e247-1796666428",
    "kind": "arrival",
    "time": 1796666428,
-   "last_seen": 1796668968,
+   "last_seen": 1796669088,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -282,7 +304,7 @@
    "id": "KARB-a6abf0-1796665768",
    "kind": "departure",
    "time": 1796665768,
-   "last_seen": 1796668968,
+   "last_seen": 1796669208,
    "cat": {
     "k": "company",
     "label": "Company-owned",

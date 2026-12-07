@@ -1,5 +1,5 @@
 {
- "updated": 1796678027,
+ "updated": 1796678327,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,11 +16,30 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "track ab140d: HTTP Error 429: Too Many Requests",
-  "track a397ab: paused after rate limit"
- ],
+ "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a6803b",
+   "reg": "N518MA",
+   "callsign": "N518MA",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6803b-1796678207",
+   "kind": "departure",
+   "time": 1796678207,
+   "last_seen": 1796678327,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a1f36d",
@@ -35,7 +54,7 @@
    "id": "KARB-a1f36d-1796677065",
    "kind": "arrival",
    "time": 1796677065,
-   "last_seen": 1796678027,
+   "last_seen": 1796678327,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -175,13 +194,14 @@
    "id": "KARB-a5a038-1796674685",
    "kind": "departure",
    "time": 1796675405,
-   "last_seen": 1796675645,
+   "last_seen": 1796678327,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
     "op": "University of Michigan Flyers",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

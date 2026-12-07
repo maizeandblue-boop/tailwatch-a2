@@ -1,5 +1,5 @@
 {
- "updated": 1796656032,
+ "updated": 1796656332,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -38,7 +38,16 @@
     "label": "Company-owned",
     "op": "Cirrus Design Corp",
     "why": "Owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796656152
   },
   {
    "airport": "KYIP",

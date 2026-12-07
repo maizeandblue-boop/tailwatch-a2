@@ -1,5 +1,5 @@
 {
- "updated": 1796629832,
+ "updated": 1796630132,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a23f17",
+   "reg": "N244CK",
+   "callsign": "KFS91",
+   "type": "FA20",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a23f17-1796629892",
+   "kind": "arrival",
+   "time": 1796629892,
+   "last_seen": 1796630012,
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS91 belongs to Kalitta Charters"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a3ac55",

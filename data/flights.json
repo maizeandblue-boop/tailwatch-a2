@@ -1,5 +1,5 @@
 {
- "updated": 1796665143,
+ "updated": 1796665383,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a3a2c2",
+   "reg": "N333UM",
+   "callsign": "N333UM",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3a2c2-1796664346",
+   "kind": "departure",
+   "time": 1796665203,
+   "last_seen": 1796665383,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "aa352b",
    "reg": "N757MP",
    "callsign": "N757MP",
@@ -32,7 +54,7 @@
    "id": "KARB-aa352b-1796664286",
    "kind": "departure",
    "time": 1796665083,
-   "last_seen": 1796665143,
+   "last_seen": 1796665323,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -60,28 +82,6 @@
     "label": "Company-owned",
     "op": "CKG Ventures LLC",
     "why": "FAA owner record: registered to a company"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a3a2c2",
-   "reg": "N333UM",
-   "callsign": "N333UM",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a3a2c2-1796664346",
-   "kind": "ground",
-   "time": 1796664346,
-   "last_seen": 1796665143,
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers Inc",
-    "why": "FAA owner record: flight school or flying club"
    }
   },
   {
@@ -168,7 +168,17 @@
     "label": "Company-owned",
     "op": "Skyline Aviation Services LLC",
     "why": "Owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KARB",
+    "name": "Ann Arbor Municipal Airport",
+    "city": "Ann Arbor",
+    "region": "MI",
+    "lat": 42.223,
+    "lon": -83.7456
+   },
+   "other_time": 1796664346,
+   "other_guess": true
   },
   {
    "airport": "KARB",

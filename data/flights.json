@@ -1,5 +1,5 @@
 {
- "updated": 1796683048,
+ "updated": 1796683348,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,66 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796682868",
+   "kind": "departure",
+   "time": 1796683288,
+   "last_seen": 1796683348,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "ab920d",
+   "reg": "N8447L",
+   "callsign": "N726DF",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab920d-1796682808",
+   "kind": "departure",
+   "time": 1796683228,
+   "last_seen": 1796683348
+  },
+  {
+   "airport": "KARB",
+   "hex": "a8ae2c",
+   "reg": "N659AC",
+   "callsign": "N659AC",
+   "type": "S22T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a8ae2c-1796682808",
+   "kind": "departure",
+   "time": 1796683108,
+   "last_seen": 1796683168,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Rfa Leasing LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a9b94a",
@@ -64,66 +124,6 @@
   },
   {
    "airport": "KARB",
-   "hex": "a5a038",
-   "reg": "N4614B",
-   "callsign": "N4614B",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a5a038-1796682868",
-   "kind": "ground",
-   "time": 1796682868,
-   "last_seen": 1796683048,
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers",
-    "why": "FAA owner record: flight school or flying club"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "ab920d",
-   "reg": "N8447L",
-   "callsign": "N726DF",
-   "type": "P28A",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-ab920d-1796682808",
-   "kind": "ground",
-   "time": 1796682808,
-   "last_seen": 1796682988
-  },
-  {
-   "airport": "KARB",
-   "hex": "a8ae2c",
-   "reg": "N659AC",
-   "callsign": "N659AC",
-   "type": "S22T",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a8ae2c-1796682808",
-   "kind": "ground",
-   "time": 1796682808,
-   "last_seen": 1796683048,
-   "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "Rfa Leasing LLC",
-    "why": "FAA owner record: registered to a company"
-   }
-  },
-  {
-   "airport": "KARB",
    "hex": "a2564c",
    "reg": "N25MV",
    "callsign": "N25MV",
@@ -164,7 +164,16 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "other": {
+    "code": "KPHN",
+    "name": "St Clair County International Airport",
+    "city": "Port Huron",
+    "region": "MI",
+    "lat": 42.911,
+    "lon": -82.5289
+   },
+   "other_time": 1796683108
   },
   {
    "airport": "KYIP",

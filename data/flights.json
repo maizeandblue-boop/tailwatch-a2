@@ -1,5 +1,5 @@
 {
- "updated": 1796686611,
+ "updated": 1796686911,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -22,7 +22,7 @@
    "airport": "KARB",
    "hex": "a6abf0",
    "reg": "N529SC",
-   "callsign": "",
+   "callsign": "N529SC",
    "type": "CRUZ",
    "desc": "",
    "owner": "",
@@ -32,7 +32,7 @@
    "id": "KARB-a6abf0-1796686611",
    "kind": "departure",
    "time": 1796686611,
-   "last_seen": 1796686611,
+   "last_seen": 1796686791,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -54,7 +54,7 @@
    "id": "KARB-ab920d-1796686251",
    "kind": "arrival",
    "time": 1796686251,
-   "last_seen": 1796686611,
+   "last_seen": 1796686671,
    "local": true
   },
   {
@@ -129,12 +129,13 @@
    "id": "KYIP-~3f6c7ebcc4-1796684848",
    "kind": "departure",
    "time": 1796684848,
-   "last_seen": 1796686611,
+   "last_seen": 1796686911,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -188,13 +189,14 @@
    "id": "KARB-a5a038-1796682868",
    "kind": "departure",
    "time": 1796683288,
-   "last_seen": 1796684548,
+   "last_seen": 1796686911,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
     "op": "University of Michigan Flyers",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",

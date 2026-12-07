@@ -1,5 +1,5 @@
 {
- "updated": 1796663926,
+ "updated": 1796664226,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,49 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "~f890734357",
+   "reg": "",
+   "callsign": "",
+   "type": "B430",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KARB-~f890734357-1796664106",
+   "kind": "arrival",
+   "time": 1796664106,
+   "last_seen": 1796664226,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "ad444e",
+   "reg": "",
+   "callsign": "N954JC",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-ad444e-1796664106",
+   "kind": "arrival",
+   "time": 1796664106,
+   "last_seen": 1796664226,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Skyline Aviation Services LLC",
+    "why": "Owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "~cf735974aa",
    "reg": "",
    "callsign": "",
@@ -32,7 +75,7 @@
    "id": "KARB-~cf735974aa-1796663926",
    "kind": "arrival",
    "time": 1796663926,
-   "last_seen": 1796663926,
+   "last_seen": 1796664226,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -53,7 +96,7 @@
    "id": "KYIP-ad444e-1796663926",
    "kind": "departure",
    "time": 1796663926,
-   "last_seen": 1796663926,
+   "last_seen": 1796663986,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -75,7 +118,7 @@
    "id": "KARB-aae39d-1796663686",
    "kind": "departure",
    "time": 1796663686,
-   "last_seen": 1796663926,
+   "last_seen": 1796664226,
    "cat": {
     "k": "company",
     "label": "Company-owned",

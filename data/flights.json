@@ -1,5 +1,5 @@
 {
- "updated": 1796666908,
+ "updated": 1796667208,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a2e332-1796666788",
    "kind": "arrival",
    "time": 1796666788,
-   "last_seen": 1796666908,
+   "last_seen": 1796667088,
    "other": {
     "code": "KGYY",
     "name": "Gary/Chicago International Airport",
@@ -165,7 +165,7 @@
    "id": "KARB-a6abf0-1796665768",
    "kind": "departure",
    "time": 1796665768,
-   "last_seen": 1796666908,
+   "last_seen": 1796667208,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -187,7 +187,7 @@
    "id": "KYIP-aa352b-1796665548",
    "kind": "arrival",
    "time": 1796665548,
-   "last_seen": 1796666908,
+   "last_seen": 1796667148,
    "local": true,
    "cat": {
     "k": "company",

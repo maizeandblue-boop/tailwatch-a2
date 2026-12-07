@@ -1,5 +1,5 @@
 {
- "updated": 1796680683,
+ "updated": 1796680983,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,28 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a3a2c2",
+   "reg": "N333UM",
+   "callsign": "N333UM",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3a2c2-1796680143",
+   "kind": "departure",
+   "time": 1796680743,
+   "last_seen": 1796680863,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "a960e2",
    "reg": "N703NC",
@@ -32,7 +54,7 @@
    "id": "KYIP-a960e2-1796680623",
    "kind": "arrival",
    "time": 1796680623,
-   "last_seen": 1796680683,
+   "last_seen": 1796680743,
    "other": {
     "code": "KLCK",
     "name": "Rickenbacker International Airport",
@@ -69,28 +91,6 @@
     "label": "Company-owned",
     "op": "LMB Aire LLC",
     "why": "FAA owner record: registered to a company"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a3a2c2",
-   "reg": "N333UM",
-   "callsign": "N333UM",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a3a2c2-1796680143",
-   "kind": "ground",
-   "time": 1796680143,
-   "last_seen": 1796680683,
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers Inc",
-    "why": "FAA owner record: flight school or flying club"
    }
   },
   {
@@ -228,13 +228,14 @@
    "id": "KYIP-a6803b-1796678207",
    "kind": "departure",
    "time": 1796678207,
-   "last_seen": 1796680263,
+   "last_seen": 1796680983,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Capital Affairs West LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",

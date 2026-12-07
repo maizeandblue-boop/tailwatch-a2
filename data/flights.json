@@ -1,5 +1,5 @@
 {
- "updated": 1796667508,
+ "updated": 1796667628,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -64,7 +64,7 @@
    "id": "KARB-a6cce2-1796667268",
    "kind": "ground",
    "time": 1796667268,
-   "last_seen": 1796667508,
+   "last_seen": 1796667628,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -219,13 +219,14 @@
    "id": "KARB-a6abf0-1796665768",
    "kind": "departure",
    "time": 1796665768,
-   "last_seen": 1796667508,
+   "last_seen": 1796667628,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Flynimbus Inc",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -286,7 +287,7 @@
    "id": "KARB-aa352b-1796664286",
    "kind": "departure",
    "time": 1796665083,
-   "last_seen": 1796667508,
+   "last_seen": 1796667628,
    "cat": {
     "k": "company",
     "label": "Company-owned",

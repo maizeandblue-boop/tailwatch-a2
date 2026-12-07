@@ -1,5 +1,5 @@
 {
- "updated": 1796652718,
+ "updated": 1796653023,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,38 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a72722",
+   "reg": "N560CF",
+   "callsign": "N560CF",
+   "type": "C560",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a72722-1796652892",
+   "kind": "arrival",
+   "time": 1796652892,
+   "last_seen": 1796652962,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796652243,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Max Air Group LLC, Corporate Flight Inc",
+    "why": "FAA owner record: registered to companies"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a0e247",
    "reg": "N156UM",
@@ -32,7 +64,7 @@
    "id": "KARB-a0e247-1796650014",
    "kind": "departure",
    "time": 1796652363,
-   "last_seen": 1796652543,
+   "last_seen": 1796653023,
    "cat": {
     "k": "medical",
     "label": "Medical",
@@ -54,13 +86,14 @@
    "id": "KARB-a6abf0-1796650254",
    "kind": "departure",
    "time": 1796650254,
-   "last_seen": 1796650434,
+   "last_seen": 1796652962,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Flynimbus Inc",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",

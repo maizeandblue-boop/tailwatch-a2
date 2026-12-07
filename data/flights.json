@@ -1,5 +1,5 @@
 {
- "updated": 1796674205,
+ "updated": 1796674445,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a19dd0",
+   "reg": "N203GT",
+   "callsign": "N203GT",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a19dd0-1796673659",
+   "kind": "departure",
+   "time": 1796674445,
+   "last_seen": 1796674445,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "ad444e",
    "reg": "",
    "callsign": "N954JC",
@@ -30,9 +52,9 @@
    "hidden": true,
    "pia": false,
    "id": "KARB-ad444e-1796674085",
-   "kind": "ground",
-   "time": 1796674085,
-   "last_seen": 1796674205,
+   "kind": "departure",
+   "time": 1796674265,
+   "last_seen": 1796674265,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -86,7 +108,7 @@
    "id": "KARB-a397ab-1796673965",
    "kind": "ground",
    "time": 1796673965,
-   "last_seen": 1796674205,
+   "last_seen": 1796674445,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -130,28 +152,6 @@
     "state": "Indiana"
    },
    "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/34"
-  },
-  {
-   "airport": "KARB",
-   "hex": "a19dd0",
-   "reg": "N203GT",
-   "callsign": "N203GT",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a19dd0-1796673659",
-   "kind": "ground",
-   "time": 1796673659,
-   "last_seen": 1796674085,
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers Inc",
-    "why": "FAA owner record: flight school or flying club"
-   }
   },
   {
    "airport": "KYIP",
@@ -227,7 +227,7 @@
    "id": "KARB-a6cce2-1796671144",
    "kind": "arrival",
    "time": 1796671144,
-   "last_seen": 1796674205,
+   "last_seen": 1796674445,
    "local": true,
    "cat": {
     "k": "school",

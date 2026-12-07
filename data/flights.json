@@ -1,5 +1,5 @@
 {
- "updated": 1796671144,
+ "updated": 1796671444,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a6cce2-1796671144",
    "kind": "arrival",
    "time": 1796671144,
-   "last_seen": 1796671144,
+   "last_seen": 1796671444,
    "local": true,
    "cat": {
     "k": "school",
@@ -76,7 +76,7 @@
    "id": "KARB-a3a2c2-1796669568",
    "kind": "departure",
    "time": 1796669568,
-   "last_seen": 1796671144,
+   "last_seen": 1796671264,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -157,7 +157,8 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",

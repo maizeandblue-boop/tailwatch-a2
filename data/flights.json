@@ -1,5 +1,5 @@
 {
- "updated": 1796673544,
+ "updated": 1796673839,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,50 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a19dd0",
+   "reg": "N203GT",
+   "callsign": "N203GT",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a19dd0-1796673659",
+   "kind": "ground",
+   "time": 1796673659,
+   "last_seen": 1796673839,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a18bf9",
+   "reg": "N1990G",
+   "callsign": "N1990G",
+   "type": "C68A",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a18bf9-1796673659",
+   "kind": "departure",
+   "time": 1796673659,
+   "last_seen": 1796673659,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "CKG Ventures LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "aae39d",

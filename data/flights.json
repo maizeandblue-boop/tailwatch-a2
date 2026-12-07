@@ -1,5 +1,5 @@
 {
- "updated": 1796666068,
+ "updated": 1796666368,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -54,7 +54,7 @@
    "id": "KARB-a6abf0-1796665768",
    "kind": "departure",
    "time": 1796665768,
-   "last_seen": 1796666068,
+   "last_seen": 1796666308,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -76,7 +76,7 @@
    "id": "KYIP-aa352b-1796665548",
    "kind": "arrival",
    "time": 1796665548,
-   "last_seen": 1796666068,
+   "last_seen": 1796666308,
    "local": true,
    "cat": {
     "k": "company",
@@ -127,7 +127,8 @@
     "label": "Company-owned",
     "op": "Avcorp Holdings Inc",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -165,7 +166,7 @@
    "id": "KARB-~f890734357-1796664106",
    "kind": "arrival",
    "time": 1796664106,
-   "last_seen": 1796664346,
+   "last_seen": 1796666368,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -208,7 +209,7 @@
    "id": "KARB-~cf735974aa-1796663926",
    "kind": "arrival",
    "time": 1796663926,
-   "last_seen": 1796664226,
+   "last_seen": 1796666308,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",

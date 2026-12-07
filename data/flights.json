@@ -1,5 +1,5 @@
 {
- "updated": 1796619862,
+ "updated": 1796620162,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -308,7 +308,17 @@
     "label": "Cargo",
     "op": "USA Jet Airlines",
     "why": "Call sign JUS118 belongs to USA Jet Airlines"
-   }
+   },
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796588023,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -393,7 +403,17 @@
     "label": "Company-owned",
     "op": "BHB Aviation LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KTEB",
+    "name": "Teterboro Airport",
+    "city": "Teterboro",
+    "region": "NJ",
+    "lat": 40.8501,
+    "lon": -74.0608
+   },
+   "other_time": 1796586981,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -447,7 +467,17 @@
     "label": "Company-owned",
     "op": "Ejb Aviation LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KSAV",
+    "name": "Savannah Hilton Head International Airport",
+    "city": "Savannah",
+    "region": "GA",
+    "lat": 32.1266,
+    "lon": -81.2
+   },
+   "other_time": 1796582212,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -500,7 +530,17 @@
     "label": "Cargo",
     "op": "USA Jet Airlines",
     "why": "Call sign JUS125 belongs to USA Jet Airlines"
-   }
+   },
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796579845,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -606,7 +646,8 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS57 belongs to Kalitta Charters"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -775,7 +816,22 @@
     "label": "Charter / fractional",
     "op": "NetJets",
     "why": "Call sign EJA989 belongs to NetJets"
-   }
+   },
+   "other": {
+    "code": "KCLT",
+    "name": "Charlotte Douglas International Airport",
+    "city": "Charlotte",
+    "region": "NC",
+    "lat": 35.214,
+    "lon": -80.9431
+   },
+   "other_time": 1796565670,
+   "other_src": "history",
+   "watch": {
+    "key": "NC",
+    "state": "North Carolina"
+   },
+   "alerted": "skipped"
   },
   {
    "airport": "KYIP",
@@ -829,7 +885,18 @@
     "label": "Airline",
     "op": "Air Wisconsin",
     "why": "Call sign AWI7158 belongs to Air Wisconsin"
-   }
+   },
+   "other": {
+    "code": "KYNG",
+    "name": "Youngstown Warren Regional Airport",
+    "city": "Youngstown/Warren",
+    "region": "OH",
+    "lat": 41.2607,
+    "lon": -80.6791
+   },
+   "other_time": 1796564290,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -851,7 +918,8 @@
     "label": "Charter (cargo or passengers)",
     "op": "Berry Aviation",
     "why": "Call sign BYA290 belongs to Berry Aviation"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -1173,7 +1241,17 @@
     "label": "Cargo",
     "op": "Ameristar",
     "why": "Call sign AJI111 belongs to Ameristar"
-   }
+   },
+   "other": {
+    "code": "KPVD",
+    "name": "Rhode Island T. F. Green International Airport",
+    "city": "Providence/Warwick",
+    "region": "RI",
+    "lat": 41.725,
+    "lon": -71.4257
+   },
+   "other_time": 1796511145,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",

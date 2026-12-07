@@ -1,5 +1,5 @@
 {
- "updated": 1796681883,
+ "updated": 1796682183,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a2564c",
+   "reg": "N25MV",
+   "callsign": "N25MV",
+   "type": "SR22",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a2564c-1796682063",
+   "kind": "arrival",
+   "time": 1796682063,
+   "last_seen": 1796682183,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Team Jet LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a3a2c2",

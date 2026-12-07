@@ -1,5 +1,5 @@
 {
- "updated": 1796684548,
+ "updated": 1796684848,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,27 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "~3f6c7ebcc4",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~3f6c7ebcc4-1796684848",
+   "kind": "departure",
+   "time": 1796684848,
+   "last_seen": 1796684848,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "ab920d",
    "reg": "N8447L",
    "callsign": "N726DF",
@@ -32,7 +53,7 @@
    "id": "KYIP-ab920d-1796684428",
    "kind": "arrival",
    "time": 1796684428,
-   "last_seen": 1796684548,
+   "last_seen": 1796684728,
    "local": true
   },
   {
@@ -498,7 +519,16 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM941 belongs to Aeronaves TSM"
-   }
+   },
+   "other": {
+    "code": "KSHV",
+    "name": "Shreveport Regional Airport",
+    "city": "Shreveport",
+    "region": "LA",
+    "lat": 32.4447,
+    "lon": -93.8267
+   },
+   "other_time": 1796684668
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796680083,
+ "updated": 1796680383,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,50 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a95320",
+   "reg": "N70KK",
+   "callsign": "N70KK",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a95320-1796680203",
+   "kind": "arrival",
+   "time": 1796680203,
+   "last_seen": 1796680383,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "LMB Aire LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a3a2c2",
+   "reg": "N333UM",
+   "callsign": "N333UM",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3a2c2-1796680143",
+   "kind": "ground",
+   "time": 1796680143,
+   "last_seen": 1796680383,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "ab140d",
@@ -55,7 +99,7 @@
    "id": "KARB-a397ab-1796679603",
    "kind": "arrival",
    "time": 1796679603,
-   "last_seen": 1796680083,
+   "last_seen": 1796680323,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -153,7 +197,7 @@
    "id": "KYIP-a6803b-1796678207",
    "kind": "departure",
    "time": 1796678207,
-   "last_seen": 1796680023,
+   "last_seen": 1796680263,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -197,7 +241,7 @@
    "id": "KARB-a75757-1796676365",
    "kind": "departure",
    "time": 1796677005,
-   "last_seen": 1796680083,
+   "last_seen": 1796680263,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

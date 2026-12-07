@@ -1,5 +1,5 @@
 {
- "updated": 1796637543,
+ "updated": 1796637783,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a1b9c0",
+   "reg": "N210CM",
+   "callsign": "PXG210",
+   "type": "C560",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a1b9c0-1796637783",
+   "kind": "departure",
+   "time": 1796637783,
+   "last_seen": 1796637783,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Jet Way LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a2303b",

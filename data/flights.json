@@ -1,5 +1,5 @@
 {
- "updated": 1796611297,
+ "updated": 1796611551,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -113,7 +113,16 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS91 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KBNA",
+    "name": "Nashville International Airport",
+    "city": "Nashville",
+    "region": "TN",
+    "lat": 36.1245,
+    "lon": -86.6782
+   },
+   "other_time": 1796611551
   },
   {
    "airport": "KYIP",

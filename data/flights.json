@@ -1,5 +1,5 @@
 {
- "updated": 1796680383,
+ "updated": 1796680683,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,37 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a960e2",
+   "reg": "N703NC",
+   "callsign": "N703NC",
+   "type": "BE58",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a960e2-1796680623",
+   "kind": "arrival",
+   "time": 1796680623,
+   "last_seen": 1796680683,
+   "other": {
+    "code": "KLCK",
+    "name": "Rickenbacker International Airport",
+    "city": "Columbus",
+    "region": "OH",
+    "lat": 39.8138,
+    "lon": -82.9278
+   },
+   "other_time": 1796676365,
+   "other_src": "tracked",
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a95320",
@@ -54,7 +85,7 @@
    "id": "KARB-a3a2c2-1796680143",
    "kind": "ground",
    "time": 1796680143,
-   "last_seen": 1796680383,
+   "last_seen": 1796680683,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

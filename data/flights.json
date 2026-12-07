@@ -1,5 +1,5 @@
 {
- "updated": 1796665768,
+ "updated": 1796666068,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,28 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "ab6909",
+   "reg": "N834US",
+   "callsign": "JUS234",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab6909-1796666008",
+   "kind": "departure",
+   "time": 1796666008,
+   "last_seen": 1796666008,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "Call sign JUS234 belongs to USA Jet Airlines"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a6abf0",
    "reg": "N529SC",
@@ -32,7 +54,7 @@
    "id": "KARB-a6abf0-1796665768",
    "kind": "departure",
    "time": 1796665768,
-   "last_seen": 1796665768,
+   "last_seen": 1796666068,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -54,7 +76,7 @@
    "id": "KYIP-aa352b-1796665548",
    "kind": "arrival",
    "time": 1796665548,
-   "last_seen": 1796665768,
+   "last_seen": 1796666068,
    "local": true,
    "cat": {
     "k": "company",

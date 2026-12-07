@@ -1,5 +1,5 @@
 {
- "updated": 1796658991,
+ "updated": 1796659291,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,82 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a9b94a",
+   "reg": "N7256A",
+   "callsign": "N7256A",
+   "type": "BE36",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a9b94a-1796659111",
+   "kind": "arrival",
+   "time": 1796659111,
+   "last_seen": 1796659291,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Northwoods Airlifeline LTD",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ab6cc0",
+   "reg": "N835US",
+   "callsign": "JUS210",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab6cc0-1796659111",
+   "kind": "departure",
+   "time": 1796659111,
+   "last_seen": 1796659111,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "Call sign JUS210 belongs to USA Jet Airlines"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1f528-1796659051",
+   "kind": "arrival",
+   "time": 1796659051,
+   "last_seen": 1796659291,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796657112,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Cirrus Design Corp",
+    "why": "Owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a72722",

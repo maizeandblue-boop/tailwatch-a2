@@ -1,5 +1,5 @@
 {
- "updated": 1796666608,
+ "updated": 1796666908,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,43 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a2e332",
+   "reg": "N2852F",
+   "callsign": "N2852F",
+   "type": "C182",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a2e332-1796666788",
+   "kind": "arrival",
+   "time": 1796666788,
+   "last_seen": 1796666908,
+   "other": {
+    "code": "KGYY",
+    "name": "Gary/Chicago International Airport",
+    "city": "Gary",
+    "region": "IN",
+    "lat": 41.6171,
+    "lon": -87.4132
+   },
+   "other_time": 1796662486,
+   "other_src": "tracked",
+   "cat": {
+    "k": "trust",
+    "label": "Held in trust",
+    "op": "Lane Jeffrey A Trustee, Lane Peggy E Trustee",
+    "why": "FAA owner record: registered through a trustee, so the real owner isn't public"
+   },
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/33"
+  },
+  {
    "airport": "KARB",
    "hex": "a0e247",
    "reg": "N156UM",
@@ -32,7 +69,7 @@
    "id": "KARB-a0e247-1796666428",
    "kind": "arrival",
    "time": 1796666428,
-   "last_seen": 1796666608,
+   "last_seen": 1796666668,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -128,7 +165,7 @@
    "id": "KARB-a6abf0-1796665768",
    "kind": "departure",
    "time": 1796665768,
-   "last_seen": 1796666608,
+   "last_seen": 1796666908,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -150,7 +187,7 @@
    "id": "KYIP-aa352b-1796665548",
    "kind": "arrival",
    "time": 1796665548,
-   "last_seen": 1796666608,
+   "last_seen": 1796666908,
    "local": true,
    "cat": {
     "k": "company",

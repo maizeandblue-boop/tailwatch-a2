@@ -1,5 +1,5 @@
 {
- "updated": 1796677725,
+ "updated": 1796678027,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,7 +16,10 @@
    "code": "KYIP"
   }
  },
- "errors": [],
+ "errors": [
+  "track ab140d: HTTP Error 429: Too Many Requests",
+  "track a397ab: paused after rate limit"
+ ],
  "events": [
   {
    "airport": "KARB",
@@ -32,7 +35,7 @@
    "id": "KARB-a1f36d-1796677065",
    "kind": "arrival",
    "time": 1796677065,
-   "last_seen": 1796677725,
+   "last_seen": 1796678027,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -402,7 +405,17 @@
     "label": "Company-owned",
     "op": "Skyline Aviation Services LLC",
     "why": "Owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KOSU",
+    "name": "The Ohio State University Airport - Don Scott Field",
+    "city": "Columbus",
+    "region": "OH",
+    "lat": 40.0798,
+    "lon": -83.073
+   },
+   "other_time": 1796676825,
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -493,7 +506,16 @@
     "label": "Company-owned",
     "op": "CKG Ventures LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KTEB",
+    "name": "Teterboro Airport",
+    "city": "Teterboro",
+    "region": "NJ",
+    "lat": 40.8501,
+    "lon": -74.0608
+   },
+   "other_time": 1796677785
   },
   {
    "airport": "KARB",
@@ -561,7 +583,7 @@
    "id": "KARB-a6cce2-1796671144",
    "kind": "arrival",
    "time": 1796671144,
-   "last_seen": 1796677725,
+   "last_seen": 1796677907,
    "local": true,
    "cat": {
     "k": "school",

@@ -1,5 +1,5 @@
 {
- "updated": 1796617762,
+ "updated": 1796618062,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a3ac55",
+   "reg": "N336CK",
+   "callsign": "KII336",
+   "type": "B733",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a3ac55-1796618062",
+   "kind": "arrival",
+   "time": 1796618062,
+   "last_seen": 1796618062,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Kalitta Charters II",
+    "why": "Call sign KII336 belongs to Kalitta Charters II"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "ab6909",

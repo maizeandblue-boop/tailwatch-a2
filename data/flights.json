@@ -1,5 +1,5 @@
 {
- "updated": 1796657772,
+ "updated": 1796658072,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,49 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a72722",
+   "reg": "N560CF",
+   "callsign": "N560CF",
+   "type": "C560",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a72722-1796658072",
+   "kind": "departure",
+   "time": 1796658072,
+   "last_seen": 1796658072,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Max Air Group LLC, Corporate Flight Inc",
+    "why": "FAA owner record: registered to companies"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a701ec",
+   "reg": "N5501F",
+   "callsign": "N5501F",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a701ec-1796657832",
+   "kind": "ground",
+   "time": 1796657832,
+   "last_seen": 1796658012,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to individuals"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a1f528",

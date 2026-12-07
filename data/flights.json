@@ -1,5 +1,5 @@
 {
- "updated": 1796652363,
+ "updated": 1796652603,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a0e247-1796650014",
    "kind": "departure",
    "time": 1796652363,
-   "last_seen": 1796652363,
+   "last_seen": 1796652543,
    "cat": {
     "k": "medical",
     "label": "Medical",

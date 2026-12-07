@@ -1,5 +1,5 @@
 {
- "updated": 1796678927,
+ "updated": 1796679227,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,49 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "ab3117",
+   "reg": "N820CK",
+   "callsign": "KFS22",
+   "type": "FA20",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab3117-1796679107",
+   "kind": "departure",
+   "time": 1796679107,
+   "last_seen": 1796679107,
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS22 belongs to Kalitta Charters"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~d83af1e340",
+   "reg": "",
+   "callsign": "",
+   "type": "CL35",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~d83af1e340-1796678987",
+   "kind": "departure",
+   "time": 1796678987,
+   "last_seen": 1796678987,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a19dd0",
    "reg": "N203GT",
@@ -32,7 +75,7 @@
    "id": "KARB-a19dd0-1796678867",
    "kind": "arrival",
    "time": 1796678867,
-   "last_seen": 1796678927,
+   "last_seen": 1796679227,
    "local": true,
    "cat": {
     "k": "school",
@@ -226,7 +269,7 @@
    "id": "KARB-a5a038-1796674685",
    "kind": "departure",
    "time": 1796675405,
-   "last_seen": 1796678927,
+   "last_seen": 1796679227,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

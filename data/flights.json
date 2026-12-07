@@ -1,5 +1,5 @@
 {
- "updated": 1796673839,
+ "updated": 1796674205,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,119 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "ad444e",
+   "reg": "",
+   "callsign": "N954JC",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-ad444e-1796674085",
+   "kind": "ground",
+   "time": 1796674085,
+   "last_seen": 1796674205,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Skyline Aviation Services LLC",
+    "why": "Owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a4f668",
+   "reg": "N419JS",
+   "callsign": "N419JS",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4f668-1796674025",
+   "kind": "arrival",
+   "time": 1796674025,
+   "last_seen": 1796674145,
+   "other": {
+    "code": "KFNT",
+    "name": "Bishop International Airport",
+    "city": "Flint",
+    "region": "MI",
+    "lat": 42.9693,
+    "lon": -83.7434
+   },
+   "other_time": 1796663506,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "In Flight Aircraft LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a397ab",
+   "reg": "N330VA",
+   "callsign": "N330VA",
+   "type": "P06T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a397ab-1796673965",
+   "kind": "ground",
+   "time": 1796673965,
+   "last_seen": 1796674205,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "N330VA LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ab619b",
+   "reg": "N832US",
+   "callsign": "JUS265",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab619b-1796673965",
+   "kind": "arrival",
+   "time": 1796673965,
+   "last_seen": 1796674085,
+   "other": {
+    "code": "KFWA",
+    "name": "Fort Wayne International Airport",
+    "city": "Fort Wayne",
+    "region": "IN",
+    "lat": 40.9789,
+    "lon": -85.1945
+   },
+   "other_time": 1796672404,
+   "other_src": "tracked",
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "Call sign JUS265 belongs to USA Jet Airlines"
+   },
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/34"
+  },
+  {
+   "airport": "KARB",
    "hex": "a19dd0",
    "reg": "N203GT",
    "callsign": "N203GT",
@@ -32,7 +145,7 @@
    "id": "KARB-a19dd0-1796673659",
    "kind": "ground",
    "time": 1796673659,
-   "last_seen": 1796673839,
+   "last_seen": 1796674085,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -114,7 +227,7 @@
    "id": "KARB-a6cce2-1796671144",
    "kind": "arrival",
    "time": 1796671144,
-   "last_seen": 1796671624,
+   "last_seen": 1796674205,
    "local": true,
    "cat": {
     "k": "school",
@@ -446,7 +559,16 @@
     "label": "Cargo",
     "op": "USA Jet Airlines",
     "why": "Call sign JUS234 belongs to USA Jet Airlines"
-   }
+   },
+   "other": {
+    "code": "KSHV",
+    "name": "Shreveport Regional Airport",
+    "city": "Shreveport",
+    "region": "LA",
+    "lat": 32.4447,
+    "lon": -93.8267
+   },
+   "other_time": 1796673965
   },
   {
    "airport": "KARB",

@@ -1,5 +1,5 @@
 {
- "updated": 1796665383,
+ "updated": 1796665768,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,51 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a6abf0",
+   "reg": "N529SC",
+   "callsign": "N529SC",
+   "type": "CRUZ",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6abf0-1796665768",
+   "kind": "departure",
+   "time": 1796665768,
+   "last_seen": 1796665768,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Flynimbus Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "aa352b",
+   "reg": "N757MP",
+   "callsign": "N757MP",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-aa352b-1796665548",
+   "kind": "arrival",
+   "time": 1796665548,
+   "last_seen": 1796665768,
+   "local": true,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Avcorp Holdings Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a3a2c2",
    "reg": "N333UM",
    "callsign": "N333UM",
@@ -32,7 +77,7 @@
    "id": "KARB-a3a2c2-1796664346",
    "kind": "departure",
    "time": 1796665203,
-   "last_seen": 1796665383,
+   "last_seen": 1796665488,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

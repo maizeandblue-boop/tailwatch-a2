@@ -1,5 +1,5 @@
 {
- "updated": 1796646431,
+ "updated": 1796646731,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a8ae2c",
+   "reg": "N659AC",
+   "callsign": "N659AC",
+   "type": "S22T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a8ae2c-1796646611",
+   "kind": "arrival",
+   "time": 1796646611,
+   "last_seen": 1796646731,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Rfa Leasing LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "ad5cc2",

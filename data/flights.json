@@ -1,5 +1,5 @@
 {
- "updated": 1796654142,
+ "updated": 1796654442,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,28 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1f528-1796653359",
+   "kind": "departure",
+   "time": 1796654202,
+   "last_seen": 1796654262,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Cirrus Design Corp",
+    "why": "Owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "~3eee5d5a69",
    "reg": "",
@@ -32,33 +54,11 @@
    "id": "KYIP-~3eee5d5a69-1796654142",
    "kind": "departure",
    "time": 1796654142,
-   "last_seen": 1796654142,
+   "last_seen": 1796654202,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a1f528",
-   "reg": "",
-   "callsign": "N225SD",
-   "type": "",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": true,
-   "pia": false,
-   "id": "KARB-a1f528-1796653359",
-   "kind": "ground",
-   "time": 1796653359,
-   "last_seen": 1796654142,
-   "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "Cirrus Design Corp",
-    "why": "Owner record: registered to a company"
    }
   },
   {
@@ -107,7 +107,7 @@
    "id": "KARB-a0e247-1796650014",
    "kind": "departure",
    "time": 1796652363,
-   "last_seen": 1796654142,
+   "last_seen": 1796654382,
    "cat": {
     "k": "medical",
     "label": "Medical",

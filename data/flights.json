@@ -1,5 +1,5 @@
 {
- "updated": 1796668428,
+ "updated": 1796668728,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -54,7 +54,7 @@
    "id": "KARB-a09890-1796667948",
    "kind": "arrival",
    "time": 1796667948,
-   "last_seen": 1796668428,
+   "last_seen": 1796668548,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -155,7 +155,7 @@
    "id": "KARB-a0e247-1796666428",
    "kind": "arrival",
    "time": 1796666428,
-   "last_seen": 1796668008,
+   "last_seen": 1796668728,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -251,7 +251,7 @@
    "id": "KARB-a6abf0-1796665768",
    "kind": "departure",
    "time": 1796665768,
-   "last_seen": 1796668428,
+   "last_seen": 1796668728,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -319,7 +319,7 @@
    "id": "KARB-aa352b-1796664286",
    "kind": "departure",
    "time": 1796665083,
-   "last_seen": 1796668428,
+   "last_seen": 1796668668,
    "cat": {
     "k": "company",
     "label": "Company-owned",

@@ -1,5 +1,5 @@
 {
- "updated": 1796674445,
+ "updated": 1796674745,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,50 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a579c6",
+   "reg": "N452CK",
+   "callsign": "KFS158",
+   "type": "LJ45",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a579c6-1796674745",
+   "kind": "arrival",
+   "time": 1796674745,
+   "last_seen": 1796674745,
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS158 belongs to Kalitta Charters"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796674685",
+   "kind": "ground",
+   "time": 1796674685,
+   "last_seen": 1796674745,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a19dd0",
    "reg": "N203GT",
@@ -32,7 +76,7 @@
    "id": "KARB-a19dd0-1796673659",
    "kind": "departure",
    "time": 1796674445,
-   "last_seen": 1796674445,
+   "last_seen": 1796674625,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -108,7 +152,7 @@
    "id": "KARB-a397ab-1796673965",
    "kind": "ground",
    "time": 1796673965,
-   "last_seen": 1796674445,
+   "last_seen": 1796674505,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -227,7 +271,7 @@
    "id": "KARB-a6cce2-1796671144",
    "kind": "arrival",
    "time": 1796671144,
-   "last_seen": 1796674445,
+   "last_seen": 1796674745,
    "local": true,
    "cat": {
     "k": "school",

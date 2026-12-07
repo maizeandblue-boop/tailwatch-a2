@@ -1,5 +1,5 @@
 {
- "updated": 1796676545,
+ "updated": 1796676825,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,8 +16,32 @@
    "code": "KYIP"
   }
  },
- "errors": [],
+ "errors": [
+  "track a19dd0: HTTP Error 429: Too Many Requests"
+ ],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "0d0d52",
+   "reg": "XA-UFO",
+   "callsign": "VTM941",
+   "type": "MD83",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0d52-1796676825",
+   "kind": "departure",
+   "time": 1796676825,
+   "last_seen": 1796676825,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Aeronaves TSM",
+    "why": "Call sign VTM941 belongs to Aeronaves TSM"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a75757",
@@ -32,7 +56,7 @@
    "id": "KARB-a75757-1796676365",
    "kind": "ground",
    "time": 1796676365,
-   "last_seen": 1796676485,
+   "last_seen": 1796676825,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -283,7 +307,16 @@
     "label": "Charter (cargo or passengers)",
     "op": "Berry Aviation",
     "why": "Call sign BYA290 belongs to Berry Aviation"
-   }
+   },
+   "other": {
+    "code": "KGRR",
+    "name": "Gerald R. Ford International Airport",
+    "city": "Grand Rapids",
+    "region": "MI",
+    "lat": 42.8808,
+    "lon": -85.5228
+   },
+   "other_time": 1796676765
   },
   {
    "airport": "KYIP",
@@ -365,7 +398,7 @@
    "id": "KYIP-a4f668-1796674025",
    "kind": "arrival",
    "time": 1796674025,
-   "last_seen": 1796674145,
+   "last_seen": 1796676765,
    "other": {
     "code": "KFNT",
     "name": "Bishop International Airport",
@@ -494,7 +527,7 @@
    "id": "KARB-a6cce2-1796671144",
    "kind": "arrival",
    "time": 1796671144,
-   "last_seen": 1796676545,
+   "last_seen": 1796676825,
    "local": true,
    "cat": {
     "k": "school",

@@ -1,5 +1,5 @@
 {
- "updated": 1796675585,
+ "updated": 1796675885,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,28 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "0d0f57",
+   "reg": "XA-URL",
+   "callsign": "VTM575",
+   "type": "CRJ2",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0f57-1796675885",
+   "kind": "arrival",
+   "time": 1796675885,
+   "last_seen": 1796675885,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Aeronaves TSM",
+    "why": "Call sign VTM575 belongs to Aeronaves TSM"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a5a038",
    "reg": "N4614B",
@@ -32,7 +54,7 @@
    "id": "KARB-a5a038-1796674685",
    "kind": "departure",
    "time": 1796675405,
-   "last_seen": 1796675585,
+   "last_seen": 1796675645,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -398,7 +420,7 @@
    "id": "KARB-a6cce2-1796671144",
    "kind": "arrival",
    "time": 1796671144,
-   "last_seen": 1796675585,
+   "last_seen": 1796675885,
    "local": true,
    "cat": {
     "k": "school",

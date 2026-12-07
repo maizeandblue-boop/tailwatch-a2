@@ -1,5 +1,5 @@
 {
- "updated": 1796659891,
+ "updated": 1796660131,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "aab61a",
+   "reg": "N79EK",
+   "callsign": "N79EK",
+   "type": "BE40",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-aab61a-1796659951",
+   "kind": "arrival",
+   "time": 1796659951,
+   "last_seen": 1796660011,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Mcorp Air LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a9b94a",

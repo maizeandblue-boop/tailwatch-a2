@@ -1,5 +1,5 @@
 {
- "updated": 1796645291,
+ "updated": 1796645591,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -60,7 +60,16 @@
     "label": "Company-owned",
     "op": "Jet Way LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KGFK",
+    "name": "Grand Forks International Airport",
+    "city": "Grand Forks",
+    "region": "ND",
+    "lat": 47.9493,
+    "lon": -97.1761
+   },
+   "other_time": 1796645591
   },
   {
    "airport": "KYIP",

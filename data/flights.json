@@ -1,5 +1,5 @@
 {
- "updated": 1796682748,
+ "updated": 1796683048,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -30,13 +30,95 @@
    "hidden": false,
    "pia": false,
    "id": "KARB-a9b94a-1796682688",
-   "kind": "ground",
-   "time": 1796682688,
-   "last_seen": 1796682688,
+   "kind": "departure",
+   "time": 1796682928,
+   "last_seen": 1796683048,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Northwoods Airlifeline LTD",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "aa26e7",
+   "reg": "N753TR",
+   "callsign": "PKW1023",
+   "type": "SW4",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-aa26e7-1796682928",
+   "kind": "arrival",
+   "time": 1796682928,
+   "last_seen": 1796683048,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Career Aviation Co Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796682868",
+   "kind": "ground",
+   "time": 1796682868,
+   "last_seen": 1796683048,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "ab920d",
+   "reg": "N8447L",
+   "callsign": "N726DF",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab920d-1796682808",
+   "kind": "ground",
+   "time": 1796682808,
+   "last_seen": 1796682988
+  },
+  {
+   "airport": "KARB",
+   "hex": "a8ae2c",
+   "reg": "N659AC",
+   "callsign": "N659AC",
+   "type": "S22T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a8ae2c-1796682808",
+   "kind": "ground",
+   "time": 1796682808,
+   "last_seen": 1796683048,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Rfa Leasing LLC",
     "why": "FAA owner record: registered to a company"
    }
   },
@@ -129,7 +211,7 @@
    "id": "KYIP-a95320-1796680203",
    "kind": "arrival",
    "time": 1796680203,
-   "last_seen": 1796682748,
+   "last_seen": 1796682808,
    "cat": {
     "k": "company",
     "label": "Company-owned",

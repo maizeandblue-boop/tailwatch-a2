@@ -1,5 +1,5 @@
 {
- "updated": 1796608897,
+ "updated": 1796609197,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a9bf60",
+   "reg": "N727US",
+   "callsign": "JUS727",
+   "type": "B722",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a9bf60-1796609017",
+   "kind": "arrival",
+   "time": 1796609017,
+   "last_seen": 1796609197,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "Call sign JUS727 belongs to USA Jet Airlines"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a5f9e2",
@@ -60,7 +82,16 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS88 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KCMH",
+    "name": "John Glenn Columbus International Airport",
+    "city": "Columbus",
+    "region": "OH",
+    "lat": 39.998,
+    "lon": -82.8919
+   },
+   "other_time": 1796609137
   },
   {
    "airport": "KYIP",

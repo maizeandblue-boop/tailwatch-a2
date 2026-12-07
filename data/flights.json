@@ -1,5 +1,5 @@
 {
- "updated": 1796666368,
+ "updated": 1796666608,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,80 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a0e247",
+   "reg": "N156UM",
+   "callsign": "N156UM",
+   "type": "EC55",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0e247-1796666428",
+   "kind": "arrival",
+   "time": 1796666428,
+   "last_seen": 1796666608,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796665708,
+   "other_src": "tracked",
+   "cat": {
+    "k": "medical",
+    "label": "Medical",
+    "op": "Michigan Medicine Survival Flight",
+    "why": "FAA owner record: Michigan Medicine Survival Flight"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~f890734357",
+   "reg": "",
+   "callsign": "",
+   "type": "B430",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~f890734357-1796666428",
+   "kind": "arrival",
+   "time": 1796666428,
+   "last_seen": 1796666548,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~cf735974aa",
+   "reg": "",
+   "callsign": "",
+   "type": "B430",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~cf735974aa-1796666428",
+   "kind": "arrival",
+   "time": 1796666428,
+   "last_seen": 1796666488,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "ab6909",
@@ -54,7 +128,7 @@
    "id": "KARB-a6abf0-1796665768",
    "kind": "departure",
    "time": 1796665768,
-   "last_seen": 1796666308,
+   "last_seen": 1796666608,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -76,7 +150,7 @@
    "id": "KYIP-aa352b-1796665548",
    "kind": "arrival",
    "time": 1796665548,
-   "last_seen": 1796666308,
+   "last_seen": 1796666608,
    "local": true,
    "cat": {
     "k": "company",

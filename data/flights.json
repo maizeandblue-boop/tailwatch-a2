@@ -1,5 +1,5 @@
 {
- "updated": 1796617205,
+ "updated": 1796617462,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ab6909",
+   "reg": "N834US",
+   "callsign": "JUS132",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab6909-1796617282",
+   "kind": "arrival",
+   "time": 1796617282,
+   "last_seen": 1796617462,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "Call sign JUS132 belongs to USA Jet Airlines"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a9bf60",
@@ -18195,10 +18217,9 @@
    "other_time": 1796152915,
    "other_src": "history",
    "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "Slate Aircraft Company LLC",
-    "why": "FAA owner record: registered to a company"
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
    }
   },
   {
@@ -27059,7 +27080,13 @@
     "key": "EVN",
     "state": "Evanston area"
    },
-   "alerted": "skipped"
+   "alerted": "skipped",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Delta Charlie Aviation LLC",
+    "why": "Owner record: registered to a company"
+   }
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796607442,
+ "updated": 1796607742,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a5f9e2",
+   "reg": "N4840W",
+   "callsign": "N4840W",
+   "type": "F2TH",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a5f9e2-1796607502",
+   "kind": "arrival",
+   "time": 1796607502,
+   "last_seen": 1796607742,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Golden Ben Air LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a2303b",

@@ -1,5 +1,5 @@
 {
- "updated": 1796647586,
+ "updated": 1796647886,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -60,7 +60,17 @@
     "label": "Company-owned",
     "op": "BHB Aviation LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KYNG",
+    "name": "Youngstown Warren Regional Airport",
+    "city": "Youngstown/Warren",
+    "region": "OH",
+    "lat": 41.2607,
+    "lon": -80.6791
+   },
+   "other_time": 1796646926,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796733892,
+ "updated": 1796734192,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "0d09a2",
+   "reg": "XA-UXI",
+   "callsign": "VTM558",
+   "type": "MD82",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-0d09a2-1796734192",
+   "kind": "arrival",
+   "time": 1796734192,
+   "last_seen": 1796734192,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Aeronaves TSM",
+    "why": "Call sign VTM558 belongs to Aeronaves TSM"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "0d08d7",

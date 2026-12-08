@@ -1,5 +1,5 @@
 {
- "updated": 1796734492,
+ "updated": 1796734792,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "0d09a2",
+   "reg": "XA-UXI",
+   "callsign": "VTM558",
+   "type": "MD82",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d09a2-1796734672",
+   "kind": "arrival",
+   "time": 1796734672,
+   "last_seen": 1796734792,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Aeronaves TSM",
+    "why": "Call sign VTM558 belongs to Aeronaves TSM"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a9bf60",
    "reg": "N727US",
    "callsign": "JUS727",
@@ -32,7 +54,7 @@
    "id": "KYIP-a9bf60-1796734372",
    "kind": "arrival",
    "time": 1796734372,
-   "last_seen": 1796734492,
+   "last_seen": 1796734552,
    "other": {
     "code": "KIAG",
     "name": "Niagara Falls International Airport",
@@ -48,28 +70,6 @@
     "label": "Cargo",
     "op": "USA Jet Airlines",
     "why": "Call sign JUS727 belongs to USA Jet Airlines"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "0d09a2",
-   "reg": "XA-UXI",
-   "callsign": "VTM558",
-   "type": "MD82",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-0d09a2-1796734192",
-   "kind": "arrival",
-   "time": 1796734192,
-   "last_seen": 1796734192,
-   "cat": {
-    "k": "cargo",
-    "label": "Cargo",
-    "op": "Aeronaves TSM",
-    "why": "Call sign VTM558 belongs to Aeronaves TSM"
    }
   },
   {

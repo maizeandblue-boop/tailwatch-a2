@@ -1,5 +1,5 @@
 {
- "updated": 1796754956,
+ "updated": 1796755349,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,114 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a75757",
+   "reg": "N572RJ",
+   "callsign": "N572RJ",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a75757-1796755221",
+   "kind": "arrival",
+   "time": 1796755221,
+   "last_seen": 1796755349,
+   "other": {
+    "code": "KDTW",
+    "name": "Detroit Metropolitan Wayne County Airport",
+    "city": "Detroit",
+    "region": "MI",
+    "lat": 42.2138,
+    "lon": -83.3538
+   },
+   "other_time": 1796754456,
+   "other_src": "tracked",
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a02d7e",
+   "reg": "N110PF",
+   "callsign": "N110PF",
+   "type": "C177",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a02d7e-1796755161",
+   "kind": "arrival",
+   "time": 1796755161,
+   "last_seen": 1796755349,
+   "other": {
+    "code": "KPKB",
+    "name": "Mid Ohio Valley Regional Airport",
+    "city": "Parkersburg (Williamstown)",
+    "region": "WV",
+    "lat": 39.3451,
+    "lon": -81.4392
+   },
+   "other_time": 1796748245,
+   "other_src": "tracked",
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Detroit Flying Club Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "aae39d",
+   "reg": "N800TY",
+   "callsign": "N800TY",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aae39d-1796755101",
+   "kind": "arrival",
+   "time": 1796755101,
+   "last_seen": 1796755349,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Avcorp Holdings Inc",
+    "why": "FAA owner record: registered to a company"
+   },
+   "local": true
+  },
+  {
+   "airport": "KARB",
+   "hex": "a2d4b2",
+   "reg": "N28143",
+   "callsign": "N28143",
+   "type": "J5",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a2d4b2-1796755101",
+   "kind": "arrival",
+   "time": 1796755101,
+   "last_seen": 1796755161,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "aa352b",
    "reg": "N757MP",
    "callsign": "N757MP",
@@ -32,7 +140,7 @@
    "id": "KARB-aa352b-1796754956",
    "kind": "ground",
    "time": 1796754956,
-   "last_seen": 1796754956,
+   "last_seen": 1796755349,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -54,7 +162,7 @@
    "id": "KYIP-~2b54e7-1796754956",
    "kind": "arrival",
    "time": 1796754956,
-   "last_seen": 1796754956,
+   "last_seen": 1796755161,
    "other": {
     "code": "KDET",
     "name": "Coleman A. Young Municipal Airport",
@@ -80,7 +188,7 @@
    "id": "KYIP-~4379d959a4-1796754896",
    "kind": "arrival",
    "time": 1796754896,
-   "last_seen": 1796754956,
+   "last_seen": 1796755101,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -111,7 +219,7 @@
    "id": "KYIP-ab30d9-1796754836",
    "kind": "arrival",
    "time": 1796754836,
-   "last_seen": 1796754956,
+   "last_seen": 1796755161,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -134,7 +242,7 @@
    "id": "KYIP-ab920d-1796754576",
    "kind": "arrival",
    "time": 1796754576,
-   "last_seen": 1796754896,
+   "last_seen": 1796755101,
    "local": true
   },
   {
@@ -544,7 +652,8 @@
     "label": "Company-owned",
     "op": "Shortt Aircraft Leasing LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -607,7 +716,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796754956,
+   "last_seen": 1796755349,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

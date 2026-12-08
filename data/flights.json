@@ -1,5 +1,5 @@
 {
- "updated": 1796744968,
+ "updated": 1796745208,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,93 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a19dd0",
+   "reg": "N203GT",
+   "callsign": "N203GT",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a19dd0-1796745208",
+   "kind": "ground",
+   "time": 1796745208,
+   "last_seen": 1796745208,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a744f0",
+   "reg": "N568DC",
+   "callsign": "N568DC",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a744f0-1796745148",
+   "kind": "arrival",
+   "time": 1796745148,
+   "last_seen": 1796745208,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Diamond Skies Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a44192",
+   "reg": "N3732D",
+   "callsign": "N3732D",
+   "type": "C182",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a44192-1796745088",
+   "kind": "ground",
+   "time": 1796745088,
+   "last_seen": 1796745208,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a7c6d4",
+   "reg": "N60VU",
+   "callsign": "N60VU",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a7c6d4-1796745088",
+   "kind": "departure",
+   "time": 1796745088,
+   "last_seen": 1796745148,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a5a88c",
@@ -54,7 +141,7 @@
    "id": "KARB-a6cce2-1796744646",
    "kind": "arrival",
    "time": 1796744646,
-   "last_seen": 1796744968,
+   "last_seen": 1796745208,
    "local": true,
    "cat": {
     "k": "school",
@@ -143,7 +230,7 @@
    "id": "KYIP-~07be7725a8-1796743446",
    "kind": "departure",
    "time": 1796743446,
-   "last_seen": 1796744968,
+   "last_seen": 1796745208,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -164,7 +251,7 @@
    "id": "KARB-aa352b-1796742246",
    "kind": "departure",
    "time": 1796743086,
-   "last_seen": 1796743326,
+   "last_seen": 1796745208,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -289,7 +376,16 @@
     "label": "Company-owned",
     "op": "Cirrus Design Corp",
     "why": "Owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KJYM",
+    "name": "Hillsdale Municipal Airport",
+    "city": "Hillsdale",
+    "region": "MI",
+    "lat": 41.9213,
+    "lon": -84.5858
+   },
+   "other_time": 1796745148
   },
   {
    "airport": "KARB",

@@ -1,5 +1,5 @@
 {
- "updated": 1796715027,
+ "updated": 1796715283,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -81,16 +81,7 @@
     "label": "Cargo",
     "op": "Freight Runners Express",
     "why": "Call sign FRG9126 belongs to Freight Runners Express"
-   },
-   "other": {
-    "code": "KMKE",
-    "name": "General Mitchell International Airport",
-    "city": "Milwaukee",
-    "region": "WI",
-    "lat": 42.9472,
-    "lon": -87.8966
-   },
-   "other_time": 1796715027
+   }
   },
   {
    "airport": "KYIP",
@@ -1238,7 +1229,12 @@
     "lat": 35.0438,
     "lon": -89.9763
    },
-   "other_time": 1796684908
+   "other_time": 1796684908,
+   "watch": {
+    "key": "MEM",
+    "state": "Memphis area"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/46"
   },
   {
    "airport": "KYIP",

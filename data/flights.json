@@ -1,5 +1,5 @@
 {
- "updated": 1796695178,
+ "updated": 1796695478,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a6803b",
+   "reg": "N518MA",
+   "callsign": "N518MA",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6803b-1796695298",
+   "kind": "departure",
+   "time": 1796695298,
+   "last_seen": 1796695358,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~cf735974aa",
@@ -63,7 +85,7 @@
    "id": "KYIP-a0a6bc-1796694638",
    "kind": "arrival",
    "time": 1796694638,
-   "last_seen": 1796695058,
+   "last_seen": 1796695298,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -90,7 +112,16 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KLEX",
+    "name": "Blue Grass Airport",
+    "city": "Lexington",
+    "region": "KY",
+    "lat": 38.0351,
+    "lon": -84.6067
+   },
+   "other_time": 1796695358
   },
   {
    "airport": "KYIP",

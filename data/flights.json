@@ -1,5 +1,5 @@
 {
- "updated": 1796710869,
+ "updated": 1796711169,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -136,7 +136,16 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS91 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KLIT",
+    "name": "Bill & Hillary Clinton National Airport/Adams Field",
+    "city": "Little Rock",
+    "region": "AR",
+    "lat": 34.7292,
+    "lon": -92.2236
+   },
+   "other_time": 1796711049
   },
   {
    "airport": "KYIP",

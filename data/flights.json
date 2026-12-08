@@ -1,5 +1,5 @@
 {
- "updated": 1796768816,
+ "updated": 1796769116,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a45aa3-1796768756",
    "kind": "arrival",
    "time": 1796768756,
-   "last_seen": 1796768816,
+   "last_seen": 1796768876,
    "other": {
     "code": "KUMP",
     "name": "Indianapolis Metropolitan Airport",
@@ -68,7 +68,7 @@
    "id": "KARB-a3a2c2-1796768696",
    "kind": "ground",
    "time": 1796768696,
-   "last_seen": 1796768816,
+   "last_seen": 1796768936,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -134,7 +134,7 @@
    "id": "KYIP-a30eb9-1796767537",
    "kind": "arrival",
    "time": 1796767537,
-   "last_seen": 1796768816,
+   "last_seen": 1796769056,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -155,12 +155,13 @@
    "id": "KARB-~97b895fa16-1796767237",
    "kind": "departure",
    "time": 1796767297,
-   "last_seen": 1796768816,
+   "last_seen": 1796769116,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",
@@ -234,13 +235,14 @@
    "id": "KARB-aae39d-1796766817",
    "kind": "departure",
    "time": 1796766817,
-   "last_seen": 1796767477,
+   "last_seen": 1796769116,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Avcorp Holdings Inc",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -256,7 +258,7 @@
    "id": "KYIP-ab5884-1796766637",
    "kind": "departure",
    "time": 1796766637,
-   "last_seen": 1796768816,
+   "last_seen": 1796769116,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -377,7 +379,7 @@
    "id": "KYIP-a7c6d4-1796766037",
    "kind": "departure",
    "time": 1796766037,
-   "last_seen": 1796768756,
+   "last_seen": 1796769116,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -488,7 +490,7 @@
    "id": "KYIP-a95320-1796764810",
    "kind": "departure",
    "time": 1796764810,
-   "last_seen": 1796768816,
+   "last_seen": 1796769116,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -2602,7 +2604,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796768816,
+   "last_seen": 1796769116,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

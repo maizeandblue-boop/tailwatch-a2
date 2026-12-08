@@ -1,5 +1,5 @@
 {
- "updated": 1796764270,
+ "updated": 1796764570,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a56b90",
+   "reg": "N4486S",
+   "callsign": "N4486S",
+   "type": "BE35",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a56b90-1796764570",
+   "kind": "arrival",
+   "time": 1796764570,
+   "last_seen": 1796764570,
+   "local": true,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "~ffec05fd0d",
    "reg": "",
    "callsign": "",
@@ -32,7 +54,7 @@
    "id": "KYIP-~ffec05fd0d-1796764090",
    "kind": "arrival",
    "time": 1796764090,
-   "last_seen": 1796764270,
+   "last_seen": 1796764330,
    "local": true,
    "cat": {
     "k": "optout",
@@ -2066,7 +2088,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796764270,
+   "last_seen": 1796764570,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

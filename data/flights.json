@@ -1,5 +1,5 @@
 {
- "updated": 1796767957,
+ "updated": 1796768257,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a3c54f",
+   "reg": "N342FX",
+   "callsign": "LXJ342",
+   "type": "E545",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a3c54f-1796768137",
+   "kind": "departure",
+   "time": 1796768137,
+   "last_seen": 1796768137,
+   "cat": {
+    "k": "fractional",
+    "label": "Charter / fractional",
+    "op": "Flexjet",
+    "why": "Call sign LXJ342 belongs to Flexjet"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a30eb9",
    "reg": "N2964S",
    "callsign": "N2964S",
@@ -32,7 +54,7 @@
    "id": "KYIP-a30eb9-1796767537",
    "kind": "arrival",
    "time": 1796767537,
-   "last_seen": 1796767957,
+   "last_seen": 1796768017,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -204,7 +226,17 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796767177,
+   "other_guess": true
   },
   {
    "airport": "KARB",
@@ -264,7 +296,7 @@
    "id": "KYIP-a7c6d4-1796766037",
    "kind": "departure",
    "time": 1796766037,
-   "last_seen": 1796767957,
+   "last_seen": 1796768257,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -375,7 +407,7 @@
    "id": "KYIP-a95320-1796764810",
    "kind": "departure",
    "time": 1796764810,
-   "last_seen": 1796767957,
+   "last_seen": 1796768257,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -958,7 +990,8 @@
     "label": "Company-owned",
     "op": "Avcorp Holdings Inc",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",
@@ -2488,7 +2521,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796767957,
+   "last_seen": 1796768257,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

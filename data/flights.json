@@ -1,5 +1,5 @@
 {
- "updated": 1796696378,
+ "updated": 1796696678,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -69,7 +69,7 @@
    "id": "KYIP-a6803b-1796695298",
    "kind": "departure",
    "time": 1796695298,
-   "last_seen": 1796695358,
+   "last_seen": 1796696678,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -278,7 +278,16 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM575 belongs to Aeronaves TSM"
-   }
+   },
+   "other": {
+    "code": "KSHV",
+    "name": "Shreveport Regional Airport",
+    "city": "Shreveport",
+    "region": "LA",
+    "lat": 32.4447,
+    "lon": -93.8267
+   },
+   "other_time": 1796696558
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796751624,
+ "updated": 1796751864,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,50 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a75757",
+   "reg": "N572RJ",
+   "callsign": "N572RJ",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a75757-1796751264",
+   "kind": "departure",
+   "time": 1796751804,
+   "last_seen": 1796751864,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a06094",
+   "reg": "N123TV",
+   "callsign": "N123TV",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a06094-1796751804",
+   "kind": "departure",
+   "time": 1796751804,
+   "last_seen": 1796751864,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "In Flight Aircraft LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "ab920d",
    "reg": "N8447L",
    "callsign": "N726DF",
@@ -32,7 +76,7 @@
    "id": "KARB-ab920d-1796751084",
    "kind": "departure",
    "time": 1796751624,
-   "last_seen": 1796751624
+   "last_seen": 1796751804
   },
   {
    "airport": "KYIP",
@@ -48,7 +92,7 @@
    "id": "KYIP-a744f0-1796751624",
    "kind": "departure",
    "time": 1796751624,
-   "last_seen": 1796751624,
+   "last_seen": 1796751684,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -70,7 +114,7 @@
    "id": "KARB-a2564c-1796751504",
    "kind": "arrival",
    "time": 1796751504,
-   "last_seen": 1796751624,
+   "last_seen": 1796751744,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -102,7 +146,7 @@
    "id": "KARB-a7c6d4-1796751504",
    "kind": "arrival",
    "time": 1796751504,
-   "last_seen": 1796751624,
+   "last_seen": 1796751864,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -125,7 +169,7 @@
    "id": "KYIP-ab30d9-1796751504",
    "kind": "departure",
    "time": 1796751504,
-   "last_seen": 1796751624,
+   "last_seen": 1796751684,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -172,28 +216,6 @@
    "last_seen": 1796751384
   },
   {
-   "airport": "KARB",
-   "hex": "a75757",
-   "reg": "N572RJ",
-   "callsign": "N572RJ",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a75757-1796751264",
-   "kind": "ground",
-   "time": 1796751264,
-   "last_seen": 1796751624,
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers Inc",
-    "why": "FAA owner record: flight school or flying club"
-   }
-  },
-  {
    "airport": "KYIP",
    "hex": "aa3446",
    "reg": "N757CK",
@@ -207,7 +229,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796751624,
+   "last_seen": 1796751864,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

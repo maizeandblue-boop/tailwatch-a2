@@ -1,5 +1,5 @@
 {
- "updated": 1796723935,
+ "updated": 1796724189,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-~c8a435ff15-1796723935",
    "kind": "arrival",
    "time": 1796723935,
-   "last_seen": 1796723935,
+   "last_seen": 1796724069,
    "other": {
     "code": "KLEX",
     "name": "Blue Grass Airport",

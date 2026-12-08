@@ -1,5 +1,5 @@
 {
- "updated": 1796747592,
+ "updated": 1796747712,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -106,7 +106,7 @@
    "id": "KARB-a1f528-1796746895",
    "kind": "arrival",
    "time": 1796746895,
-   "last_seen": 1796747592,
+   "last_seen": 1796747652,
    "other": {
     "code": "KJYM",
     "name": "Hillsdale Municipal Airport",
@@ -138,7 +138,7 @@
    "id": "KARB-a5a038-1796746835",
    "kind": "arrival",
    "time": 1796746835,
-   "last_seen": 1796747592,
+   "last_seen": 1796747712,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -365,7 +365,7 @@
    "id": "KARB-a1f36d-1796745811",
    "kind": "arrival",
    "time": 1796745811,
-   "last_seen": 1796747592,
+   "last_seen": 1796747712,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -431,7 +431,7 @@
    "id": "KYIP-a744f0-1796745148",
    "kind": "arrival",
    "time": 1796745148,
-   "last_seen": 1796747592,
+   "last_seen": 1796747712,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -497,7 +497,7 @@
    "id": "KARB-a6cce2-1796744646",
    "kind": "arrival",
    "time": 1796744646,
-   "last_seen": 1796747592,
+   "last_seen": 1796747712,
    "local": true,
    "cat": {
     "k": "school",
@@ -610,7 +610,7 @@
    "id": "KARB-aa352b-1796742246",
    "kind": "departure",
    "time": 1796743086,
-   "last_seen": 1796745871,
+   "last_seen": 1796747712,
    "cat": {
     "k": "company",
     "label": "Company-owned",

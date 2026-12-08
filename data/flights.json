@@ -1,5 +1,5 @@
 {
- "updated": 1796752964,
+ "updated": 1796753232,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,38 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a0d967",
+   "reg": "N154DS",
+   "callsign": "N154DS",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a0d967-1796753129",
+   "kind": "arrival",
+   "time": 1796753129,
+   "last_seen": 1796753232,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796752125,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "In Flight Aircraft LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a75757",
    "reg": "N572RJ",
    "callsign": "N572RJ",
@@ -32,7 +64,7 @@
    "id": "KYIP-a75757-1796752964",
    "kind": "arrival",
    "time": 1796752964,
-   "last_seen": 1796752964,
+   "last_seen": 1796753232,
    "local": true,
    "cat": {
     "k": "school",
@@ -257,7 +289,7 @@
    "id": "KARB-a7c6d4-1796751504",
    "kind": "arrival",
    "time": 1796751504,
-   "last_seen": 1796752964,
+   "last_seen": 1796753232,
    "cat": {
     "k": "company",
     "label": "Company-owned",

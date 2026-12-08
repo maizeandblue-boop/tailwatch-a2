@@ -1,5 +1,5 @@
 {
- "updated": 1796763430,
+ "updated": 1796763730,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,59 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "ab9ab3",
+   "reg": "N847JS",
+   "callsign": "JRE847",
+   "type": "C56X",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab9ab3-1796763730",
+   "kind": "departure",
+   "time": 1796763730,
+   "last_seen": 1796763730,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "JML Jet II LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~f96277e347",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~f96277e347-1796763490",
+   "kind": "arrival",
+   "time": 1796763490,
+   "last_seen": 1796763730,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796762153,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a0e247",
    "reg": "N156UM",
@@ -32,7 +85,7 @@
    "id": "KARB-a0e247-1796763310",
    "kind": "departure",
    "time": 1796763310,
-   "last_seen": 1796763430,
+   "last_seen": 1796763610,
    "cat": {
     "k": "medical",
     "label": "Medical",
@@ -1233,7 +1286,7 @@
    "id": "KARB-aa352b-1796754956",
    "kind": "departure",
    "time": 1796755709,
-   "last_seen": 1796762153,
+   "last_seen": 1796763730,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -1960,7 +2013,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796763430,
+   "last_seen": 1796763730,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

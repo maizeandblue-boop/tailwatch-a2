@@ -1,5 +1,5 @@
 {
- "updated": 1796690769,
+ "updated": 1796691069,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a0e247",
+   "reg": "N156UM",
+   "callsign": "N156UM",
+   "type": "EC55",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0e247-1796691009",
+   "kind": "departure",
+   "time": 1796691009,
+   "last_seen": 1796691069,
+   "cat": {
+    "k": "medical",
+    "label": "Medical",
+    "op": "Michigan Medicine Survival Flight",
+    "why": "FAA owner record: Michigan Medicine Survival Flight"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "0d0b20",

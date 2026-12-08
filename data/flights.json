@@ -1,5 +1,5 @@
 {
- "updated": 1796747712,
+ "updated": 1796747989,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,8 +16,56 @@
    "code": "KYIP"
   }
  },
- "errors": [],
+ "errors": [
+  "track aae39d: HTTP Error 429: Too Many Requests",
+  "track aa26e7: paused after rate limit"
+ ],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a77446",
+   "reg": "N58HH",
+   "callsign": "N58HH",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a77446-1796747929",
+   "kind": "arrival",
+   "time": 1796747929,
+   "last_seen": 1796747989,
+   "local": true,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "JR Aircraft Services LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "aae39d",
+   "reg": "N800TY",
+   "callsign": "N800TY",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aae39d-1796747749",
+   "kind": "departure",
+   "time": 1796747749,
+   "last_seen": 1796747989,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Avcorp Holdings Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~06fed71526",
@@ -138,7 +186,7 @@
    "id": "KARB-a5a038-1796746835",
    "kind": "arrival",
    "time": 1796746835,
-   "last_seen": 1796747712,
+   "last_seen": 1796747869,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -365,7 +413,7 @@
    "id": "KARB-a1f36d-1796745811",
    "kind": "arrival",
    "time": 1796745811,
-   "last_seen": 1796747712,
+   "last_seen": 1796747989,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -431,7 +479,7 @@
    "id": "KYIP-a744f0-1796745148",
    "kind": "arrival",
    "time": 1796745148,
-   "last_seen": 1796747712,
+   "last_seen": 1796747989,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -497,7 +545,7 @@
    "id": "KARB-a6cce2-1796744646",
    "kind": "arrival",
    "time": 1796744646,
-   "last_seen": 1796747712,
+   "last_seen": 1796747749,
    "local": true,
    "cat": {
     "k": "school",
@@ -610,7 +658,7 @@
    "id": "KARB-aa352b-1796742246",
    "kind": "departure",
    "time": 1796743086,
-   "last_seen": 1796747712,
+   "last_seen": 1796747989,
    "cat": {
     "k": "company",
     "label": "Company-owned",

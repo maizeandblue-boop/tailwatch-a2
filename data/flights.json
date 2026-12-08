@@ -1,5 +1,5 @@
 {
- "updated": 1796745991,
+ "updated": 1796746291,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,29 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a3a2c2",
+   "reg": "N333UM",
+   "callsign": "N333UM",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3a2c2-1796746171",
+   "kind": "arrival",
+   "time": 1796746171,
+   "last_seen": 1796746291,
+   "local": true,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a19dd0",
    "reg": "N203GT",
    "callsign": "N203GT",
@@ -32,7 +55,7 @@
    "id": "KARB-a19dd0-1796745208",
    "kind": "departure",
    "time": 1796745991,
-   "last_seen": 1796745991,
+   "last_seen": 1796746171,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -75,7 +98,7 @@
    "id": "KYIP-ae200e-1796745871",
    "kind": "arrival",
    "time": 1796745871,
-   "last_seen": 1796745991,
+   "last_seen": 1796746291,
    "other": {
     "code": "KTEW",
     "name": "Mason Jewett Field",
@@ -106,7 +129,7 @@
    "id": "KARB-a1f36d-1796745811",
    "kind": "arrival",
    "time": 1796745811,
-   "last_seen": 1796745991,
+   "last_seen": 1796746291,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -171,7 +194,7 @@
    "id": "KYIP-a744f0-1796745148",
    "kind": "arrival",
    "time": 1796745148,
-   "last_seen": 1796745991,
+   "last_seen": 1796746291,
    "cat": {
     "k": "company",
     "label": "Company-owned",

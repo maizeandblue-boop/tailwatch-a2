@@ -1,5 +1,5 @@
 {
- "updated": 1796763970,
+ "updated": 1796764270,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "~ffec05fd0d",
+   "reg": "",
+   "callsign": "",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~ffec05fd0d-1796764090",
+   "kind": "arrival",
+   "time": 1796764090,
+   "last_seen": 1796764270,
+   "local": true,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "~cf735974aa",
    "reg": "",
    "callsign": "",
@@ -32,7 +54,7 @@
    "id": "KYIP-~cf735974aa-1796763910",
    "kind": "arrival",
    "time": 1796763910,
-   "last_seen": 1796763970,
+   "last_seen": 1796764030,
    "other": {
     "code": "KDUH",
     "name": "Toledo Suburban Airport",
@@ -1317,7 +1339,7 @@
    "id": "KARB-aa352b-1796754956",
    "kind": "departure",
    "time": 1796755709,
-   "last_seen": 1796763970,
+   "last_seen": 1796764090,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -2044,7 +2066,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796763970,
+   "last_seen": 1796764270,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

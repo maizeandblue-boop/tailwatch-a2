@@ -1,5 +1,5 @@
 {
- "updated": 1796707009,
+ "updated": 1796707309,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "ab742e",
+   "reg": "N837US",
+   "callsign": "JUS241",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab742e-1796707069",
+   "kind": "arrival",
+   "time": 1796707069,
+   "last_seen": 1796707309,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "Call sign JUS241 belongs to USA Jet Airlines"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a06a46",
    "reg": "N126CZ",
    "callsign": "FRG873",
@@ -32,7 +54,7 @@
    "id": "KYIP-a06a46-1796706949",
    "kind": "arrival",
    "time": 1796706949,
-   "last_seen": 1796707009,
+   "last_seen": 1796707189,
    "other": {
     "code": "KMKE",
     "name": "General Mitchell International Airport",

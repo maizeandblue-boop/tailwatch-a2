@@ -1,5 +1,5 @@
 {
- "updated": 1796749015,
+ "updated": 1796749462,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,48 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a2d4b2",
+   "reg": "N28143",
+   "callsign": "N28143",
+   "type": "J5",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a2d4b2-1796749462",
+   "kind": "departure",
+   "time": 1796749462,
+   "last_seen": 1796749462,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ae200e",
+   "reg": "12-72255",
+   "callsign": "72255",
+   "type": "EC45",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ae200e-1796749250",
+   "kind": "departure",
+   "time": 1796749250,
+   "last_seen": 1796749342,
+   "cat": {
+    "k": "military",
+    "label": "Military",
+    "why": "Transponder code is in the US military block"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "~3f6c7ebcc4",
    "reg": "",
@@ -32,7 +74,7 @@
    "id": "KYIP-~3f6c7ebcc4-1796748918",
    "kind": "arrival",
    "time": 1796748918,
-   "last_seen": 1796749015,
+   "last_seen": 1796749190,
    "other": {
     "code": "KGWB",
     "name": "De Kalb County Airport",
@@ -167,7 +209,7 @@
    "id": "KARB-aae39d-1796747749",
    "kind": "departure",
    "time": 1796747749,
-   "last_seen": 1796749015,
+   "last_seen": 1796749190,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -656,7 +698,7 @@
    "id": "KARB-a6cce2-1796744646",
    "kind": "arrival",
    "time": 1796744646,
-   "last_seen": 1796749015,
+   "last_seen": 1796749462,
    "local": true,
    "cat": {
     "k": "school",

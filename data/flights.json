@@ -1,5 +1,5 @@
 {
- "updated": 1796756249,
+ "updated": 1796756498,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,77 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a1f1b0",
+   "reg": "",
+   "callsign": "N224US",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-a1f1b0-1796756429",
+   "kind": "departure",
+   "time": 1796756429,
+   "last_seen": 1796756498,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Vector Flight Leasing LLC",
+    "why": "Owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a91be1",
+   "reg": "N6860H",
+   "callsign": "N6860H",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a91be1-1796756369",
+   "kind": "ground",
+   "time": 1796756369,
+   "last_seen": 1796756498,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796739705,
+   "other_src": "tracked",
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "ab920d",
+   "reg": "N8447L",
+   "callsign": "N726DF",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab920d-1796756369",
+   "kind": "arrival",
+   "time": 1796756369,
+   "last_seen": 1796756498,
+   "local": true
+  },
+  {
    "airport": "KARB",
    "hex": "a19dd0",
    "reg": "N203GT",
@@ -32,7 +103,7 @@
    "id": "KARB-a19dd0-1796755589",
    "kind": "departure",
    "time": 1796756189,
-   "last_seen": 1796756249,
+   "last_seen": 1796756498,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -150,7 +221,7 @@
    "id": "KYIP-ae200e-1796755769",
    "kind": "arrival",
    "time": 1796755769,
-   "last_seen": 1796755949,
+   "last_seen": 1796756369,
    "other": {
     "code": "KTEW",
     "name": "Mason Jewett Field",
@@ -1187,7 +1258,8 @@
     "k": "military",
     "label": "Military",
     "why": "Transponder code is in the US military block"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

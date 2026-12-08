@@ -1,5 +1,5 @@
 {
- "updated": 1796701694,
+ "updated": 1796701994,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a4f668",
+   "reg": "N419JS",
+   "callsign": "N419JS",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4f668-1796701874",
+   "kind": "arrival",
+   "time": 1796701874,
+   "last_seen": 1796701994,
+   "other": {
+    "code": "KGRR",
+    "name": "Gerald R. Ford International Airport",
+    "city": "Grand Rapids",
+    "region": "MI",
+    "lat": 42.8808,
+    "lon": -85.5228
+   },
+   "other_time": 1796699638,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "In Flight Aircraft LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a0ecc3",

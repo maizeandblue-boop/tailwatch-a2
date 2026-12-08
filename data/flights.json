@@ -1,5 +1,5 @@
 {
- "updated": 1796760818,
+ "updated": 1796761118,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,50 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a3c54f",
+   "reg": "N342FX",
+   "callsign": "LXJ342",
+   "type": "E545",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a3c54f-1796761118",
+   "kind": "arrival",
+   "time": 1796761118,
+   "last_seen": 1796761118,
+   "cat": {
+    "k": "fractional",
+    "label": "Charter / fractional",
+    "op": "Flexjet",
+    "why": "Call sign LXJ342 belongs to Flexjet"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "aae39d",
+   "reg": "N800TY",
+   "callsign": "N800TY",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aae39d-1796760878",
+   "kind": "arrival",
+   "time": 1796760878,
+   "last_seen": 1796760878,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Avcorp Holdings Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a6abf0",
    "reg": "N529SC",
@@ -32,7 +76,7 @@
    "id": "KARB-a6abf0-1796760758",
    "kind": "arrival",
    "time": 1796760758,
-   "last_seen": 1796760818,
+   "last_seen": 1796761058,
    "other": {
     "code": "KRMY",
     "name": "Brooks Field",
@@ -268,7 +312,7 @@
    "id": "KYIP-a75757-1796758923",
    "kind": "departure",
    "time": 1796758923,
-   "last_seen": 1796760818,
+   "last_seen": 1796761118,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -1496,7 +1540,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796760818,
+   "last_seen": 1796761118,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

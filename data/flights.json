@@ -1,5 +1,5 @@
 {
- "updated": 1796694878,
+ "updated": 1796695178,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-~cf735974aa-1796694758",
    "kind": "arrival",
    "time": 1796694758,
-   "last_seen": 1796694878,
+   "last_seen": 1796694938,
    "other": {
     "code": "KTOL",
     "name": "Eugene F. Kranz Toledo Express Airport",
@@ -63,7 +63,7 @@
    "id": "KYIP-a0a6bc-1796694638",
    "kind": "arrival",
    "time": 1796694638,
-   "last_seen": 1796694818,
+   "last_seen": 1796695058,
    "cat": {
     "k": "company",
     "label": "Company-owned",

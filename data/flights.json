@@ -1,5 +1,5 @@
 {
- "updated": 1796741325,
+ "updated": 1796741565,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a3a2c2-1796741205",
    "kind": "ground",
    "time": 1796741205,
-   "last_seen": 1796741325,
+   "last_seen": 1796741565,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -76,7 +76,7 @@
    "id": "KARB-a1f528-1796740785",
    "kind": "ground",
    "time": 1796740785,
-   "last_seen": 1796741325,
+   "last_seen": 1796741565,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -187,7 +187,16 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796741445
   },
   {
    "airport": "KYIP",

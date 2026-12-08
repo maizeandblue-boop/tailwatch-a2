@@ -1,5 +1,5 @@
 {
- "updated": 1796744706,
+ "updated": 1796744968,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,28 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a5a88c",
+   "reg": "N464AW",
+   "callsign": "AWI7181",
+   "type": "CRJ2",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a5a88c-1796744788",
+   "kind": "arrival",
+   "time": 1796744788,
+   "last_seen": 1796744968,
+   "cat": {
+    "k": "airline",
+    "label": "Airline",
+    "op": "Air Wisconsin",
+    "why": "Call sign AWI7181 belongs to Air Wisconsin"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a6cce2",
    "reg": "N53703",
@@ -32,7 +54,7 @@
    "id": "KARB-a6cce2-1796744646",
    "kind": "arrival",
    "time": 1796744646,
-   "last_seen": 1796744706,
+   "last_seen": 1796744968,
    "local": true,
    "cat": {
     "k": "school",
@@ -55,7 +77,7 @@
    "id": "KARB-ad6d6e-1796743686",
    "kind": "departure",
    "time": 1796744586,
-   "last_seen": 1796744706,
+   "last_seen": 1796744728,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -121,7 +143,7 @@
    "id": "KYIP-~07be7725a8-1796743446",
    "kind": "departure",
    "time": 1796743446,
-   "last_seen": 1796744706,
+   "last_seen": 1796744968,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -186,7 +208,7 @@
    "id": "KYIP-c050c6-1796742846",
    "kind": "arrival",
    "time": 1796742846,
-   "last_seen": 1796744706,
+   "last_seen": 1796744848,
    "other": {
     "code": "KVLL",
     "name": "Oakland Troy Airport",

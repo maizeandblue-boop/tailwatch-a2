@@ -1,5 +1,5 @@
 {
- "updated": 1796767057,
+ "updated": 1796767357,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,49 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "~97b895fa16",
+   "reg": "",
+   "callsign": "",
+   "type": "BE23",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KARB-~97b895fa16-1796767237",
+   "kind": "departure",
+   "time": 1796767297,
+   "last_seen": 1796767357,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a0e247",
+   "reg": "N156UM",
+   "callsign": "N156UM",
+   "type": "EC55",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0e247-1796767117",
+   "kind": "departure",
+   "time": 1796767117,
+   "last_seen": 1796767357,
+   "cat": {
+    "k": "medical",
+    "label": "Medical",
+    "op": "Michigan Medicine Survival Flight",
+    "why": "FAA owner record: Michigan Medicine Survival Flight"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "~4379d959a4",
    "reg": "",
@@ -32,7 +75,7 @@
    "id": "KYIP-~4379d959a4-1796766877",
    "kind": "arrival",
    "time": 1796766877,
-   "last_seen": 1796767057,
+   "last_seen": 1796767357,
    "other": {
     "code": "KGWB",
     "name": "De Kalb County Airport",
@@ -200,7 +243,7 @@
    "id": "KYIP-a7c6d4-1796766037",
    "kind": "departure",
    "time": 1796766037,
-   "last_seen": 1796767057,
+   "last_seen": 1796767357,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -310,7 +353,7 @@
    "id": "KYIP-a95320-1796764810",
    "kind": "departure",
    "time": 1796764810,
-   "last_seen": 1796767057,
+   "last_seen": 1796767357,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -2418,7 +2461,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796767057,
+   "last_seen": 1796767357,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

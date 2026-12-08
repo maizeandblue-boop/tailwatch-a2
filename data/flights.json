@@ -1,5 +1,5 @@
 {
- "updated": 1796743746,
+ "updated": 1796743986,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,28 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a77446",
+   "reg": "N58HH",
+   "callsign": "N58HH",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a77446-1796743926",
+   "kind": "departure",
+   "time": 1796743926,
+   "last_seen": 1796743986,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "JR Aircraft Services LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "ad6d6e",
    "reg": "N9640V",
@@ -32,7 +54,7 @@
    "id": "KARB-ad6d6e-1796743686",
    "kind": "ground",
    "time": 1796743686,
-   "last_seen": 1796743746,
+   "last_seen": 1796743986,
    "cat": {
     "k": "company",
     "label": "Company-owned",

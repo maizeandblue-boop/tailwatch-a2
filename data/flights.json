@@ -1,5 +1,5 @@
 {
- "updated": 1796758863,
+ "updated": 1796759163,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,59 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a701ec",
+   "reg": "N5501F",
+   "callsign": "N5501F",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a701ec-1796758983",
+   "kind": "arrival",
+   "time": 1796758983,
+   "last_seen": 1796759163,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796757843,
+   "other_src": "tracked",
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to individuals"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a75757",
+   "reg": "N572RJ",
+   "callsign": "N572RJ",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a75757-1796758923",
+   "kind": "departure",
+   "time": 1796758923,
+   "last_seen": 1796759043,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "~4379d959a4",
    "reg": "",
@@ -32,7 +85,7 @@
    "id": "KYIP-~4379d959a4-1796758743",
    "kind": "departure",
    "time": 1796758743,
-   "last_seen": 1796758863,
+   "last_seen": 1796758923,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -311,7 +364,7 @@
    "id": "KYIP-a1f1b0-1796756429",
    "kind": "departure",
    "time": 1796756429,
-   "last_seen": 1796758863,
+   "last_seen": 1796759163,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -500,7 +553,7 @@
    "id": "KARB-aa352b-1796754956",
    "kind": "departure",
    "time": 1796755709,
-   "last_seen": 1796758863,
+   "last_seen": 1796759103,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -1217,7 +1270,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796758863,
+   "last_seen": 1796759163,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

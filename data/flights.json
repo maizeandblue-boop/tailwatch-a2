@@ -1,5 +1,5 @@
 {
- "updated": 1796691369,
+ "updated": 1796691623,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a6abf0",
+   "reg": "N529SC",
+   "callsign": "N529SC",
+   "type": "CRUZ",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6abf0-1796691623",
+   "kind": "arrival",
+   "time": 1796691623,
+   "last_seen": 1796691623,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Flynimbus Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a0e247",

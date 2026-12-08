@@ -1,5 +1,5 @@
 {
- "updated": 1796766157,
+ "updated": 1796766457,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,50 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a3ff61",
+   "reg": "N357FX",
+   "callsign": "LXJ357",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a3ff61-1796766277",
+   "kind": "departure",
+   "time": 1796766277,
+   "last_seen": 1796766277,
+   "cat": {
+    "k": "fractional",
+    "label": "Charter / fractional",
+    "op": "Flexjet",
+    "why": "Call sign LXJ357 belongs to Flexjet"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a1a4f2",
+   "reg": "N205DS",
+   "callsign": "N205DS",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a1a4f2-1796765530",
+   "kind": "departure",
+   "time": 1796766217,
+   "last_seen": 1796766337,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "ad6d6e",
    "reg": "N9640V",
@@ -32,7 +76,7 @@
    "id": "KARB-ad6d6e-1796765350",
    "kind": "departure",
    "time": 1796766157,
-   "last_seen": 1796766157,
+   "last_seen": 1796766277,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -54,7 +98,7 @@
    "id": "KYIP-a744f0-1796766157",
    "kind": "departure",
    "time": 1796766157,
-   "last_seen": 1796766157,
+   "last_seen": 1796766337,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -76,7 +120,7 @@
    "id": "KYIP-a7c6d4-1796766037",
    "kind": "departure",
    "time": 1796766037,
-   "last_seen": 1796766157,
+   "last_seen": 1796766397,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -98,7 +142,7 @@
    "id": "KARB-a44192-1796765797",
    "kind": "arrival",
    "time": 1796765797,
-   "last_seen": 1796766157,
+   "last_seen": 1796766217,
    "local": true,
    "cat": {
     "k": "private",
@@ -126,28 +170,6 @@
     "label": "Charter / fractional",
     "op": "Flexjet",
     "why": "Call sign LXJ583 belongs to Flexjet"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a1a4f2",
-   "reg": "N205DS",
-   "callsign": "N205DS",
-   "type": "DA40",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a1a4f2-1796765530",
-   "kind": "ground",
-   "time": 1796765530,
-   "last_seen": 1796766097,
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers Inc",
-    "why": "FAA owner record: flight school or flying club"
    }
   },
   {
@@ -208,7 +230,7 @@
    "id": "KYIP-a95320-1796764810",
    "kind": "departure",
    "time": 1796764810,
-   "last_seen": 1796766157,
+   "last_seen": 1796766457,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -1573,7 +1595,7 @@
    "id": "KARB-aa352b-1796754956",
    "kind": "departure",
    "time": 1796755709,
-   "last_seen": 1796764090,
+   "last_seen": 1796766457,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -2300,7 +2322,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796766157,
+   "last_seen": 1796766457,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

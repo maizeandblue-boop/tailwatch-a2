@@ -1,5 +1,5 @@
 {
- "updated": 1796705548,
+ "updated": 1796705848,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -678,7 +678,18 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM356 belongs to Aeronaves TSM"
-   }
+   },
+   "other": {
+    "code": "CPN8",
+    "name": "London (Pioneer Airpark)",
+    "city": "London",
+    "region": "ON",
+    "lat": 43.0975,
+    "lon": -81.2343
+   },
+   "other_time": 1796683729,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -738,7 +749,18 @@
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to an individual"
-   }
+   },
+   "other": {
+    "code": "KVNW",
+    "name": "Van Wert County Airport",
+    "city": "Van Wert",
+    "region": "OH",
+    "lat": 40.8647,
+    "lon": -84.6094
+   },
+   "other_time": 1796687970,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KARB",
@@ -800,7 +822,18 @@
     "label": "Company-owned",
     "op": "Rfa Leasing LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KMTC",
+    "name": "Selfridge Air National Guard Base Airport",
+    "city": "Mount Clemens",
+    "region": "MI",
+    "lat": 42.6135,
+    "lon": -82.8369
+   },
+   "other_time": 1796684299,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KARB",
@@ -1280,7 +1313,18 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM575 belongs to Aeronaves TSM"
-   }
+   },
+   "other": {
+    "code": "CYXU",
+    "name": "London International Airport",
+    "city": "London",
+    "region": "ON",
+    "lat": 43.0328,
+    "lon": -81.149
+   },
+   "other_time": 1796673911,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KARB",
@@ -1493,7 +1537,23 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS158 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KBHM",
+    "name": "Birmingham-Shuttlesworth International Airport",
+    "city": "Birmingham",
+    "region": "AL",
+    "lat": 33.5629,
+    "lon": -86.7507
+   },
+   "other_time": 1796669493,
+   "other_src": "history",
+   "other_guess": true,
+   "watch": {
+    "key": "AL",
+    "state": "Alabama"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/44"
   },
   {
    "airport": "KARB",
@@ -1670,7 +1730,8 @@
     "label": "Company-owned",
     "op": "Avcorp Holdings Inc",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -1797,7 +1858,17 @@
     "label": "Company-owned",
     "op": "Team Jet LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796668531,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -2125,7 +2196,8 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",
@@ -2170,7 +2242,17 @@
     "label": "Company-owned",
     "op": "CKG Ventures LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KLIT",
+    "name": "Bill & Hillary Clinton National Airport/Adams Field",
+    "city": "Little Rock",
+    "region": "AR",
+    "lat": 34.7292,
+    "lon": -92.2236
+   },
+   "other_time": 1796659792,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -2364,7 +2446,17 @@
     "label": "Company-owned",
     "op": "Mcorp Air LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KFXE",
+    "name": "Fort Lauderdale Executive Airport",
+    "city": "Fort Lauderdale",
+    "region": "FL",
+    "lat": 26.1973,
+    "lon": -80.1707
+   },
+   "other_time": 1796650164,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -2554,7 +2646,18 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KMTC",
+    "name": "Selfridge Air National Guard Base Airport",
+    "city": "Mount Clemens",
+    "region": "MI",
+    "lat": 42.6135,
+    "lon": -82.8369
+   },
+   "other_time": 1796655044,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -2792,7 +2895,17 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS91 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KBNA",
+    "name": "Nashville International Airport",
+    "city": "Nashville",
+    "region": "TN",
+    "lat": 36.1245,
+    "lon": -86.6782
+   },
+   "other_time": 1796626335,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -2814,7 +2927,22 @@
     "label": "Cargo",
     "op": "Kalitta Charters II",
     "why": "Call sign KII336 belongs to Kalitta Charters II"
-   }
+   },
+   "other": {
+    "code": "KEVV",
+    "name": "Evansville Regional Airport",
+    "city": "Evansville",
+    "region": "IN",
+    "lat": 38.037,
+    "lon": -87.5324
+   },
+   "other_time": 1796615022,
+   "other_src": "history",
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "skipped"
   },
   {
    "airport": "KYIP",
@@ -2836,7 +2964,17 @@
     "label": "Cargo",
     "op": "USA Jet Airlines",
     "why": "Call sign JUS132 belongs to USA Jet Airlines"
-   }
+   },
+   "other": {
+    "code": "KMCI",
+    "name": "Kansas City International Airport",
+    "city": "Kansas City",
+    "region": "MO",
+    "lat": 39.3017,
+    "lon": -94.7139
+   },
+   "other_time": 1796612738,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -2858,7 +2996,17 @@
     "label": "Cargo",
     "op": "USA Jet Airlines",
     "why": "Call sign JUS727 belongs to USA Jet Airlines"
-   }
+   },
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796600650,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -2880,7 +3028,17 @@
     "label": "Company-owned",
     "op": "Golden Ben Air LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KBNA",
+    "name": "Nashville International Airport",
+    "city": "Nashville",
+    "region": "TN",
+    "lat": 36.1245,
+    "lon": -86.6782
+   },
+   "other_time": 1796602807,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -2994,7 +3152,17 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KBJC",
+    "name": "Rocky Mountain Metropolitan Airport",
+    "city": "Denver",
+    "region": "CO",
+    "lat": 39.9088,
+    "lon": -105.117
+   },
+   "other_time": 1796593839,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",

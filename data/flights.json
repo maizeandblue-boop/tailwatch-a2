@@ -1,5 +1,5 @@
 {
- "updated": 1796745208,
+ "updated": 1796745511,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,28 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "ab30d9",
+   "reg": "N82ZZ",
+   "callsign": "N82ZZ",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab30d9-1796745391",
+   "kind": "departure",
+   "time": 1796745391,
+   "last_seen": 1796745451,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Shortt Aircraft Leasing LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a19dd0",
    "reg": "N203GT",
@@ -32,7 +54,7 @@
    "id": "KARB-a19dd0-1796745208",
    "kind": "ground",
    "time": 1796745208,
-   "last_seen": 1796745208,
+   "last_seen": 1796745511,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -54,7 +76,7 @@
    "id": "KYIP-a744f0-1796745148",
    "kind": "arrival",
    "time": 1796745148,
-   "last_seen": 1796745208,
+   "last_seen": 1796745511,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -76,7 +98,7 @@
    "id": "KARB-a44192-1796745088",
    "kind": "ground",
    "time": 1796745088,
-   "last_seen": 1796745208,
+   "last_seen": 1796745511,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -97,7 +119,7 @@
    "id": "KYIP-a7c6d4-1796745088",
    "kind": "departure",
    "time": 1796745088,
-   "last_seen": 1796745148,
+   "last_seen": 1796745268,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -230,12 +252,13 @@
    "id": "KYIP-~07be7725a8-1796743446",
    "kind": "departure",
    "time": 1796743446,
-   "last_seen": 1796745208,
+   "last_seen": 1796745511,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",
@@ -251,13 +274,14 @@
    "id": "KARB-aa352b-1796742246",
    "kind": "departure",
    "time": 1796743086,
-   "last_seen": 1796745208,
+   "last_seen": 1796745511,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Avcorp Holdings Inc",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",

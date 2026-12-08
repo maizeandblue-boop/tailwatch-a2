@@ -1,5 +1,5 @@
 {
- "updated": 1796717323,
+ "updated": 1796717623,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a0e247",
+   "reg": "N156UM",
+   "callsign": "N156UM",
+   "type": "EC55",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0e247-1796717623",
+   "kind": "arrival",
+   "time": 1796717623,
+   "last_seen": 1796717623,
+   "other": {
+    "code": "KLPR",
+    "name": "Lorain County Regional Airport",
+    "city": "Lorain/Elyria",
+    "region": "OH",
+    "lat": 41.3443,
+    "lon": -82.1776
+   },
+   "other_time": 1796715043,
+   "other_src": "tracked",
+   "cat": {
+    "k": "medical",
+    "label": "Medical",
+    "op": "Michigan Medicine Survival Flight",
+    "why": "FAA owner record: Michigan Medicine Survival Flight"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a057b3",

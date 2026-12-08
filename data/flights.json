@@ -1,5 +1,5 @@
 {
- "updated": 1796757783,
+ "updated": 1796758023,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,92 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "ab6909",
+   "reg": "N834US",
+   "callsign": "JUS325",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab6909-1796757963",
+   "kind": "arrival",
+   "time": 1796757963,
+   "last_seen": 1796758023,
+   "other": {
+    "code": "KCLE",
+    "name": "Cleveland Hopkins International Airport",
+    "city": "Cleveland",
+    "region": "OH",
+    "lat": 41.4117,
+    "lon": -81.8498
+   },
+   "other_time": 1796756558,
+   "other_src": "tracked",
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "Call sign JUS325 belongs to USA Jet Airlines"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1f528-1796757183",
+   "kind": "departure",
+   "time": 1796757903,
+   "last_seen": 1796758023,
+   "other": {
+    "code": "KJYM",
+    "name": "Hillsdale Municipal Airport",
+    "city": "Hillsdale",
+    "region": "MI",
+    "lat": 41.9213,
+    "lon": -84.5858
+   },
+   "other_time": 1796746171,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Cirrus Design Corp",
+    "why": "Owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a3a2c2",
+   "reg": "N333UM",
+   "callsign": "N333UM",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3a2c2-1796757903",
+   "kind": "ground",
+   "time": 1796757903,
+   "last_seen": 1796758023,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a91be1",
    "reg": "N6860H",
@@ -32,7 +118,7 @@
    "id": "KARB-a91be1-1796756369",
    "kind": "departure",
    "time": 1796757783,
-   "last_seen": 1796757783,
+   "last_seen": 1796757903,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -64,7 +150,7 @@
    "id": "KARB-a2f40c-1796757723",
    "kind": "arrival",
    "time": 1796757723,
-   "last_seen": 1796757783,
+   "last_seen": 1796758023,
    "other": {
     "code": "KAZO",
     "name": "Kalamazoo/Battle Creek International Airport",
@@ -102,38 +188,6 @@
     "label": "Held in trust",
     "op": "Lane Jeffrey A Trustee, Lane Peggy E Trustee",
     "why": "FAA owner record: registered through a trustee, so the real owner isn't public"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a1f528",
-   "reg": "",
-   "callsign": "N225SD",
-   "type": "",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": true,
-   "pia": false,
-   "id": "KARB-a1f528-1796757183",
-   "kind": "ground",
-   "time": 1796757183,
-   "last_seen": 1796757663,
-   "other": {
-    "code": "KJYM",
-    "name": "Hillsdale Municipal Airport",
-    "city": "Hillsdale",
-    "region": "MI",
-    "lat": 41.9213,
-    "lon": -84.5858
-   },
-   "other_time": 1796746171,
-   "other_src": "tracked",
-   "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "Cirrus Design Corp",
-    "why": "Owner record: registered to a company"
    }
   },
   {
@@ -194,7 +248,7 @@
    "id": "KARB-a567a2-1796756678",
    "kind": "ground",
    "time": 1796756678,
-   "last_seen": 1796757783,
+   "last_seen": 1796758023,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -215,7 +269,7 @@
    "id": "KYIP-a1f1b0-1796756429",
    "kind": "departure",
    "time": 1796756429,
-   "last_seen": 1796757783,
+   "last_seen": 1796758023,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -447,7 +501,7 @@
    "id": "KARB-a75757-1796755221",
    "kind": "arrival",
    "time": 1796755221,
-   "last_seen": 1796757783,
+   "last_seen": 1796757963,
    "other": {
     "code": "KDTW",
     "name": "Detroit Metropolitan Wayne County Airport",
@@ -1119,7 +1173,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796757783,
+   "last_seen": 1796758023,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

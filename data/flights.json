@@ -1,5 +1,5 @@
 {
- "updated": 1796761958,
+ "updated": 1796762273,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,49 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a255bb",
+   "reg": "N25G",
+   "callsign": "N25G",
+   "type": "EA50",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a255bb-1796762273",
+   "kind": "departure",
+   "time": 1796762273,
+   "last_seen": 1796762273,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "N25G LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~49ecbf084a",
+   "reg": "",
+   "callsign": "",
+   "type": "C82S",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~49ecbf084a-1796762153",
+   "kind": "departure",
+   "time": 1796762153,
+   "last_seen": 1796762273,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a75757",
    "reg": "N572RJ",
@@ -32,7 +75,7 @@
    "id": "KARB-a75757-1796761538",
    "kind": "arrival",
    "time": 1796761538,
-   "last_seen": 1796761958,
+   "last_seen": 1796762153,
    "other": {
     "code": "KDTW",
     "name": "Detroit Metropolitan Wayne County Airport",
@@ -279,13 +322,14 @@
    "id": "KYIP-a77446-1796760237",
    "kind": "departure",
    "time": 1796760237,
-   "last_seen": 1796761958,
+   "last_seen": 1796762273,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "JR Aircraft Services LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -541,7 +585,17 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KGRB",
+    "name": "Austin Straubel International Airport",
+    "city": "Green Bay",
+    "region": "WI",
+    "lat": 44.4835,
+    "lon": -88.1308
+   },
+   "other_time": 1796761058,
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -972,7 +1026,7 @@
    "id": "KARB-aa352b-1796754956",
    "kind": "departure",
    "time": 1796755709,
-   "last_seen": 1796761958,
+   "last_seen": 1796762153,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -1699,7 +1753,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796761958,
+   "last_seen": 1796762273,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

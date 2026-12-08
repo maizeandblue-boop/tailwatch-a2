@@ -1,5 +1,5 @@
 {
- "updated": 1796759163,
+ "updated": 1796759463,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,82 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a431db",
+   "reg": "N37EE",
+   "callsign": "",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a431db-1796759403",
+   "kind": "departure",
+   "time": 1796759403,
+   "last_seen": 1796759463,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a3b6b2",
+   "reg": "N3386A",
+   "callsign": "N3386A",
+   "type": "H25B",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a3b6b2-1796759343",
+   "kind": "arrival",
+   "time": 1796759343,
+   "last_seen": 1796759463,
+   "other": {
+    "code": "KTOL",
+    "name": "Eugene F. Kranz Toledo Express Airport",
+    "city": "Toledo",
+    "region": "OH",
+    "lat": 41.5868,
+    "lon": -83.8078
+   },
+   "other_time": 1796738411,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Bcma LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "aad769",
+   "reg": "N798TC",
+   "callsign": "N798TC",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-aad769-1796759283",
+   "kind": "arrival",
+   "time": 1796759283,
+   "last_seen": 1796759463,
+   "local": true,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a701ec",
    "reg": "N5501F",
@@ -32,7 +108,7 @@
    "id": "KARB-a701ec-1796758983",
    "kind": "arrival",
    "time": 1796758983,
-   "last_seen": 1796759163,
+   "last_seen": 1796759283,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -506,7 +582,17 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KTDZ",
+    "name": "Toledo Executive Airport",
+    "city": "Toledo",
+    "region": "OH",
+    "lat": 41.5649,
+    "lon": -83.4823
+   },
+   "other_time": 1796758143,
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -1270,7 +1356,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796759163,
+   "last_seen": 1796759463,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -1474,7 +1560,17 @@
     "label": "Airline",
     "op": "Air Wisconsin",
     "why": "Call sign AWI7281 belongs to Air Wisconsin"
-   }
+   },
+   "other": {
+    "code": "KAEX",
+    "name": "Alexandria International Airport",
+    "city": "Alexandria",
+    "region": "LA",
+    "lat": 31.3258,
+    "lon": -92.5467
+   },
+   "other_time": 1796757843,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796764570,
+ "updated": 1796764810,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a95320",
+   "reg": "N70KK",
+   "callsign": "",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a95320-1796764810",
+   "kind": "departure",
+   "time": 1796764810,
+   "last_seen": 1796764810,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "LMB Aire LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a56b90",
    "reg": "N4486S",
    "callsign": "N4486S",
@@ -32,7 +54,7 @@
    "id": "KYIP-a56b90-1796764570",
    "kind": "arrival",
    "time": 1796764570,
-   "last_seen": 1796764570,
+   "last_seen": 1796764750,
    "local": true,
    "cat": {
     "k": "private",
@@ -2088,7 +2110,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796764570,
+   "last_seen": 1796764810,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

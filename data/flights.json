@@ -1,5 +1,5 @@
 {
- "updated": 1796737211,
+ "updated": 1796737511,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,49 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a4994f",
+   "reg": "N396CK",
+   "callsign": "KFS57",
+   "type": "FA20",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4994f-1796737511",
+   "kind": "arrival",
+   "time": 1796737511,
+   "last_seen": 1796737511,
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS57 belongs to Kalitta Charters"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a701ec",
+   "reg": "N5501F",
+   "callsign": "N5501F",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a701ec-1796737271",
+   "kind": "departure",
+   "time": 1796737331,
+   "last_seen": 1796737331,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to individuals"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a5a038",
    "reg": "N4614B",
@@ -32,34 +75,12 @@
    "id": "KARB-a5a038-1796736491",
    "kind": "departure",
    "time": 1796737151,
-   "last_seen": 1796737211,
+   "last_seen": 1796737331,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
     "op": "University of Michigan Flyers",
     "why": "FAA owner record: flight school or flying club"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a4994f",
-   "reg": "N396CK",
-   "callsign": "KFS57",
-   "type": "FA20",
-   "desc": "",
-   "owner": "",
-   "jet": true,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a4994f-1796736971",
-   "kind": "arrival",
-   "time": 1796736971,
-   "last_seen": 1796737031,
-   "cat": {
-    "k": "mixed",
-    "label": "Charter (cargo or passengers)",
-    "op": "Kalitta Charters",
-    "why": "Call sign KFS57 belongs to Kalitta Charters"
    }
   },
   {

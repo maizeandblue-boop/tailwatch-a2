@@ -1,5 +1,5 @@
 {
- "updated": 1796750282,
+ "updated": 1796750618,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,50 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a7cde8",
+   "reg": "N6014P",
+   "callsign": "N6014P",
+   "type": "PA24",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a7cde8-1796750558",
+   "kind": "departure",
+   "time": 1796750558,
+   "last_seen": 1796750618,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Two Men and A Plane Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ab742e",
+   "reg": "N837US",
+   "callsign": "JUS318",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab742e-1796750498",
+   "kind": "departure",
+   "time": 1796750498,
+   "last_seen": 1796750498,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "Call sign JUS318 belongs to USA Jet Airlines"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a066b7",
    "reg": "N125EP",
    "callsign": "N125EP",
@@ -32,7 +76,7 @@
    "id": "KYIP-a066b7-1796750211",
    "kind": "arrival",
    "time": 1796750211,
-   "last_seen": 1796750282,
+   "last_seen": 1796750618,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -64,7 +108,7 @@
    "id": "KARB-a19dd0-1796750151",
    "kind": "arrival",
    "time": 1796750151,
-   "last_seen": 1796750282,
+   "last_seen": 1796750618,
    "local": true,
    "cat": {
     "k": "school",
@@ -480,7 +524,7 @@
    "id": "KARB-a5a038-1796746835",
    "kind": "arrival",
    "time": 1796746835,
-   "last_seen": 1796747869,
+   "last_seen": 1796750618,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -955,7 +999,7 @@
    "id": "KARB-aa352b-1796742246",
    "kind": "departure",
    "time": 1796743086,
-   "last_seen": 1796748245,
+   "last_seen": 1796750618,
    "cat": {
     "k": "company",
     "label": "Company-owned",

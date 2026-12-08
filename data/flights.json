@@ -1,5 +1,5 @@
 {
- "updated": 1796704048,
+ "updated": 1796704348,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a4994f",
+   "reg": "N396CK",
+   "callsign": "KFS57",
+   "type": "FA20",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4994f-1796704288",
+   "kind": "ground",
+   "time": 1796704288,
+   "last_seen": 1796704348,
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS57 belongs to Kalitta Charters"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a4f668",
    "reg": "N419JS",
    "callsign": "N419JS",
@@ -32,7 +54,7 @@
    "id": "KYIP-a4f668-1796701874",
    "kind": "arrival",
    "time": 1796701874,
-   "last_seen": 1796702114,
+   "last_seen": 1796704348,
    "other": {
     "code": "KGRR",
     "name": "Gerald R. Ford International Airport",

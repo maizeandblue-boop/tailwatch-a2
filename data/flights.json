@@ -1,5 +1,5 @@
 {
- "updated": 1796768257,
+ "updated": 1796768557,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a03331",
+   "reg": "N11164",
+   "callsign": "UCA1581",
+   "type": "E45X",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a03331-1796768497",
+   "kind": "arrival",
+   "time": 1796768497,
+   "last_seen": 1796768557,
+   "cat": {
+    "k": "airline",
+    "label": "Airline",
+    "op": "CommuteAir",
+    "why": "Call sign UCA1581 belongs to CommuteAir"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a3c54f",
@@ -54,7 +76,7 @@
    "id": "KYIP-a30eb9-1796767537",
    "kind": "arrival",
    "time": 1796767537,
-   "last_seen": 1796768017,
+   "last_seen": 1796768557,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -75,7 +97,7 @@
    "id": "KARB-~97b895fa16-1796767237",
    "kind": "departure",
    "time": 1796767297,
-   "last_seen": 1796767477,
+   "last_seen": 1796768557,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -296,7 +318,7 @@
    "id": "KYIP-a7c6d4-1796766037",
    "kind": "departure",
    "time": 1796766037,
-   "last_seen": 1796768257,
+   "last_seen": 1796768557,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -407,7 +429,7 @@
    "id": "KYIP-a95320-1796764810",
    "kind": "departure",
    "time": 1796764810,
-   "last_seen": 1796768257,
+   "last_seen": 1796768557,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -2521,7 +2543,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796768257,
+   "last_seen": 1796768557,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

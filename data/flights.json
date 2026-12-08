@@ -1,5 +1,5 @@
 {
- "updated": 1796759643,
+ "updated": 1796759937,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,27 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a56b90",
+   "reg": "N4486S",
+   "callsign": "N4486S",
+   "type": "BE35",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a56b90-1796759817",
+   "kind": "departure",
+   "time": 1796759817,
+   "last_seen": 1796759937,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a431db",
    "reg": "N37EE",
    "callsign": "N37EE",
@@ -32,7 +53,7 @@
    "id": "KYIP-a431db-1796759403",
    "kind": "departure",
    "time": 1796759403,
-   "last_seen": 1796759643,
+   "last_seen": 1796759937,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -139,7 +160,7 @@
    "id": "KYIP-a75757-1796758923",
    "kind": "departure",
    "time": 1796758923,
-   "last_seen": 1796759643,
+   "last_seen": 1796759937,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -480,7 +501,7 @@
    "id": "KARB-a19dd0-1796755589",
    "kind": "departure",
    "time": 1796756189,
-   "last_seen": 1796759643,
+   "last_seen": 1796759937,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -1357,7 +1378,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796759643,
+   "last_seen": 1796759937,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

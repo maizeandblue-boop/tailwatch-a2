@@ -1,5 +1,5 @@
 {
- "updated": 1796753721,
+ "updated": 1796753976,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-ab8264-1796753661",
    "kind": "arrival",
    "time": 1796753661,
-   "last_seen": 1796753721,
+   "last_seen": 1796753856,
    "other": {
     "code": "KMTC",
     "name": "Selfridge Air National Guard Base Airport",

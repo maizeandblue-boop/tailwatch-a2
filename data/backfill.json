@@ -2100,5 +2100,197 @@
   },
   "other_time": 1796511145,
   "other_src": "history"
+ },
+ "KYIP-0d0b20-1796685711": {
+  "other": {
+   "code": "CPN8",
+   "name": "London (Pioneer Airpark)",
+   "city": "London",
+   "region": "ON",
+   "lat": 43.0975,
+   "lon": -81.2343
+  },
+  "other_time": 1796683729,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-ad2a42-1796683468": {
+  "other": {
+   "code": "KVNW",
+   "name": "Van Wert County Airport",
+   "city": "Van Wert",
+   "region": "OH",
+   "lat": 40.8647,
+   "lon": -84.6094
+  },
+  "other_time": 1796687970,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KARB-a8ae2c-1796682808": {
+  "other": {
+   "code": "KMTC",
+   "name": "Selfridge Air National Guard Base Airport",
+   "city": "Mount Clemens",
+   "region": "MI",
+   "lat": 42.6135,
+   "lon": -82.8369
+  },
+  "other_time": 1796684299,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-0d0f57-1796675885": {
+  "other": {
+   "code": "CYXU",
+   "name": "London International Airport",
+   "city": "London",
+   "region": "ON",
+   "lat": 43.0328,
+   "lon": -81.149
+  },
+  "other_time": 1796673911,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-a579c6-1796674745": {
+  "other": {
+   "code": "KBHM",
+   "name": "Birmingham-Shuttlesworth International Airport",
+   "city": "Birmingham",
+   "region": "AL",
+   "lat": 33.5629,
+   "lon": -86.7507
+  },
+  "other_time": 1796669493,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KARB-aae39d-1796673064": {
+  "local": true
+ },
+ "KARB-a2564c-1796669088": {
+  "other": {
+   "code": "KOZW",
+   "name": "Livingston County Spencer J. Hardy Airport",
+   "city": "Howell",
+   "region": "MI",
+   "lat": 42.6292,
+   "lon": -83.9821
+  },
+  "other_time": 1796668531,
+  "other_src": "history"
+ },
+ "KARB-a3a2c2-1796664346": {
+  "local": true
+ },
+ "KYIP-a18bf9-1796664783": {
+  "other": {
+   "code": "KLIT",
+   "name": "Bill & Hillary Clinton National Airport/Adams Field",
+   "city": "Little Rock",
+   "region": "AR",
+   "lat": 34.7292,
+   "lon": -92.2236
+  },
+  "other_time": 1796659792,
+  "other_src": "history"
+ },
+ "KYIP-aab61a-1796659951": {
+  "other": {
+   "code": "KFXE",
+   "name": "Fort Lauderdale Executive Airport",
+   "city": "Fort Lauderdale",
+   "region": "FL",
+   "lat": 26.1973,
+   "lon": -80.1707
+  },
+  "other_time": 1796650164,
+  "other_src": "history"
+ },
+ "KYIP-~3eee5d5a69-1796654142": {
+  "other": {
+   "code": "KMTC",
+   "name": "Selfridge Air National Guard Base Airport",
+   "city": "Mount Clemens",
+   "region": "MI",
+   "lat": 42.6135,
+   "lon": -82.8369
+  },
+  "other_time": 1796655044,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-a23f17-1796629892": {
+  "other": {
+   "code": "KBNA",
+   "name": "Nashville International Airport",
+   "city": "Nashville",
+   "region": "TN",
+   "lat": 36.1245,
+   "lon": -86.6782
+  },
+  "other_time": 1796626335,
+  "other_src": "history"
+ },
+ "KYIP-a3ac55-1796618062": {
+  "other": {
+   "code": "KEVV",
+   "name": "Evansville Regional Airport",
+   "city": "Evansville",
+   "region": "IN",
+   "lat": 38.037,
+   "lon": -87.5324
+  },
+  "other_time": 1796615022,
+  "other_src": "history"
+ },
+ "KYIP-ab6909-1796617282": {
+  "other": {
+   "code": "KMCI",
+   "name": "Kansas City International Airport",
+   "city": "Kansas City",
+   "region": "MO",
+   "lat": 39.3017,
+   "lon": -94.7139
+  },
+  "other_time": 1796612738,
+  "other_src": "history"
+ },
+ "KYIP-a5f9e2-1796607502": {
+  "other": {
+   "code": "KBNA",
+   "name": "Nashville International Airport",
+   "city": "Nashville",
+   "region": "TN",
+   "lat": 36.1245,
+   "lon": -86.6782
+  },
+  "other_time": 1796602807,
+  "other_src": "history"
+ },
+ "KYIP-a9bf60-1796609017": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796600650,
+  "other_src": "history"
+ },
+ "KYIP-~846b2fd4f8-1796602807": {
+  "other": {
+   "code": "KBJC",
+   "name": "Rocky Mountain Metropolitan Airport",
+   "city": "Denver",
+   "region": "CO",
+   "lat": 39.9088,
+   "lon": -105.117
+  },
+  "other_time": 1796593839,
+  "other_src": "history"
  }
 }

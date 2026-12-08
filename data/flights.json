@@ -1,5 +1,5 @@
 {
- "updated": 1796765410,
+ "updated": 1796765590,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a1a4f2",
+   "reg": "N205DS",
+   "callsign": "N205DS",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a1a4f2-1796765530",
+   "kind": "ground",
+   "time": 1796765530,
+   "last_seen": 1796765590,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "ad6d6e",
    "reg": "N9640V",
    "callsign": "N9640V",
@@ -32,7 +54,7 @@
    "id": "KARB-ad6d6e-1796765350",
    "kind": "ground",
    "time": 1796765350,
-   "last_seen": 1796765410,
+   "last_seen": 1796765590,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -76,7 +98,7 @@
    "id": "KARB-a3a2c2-1796765110",
    "kind": "arrival",
    "time": 1796765110,
-   "last_seen": 1796765410,
+   "last_seen": 1796765590,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -98,7 +120,7 @@
    "id": "KYIP-a95320-1796764810",
    "kind": "departure",
    "time": 1796764810,
-   "last_seen": 1796765230,
+   "last_seen": 1796765590,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -2190,7 +2212,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796765410,
+   "last_seen": 1796765590,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

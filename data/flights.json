@@ -1,5 +1,5 @@
 {
- "updated": 1796753232,
+ "updated": 1796753481,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,8 +16,53 @@
    "code": "KYIP"
   }
  },
- "errors": [],
+ "errors": [
+  "track a744f0: HTTP Error 429: Too Many Requests"
+ ],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "aad769",
+   "reg": "N798TC",
+   "callsign": "N798TC",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-aad769-1796753481",
+   "kind": "departure",
+   "time": 1796753481,
+   "last_seen": 1796753481,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a2f40c",
+   "reg": "N29KK",
+   "callsign": "N29KK",
+   "type": "COL3",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a2f40c-1796753292",
+   "kind": "arrival",
+   "time": 1796753292,
+   "last_seen": 1796753412,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "29KK LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a0d967",
@@ -32,7 +77,7 @@
    "id": "KYIP-a0d967-1796753129",
    "kind": "arrival",
    "time": 1796753129,
-   "last_seen": 1796753232,
+   "last_seen": 1796753352,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -64,7 +109,7 @@
    "id": "KYIP-a75757-1796752964",
    "kind": "arrival",
    "time": 1796752964,
-   "last_seen": 1796753232,
+   "last_seen": 1796753352,
    "local": true,
    "cat": {
     "k": "school",
@@ -197,7 +242,7 @@
    "id": "KYIP-a06094-1796751804",
    "kind": "departure",
    "time": 1796751804,
-   "last_seen": 1796752817,
+   "last_seen": 1796753481,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -289,7 +334,7 @@
    "id": "KARB-a7c6d4-1796751504",
    "kind": "arrival",
    "time": 1796751504,
-   "last_seen": 1796753232,
+   "last_seen": 1796753412,
    "cat": {
     "k": "company",
     "label": "Company-owned",

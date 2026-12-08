@@ -1,5 +1,5 @@
 {
- "updated": 1796752454,
+ "updated": 1796752697,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,50 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "0d0efb",
+   "reg": "XA-VGC",
+   "callsign": "VTM599",
+   "type": "CRJ2",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0efb-1796752697",
+   "kind": "departure",
+   "time": 1796752697,
+   "last_seen": 1796752697,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Aeronaves TSM",
+    "why": "Call sign VTM599 belongs to Aeronaves TSM"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a372d4",
+   "reg": "N321JE",
+   "callsign": "N321JE",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a372d4-1796752577",
+   "kind": "departure",
+   "time": 1796752577,
+   "last_seen": 1796752697,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a6803b",
@@ -98,7 +142,7 @@
    "id": "KYIP-a06094-1796751804",
    "kind": "departure",
    "time": 1796751804,
-   "last_seen": 1796751991,
+   "last_seen": 1796752697,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -190,7 +234,7 @@
    "id": "KARB-a7c6d4-1796751504",
    "kind": "arrival",
    "time": 1796751504,
-   "last_seen": 1796752454,
+   "last_seen": 1796752697,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -282,7 +326,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796752454,
+   "last_seen": 1796752514,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -348,13 +392,14 @@
    "id": "KYIP-a7cde8-1796750558",
    "kind": "departure",
    "time": 1796750558,
-   "last_seen": 1796750618,
+   "last_seen": 1796752697,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Two Men and A Plane Inc",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

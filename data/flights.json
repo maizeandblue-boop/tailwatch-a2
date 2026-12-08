@@ -1,5 +1,5 @@
 {
- "updated": 1796696078,
+ "updated": 1796696378,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,43 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a3ff61",
+   "reg": "N357FX",
+   "callsign": "LXJ357",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a3ff61-1796696198",
+   "kind": "arrival",
+   "time": 1796696198,
+   "last_seen": 1796696378,
+   "other": {
+    "code": "KVNY",
+    "name": "Van Nuys Airport",
+    "city": "Van Nuys",
+    "region": "CA",
+    "lat": 34.2098,
+    "lon": -118.49
+   },
+   "other_time": 1796669028,
+   "other_src": "tracked",
+   "cat": {
+    "k": "fractional",
+    "label": "Charter / fractional",
+    "op": "Flexjet",
+    "why": "Call sign LXJ357 belongs to Flexjet"
+   },
+   "watch": {
+    "key": "CA",
+    "state": "California"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/42"
+  },
   {
    "airport": "KYIP",
    "hex": "a6803b",

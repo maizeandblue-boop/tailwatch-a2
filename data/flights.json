@@ -1,5 +1,5 @@
 {
- "updated": 1796723755,
+ "updated": 1796723935,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,37 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "~c8a435ff15",
+   "reg": "",
+   "callsign": "",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~c8a435ff15-1796723935",
+   "kind": "arrival",
+   "time": 1796723935,
+   "last_seen": 1796723935,
+   "other": {
+    "code": "KLEX",
+    "name": "Blue Grass Airport",
+    "city": "Lexington",
+    "region": "KY",
+    "lat": 38.0351,
+    "lon": -84.6067
+   },
+   "other_time": 1796709369,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "0d0e4e",

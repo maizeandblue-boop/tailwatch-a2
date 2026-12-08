@@ -1,5 +1,5 @@
 {
- "updated": 1796761718,
+ "updated": 1796761958,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a75757-1796761538",
    "kind": "arrival",
    "time": 1796761538,
-   "last_seen": 1796761718,
+   "last_seen": 1796761958,
    "other": {
     "code": "KDTW",
     "name": "Detroit Metropolitan Wayne County Airport",
@@ -149,7 +149,7 @@
    "id": "KARB-a91be1-1796761178",
    "kind": "arrival",
    "time": 1796761178,
-   "last_seen": 1796761718,
+   "last_seen": 1796761958,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -225,7 +225,7 @@
    "id": "KARB-a6abf0-1796760758",
    "kind": "arrival",
    "time": 1796760758,
-   "last_seen": 1796761718,
+   "last_seen": 1796761958,
    "other": {
     "code": "KRMY",
     "name": "Brooks Field",
@@ -279,7 +279,7 @@
    "id": "KYIP-a77446-1796760237",
    "kind": "departure",
    "time": 1796760237,
-   "last_seen": 1796760357,
+   "last_seen": 1796761958,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -376,7 +376,7 @@
    "id": "KYIP-a3b6b2-1796759343",
    "kind": "arrival",
    "time": 1796759343,
-   "last_seen": 1796759463,
+   "last_seen": 1796761778,
    "other": {
     "code": "KTOL",
     "name": "Eugene F. Kranz Toledo Express Airport",
@@ -972,7 +972,7 @@
    "id": "KARB-aa352b-1796754956",
    "kind": "departure",
    "time": 1796755709,
-   "last_seen": 1796761478,
+   "last_seen": 1796761958,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -1699,7 +1699,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796761658,
+   "last_seen": 1796761958,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

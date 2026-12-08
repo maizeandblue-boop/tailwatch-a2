@@ -1,5 +1,5 @@
 {
- "updated": 1796745511,
+ "updated": 1796745751,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,27 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a44192",
+   "reg": "N3732D",
+   "callsign": "N3732D",
+   "type": "C182",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a44192-1796745088",
+   "kind": "departure",
+   "time": 1796745751,
+   "last_seen": 1796745751,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "ab30d9",
    "reg": "N82ZZ",
@@ -32,7 +53,7 @@
    "id": "KYIP-ab30d9-1796745391",
    "kind": "departure",
    "time": 1796745391,
-   "last_seen": 1796745451,
+   "last_seen": 1796745571,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -54,7 +75,7 @@
    "id": "KARB-a19dd0-1796745208",
    "kind": "ground",
    "time": 1796745208,
-   "last_seen": 1796745511,
+   "last_seen": 1796745631,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -76,33 +97,12 @@
    "id": "KYIP-a744f0-1796745148",
    "kind": "arrival",
    "time": 1796745148,
-   "last_seen": 1796745511,
+   "last_seen": 1796745751,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Diamond Skies Aviation LLC",
     "why": "FAA owner record: registered to a company"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a44192",
-   "reg": "N3732D",
-   "callsign": "N3732D",
-   "type": "C182",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a44192-1796745088",
-   "kind": "ground",
-   "time": 1796745088,
-   "last_seen": 1796745511,
-   "cat": {
-    "k": "private",
-    "label": "Private (individual owner)",
-    "why": "FAA owner record: registered to an individual"
    }
   },
   {
@@ -252,7 +252,7 @@
    "id": "KYIP-~07be7725a8-1796743446",
    "kind": "departure",
    "time": 1796743446,
-   "last_seen": 1796745511,
+   "last_seen": 1796745751,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -274,7 +274,7 @@
    "id": "KARB-aa352b-1796742246",
    "kind": "departure",
    "time": 1796743086,
-   "last_seen": 1796745511,
+   "last_seen": 1796745751,
    "cat": {
     "k": "company",
     "label": "Company-owned",

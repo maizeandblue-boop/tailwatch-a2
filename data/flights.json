@@ -1,5 +1,5 @@
 {
- "updated": 1796743206,
+ "updated": 1796743446,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,49 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796742786",
+   "kind": "departure",
+   "time": 1796743446,
+   "last_seen": 1796743446,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~07be7725a8",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~07be7725a8-1796743446",
+   "kind": "departure",
+   "time": 1796743446,
+   "last_seen": 1796743446,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "aa352b",
    "reg": "N757MP",
    "callsign": "N757MP",
@@ -32,7 +75,7 @@
    "id": "KARB-aa352b-1796742246",
    "kind": "departure",
    "time": 1796743086,
-   "last_seen": 1796743146,
+   "last_seen": 1796743326,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -92,28 +135,6 @@
     "label": "Company-owned",
     "op": "Enbridge Employee Services Canada Inc.",
     "why": "Owner record: registered to a company"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a5a038",
-   "reg": "N4614B",
-   "callsign": "N4614B",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a5a038-1796742786",
-   "kind": "ground",
-   "time": 1796742786,
-   "last_seen": 1796743086,
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers",
-    "why": "FAA owner record: flight school or flying club"
    }
   },
   {

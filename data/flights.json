@@ -1,5 +1,5 @@
 {
- "updated": 1796751324,
+ "updated": 1796751624,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,143 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "ab920d",
+   "reg": "N8447L",
+   "callsign": "N726DF",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab920d-1796751084",
+   "kind": "departure",
+   "time": 1796751624,
+   "last_seen": 1796751624
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a744f0",
+   "reg": "N568DC",
+   "callsign": "N568DC",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a744f0-1796751624",
+   "kind": "departure",
+   "time": 1796751624,
+   "last_seen": 1796751624,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Diamond Skies Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a2564c",
+   "reg": "N25MV",
+   "callsign": "N25MV",
+   "type": "SR22",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a2564c-1796751504",
+   "kind": "arrival",
+   "time": 1796751504,
+   "last_seen": 1796751624,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796737391,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Team Jet LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a7c6d4",
+   "reg": "N60VU",
+   "callsign": "N60VU",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a7c6d4-1796751504",
+   "kind": "arrival",
+   "time": 1796751504,
+   "last_seen": 1796751624,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   },
+   "local": true
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ab30d9",
+   "reg": "N82ZZ",
+   "callsign": "N82ZZ",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab30d9-1796751504",
+   "kind": "departure",
+   "time": 1796751504,
+   "last_seen": 1796751624,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Shortt Aircraft Leasing LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a95320",
+   "reg": "N70KK",
+   "callsign": "N70KK",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a95320-1796751384",
+   "kind": "departure",
+   "time": 1796751384,
+   "last_seen": 1796751504,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "LMB Aire LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "~2b54e7",
    "reg": "",
@@ -32,7 +169,7 @@
    "id": "KYIP-~2b54e7-1796751324",
    "kind": "departure",
    "time": 1796751324,
-   "last_seen": 1796751324
+   "last_seen": 1796751384
   },
   {
    "airport": "KARB",
@@ -48,7 +185,7 @@
    "id": "KARB-a75757-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796751324,
+   "last_seen": 1796751624,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -70,7 +207,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796751324,
+   "last_seen": 1796751624,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -92,29 +229,13 @@
    "id": "KYIP-a7c6d4-1796751204",
    "kind": "departure",
    "time": 1796751204,
-   "last_seen": 1796751324,
+   "last_seen": 1796751384,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Capital Affairs West LLC",
     "why": "FAA owner record: registered to a company"
    }
-  },
-  {
-   "airport": "KARB",
-   "hex": "ab920d",
-   "reg": "N8447L",
-   "callsign": "N726DF",
-   "type": "P28A",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-ab920d-1796751084",
-   "kind": "ground",
-   "time": 1796751084,
-   "last_seen": 1796751324
   },
   {
    "airport": "KYIP",
@@ -515,13 +636,14 @@
    "id": "KARB-aae39d-1796747749",
    "kind": "departure",
    "time": 1796747749,
-   "last_seen": 1796749190,
+   "last_seen": 1796751504,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Avcorp Holdings Inc",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

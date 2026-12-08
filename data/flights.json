@@ -1,5 +1,5 @@
 {
- "updated": 1796736011,
+ "updated": 1796736311,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,49 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "~ed893ca153",
+   "reg": "",
+   "callsign": "",
+   "type": "C56X",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~ed893ca153-1796736131",
+   "kind": "departure",
+   "time": 1796736131,
+   "last_seen": 1796736191,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a91be1",
+   "reg": "N6860H",
+   "callsign": "N6860H",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a91be1-1796736071",
+   "kind": "ground",
+   "time": 1796736071,
+   "last_seen": 1796736311,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a255bb",
    "reg": "N25G",
    "callsign": "N25G",
@@ -32,7 +75,7 @@
    "id": "KYIP-a255bb-1796735891",
    "kind": "arrival",
    "time": 1796735891,
-   "last_seen": 1796736011,
+   "last_seen": 1796736071,
    "other": {
     "code": "KPWK",
     "name": "Chicago Executive Airport",
@@ -113,7 +156,7 @@
    "id": "KYIP-a12051-1796734972",
    "kind": "arrival",
    "time": 1796734972,
-   "last_seen": 1796735332,
+   "last_seen": 1796736311,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

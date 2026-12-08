@@ -128,6 +128,9 @@ label.tog{display:inline-flex;align-items:center;gap:6px;font-size:13px;backgrou
 .pill.arrival{background:var(--arr-soft);color:var(--arr)} .pill.departure{background:var(--dep-soft);color:var(--dep)}
 .tag{font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:var(--accent-soft);color:var(--accent);border-radius:5px;padding:1px 5px;margin-left:6px;vertical-align:1px}
 .list{display:flex;flex-direction:column;gap:6px}
+.list .more{all:unset;box-sizing:border-box;cursor:pointer;text-align:center;padding:9px 12px;border:1px dashed var(--line);border-radius:10px;font-size:13px;color:var(--muted);background:var(--panel)}
+.list .more:hover{color:var(--accent);border-color:var(--accent)}
+.list .more:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .empty{color:var(--muted);text-align:center;padding:20px;border:1px dashed var(--line);border-radius:10px}
 .tabs{display:flex;gap:4px;border-bottom:1px solid var(--line)}
 .tabs button{all:unset;cursor:pointer;font:600 14px var(--f-body);color:var(--muted);padding:8px 12px;border-bottom:2px solid transparent;margin-bottom:-1px}
@@ -481,8 +484,12 @@ body{margin:0}
 
     var list=document.getElementById("list"); list.replaceChildren();
     if(!v.length){ list.appendChild(el("div","empty", F.length?"No flights match these filters.":"No arrivals or departures logged yet. The log fills in as planes come and go, checked every few minutes.")); return; }
-    var lastDay="";
-    v.forEach(function(f){
+    var lastDay="", LIMIT=12, shown=v;
+    if(!state.more && v.length>LIMIT+3){
+      var si=sel?v.indexOf(sel):-1;
+      shown=v.slice(0,Math.max(LIMIT,si+1));
+    }
+    shown.forEach(function(f){
       var day=fD.format(f.t); if(day!==lastDay){list.appendChild(el("div","day",day));lastDay=day;}
       var b=el("button","flight"); b.type="button"; b.setAttribute("aria-pressed",sel===f?"true":"false");
       var t=el("div","t",fT.format(f.t)); t.appendChild(el("small",null,f.airport));
@@ -496,6 +503,13 @@ body{margin:0}
       b.addEventListener("click",function(){state.sel=state.sel===f.id?null:f.id;render();fly(state.sel?f:null);});
       list.appendChild(b);
     });
+    if(v.length>LIMIT+3){
+      var mb=el("button","more",state.more?"Show fewer flights \u25B4":"Show all "+v.length+" flights \u25BE");
+      mb.type="button"; mb.setAttribute("aria-expanded",state.more?"true":"false");
+      mb.addEventListener("click",function(){var was=state.more;state.more=!was;render();
+        if(was){var r=list.getBoundingClientRect();if(r.top<0)list.scrollIntoView({behavior:"auto",block:"start"});}});
+      list.appendChild(mb);
+    }
   }
 
   function wname(f){ return f.watch.state||({CA:"California",IN:"Indiana",AL:"Alabama",NC:"North Carolina"})[f.other&&f.other.region]||"Watch list"; }

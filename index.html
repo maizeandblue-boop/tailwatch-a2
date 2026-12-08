@@ -37,6 +37,8 @@ body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--f-body)}
 .sample b{font-family:var(--f-mono);font-weight:500;letter-spacing:.06em;font-size:12px;border:1px solid currentColor;border-radius:6px;padding:1px 6px;flex:none}
 header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px}
 h1{font-family:var(--f-display);font-weight:700;font-size:clamp(30px,5vw,46px);line-height:1;margin:0;letter-spacing:.01em;text-transform:uppercase;text-wrap:balance}
+.credit{margin:6px 0 0;font-size:13px;color:var(--muted)}
+.credit a{color:inherit}
 .sub{color:var(--muted);margin:6px 0 0;max-width:62ch}
 .fields{display:flex;gap:8px;flex-wrap:wrap}
 .field{font-family:var(--f-mono);font-size:12px;border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:6px 10px;line-height:1.3}
@@ -167,8 +169,6 @@ label.tog{display:inline-flex;align-items:center;gap:6px;font-size:13px;backgrou
 @media (prefers-reduced-motion:reduce){.live,.cmt.new{animation:none}}
 footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;max-width:80ch}
 footer p{margin:0 0 6px}
-footer .credit{margin-top:12px;font-size:12px}
-footer .credit a{color:inherit}
 @media (max-width:860px){.board{grid-template-columns:minmax(0,1fr)}.mapcard{position:static}.inset{display:none}}
 @media (max-width:560px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.detail{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){.map .route{transition:none}}
@@ -190,6 +190,7 @@ body{margin:0}
   <header>
     <div>
       <h1>Tail Watch A2</h1>
+      <p class="credit">Powered by <a href="https://lakelineco.com" target="_blank" rel="noopener">Lakeline Co</a> · Fractional operations, AI and marketing solutions</p>
       <p class="sub">Planes landing at and leaving Ann Arbor and Willow Run, mapped by where they came from or went. Built from public ADS-B signals and updated every few minutes.</p>
       <div class="status"><span id="status"><span class="dot"></span>Loading flights…</span><span id="range-note"></span><span id="viewers"></span></div>
     </div>
@@ -297,7 +298,6 @@ body{margin:0}
     <p><b>How a flight's kind is decided:</b> only from records, never a guess. The airline-style call sign names the operator (for example EJA is NetJets, LXJ is Flexjet, CNS is PlaneSense, JUS is USA Jet's cargo fleet). Otherwise the public FAA owner record decides: a person (shown as "Private (individual owner)", without the name), a company or LLC, a trust, a flight school or club, a hospital or air-ambulance company, or a government agency. "Company-owned" means just that; a company jet may fly privately or be chartered out. Operators that fly both freight and passengers show as "Charter (cargo or passengers)". When the records don't settle it, the flight has no tag.</p>
     <p><b>Why a city says "Pending":</b> live tracking only sees planes within a few hundred miles of Ann Arbor, plus some jet types nationwide. When a plane first shows up already cruising, or a small plane flies too low for receivers, we don't see where it took off. Those cities come from the full flight archive, which is published once a day, late at night, so pending cities usually fill in overnight and are there by morning. A few small planes are never picked up by receivers and stay pending. Some owners hide their tail number through FAA privacy programs, so those planes show without a registration or not at all.</p>
     <p>See a problem, or want a flight removed? <a href="https://github.com/maizeandblue-boop/tailwatch-a2/issues/new" target="_blank" rel="noopener" style="color:inherit">Send a removal request</a> or use the Report button on any comment.</p>
-    <p class="credit">Powered by <a href="https://lakelineco.com" target="_blank" rel="noopener">Lakeline Co</a> · Fractional operations, AI and marketing solutions</p>
   </footer>
 </div>
 

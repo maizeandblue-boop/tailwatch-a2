@@ -1,5 +1,5 @@
 {
- "updated": 1796765110,
+ "updated": 1796765410,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,50 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "ad6d6e",
+   "reg": "N9640V",
+   "callsign": "N9640V",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ad6d6e-1796765350",
+   "kind": "ground",
+   "time": 1796765350,
+   "last_seen": 1796765410,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "N9640V LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a372d4",
+   "reg": "N321JE",
+   "callsign": "N321JE",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a372d4-1796765170",
+   "kind": "departure",
+   "time": 1796765170,
+   "last_seen": 1796765290,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a3a2c2",
    "reg": "N333UM",
    "callsign": "N333UM",
@@ -32,7 +76,7 @@
    "id": "KARB-a3a2c2-1796765110",
    "kind": "arrival",
    "time": 1796765110,
-   "last_seen": 1796765110,
+   "last_seen": 1796765410,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -54,7 +98,7 @@
    "id": "KYIP-a95320-1796764810",
    "kind": "departure",
    "time": 1796764810,
-   "last_seen": 1796765050,
+   "last_seen": 1796765230,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -253,7 +297,21 @@
     "label": "Cargo",
     "op": "USA Jet Airlines",
     "why": "Call sign JUS349 belongs to USA Jet Airlines"
-   }
+   },
+   "other": {
+    "code": "KGYY",
+    "name": "Gary/Chicago International Airport",
+    "city": "Gary",
+    "region": "IN",
+    "lat": 41.6171,
+    "lon": -87.4132
+   },
+   "other_time": 1796765410,
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/51"
   },
   {
    "airport": "KARB",
@@ -2132,7 +2190,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796765110,
+   "last_seen": 1796765410,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

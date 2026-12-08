@@ -1,5 +1,5 @@
 {
- "updated": 1796734792,
+ "updated": 1796735092,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,50 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a6e327",
+   "reg": "N543AX",
+   "callsign": "AIP1216",
+   "type": "B190",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6e327-1796735032",
+   "kind": "departure",
+   "time": 1796735032,
+   "last_seen": 1796735032,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Alpine Air Express",
+    "why": "Call sign AIP1216 belongs to Alpine Air Express"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a12051",
+   "reg": "N17177",
+   "callsign": "N17177",
+   "type": "C177",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a12051-1796734972",
+   "kind": "arrival",
+   "time": 1796734972,
+   "last_seen": 1796735092,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "Dawn Patrol Flying Club",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "0d09a2",
    "reg": "XA-UXI",
    "callsign": "VTM558",
@@ -32,7 +76,7 @@
    "id": "KYIP-0d09a2-1796734672",
    "kind": "arrival",
    "time": 1796734672,
-   "last_seen": 1796734792,
+   "last_seen": 1796734912,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

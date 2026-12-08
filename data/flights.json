@@ -1,5 +1,5 @@
 {
- "updated": 1796771324,
+ "updated": 1796771552,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a0e247-1796771216",
    "kind": "ground",
    "time": 1796771216,
-   "last_seen": 1796771324,
+   "last_seen": 1796771552,
    "other": {
     "code": "KLPR",
     "name": "Lorain County Regional Airport",

@@ -1,5 +1,5 @@
 {
- "updated": 1796762890,
+ "updated": 1796763190,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,49 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a567a2",
+   "reg": "N44747",
+   "callsign": "N44747",
+   "type": "PA32",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a567a2-1796763130",
+   "kind": "ground",
+   "time": 1796763130,
+   "last_seen": 1796763130,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ab7077",
+   "reg": "N836US",
+   "callsign": "JUS349",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab7077-1796763070",
+   "kind": "departure",
+   "time": 1796763070,
+   "last_seen": 1796763070,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "Call sign JUS349 belongs to USA Jet Airlines"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a1f528",
    "reg": "",
    "callsign": "N225SD",
@@ -32,7 +75,7 @@
    "id": "KARB-a1f528-1796762770",
    "kind": "arrival",
    "time": 1796762770,
-   "last_seen": 1796762890,
+   "last_seen": 1796763190,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -1895,7 +1938,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796762890,
+   "last_seen": 1796763190,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

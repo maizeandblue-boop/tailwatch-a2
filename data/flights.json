@@ -1,5 +1,5 @@
 {
- "updated": 1796688411,
+ "updated": 1796688669,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "0d0f57",
+   "reg": "XA-URL",
+   "callsign": "VTM575",
+   "type": "CRJ2",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0f57-1796688609",
+   "kind": "departure",
+   "time": 1796688609,
+   "last_seen": 1796688609,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Aeronaves TSM",
+    "why": "Call sign VTM575 belongs to Aeronaves TSM"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a95320",
@@ -104,7 +126,17 @@
     "label": "Company-owned",
     "op": "Flynimbus Inc",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KADG",
+    "name": "Lenawee County Airport",
+    "city": "Adrian",
+    "region": "MI",
+    "lat": 41.8662,
+    "lon": -84.078
+   },
+   "other_time": 1796687751,
+   "other_guess": true
   },
   {
    "airport": "KARB",

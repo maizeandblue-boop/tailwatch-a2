@@ -1,5 +1,5 @@
 {
- "updated": 1796761418,
+ "updated": 1796761718,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,38 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a75757",
+   "reg": "N572RJ",
+   "callsign": "N572RJ",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a75757-1796761538",
+   "kind": "arrival",
+   "time": 1796761538,
+   "last_seen": 1796761718,
+   "other": {
+    "code": "KDTW",
+    "name": "Detroit Metropolitan Wayne County Airport",
+    "city": "Detroit",
+    "region": "MI",
+    "lat": 42.2138,
+    "lon": -83.3538
+   },
+   "other_time": 1796754456,
+   "other_src": "tracked",
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "a0a123",
    "reg": "N14JD",
@@ -32,7 +64,7 @@
    "id": "KYIP-a0a123-1796761418",
    "kind": "arrival",
    "time": 1796761418,
-   "last_seen": 1796761418,
+   "last_seen": 1796761658,
    "other": {
     "code": "KDFI",
     "name": "Defiance Memorial Airport",
@@ -64,7 +96,7 @@
    "id": "KYIP-a781a0-1796761298",
    "kind": "arrival",
    "time": 1796761298,
-   "last_seen": 1796761418,
+   "last_seen": 1796761538,
    "other": {
     "code": "KTEB",
     "name": "Teterboro Airport",
@@ -117,7 +149,7 @@
    "id": "KARB-a91be1-1796761178",
    "kind": "arrival",
    "time": 1796761178,
-   "last_seen": 1796761418,
+   "last_seen": 1796761718,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -193,7 +225,7 @@
    "id": "KARB-a6abf0-1796760758",
    "kind": "arrival",
    "time": 1796760758,
-   "last_seen": 1796761418,
+   "last_seen": 1796761718,
    "other": {
     "code": "KRMY",
     "name": "Brooks Field",
@@ -940,7 +972,7 @@
    "id": "KARB-aa352b-1796754956",
    "kind": "departure",
    "time": 1796755709,
-   "last_seen": 1796761418,
+   "last_seen": 1796761478,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -1348,7 +1380,17 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM599 belongs to Aeronaves TSM"
-   }
+   },
+   "other": {
+    "code": "KSHV",
+    "name": "Shreveport Regional Airport",
+    "city": "Shreveport",
+    "region": "LA",
+    "lat": 32.4447,
+    "lon": -93.8267
+   },
+   "other_time": 1796760417,
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -1657,7 +1699,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796761418,
+   "last_seen": 1796761658,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

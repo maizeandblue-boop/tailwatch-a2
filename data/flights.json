@@ -1,5 +1,5 @@
 {
- "updated": 1796771812,
+ "updated": 1796772112,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a4f783",
+   "reg": "N419W",
+   "callsign": "N419W",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a4f783-1796771932",
+   "kind": "departure",
+   "time": 1796771992,
+   "last_seen": 1796772112,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "Ann Arbor Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a6cce2",
    "reg": "N53703",
    "callsign": "N53703",
@@ -32,7 +54,7 @@
    "id": "KARB-a6cce2-1796771752",
    "kind": "ground",
    "time": 1796771752,
-   "last_seen": 1796771812,
+   "last_seen": 1796772052,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

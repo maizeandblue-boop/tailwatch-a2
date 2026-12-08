@@ -1,5 +1,5 @@
 {
- "updated": 1796767357,
+ "updated": 1796767657,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,27 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a30eb9",
+   "reg": "N2964S",
+   "callsign": "N2964S",
+   "type": "C150",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a30eb9-1796767537",
+   "kind": "arrival",
+   "time": 1796767537,
+   "last_seen": 1796767657,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "~97b895fa16",
    "reg": "",
@@ -32,7 +53,7 @@
    "id": "KARB-~97b895fa16-1796767237",
    "kind": "departure",
    "time": 1796767297,
-   "last_seen": 1796767357,
+   "last_seen": 1796767477,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -53,7 +74,7 @@
    "id": "KARB-a0e247-1796767117",
    "kind": "departure",
    "time": 1796767117,
-   "last_seen": 1796767357,
+   "last_seen": 1796767537,
    "cat": {
     "k": "medical",
     "label": "Medical",
@@ -75,7 +96,7 @@
    "id": "KYIP-~4379d959a4-1796766877",
    "kind": "arrival",
    "time": 1796766877,
-   "last_seen": 1796767357,
+   "last_seen": 1796767537,
    "other": {
     "code": "KGWB",
     "name": "De Kalb County Airport",
@@ -111,7 +132,7 @@
    "id": "KARB-aae39d-1796766817",
    "kind": "departure",
    "time": 1796766817,
-   "last_seen": 1796766817,
+   "last_seen": 1796767477,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -243,7 +264,7 @@
    "id": "KYIP-a7c6d4-1796766037",
    "kind": "departure",
    "time": 1796766037,
-   "last_seen": 1796767357,
+   "last_seen": 1796767657,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -353,7 +374,7 @@
    "id": "KYIP-a95320-1796764810",
    "kind": "departure",
    "time": 1796764810,
-   "last_seen": 1796767357,
+   "last_seen": 1796767657,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -457,6 +478,11 @@
     "label": "Company-owned",
     "op": "JML Jet II LLC",
     "why": "FAA owner record: registered to a company"
+   },
+   "to_dir": "southwest",
+   "exit": {
+    "lat": 38.945,
+    "lon": -86.617
    }
   },
   {
@@ -2461,7 +2487,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796767357,
+   "last_seen": 1796767657,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

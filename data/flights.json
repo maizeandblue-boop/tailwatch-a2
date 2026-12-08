@@ -1,5 +1,5 @@
 {
- "updated": 1796738051,
+ "updated": 1796738351,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,28 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a02d7e",
+   "reg": "N110PF",
+   "callsign": "N110PF",
+   "type": "C177",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a02d7e-1796738291",
+   "kind": "departure",
+   "time": 1796738291,
+   "last_seen": 1796738351,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Detroit Flying Club Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a2564c",
    "reg": "N25MV",
@@ -32,7 +54,7 @@
    "id": "KARB-a2564c-1796737931",
    "kind": "arrival",
    "time": 1796737931,
-   "last_seen": 1796738051,
+   "last_seen": 1796738291,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -91,7 +113,16 @@
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to individuals"
-   }
+   },
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796738231
   },
   {
    "airport": "KARB",
@@ -135,7 +166,16 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796738171
   },
   {
    "airport": "KYIP",
@@ -156,7 +196,16 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KCAK",
+    "name": "Akron Canton Regional Airport",
+    "city": "Akron",
+    "region": "OH",
+    "lat": 40.9161,
+    "lon": -81.4422
+   },
+   "other_time": 1796738171
   },
   {
    "airport": "KYIP",
@@ -215,7 +264,21 @@
     "label": "Charter",
     "op": "First Charter Service Corp",
     "why": "FAA owner record: registered to a charter company"
-   }
+   },
+   "other": {
+    "code": "KMDW",
+    "name": "Chicago Midway International Airport",
+    "city": "Chicago",
+    "region": "IL",
+    "lat": 41.786,
+    "lon": -87.7524
+   },
+   "other_time": 1796738111,
+   "watch": {
+    "key": "EVN",
+    "state": "Evanston area"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/49"
   },
   {
    "airport": "KYIP",
@@ -356,7 +419,16 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KCID",
+    "name": "The Eastern Iowa Airport",
+    "city": "Cedar Rapids",
+    "region": "IA",
+    "lat": 41.8847,
+    "lon": -91.7108
+   },
+   "other_time": 1796738291
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796743446,
+ "updated": 1796743746,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "ad6d6e",
+   "reg": "N9640V",
+   "callsign": "N9640V",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ad6d6e-1796743686",
+   "kind": "ground",
+   "time": 1796743686,
+   "last_seen": 1796743746,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "N9640V LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a5a038",
    "reg": "N4614B",
    "callsign": "N4614B",
@@ -32,7 +54,7 @@
    "id": "KARB-a5a038-1796742786",
    "kind": "departure",
    "time": 1796743446,
-   "last_seen": 1796743446,
+   "last_seen": 1796743626,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -54,7 +76,7 @@
    "id": "KYIP-~07be7725a8-1796743446",
    "kind": "departure",
    "time": 1796743446,
-   "last_seen": 1796743446,
+   "last_seen": 1796743686,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",

@@ -1,5 +1,5 @@
 {
- "updated": 1796746291,
+ "updated": 1796746535,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,37 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "~c5d6505ef4",
+   "reg": "",
+   "callsign": "",
+   "type": "B350",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~c5d6505ef4-1796746411",
+   "kind": "arrival",
+   "time": 1796746411,
+   "last_seen": 1796746535,
+   "other": {
+    "code": "KCID",
+    "name": "The Eastern Iowa Airport",
+    "city": "Cedar Rapids",
+    "region": "IA",
+    "lat": 41.8847,
+    "lon": -91.7108
+   },
+   "other_time": 1796741685,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a3a2c2",
    "reg": "N333UM",
@@ -32,7 +63,7 @@
    "id": "KARB-a3a2c2-1796746171",
    "kind": "arrival",
    "time": 1796746171,
-   "last_seen": 1796746291,
+   "last_seen": 1796746535,
    "local": true,
    "cat": {
     "k": "school",
@@ -129,7 +160,7 @@
    "id": "KARB-a1f36d-1796745811",
    "kind": "arrival",
    "time": 1796745811,
-   "last_seen": 1796746291,
+   "last_seen": 1796746535,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -194,7 +225,7 @@
    "id": "KYIP-a744f0-1796745148",
    "kind": "arrival",
    "time": 1796745148,
-   "last_seen": 1796746291,
+   "last_seen": 1796746535,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -283,13 +314,14 @@
    "id": "KARB-ad6d6e-1796743686",
    "kind": "departure",
    "time": 1796744586,
-   "last_seen": 1796744728,
+   "last_seen": 1796746535,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "N9640V LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -400,7 +432,16 @@
     "label": "Company-owned",
     "op": "N330VA LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796746471
   },
   {
    "airport": "KYIP",
@@ -475,7 +516,8 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",

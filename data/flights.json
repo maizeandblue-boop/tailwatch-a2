@@ -1,5 +1,5 @@
 {
- "updated": 1796750011,
+ "updated": 1796750282,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,61 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a066b7",
+   "reg": "N125EP",
+   "callsign": "N125EP",
+   "type": "AS50",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a066b7-1796750211",
+   "kind": "arrival",
+   "time": 1796750211,
+   "last_seen": 1796750282,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796748605,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Enbridge Energy Co Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a19dd0",
+   "reg": "N203GT",
+   "callsign": "N203GT",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a19dd0-1796750151",
+   "kind": "arrival",
+   "time": 1796750151,
+   "last_seen": 1796750282,
+   "local": true,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a066b7",
    "reg": "N125EP",
@@ -32,7 +87,7 @@
    "id": "KARB-a066b7-1796749949",
    "kind": "departure",
    "time": 1796749949,
-   "last_seen": 1796750011,
+   "last_seen": 1796750151,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -76,7 +131,7 @@
    "id": "KYIP-ab9ab3-1796749949",
    "kind": "arrival",
    "time": 1796749949,
-   "last_seen": 1796750011,
+   "last_seen": 1796750091,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -585,7 +640,8 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -786,7 +842,7 @@
    "id": "KARB-a6cce2-1796744646",
    "kind": "arrival",
    "time": 1796744646,
-   "last_seen": 1796750011,
+   "last_seen": 1796750151,
    "local": true,
    "cat": {
     "k": "school",
@@ -1487,7 +1543,16 @@
     "label": "Cargo",
     "op": "Alpine Air Express",
     "why": "Call sign AIP1216 belongs to Alpine Air Express"
-   }
+   },
+   "other": {
+    "code": "KGKY",
+    "name": "Arlington Municipal Airport",
+    "city": "Arlington",
+    "region": "TX",
+    "lat": 32.6639,
+    "lon": -97.0943
+   },
+   "other_time": 1796750151
   },
   {
    "airport": "KYIP",

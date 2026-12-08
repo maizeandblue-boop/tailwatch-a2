@@ -1,5 +1,5 @@
 {
- "updated": 1796752697,
+ "updated": 1796752964,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,29 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a75757",
+   "reg": "N572RJ",
+   "callsign": "N572RJ",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a75757-1796752964",
+   "kind": "arrival",
+   "time": 1796752964,
+   "last_seen": 1796752964,
+   "local": true,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "0d0efb",
@@ -142,7 +165,7 @@
    "id": "KYIP-a06094-1796751804",
    "kind": "departure",
    "time": 1796751804,
-   "last_seen": 1796752697,
+   "last_seen": 1796752817,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -234,7 +257,7 @@
    "id": "KARB-a7c6d4-1796751504",
    "kind": "arrival",
    "time": 1796751504,
-   "last_seen": 1796752697,
+   "last_seen": 1796752964,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -392,7 +415,7 @@
    "id": "KYIP-a7cde8-1796750558",
    "kind": "departure",
    "time": 1796750558,
-   "last_seen": 1796752697,
+   "last_seen": 1796752904,
    "cat": {
     "k": "company",
     "label": "Company-owned",

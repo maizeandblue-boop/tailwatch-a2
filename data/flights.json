@@ -1,5 +1,5 @@
 {
- "updated": 1796762633,
+ "updated": 1796762890,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,38 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1f528-1796762770",
+   "kind": "arrival",
+   "time": 1796762770,
+   "last_seen": 1796762890,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796762093,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Cirrus Design Corp",
+    "why": "Owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "ad444e",
    "reg": "",
@@ -32,7 +64,7 @@
    "id": "KYIP-ad444e-1796762453",
    "kind": "arrival",
    "time": 1796762453,
-   "last_seen": 1796762633,
+   "last_seen": 1796762650,
    "other": {
     "code": "KOSU",
     "name": "The Ohio State University Airport - Don Scott Field",
@@ -64,7 +96,7 @@
    "id": "KARB-a262d9-1796762333",
    "kind": "arrival",
    "time": 1796762333,
-   "last_seen": 1796762633,
+   "last_seen": 1796762890,
    "other": {
     "code": "KBTL",
     "name": "Battle Creek Executive Airport at Kellogg Field",
@@ -122,7 +154,16 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1796762890
   },
   {
    "airport": "KARB",
@@ -239,7 +280,16 @@
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to an individual"
-   }
+   },
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796762830
   },
   {
    "airport": "KARB",
@@ -394,7 +444,7 @@
    "id": "KYIP-a77446-1796760237",
    "kind": "departure",
    "time": 1796760237,
-   "last_seen": 1796762633,
+   "last_seen": 1796762770,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -454,7 +504,17 @@
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to an individual"
-   }
+   },
+   "other": {
+    "code": "KRMY",
+    "name": "Brooks Field",
+    "city": "Marshall",
+    "region": "MI",
+    "lat": 42.2512,
+    "lon": -84.9555
+   },
+   "other_time": 1796761898,
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -636,7 +696,17 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "other": {
+    "code": "KTEW",
+    "name": "Mason Jewett Field",
+    "city": "Mason",
+    "region": "MI",
+    "lat": 42.5658,
+    "lon": -84.4232
+   },
+   "other_time": 1796761658,
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -1825,7 +1895,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796762633,
+   "last_seen": 1796762890,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

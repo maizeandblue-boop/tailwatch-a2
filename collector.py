@@ -445,6 +445,9 @@ WATCH = [
     # (O'Hare and Midway are busy; only business/private/charter traffic matters).
     {"key": "EVN", "name": "Evanston area", "airports": {"KPWK", "KORD", "KMDW", "KUGN", "KDPA"},
      "skip": {"airline", "cargo"}},
+    # Memphis is FedEx's hub, so cargo (and airline) traffic there is ignored.
+    {"key": "MEM", "name": "Memphis area", "airports": {"KMEM", "KOLV", "KNQA", "KAWM"},
+     "skip": {"airline", "cargo"}},
 ]
 ALERT_MAX_AGE = 12 * 3600       # never alert about flights older than this (e.g. ones filled in days later)
 

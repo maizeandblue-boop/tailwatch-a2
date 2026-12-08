@@ -1,5 +1,5 @@
 {
- "updated": 1796699638,
+ "updated": 1796699938,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,38 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a0ecc3",
+   "reg": "N159MT",
+   "callsign": "N159MT",
+   "type": "EC35",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0ecc3-1796699818",
+   "kind": "arrival",
+   "time": 1796699818,
+   "last_seen": 1796699938,
+   "other": {
+    "code": "KHYX",
+    "name": "Saginaw County H.W. Browne Airport",
+    "city": "Saginaw",
+    "region": "MI",
+    "lat": 43.4334,
+    "lon": -83.8623
+   },
+   "other_time": 1796697658,
+   "other_src": "tracked",
+   "cat": {
+    "k": "medical",
+    "label": "Medical",
+    "op": "Med-trans Corp",
+    "why": "FAA owner record: Med-trans Corp"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "a5a038",
    "reg": "N4614B",
@@ -32,7 +64,7 @@
    "id": "KYIP-a5a038-1796698138",
    "kind": "arrival",
    "time": 1796698138,
-   "last_seen": 1796699638,
+   "last_seen": 1796699878,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

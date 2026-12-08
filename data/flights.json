@@ -1,5 +1,5 @@
 {
- "updated": 1796749762,
+ "updated": 1796750011,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,72 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a066b7",
+   "reg": "N125EP",
+   "callsign": "N125EP",
+   "type": "AS50",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a066b7-1796749949",
+   "kind": "departure",
+   "time": 1796749949,
+   "last_seen": 1796750011,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Enbridge Energy Co Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a5a88c",
+   "reg": "N464AW",
+   "callsign": "AWI7281",
+   "type": "CRJ2",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a5a88c-1796749949",
+   "kind": "departure",
+   "time": 1796749949,
+   "last_seen": 1796749949,
+   "cat": {
+    "k": "airline",
+    "label": "Airline",
+    "op": "Air Wisconsin",
+    "why": "Call sign AWI7281 belongs to Air Wisconsin"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ab9ab3",
+   "reg": "N847JS",
+   "callsign": "JRE847",
+   "type": "C56X",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab9ab3-1796749949",
+   "kind": "arrival",
+   "time": 1796749949,
+   "last_seen": 1796750011,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "JML Jet II LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "0d0efb",
    "reg": "XA-VGC",
@@ -32,7 +98,7 @@
    "id": "KYIP-0d0efb-1796749702",
    "kind": "arrival",
    "time": 1796749702,
-   "last_seen": 1796749762,
+   "last_seen": 1796749882,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -720,7 +786,7 @@
    "id": "KARB-a6cce2-1796744646",
    "kind": "arrival",
    "time": 1796744646,
-   "last_seen": 1796749762,
+   "last_seen": 1796750011,
    "local": true,
    "cat": {
     "k": "school",

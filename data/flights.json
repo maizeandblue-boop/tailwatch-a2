@@ -1,5 +1,5 @@
 {
- "updated": 1796732677,
+ "updated": 1796732797,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,27 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "~c5d6505ef4",
+   "reg": "",
+   "callsign": "",
+   "type": "B350",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~c5d6505ef4-1796732797",
+   "kind": "departure",
+   "time": 1796732797,
+   "last_seen": 1796732797,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "0d0d1c",
    "reg": "XA-TSM",
    "callsign": "VTM945",
@@ -32,7 +53,7 @@
    "id": "KYIP-0d0d1c-1796732497",
    "kind": "arrival",
    "time": 1796732497,
-   "last_seen": 1796732677,
+   "last_seen": 1796732737,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

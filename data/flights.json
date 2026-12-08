@@ -1,5 +1,5 @@
 {
- "updated": 1796694578,
+ "updated": 1796694878,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,59 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "~cf735974aa",
+   "reg": "",
+   "callsign": "",
+   "type": "B430",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~cf735974aa-1796694758",
+   "kind": "arrival",
+   "time": 1796694758,
+   "last_seen": 1796694878,
+   "other": {
+    "code": "KTOL",
+    "name": "Eugene F. Kranz Toledo Express Airport",
+    "city": "Toledo",
+    "region": "OH",
+    "lat": 41.5868,
+    "lon": -83.8078
+   },
+   "other_time": 1796693783,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a0a6bc",
+   "reg": "N141DK",
+   "callsign": "N141DK",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a0a6bc-1796694638",
+   "kind": "arrival",
+   "time": 1796694638,
+   "last_seen": 1796694818,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "In Flight Aircraft LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~ab077fa0fb",

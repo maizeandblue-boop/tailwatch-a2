@@ -1,5 +1,5 @@
 {
- "updated": 1796772112,
+ "updated": 1796772412,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -54,7 +54,7 @@
    "id": "KARB-a6cce2-1796771752",
    "kind": "ground",
    "time": 1796771752,
-   "last_seen": 1796772052,
+   "last_seen": 1796772412,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -130,7 +130,16 @@
     "label": "Flight school / club",
     "op": "Mang Aero Club",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "other": {
+    "code": "KFNT",
+    "name": "Bishop International Airport",
+    "city": "Flint",
+    "region": "MI",
+    "lat": 42.9693,
+    "lon": -83.7434
+   },
+   "other_time": 1796772172
   },
   {
    "airport": "KYIP",
@@ -707,7 +716,7 @@
    "id": "KYIP-a95320-1796764810",
    "kind": "departure",
    "time": 1796764810,
-   "last_seen": 1796769716,
+   "last_seen": 1796772412,
    "cat": {
     "k": "company",
     "label": "Company-owned",

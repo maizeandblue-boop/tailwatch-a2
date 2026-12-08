@@ -1,5 +1,5 @@
 {
- "updated": 1796769116,
+ "updated": 1796769416,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,60 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a3a2c2",
+   "reg": "N333UM",
+   "callsign": "N333UM",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3a2c2-1796768696",
+   "kind": "departure",
+   "time": 1796769356,
+   "last_seen": 1796769416,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a744f0",
+   "reg": "N568DC",
+   "callsign": "N568DC",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a744f0-1796769296",
+   "kind": "arrival",
+   "time": 1796769296,
+   "last_seen": 1796769416,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796754036,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Diamond Skies Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a45aa3",
@@ -53,28 +107,6 @@
     "state": "Indiana"
    },
    "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/54"
-  },
-  {
-   "airport": "KARB",
-   "hex": "a3a2c2",
-   "reg": "N333UM",
-   "callsign": "N333UM",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a3a2c2-1796768696",
-   "kind": "ground",
-   "time": 1796768696,
-   "last_seen": 1796768936,
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers Inc",
-    "why": "FAA owner record: flight school or flying club"
-   }
   },
   {
    "airport": "KYIP",
@@ -134,7 +166,7 @@
    "id": "KYIP-a30eb9-1796767537",
    "kind": "arrival",
    "time": 1796767537,
-   "last_seen": 1796769056,
+   "last_seen": 1796769416,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -155,7 +187,7 @@
    "id": "KARB-~97b895fa16-1796767237",
    "kind": "departure",
    "time": 1796767297,
-   "last_seen": 1796769116,
+   "last_seen": 1796769296,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -235,7 +267,7 @@
    "id": "KARB-aae39d-1796766817",
    "kind": "departure",
    "time": 1796766817,
-   "last_seen": 1796769116,
+   "last_seen": 1796769236,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -258,7 +290,7 @@
    "id": "KYIP-ab5884-1796766637",
    "kind": "departure",
    "time": 1796766637,
-   "last_seen": 1796769116,
+   "last_seen": 1796769176,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -379,7 +411,7 @@
    "id": "KYIP-a7c6d4-1796766037",
    "kind": "departure",
    "time": 1796766037,
-   "last_seen": 1796769116,
+   "last_seen": 1796769416,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -490,7 +522,7 @@
    "id": "KYIP-a95320-1796764810",
    "kind": "departure",
    "time": 1796764810,
-   "last_seen": 1796769116,
+   "last_seen": 1796769416,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -2604,7 +2636,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796769116,
+   "last_seen": 1796769416,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

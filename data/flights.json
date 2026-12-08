@@ -1,5 +1,5 @@
 {
- "updated": 1796697838,
+ "updated": 1796698138,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,50 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a5a038-1796698138",
+   "kind": "arrival",
+   "time": 1796698138,
+   "last_seen": 1796698138,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796697158",
+   "kind": "departure",
+   "time": 1796697898,
+   "last_seen": 1796698078,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "~ffec05fd0d",
    "reg": "",
    "callsign": "",
@@ -32,7 +76,7 @@
    "id": "KYIP-~ffec05fd0d-1796697718",
    "kind": "arrival",
    "time": 1796697718,
-   "last_seen": 1796697838,
+   "last_seen": 1796697958,
    "other": {
     "code": "KCLE",
     "name": "Cleveland Hopkins International Airport",
@@ -69,28 +113,6 @@
     "label": "Cargo",
     "op": "USA Jet Airlines",
     "why": "Call sign JUS727 belongs to USA Jet Airlines"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a5a038",
-   "reg": "N4614B",
-   "callsign": "N4614B",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a5a038-1796697158",
-   "kind": "ground",
-   "time": 1796697158,
-   "last_seen": 1796697838,
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers",
-    "why": "FAA owner record: flight school or flying club"
    }
   },
   {
@@ -144,13 +166,14 @@
    "id": "KYIP-a6803b-1796695298",
    "kind": "departure",
    "time": 1796695298,
-   "last_seen": 1796696798,
+   "last_seen": 1796698138,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Capital Affairs West LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

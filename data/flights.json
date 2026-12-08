@@ -1,5 +1,5 @@
 {
- "updated": 1796759937,
+ "updated": 1796760237,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,60 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a77446",
+   "reg": "N58HH",
+   "callsign": "",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a77446-1796760237",
+   "kind": "departure",
+   "time": 1796760237,
+   "last_seen": 1796760237,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "JR Aircraft Services LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a372d4",
+   "reg": "N321JE",
+   "callsign": "N321JE",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a372d4-1796760177",
+   "kind": "arrival",
+   "time": 1796760177,
+   "last_seen": 1796760237,
+   "other": {
+    "code": "KJYM",
+    "name": "Hillsdale Municipal Airport",
+    "city": "Hillsdale",
+    "region": "MI",
+    "lat": 41.9213,
+    "lon": -84.5858
+   },
+   "other_time": 1796758503,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a56b90",
@@ -53,7 +107,7 @@
    "id": "KYIP-a431db-1796759403",
    "kind": "departure",
    "time": 1796759403,
-   "last_seen": 1796759937,
+   "last_seen": 1796760237,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -160,7 +214,7 @@
    "id": "KYIP-a75757-1796758923",
    "kind": "departure",
    "time": 1796758923,
-   "last_seen": 1796759937,
+   "last_seen": 1796760117,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -501,7 +555,7 @@
    "id": "KARB-a19dd0-1796755589",
    "kind": "departure",
    "time": 1796756189,
-   "last_seen": 1796759937,
+   "last_seen": 1796759997,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -1378,7 +1432,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796759937,
+   "last_seen": 1796760237,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

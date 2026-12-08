@@ -1,5 +1,5 @@
 {
- "updated": 1796762573,
+ "updated": 1796762633,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-ad444e-1796762453",
    "kind": "arrival",
    "time": 1796762453,
-   "last_seen": 1796762573,
+   "last_seen": 1796762633,
    "other": {
     "code": "KOSU",
     "name": "The Ohio State University Airport - Don Scott Field",
@@ -64,7 +64,7 @@
    "id": "KARB-a262d9-1796762333",
    "kind": "arrival",
    "time": 1796762333,
-   "last_seen": 1796762573,
+   "last_seen": 1796762633,
    "other": {
     "code": "KBTL",
     "name": "Battle Creek Executive Airport at Kellogg Field",
@@ -394,7 +394,7 @@
    "id": "KYIP-a77446-1796760237",
    "kind": "departure",
    "time": 1796760237,
-   "last_seen": 1796762573,
+   "last_seen": 1796762633,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -1825,7 +1825,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796762573,
+   "last_seen": 1796762633,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

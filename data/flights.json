@@ -1,5 +1,5 @@
 {
- "updated": 1796691623,
+ "updated": 1796691923,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,29 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a95320",
+   "reg": "N70KK",
+   "callsign": "N70KK",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a95320-1796691683",
+   "kind": "arrival",
+   "time": 1796691683,
+   "last_seen": 1796691863,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "LMB Aire LLC",
+    "why": "FAA owner record: registered to a company"
+   },
+   "local": true
+  },
+  {
    "airport": "KARB",
    "hex": "a6abf0",
    "reg": "N529SC",
@@ -32,7 +55,7 @@
    "id": "KARB-a6abf0-1796691623",
    "kind": "arrival",
    "time": 1796691623,
-   "last_seen": 1796691623,
+   "last_seen": 1796691923,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -60,7 +83,16 @@
     "label": "Medical",
     "op": "Michigan Medicine Survival Flight",
     "why": "FAA owner record: Michigan Medicine Survival Flight"
-   }
+   },
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796691743
   },
   {
    "airport": "KYIP",

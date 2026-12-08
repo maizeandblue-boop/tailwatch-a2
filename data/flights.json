@@ -1,5 +1,5 @@
 {
- "updated": 1796725929,
+ "updated": 1796726229,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -546,7 +546,16 @@
    "exit": {
     "lat": 31.868,
     "lon": -106.087
-   }
+   },
+   "other": {
+    "code": "KIAG",
+    "name": "Niagara Falls International Airport",
+    "city": "Niagara Falls",
+    "region": "NY",
+    "lat": 43.1073,
+    "lon": -78.9462
+   },
+   "other_time": 1796726169
   },
   {
    "airport": "KYIP",

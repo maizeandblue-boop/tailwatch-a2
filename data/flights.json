@@ -1,5 +1,5 @@
 {
- "updated": 1796740425,
+ "updated": 1796740725,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a91be1-1796740365",
    "kind": "arrival",
    "time": 1796740365,
-   "last_seen": 1796740425,
+   "last_seen": 1796740725,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -64,7 +64,7 @@
    "id": "KARB-a6cce2-1796739945",
    "kind": "ground",
    "time": 1796739945,
-   "last_seen": 1796740245,
+   "last_seen": 1796740725,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -92,7 +92,16 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS17 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796740545
   },
   {
    "airport": "KYIP",

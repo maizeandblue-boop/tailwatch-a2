@@ -1,5 +1,5 @@
 {
- "updated": 1796756678,
+ "updated": 1796756943,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a567a2-1796756678",
    "kind": "ground",
    "time": 1796756678,
-   "last_seen": 1796756678,
+   "last_seen": 1796756943,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -53,7 +53,7 @@
    "id": "KYIP-a1f1b0-1796756429",
    "kind": "departure",
    "time": 1796756429,
-   "last_seen": 1796756678,
+   "last_seen": 1796756943,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -75,7 +75,7 @@
    "id": "KARB-a91be1-1796756369",
    "kind": "ground",
    "time": 1796756369,
-   "last_seen": 1796756678,
+   "last_seen": 1796756943,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -107,7 +107,7 @@
    "id": "KARB-ab920d-1796756369",
    "kind": "arrival",
    "time": 1796756369,
-   "last_seen": 1796756678,
+   "last_seen": 1796756763,
    "local": true
   },
   {
@@ -124,7 +124,7 @@
    "id": "KARB-a19dd0-1796755589",
    "kind": "departure",
    "time": 1796756189,
-   "last_seen": 1796756678,
+   "last_seen": 1796756943,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

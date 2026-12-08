@@ -1,5 +1,5 @@
 {
- "updated": 1796740125,
+ "updated": 1796740425,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,38 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a91be1",
+   "reg": "N6860H",
+   "callsign": "N6860H",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a91be1-1796740365",
+   "kind": "arrival",
+   "time": 1796740365,
+   "last_seen": 1796740425,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796739705,
+   "other_src": "tracked",
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a6cce2",
    "reg": "N53703",
    "callsign": "N53703",
@@ -32,7 +64,7 @@
    "id": "KARB-a6cce2-1796739945",
    "kind": "ground",
    "time": 1796739945,
-   "last_seen": 1796740125,
+   "last_seen": 1796740245,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

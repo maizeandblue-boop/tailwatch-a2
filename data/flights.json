@@ -1,5 +1,5 @@
 {
- "updated": 1796690169,
+ "updated": 1796690469,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -82,7 +82,17 @@
     "label": "Company-owned",
     "op": "LMB Aire LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KTEW",
+    "name": "Mason Jewett Field",
+    "city": "Mason",
+    "region": "MI",
+    "lat": 42.5658,
+    "lon": -84.4232
+   },
+   "other_time": 1796689389,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796773792,
+ "updated": 1796774092,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,27 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "~bda5b83701",
+   "reg": "",
+   "callsign": "",
+   "type": "F2TH",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~bda5b83701-1796773852",
+   "kind": "arrival",
+   "time": 1796773852,
+   "last_seen": 1796774092,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a1b324",
    "reg": "N20873",
    "callsign": "N20873",
@@ -32,7 +53,7 @@
    "id": "KYIP-a1b324-1796773792",
    "kind": "arrival",
    "time": 1796773792,
-   "last_seen": 1796773792,
+   "last_seen": 1796774092,
    "other": {
     "code": "KFNT",
     "name": "Bishop International Airport",
@@ -86,7 +107,7 @@
    "id": "KYIP-a6cce2-1796773612",
    "kind": "arrival",
    "time": 1796773612,
-   "last_seen": 1796773792,
+   "last_seen": 1796774092,
    "local": true,
    "cat": {
     "k": "school",
@@ -834,7 +855,7 @@
    "id": "KYIP-a95320-1796764810",
    "kind": "departure",
    "time": 1796764810,
-   "last_seen": 1796773792,
+   "last_seen": 1796774092,
    "cat": {
     "k": "company",
     "label": "Company-owned",

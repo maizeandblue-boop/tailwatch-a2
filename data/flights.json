@@ -1,5 +1,5 @@
 {
- "updated": 1796774092,
+ "updated": 1796774392,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a4994f",
+   "reg": "N396CK",
+   "callsign": "KFS22",
+   "type": "FA20",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4994f-1796773672",
+   "kind": "departure",
+   "time": 1796774272,
+   "last_seen": 1796774272,
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS22 belongs to Kalitta Charters"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~bda5b83701",
@@ -53,7 +75,7 @@
    "id": "KYIP-a1b324-1796773792",
    "kind": "arrival",
    "time": 1796773792,
-   "last_seen": 1796774092,
+   "last_seen": 1796774152,
    "other": {
     "code": "KFNT",
     "name": "Bishop International Airport",
@@ -69,28 +91,6 @@
     "label": "Flight school / club",
     "op": "Mang Aero Club",
     "why": "FAA owner record: flight school or flying club"
-   }
-  },
-  {
-   "airport": "KYIP",
-   "hex": "a4994f",
-   "reg": "N396CK",
-   "callsign": "",
-   "type": "FA20",
-   "desc": "",
-   "owner": "",
-   "jet": true,
-   "hidden": false,
-   "pia": false,
-   "id": "KYIP-a4994f-1796773672",
-   "kind": "ground",
-   "time": 1796773672,
-   "last_seen": 1796773672,
-   "cat": {
-    "k": "mixed",
-    "label": "Charter (cargo or passengers)",
-    "op": "Kalitta Charters",
-    "why": "FAA owner record: Kalitta Charters"
    }
   },
   {
@@ -855,7 +855,7 @@
    "id": "KYIP-a95320-1796764810",
    "kind": "departure",
    "time": 1796764810,
-   "last_seen": 1796774092,
+   "last_seen": 1796774392,
    "cat": {
     "k": "company",
     "label": "Company-owned",

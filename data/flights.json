@@ -1,5 +1,5 @@
 {
- "updated": 1796770796,
+ "updated": 1796771096,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a0fee1-1796770796",
    "kind": "arrival",
    "time": 1796770796,
-   "last_seen": 1796770796
+   "last_seen": 1796770976
   },
   {
    "airport": "KYIP",
@@ -48,7 +48,7 @@
    "id": "KYIP-a1b324-1796770676",
    "kind": "departure",
    "time": 1796770676,
-   "last_seen": 1796770736,
+   "last_seen": 1796770856,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -614,7 +614,8 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

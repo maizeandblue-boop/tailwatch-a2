@@ -1,5 +1,5 @@
 {
- "updated": 1796751024,
+ "updated": 1796751324,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,104 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "~2b54e7",
+   "reg": "",
+   "callsign": "",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-~2b54e7-1796751324",
+   "kind": "departure",
+   "time": 1796751324,
+   "last_seen": 1796751324
+  },
+  {
+   "airport": "KARB",
+   "hex": "a75757",
+   "reg": "N572RJ",
+   "callsign": "N572RJ",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a75757-1796751264",
+   "kind": "ground",
+   "time": 1796751264,
+   "last_seen": 1796751324,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "aa3446",
+   "reg": "N757CK",
+   "callsign": "0001",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-aa3446-1796751264",
+   "kind": "ground",
+   "time": 1796751264,
+   "last_seen": 1796751324,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Kalitta Charters II",
+    "why": "FAA owner record: Kalitta Charters II"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a7c6d4",
+   "reg": "N60VU",
+   "callsign": "N60VU",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a7c6d4-1796751204",
+   "kind": "departure",
+   "time": 1796751204,
+   "last_seen": 1796751324,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "ab920d",
+   "reg": "N8447L",
+   "callsign": "N726DF",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab920d-1796751084",
+   "kind": "ground",
+   "time": 1796751084,
+   "last_seen": 1796751324
+  },
+  {
+   "airport": "KYIP",
    "hex": "~bda5b83701",
    "reg": "",
    "callsign": "",
@@ -32,7 +130,7 @@
    "id": "KYIP-~bda5b83701-1796750964",
    "kind": "arrival",
    "time": 1796750964,
-   "last_seen": 1796751024,
+   "last_seen": 1796751144,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -545,7 +643,7 @@
    "id": "KARB-a5a038-1796746835",
    "kind": "arrival",
    "time": 1796746835,
-   "last_seen": 1796750844,
+   "last_seen": 1796751264,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -727,7 +825,16 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KPDK",
+    "name": "DeKalb Peachtree Airport",
+    "city": "Atlanta",
+    "region": "GA",
+    "lat": 33.8763,
+    "lon": -84.3021
+   },
+   "other_time": 1796751144
   },
   {
    "airport": "KYIP",

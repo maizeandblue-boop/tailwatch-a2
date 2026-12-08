@@ -1,5 +1,5 @@
 {
- "updated": 1796704648,
+ "updated": 1796704948,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a4994f",
+   "reg": "N396CK",
+   "callsign": "KFS57",
+   "type": "FA20",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4994f-1796704288",
+   "kind": "departure",
+   "time": 1796704708,
+   "last_seen": 1796704708,
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS57 belongs to Kalitta Charters"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "aaffd1",
    "reg": "N808CK",
    "callsign": "KFS91",
@@ -38,28 +60,6 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS91 belongs to Kalitta Charters"
-   }
-  },
-  {
-   "airport": "KYIP",
-   "hex": "a4994f",
-   "reg": "N396CK",
-   "callsign": "KFS57",
-   "type": "FA20",
-   "desc": "",
-   "owner": "",
-   "jet": true,
-   "hidden": false,
-   "pia": false,
-   "id": "KYIP-a4994f-1796704288",
-   "kind": "ground",
-   "time": 1796704288,
-   "last_seen": 1796704468,
-   "cat": {
-    "k": "mixed",
-    "label": "Charter (cargo or passengers)",
-    "op": "Kalitta Charters",
-    "why": "Call sign KFS57 belongs to Kalitta Charters"
    }
   },
   {

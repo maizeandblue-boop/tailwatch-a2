@@ -1,5 +1,5 @@
 {
- "updated": 1796733052,
+ "updated": 1796733352,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -97,13 +97,14 @@
    "id": "KYIP-a6803b-1796731357",
    "kind": "departure",
    "time": 1796731357,
-   "last_seen": 1796731477,
+   "last_seen": 1796733352,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Capital Affairs West LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

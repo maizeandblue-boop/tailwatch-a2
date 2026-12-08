@@ -1,5 +1,5 @@
 {
- "updated": 1796748785,
+ "updated": 1796749015,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,42 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "~3f6c7ebcc4",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~3f6c7ebcc4-1796748918",
+   "kind": "arrival",
+   "time": 1796748918,
+   "last_seen": 1796749015,
+   "other": {
+    "code": "KGWB",
+    "name": "De Kalb County Airport",
+    "city": "Auburn",
+    "region": "IN",
+    "lat": 41.3072,
+    "lon": -85.0644
+   },
+   "other_time": 1796746535,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   },
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/50"
+  },
+  {
    "airport": "KARB",
    "hex": "a397ab",
    "reg": "N330VA",
@@ -32,7 +68,7 @@
    "id": "KARB-a397ab-1796748545",
    "kind": "arrival",
    "time": 1796748545,
-   "last_seen": 1796748785,
+   "last_seen": 1796749015,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -131,7 +167,7 @@
    "id": "KARB-aae39d-1796747749",
    "kind": "departure",
    "time": 1796747749,
-   "last_seen": 1796747989,
+   "last_seen": 1796749015,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -620,7 +656,7 @@
    "id": "KARB-a6cce2-1796744646",
    "kind": "arrival",
    "time": 1796744646,
-   "last_seen": 1796748785,
+   "last_seen": 1796749015,
    "local": true,
    "cat": {
     "k": "school",

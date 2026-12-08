@@ -1,5 +1,5 @@
 {
- "updated": 1796755649,
+ "updated": 1796755949,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,102 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a95320",
+   "reg": "N70KK",
+   "callsign": "N70KK",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a95320-1796755829",
+   "kind": "departure",
+   "time": 1796755829,
+   "last_seen": 1796755949,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "LMB Aire LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~c2a4ab1f96",
+   "reg": "",
+   "callsign": "",
+   "type": "C182",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~c2a4ab1f96-1796755769",
+   "kind": "departure",
+   "time": 1796755769,
+   "last_seen": 1796755889,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ae200e",
+   "reg": "12-72255",
+   "callsign": "72255",
+   "type": "EC45",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ae200e-1796755769",
+   "kind": "arrival",
+   "time": 1796755769,
+   "last_seen": 1796755949,
+   "other": {
+    "code": "KTEW",
+    "name": "Mason Jewett Field",
+    "city": "Mason",
+    "region": "MI",
+    "lat": 42.5658,
+    "lon": -84.4232
+   },
+   "other_time": 1796744728,
+   "other_src": "tracked",
+   "cat": {
+    "k": "military",
+    "label": "Military",
+    "why": "Transponder code is in the US military block"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "aa352b",
+   "reg": "N757MP",
+   "callsign": "N757MP",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa352b-1796754956",
+   "kind": "departure",
+   "time": 1796755709,
+   "last_seen": 1796755889,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Avcorp Holdings Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a19dd0",
    "reg": "N203GT",
@@ -32,7 +128,7 @@
    "id": "KARB-a19dd0-1796755589",
    "kind": "ground",
    "time": 1796755589,
-   "last_seen": 1796755649,
+   "last_seen": 1796755829,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -54,7 +150,7 @@
    "id": "KYIP-a744f0-1796755589",
    "kind": "departure",
    "time": 1796755589,
-   "last_seen": 1796755649,
+   "last_seen": 1796755769,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -76,7 +172,7 @@
    "id": "KARB-a75757-1796755221",
    "kind": "arrival",
    "time": 1796755221,
-   "last_seen": 1796755649,
+   "last_seen": 1796755709,
    "other": {
     "code": "KDTW",
     "name": "Detroit Metropolitan Wayne County Airport",
@@ -168,28 +264,6 @@
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to an individual"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "aa352b",
-   "reg": "N757MP",
-   "callsign": "N757MP",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-aa352b-1796754956",
-   "kind": "ground",
-   "time": 1796754956,
-   "last_seen": 1796755349,
-   "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "Avcorp Holdings Inc",
-    "why": "FAA owner record: registered to a company"
    }
   },
   {

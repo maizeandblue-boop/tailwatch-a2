@@ -1,5 +1,5 @@
 {
- "updated": 1796710569,
+ "updated": 1796710869,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -299,6 +299,11 @@
     "label": "Cargo",
     "op": "USA Jet Airlines",
     "why": "Call sign JUS727 belongs to USA Jet Airlines"
+   },
+   "to_dir": "southwest",
+   "exit": {
+    "lat": 31.868,
+    "lon": -106.087
    }
   },
   {

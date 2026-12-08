@@ -1,5 +1,5 @@
 {
- "updated": 1796716783,
+ "updated": 1796717083,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -211,7 +211,16 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS57 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796716963
   },
   {
    "airport": "KYIP",

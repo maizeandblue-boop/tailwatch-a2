@@ -1,5 +1,5 @@
 {
- "updated": 1796729241,
+ "updated": 1796729541,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a6e327",
+   "reg": "N543AX",
+   "callsign": "AIP1216",
+   "type": "B190",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6e327-1796729541",
+   "kind": "arrival",
+   "time": 1796729541,
+   "last_seen": 1796729541,
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796679963,
+   "other_src": "tracked",
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Alpine Air Express",
+    "why": "Call sign AIP1216 belongs to Alpine Air Express"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~c8a435ff15",

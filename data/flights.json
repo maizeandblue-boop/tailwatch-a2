@@ -1,5 +1,5 @@
 {
- "updated": 1796742906,
+ "updated": 1796743206,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "aa352b",
+   "reg": "N757MP",
+   "callsign": "N757MP",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa352b-1796742246",
+   "kind": "departure",
+   "time": 1796743086,
+   "last_seen": 1796743146,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Avcorp Holdings Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a397ab",
    "reg": "N330VA",
    "callsign": "N330VA",
@@ -32,7 +54,7 @@
    "id": "KARB-a397ab-1796741886",
    "kind": "departure",
    "time": 1796742906,
-   "last_seen": 1796742906,
+   "last_seen": 1796743026,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -54,7 +76,7 @@
    "id": "KYIP-c050c6-1796742846",
    "kind": "arrival",
    "time": 1796742846,
-   "last_seen": 1796742906,
+   "last_seen": 1796743026,
    "other": {
     "code": "KVLL",
     "name": "Oakland Troy Airport",
@@ -86,7 +108,7 @@
    "id": "KARB-a5a038-1796742786",
    "kind": "ground",
    "time": 1796742786,
-   "last_seen": 1796742906,
+   "last_seen": 1796743086,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -113,28 +135,6 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "aa352b",
-   "reg": "N757MP",
-   "callsign": "N757MP",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-aa352b-1796742246",
-   "kind": "ground",
-   "time": 1796742246,
-   "last_seen": 1796742486,
-   "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "Avcorp Holdings Inc",
-    "why": "FAA owner record: registered to a company"
    }
   },
   {

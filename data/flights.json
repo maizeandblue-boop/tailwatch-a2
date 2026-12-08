@@ -1,5 +1,5 @@
 {
- "updated": 1796755949,
+ "updated": 1796756249,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,81 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a19dd0",
+   "reg": "N203GT",
+   "callsign": "N203GT",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a19dd0-1796755589",
+   "kind": "departure",
+   "time": 1796756189,
+   "last_seen": 1796756249,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a055ab",
+   "reg": "N120WE",
+   "callsign": "N120WE",
+   "type": "C82T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a055ab-1796756069",
+   "kind": "ground",
+   "time": 1796756069,
+   "last_seen": 1796756069,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Harbor Air Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~49ecbf084a",
+   "reg": "",
+   "callsign": "",
+   "type": "C82S",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~49ecbf084a-1796756009",
+   "kind": "arrival",
+   "time": 1796756009,
+   "last_seen": 1796756129,
+   "other": {
+    "code": "KPHN",
+    "name": "St Clair County International Airport",
+    "city": "Port Huron",
+    "region": "MI",
+    "lat": 42.911,
+    "lon": -82.5289
+   },
+   "other_time": 1796753856,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "a95320",
    "reg": "N70KK",
@@ -32,7 +107,7 @@
    "id": "KYIP-a95320-1796755829",
    "kind": "departure",
    "time": 1796755829,
-   "last_seen": 1796755949,
+   "last_seen": 1796756069,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -112,28 +187,6 @@
     "label": "Company-owned",
     "op": "Avcorp Holdings Inc",
     "why": "FAA owner record: registered to a company"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a19dd0",
-   "reg": "N203GT",
-   "callsign": "N203GT",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a19dd0-1796755589",
-   "kind": "ground",
-   "time": 1796755589,
-   "last_seen": 1796755829,
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers Inc",
-    "why": "FAA owner record: flight school or flying club"
    }
   },
   {
@@ -557,7 +610,17 @@
     "label": "Company-owned",
     "op": "Capital Affairs West LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KRMY",
+    "name": "Brooks Field",
+    "city": "Marshall",
+    "region": "MI",
+    "lat": 42.2512,
+    "lon": -84.9555
+   },
+   "other_time": 1796755101,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

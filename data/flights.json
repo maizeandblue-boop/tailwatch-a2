@@ -1,5 +1,5 @@
 {
- "updated": 1796763190,
+ "updated": 1796763430,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a0e247",
+   "reg": "N156UM",
+   "callsign": "N156UM",
+   "type": "EC55",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0e247-1796763310",
+   "kind": "departure",
+   "time": 1796763310,
+   "last_seen": 1796763430,
+   "cat": {
+    "k": "medical",
+    "label": "Medical",
+    "op": "Michigan Medicine Survival Flight",
+    "why": "FAA owner record: Michigan Medicine Survival Flight"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a567a2",
@@ -75,7 +97,7 @@
    "id": "KARB-a1f528-1796762770",
    "kind": "arrival",
    "time": 1796762770,
-   "last_seen": 1796763190,
+   "last_seen": 1796763250,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -1938,7 +1960,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796763190,
+   "last_seen": 1796763430,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

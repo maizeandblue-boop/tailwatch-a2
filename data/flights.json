@@ -1,5 +1,5 @@
 {
- "updated": 1796765590,
+ "updated": 1796765857,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,50 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a44192",
+   "reg": "N3732D",
+   "callsign": "N3732D",
+   "type": "C182",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a44192-1796765797",
+   "kind": "arrival",
+   "time": 1796765797,
+   "last_seen": 1796765857,
+   "local": true,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a781a0",
+   "reg": "N583FX",
+   "callsign": "LXJ583",
+   "type": "CL35",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a781a0-1796765737",
+   "kind": "departure",
+   "time": 1796765737,
+   "last_seen": 1796765797,
+   "cat": {
+    "k": "fractional",
+    "label": "Charter / fractional",
+    "op": "Flexjet",
+    "why": "Call sign LXJ583 belongs to Flexjet"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a1a4f2",
    "reg": "N205DS",
    "callsign": "N205DS",
@@ -32,7 +76,7 @@
    "id": "KARB-a1a4f2-1796765530",
    "kind": "ground",
    "time": 1796765530,
-   "last_seen": 1796765590,
+   "last_seen": 1796765797,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -54,7 +98,7 @@
    "id": "KARB-ad6d6e-1796765350",
    "kind": "ground",
    "time": 1796765350,
-   "last_seen": 1796765590,
+   "last_seen": 1796765797,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -98,7 +142,7 @@
    "id": "KARB-a3a2c2-1796765110",
    "kind": "arrival",
    "time": 1796765110,
-   "last_seen": 1796765590,
+   "last_seen": 1796765857,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -120,7 +164,7 @@
    "id": "KYIP-a95320-1796764810",
    "kind": "departure",
    "time": 1796764810,
-   "last_seen": 1796765590,
+   "last_seen": 1796765857,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -2212,7 +2256,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796765590,
+   "last_seen": 1796765857,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

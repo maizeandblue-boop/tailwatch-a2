@@ -1,5 +1,5 @@
 {
- "updated": 1796751864,
+ "updated": 1796752125,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,50 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a6803b",
+   "reg": "N518MA",
+   "callsign": "N518MA",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6803b-1796752125",
+   "kind": "departure",
+   "time": 1796752125,
+   "last_seen": 1796752125,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a6abf0",
+   "reg": "N529SC",
+   "callsign": "N529SC",
+   "type": "CRUZ",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6abf0-1796751924",
+   "kind": "departure",
+   "time": 1796751924,
+   "last_seen": 1796752062,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Flynimbus Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a75757",
    "reg": "N572RJ",
@@ -32,7 +76,7 @@
    "id": "KARB-a75757-1796751264",
    "kind": "departure",
    "time": 1796751804,
-   "last_seen": 1796751864,
+   "last_seen": 1796752125,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -54,7 +98,7 @@
    "id": "KYIP-a06094-1796751804",
    "kind": "departure",
    "time": 1796751804,
-   "last_seen": 1796751864,
+   "last_seen": 1796751991,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -114,7 +158,7 @@
    "id": "KARB-a2564c-1796751504",
    "kind": "arrival",
    "time": 1796751504,
-   "last_seen": 1796751744,
+   "last_seen": 1796752125,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -146,7 +190,7 @@
    "id": "KARB-a7c6d4-1796751504",
    "kind": "arrival",
    "time": 1796751504,
-   "last_seen": 1796751864,
+   "last_seen": 1796752125,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -229,7 +273,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796751864,
+   "last_seen": 1796752125,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -257,7 +301,8 @@
     "label": "Company-owned",
     "op": "Capital Affairs West LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -399,7 +444,17 @@
     "label": "Company-owned",
     "op": "Enbridge Energy Co Inc",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KYIP",
+    "name": "Willow Run Airport",
+    "city": "Detroit",
+    "region": "MI",
+    "lat": 42.2379,
+    "lon": -83.5304
+   },
+   "other_time": 1796750678,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

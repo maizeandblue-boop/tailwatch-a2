@@ -1,5 +1,5 @@
 {
- "updated": 1796701994,
+ "updated": 1796702294,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a4f668-1796701874",
    "kind": "arrival",
    "time": 1796701874,
-   "last_seen": 1796701994,
+   "last_seen": 1796702114,
    "other": {
     "code": "KGRR",
     "name": "Gerald R. Ford International Airport",
@@ -64,7 +64,7 @@
    "id": "KARB-a0ecc3-1796699818",
    "kind": "arrival",
    "time": 1796699818,
-   "last_seen": 1796699938,
+   "last_seen": 1796702234,
    "other": {
     "code": "KHYX",
     "name": "Saginaw County H.W. Browne Airport",

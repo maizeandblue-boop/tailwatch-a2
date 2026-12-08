@@ -1,5 +1,5 @@
 {
- "updated": 1796758023,
+ "updated": 1796758323,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,49 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a3a2c2",
+   "reg": "N333UM",
+   "callsign": "N333UM",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3a2c2-1796757903",
+   "kind": "departure",
+   "time": 1796758323,
+   "last_seen": 1796758323,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~d3be4c4ea0",
+   "reg": "",
+   "callsign": "",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~d3be4c4ea0-1796758263",
+   "kind": "departure",
+   "time": 1796758263,
+   "last_seen": 1796758263,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "ab6909",
    "reg": "N834US",
@@ -32,7 +75,7 @@
    "id": "KYIP-ab6909-1796757963",
    "kind": "arrival",
    "time": 1796757963,
-   "last_seen": 1796758023,
+   "last_seen": 1796758203,
    "other": {
     "code": "KCLE",
     "name": "Cleveland Hopkins International Airport",
@@ -84,28 +127,6 @@
   },
   {
    "airport": "KARB",
-   "hex": "a3a2c2",
-   "reg": "N333UM",
-   "callsign": "N333UM",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a3a2c2-1796757903",
-   "kind": "ground",
-   "time": 1796757903,
-   "last_seen": 1796758023,
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers Inc",
-    "why": "FAA owner record: flight school or flying club"
-   }
-  },
-  {
-   "airport": "KARB",
    "hex": "a91be1",
    "reg": "N6860H",
    "callsign": "N6860H",
@@ -150,7 +171,7 @@
    "id": "KARB-a2f40c-1796757723",
    "kind": "arrival",
    "time": 1796757723,
-   "last_seen": 1796758023,
+   "last_seen": 1796758143,
    "other": {
     "code": "KAZO",
     "name": "Kalamazoo/Battle Creek International Airport",
@@ -248,7 +269,7 @@
    "id": "KARB-a567a2-1796756678",
    "kind": "ground",
    "time": 1796756678,
-   "last_seen": 1796758023,
+   "last_seen": 1796758323,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -269,13 +290,14 @@
    "id": "KYIP-a1f1b0-1796756429",
    "kind": "departure",
    "time": 1796756429,
-   "last_seen": 1796758023,
+   "last_seen": 1796758323,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Vector Flight Leasing LLC",
     "why": "Owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",
@@ -457,13 +479,14 @@
    "id": "KARB-aa352b-1796754956",
    "kind": "departure",
    "time": 1796755709,
-   "last_seen": 1796755889,
+   "last_seen": 1796758323,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Avcorp Holdings Inc",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -1173,7 +1196,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796758023,
+   "last_seen": 1796758323,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

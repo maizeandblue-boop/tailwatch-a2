@@ -1,5 +1,5 @@
 {
- "updated": 1796687811,
+ "updated": 1796688111,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a95320",
+   "reg": "N70KK",
+   "callsign": "N70KK",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a95320-1796687871",
+   "kind": "departure",
+   "time": 1796687871,
+   "last_seen": 1796688051,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "LMB Aire LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a6803b",
@@ -54,7 +76,7 @@
    "id": "KARB-a3a2c2-1796687511",
    "kind": "departure",
    "time": 1796687511,
-   "last_seen": 1796687811,
+   "last_seen": 1796687991,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

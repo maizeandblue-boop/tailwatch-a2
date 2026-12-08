@@ -1,5 +1,5 @@
 {
- "updated": 1796772412,
+ "updated": 1796772652,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,50 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a3ac55",
+   "reg": "N336CK",
+   "callsign": "KII336",
+   "type": "B733",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a3ac55-1796772592",
+   "kind": "ground",
+   "time": 1796772592,
+   "last_seen": 1796772652,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Kalitta Charters II",
+    "why": "Call sign KII336 belongs to Kalitta Charters II"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a6cce2",
+   "reg": "N53703",
+   "callsign": "N53703",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6cce2-1796771752",
+   "kind": "departure",
+   "time": 1796772472,
+   "last_seen": 1796772652,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a4f783",
    "reg": "N419W",
@@ -37,28 +81,6 @@
     "k": "school",
     "label": "Flight school / club",
     "op": "Ann Arbor Flyers Inc",
-    "why": "FAA owner record: flight school or flying club"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a6cce2",
-   "reg": "N53703",
-   "callsign": "N53703",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a6cce2-1796771752",
-   "kind": "ground",
-   "time": 1796771752,
-   "last_seen": 1796772412,
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
    }
   },
@@ -716,7 +738,7 @@
    "id": "KYIP-a95320-1796764810",
    "kind": "departure",
    "time": 1796764810,
-   "last_seen": 1796772412,
+   "last_seen": 1796772652,
    "cat": {
     "k": "company",
     "label": "Company-owned",

@@ -1,5 +1,5 @@
 {
- "updated": 1796769416,
+ "updated": 1796769656,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,29 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "ad6d6e",
+   "reg": "N9640V",
+   "callsign": "N9640V",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ad6d6e-1796769596",
+   "kind": "arrival",
+   "time": 1796769596,
+   "last_seen": 1796769656,
+   "local": true,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "N9640V LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a3a2c2",
    "reg": "N333UM",
    "callsign": "N333UM",
@@ -32,7 +55,7 @@
    "id": "KARB-a3a2c2-1796768696",
    "kind": "departure",
    "time": 1796769356,
-   "last_seen": 1796769416,
+   "last_seen": 1796769476,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -54,7 +77,7 @@
    "id": "KYIP-a744f0-1796769296",
    "kind": "arrival",
    "time": 1796769296,
-   "last_seen": 1796769416,
+   "last_seen": 1796769656,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -319,6 +342,11 @@
     "label": "Charter / fractional",
     "op": "Flexjet",
     "why": "Call sign LXJ357 belongs to Flexjet"
+   },
+   "to_dir": "west",
+   "exit": {
+    "lat": 41.646,
+    "lon": -85.73
    }
   },
   {
@@ -411,7 +439,7 @@
    "id": "KYIP-a7c6d4-1796766037",
    "kind": "departure",
    "time": 1796766037,
-   "last_seen": 1796769416,
+   "last_seen": 1796769656,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -522,7 +550,7 @@
    "id": "KYIP-a95320-1796764810",
    "kind": "departure",
    "time": 1796764810,
-   "last_seen": 1796769416,
+   "last_seen": 1796769656,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -2636,7 +2664,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796769416,
+   "last_seen": 1796769656,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

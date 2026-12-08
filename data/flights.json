@@ -1,5 +1,5 @@
 {
- "updated": 1796753481,
+ "updated": 1796753721,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,10 +16,39 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "track a744f0: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ab8264",
+   "reg": "N8401R",
+   "callsign": "N8401R",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab8264-1796753661",
+   "kind": "arrival",
+   "time": 1796753661,
+   "last_seen": 1796753721,
+   "other": {
+    "code": "KMTC",
+    "name": "Selfridge Air National Guard Base Airport",
+    "city": "Mount Clemens",
+    "region": "MI",
+    "lat": 42.6135,
+    "lon": -82.8369
+   },
+   "other_time": 1796752125,
+   "other_src": "tracked",
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to individuals"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "aad769",
@@ -242,7 +271,7 @@
    "id": "KYIP-a06094-1796751804",
    "kind": "departure",
    "time": 1796751804,
-   "last_seen": 1796753481,
+   "last_seen": 1796753601,
    "cat": {
     "k": "company",
     "label": "Company-owned",

@@ -1,5 +1,5 @@
 {
- "updated": 1796747199,
+ "updated": 1796747592,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,27 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "~06fed71526",
+   "reg": "",
+   "callsign": "",
+   "type": "BE30",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~06fed71526-1796747412",
+   "kind": "departure",
+   "time": 1796747412,
+   "last_seen": 1796747532,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "~2607a52d48",
    "reg": "",
    "callsign": "",
@@ -32,7 +53,7 @@
    "id": "KYIP-~2607a52d48-1796747199",
    "kind": "arrival",
    "time": 1796747199,
-   "last_seen": 1796747199,
+   "last_seen": 1796747472,
    "other": {
     "code": "KJYM",
     "name": "Hillsdale Municipal Airport",
@@ -85,7 +106,7 @@
    "id": "KARB-a1f528-1796746895",
    "kind": "arrival",
    "time": 1796746895,
-   "last_seen": 1796747199,
+   "last_seen": 1796747592,
    "other": {
     "code": "KJYM",
     "name": "Hillsdale Municipal Airport",
@@ -117,7 +138,7 @@
    "id": "KARB-a5a038-1796746835",
    "kind": "arrival",
    "time": 1796746835,
-   "last_seen": 1796747199,
+   "last_seen": 1796747592,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -344,7 +365,7 @@
    "id": "KARB-a1f36d-1796745811",
    "kind": "arrival",
    "time": 1796745811,
-   "last_seen": 1796747199,
+   "last_seen": 1796747592,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -387,13 +408,14 @@
    "id": "KYIP-ab30d9-1796745391",
    "kind": "departure",
    "time": 1796745391,
-   "last_seen": 1796745571,
+   "last_seen": 1796747592,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Shortt Aircraft Leasing LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -409,7 +431,7 @@
    "id": "KYIP-a744f0-1796745148",
    "kind": "arrival",
    "time": 1796745148,
-   "last_seen": 1796747199,
+   "last_seen": 1796747592,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -475,7 +497,7 @@
    "id": "KARB-a6cce2-1796744646",
    "kind": "arrival",
    "time": 1796744646,
-   "last_seen": 1796745208,
+   "last_seen": 1796747592,
    "local": true,
    "cat": {
     "k": "school",
@@ -498,7 +520,7 @@
    "id": "KARB-ad6d6e-1796743686",
    "kind": "departure",
    "time": 1796744586,
-   "last_seen": 1796747199,
+   "last_seen": 1796747352,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -549,7 +571,8 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

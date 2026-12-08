@@ -1,5 +1,5 @@
 {
- "updated": 1796693423,
+ "updated": 1796693723,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -135,7 +135,16 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM356 belongs to Aeronaves TSM"
-   }
+   },
+   "other": {
+    "code": "KMQY",
+    "name": "Smyrna Airport",
+    "city": "Smyrna",
+    "region": "TN",
+    "lat": 36.009,
+    "lon": -86.5201
+   },
+   "other_time": 1796693723
   },
   {
    "airport": "KYIP",

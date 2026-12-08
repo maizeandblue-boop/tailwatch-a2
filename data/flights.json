@@ -1,5 +1,5 @@
 {
- "updated": 1796760237,
+ "updated": 1796760477,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,9 +20,31 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a0d967",
+   "reg": "N154DS",
+   "callsign": "N154DS",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a0d967-1796760357",
+   "kind": "departure",
+   "time": 1796760357,
+   "last_seen": 1796760477,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "In Flight Aircraft LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a77446",
    "reg": "N58HH",
-   "callsign": "",
+   "callsign": "N58HH",
    "type": "DV20",
    "desc": "",
    "owner": "",
@@ -32,7 +54,7 @@
    "id": "KYIP-a77446-1796760237",
    "kind": "departure",
    "time": 1796760237,
-   "last_seen": 1796760237,
+   "last_seen": 1796760357,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -54,7 +76,7 @@
    "id": "KYIP-a372d4-1796760177",
    "kind": "arrival",
    "time": 1796760177,
-   "last_seen": 1796760237,
+   "last_seen": 1796760357,
    "other": {
     "code": "KJYM",
     "name": "Hillsdale Municipal Airport",
@@ -107,7 +129,7 @@
    "id": "KYIP-a431db-1796759403",
    "kind": "departure",
    "time": 1796759403,
-   "last_seen": 1796760237,
+   "last_seen": 1796760357,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -1432,7 +1454,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796760237,
+   "last_seen": 1796760477,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

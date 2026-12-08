@@ -1,5 +1,5 @@
 {
- "updated": 1796747012,
+ "updated": 1796747199,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,59 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "~2607a52d48",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~2607a52d48-1796747199",
+   "kind": "arrival",
+   "time": 1796747199,
+   "last_seen": 1796747199,
+   "other": {
+    "code": "KJYM",
+    "name": "Hillsdale Municipal Airport",
+    "city": "Hillsdale",
+    "region": "MI",
+    "lat": 41.9213,
+    "lon": -84.5858
+   },
+   "other_time": 1796745451,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "aa26e7",
+   "reg": "N753TR",
+   "callsign": "PKW1032",
+   "type": "SW4",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-aa26e7-1796747089",
+   "kind": "departure",
+   "time": 1796747089,
+   "last_seen": 1796747089,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Career Aviation Co Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a1f528",
    "reg": "",
@@ -32,7 +85,7 @@
    "id": "KARB-a1f528-1796746895",
    "kind": "arrival",
    "time": 1796746895,
-   "last_seen": 1796747012,
+   "last_seen": 1796747199,
    "other": {
     "code": "KJYM",
     "name": "Hillsdale Municipal Airport",
@@ -64,7 +117,7 @@
    "id": "KARB-a5a038-1796746835",
    "kind": "arrival",
    "time": 1796746835,
-   "last_seen": 1796747012,
+   "last_seen": 1796747199,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -119,7 +172,7 @@
    "id": "KYIP-a431db-1796746775",
    "kind": "arrival",
    "time": 1796746775,
-   "last_seen": 1796747012,
+   "last_seen": 1796747089,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -291,7 +344,7 @@
    "id": "KARB-a1f36d-1796745811",
    "kind": "arrival",
    "time": 1796745811,
-   "last_seen": 1796747012,
+   "last_seen": 1796747199,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -356,7 +409,7 @@
    "id": "KYIP-a744f0-1796745148",
    "kind": "arrival",
    "time": 1796745148,
-   "last_seen": 1796747012,
+   "last_seen": 1796747199,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -445,7 +498,7 @@
    "id": "KARB-ad6d6e-1796743686",
    "kind": "departure",
    "time": 1796744586,
-   "last_seen": 1796747012,
+   "last_seen": 1796747199,
    "cat": {
     "k": "company",
     "label": "Company-owned",

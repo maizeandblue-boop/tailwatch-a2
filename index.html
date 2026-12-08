@@ -164,6 +164,8 @@ label.tog{display:inline-flex;align-items:center;gap:6px;font-size:13px;backgrou
 @media (prefers-reduced-motion:reduce){.live,.cmt.new{animation:none}}
 footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;max-width:80ch}
 footer p{margin:0 0 6px}
+footer .credit{margin-top:12px;font-size:12px}
+footer .credit a{color:inherit}
 @media (max-width:860px){.board{grid-template-columns:minmax(0,1fr)}.mapcard{position:static}.inset{display:none}}
 @media (max-width:560px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.detail{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){.map .route{transition:none}}
@@ -292,6 +294,7 @@ body{margin:0}
     <p><b>How a flight's kind is decided:</b> only from records, never a guess. The airline-style call sign names the operator (for example EJA is NetJets, LXJ is Flexjet, CNS is PlaneSense, JUS is USA Jet's cargo fleet). Otherwise the public FAA owner record decides: a person (shown as "Private (individual owner)", without the name), a company or LLC, a trust, a flight school or club, a hospital or air-ambulance company, or a government agency. "Company-owned" means just that; a company jet may fly privately or be chartered out. Operators that fly both freight and passengers show as "Charter (cargo or passengers)". When the records don't settle it, the flight has no tag.</p>
     <p><b>Why a city says "Pending":</b> live tracking only sees planes within a few hundred miles of Ann Arbor, plus some jet types nationwide. When a plane first shows up already cruising, or a small plane flies too low for receivers, we don't see where it took off. Those cities come from the full flight archive, which is published once a day, late at night, so pending cities usually fill in overnight and are there by morning. A few small planes are never picked up by receivers and stay pending. Some owners hide their tail number through FAA privacy programs, so those planes show without a registration or not at all.</p>
     <p>See a problem, or want a flight removed? <a href="https://github.com/maizeandblue-boop/tailwatch-a2/issues/new" target="_blank" rel="noopener" style="color:inherit">Send a removal request</a> or use the Report button on any comment.</p>
+    <p class="credit">Built by <a href="https://lakelineco.com" target="_blank" rel="noopener">Lakeline Co</a>. Want something like this for your business? <a href="https://lakelineco.com" target="_blank" rel="noopener">Get in touch</a>.</p>
   </footer>
 </div>
 

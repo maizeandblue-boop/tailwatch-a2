@@ -1,5 +1,5 @@
 {
- "updated": 1796690469,
+ "updated": 1796690769,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -387,6 +387,11 @@
     "label": "Company-owned",
     "op": "Northwoods Airlifeline LTD",
     "why": "FAA owner record: registered to a company"
+   },
+   "to_dir": "northwest",
+   "exit": {
+    "lat": 45.746,
+    "lon": -86.249
    }
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated": 1796769656,
+ "updated": 1796769956,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-ad6d6e-1796769596",
    "kind": "arrival",
    "time": 1796769596,
-   "last_seen": 1796769656,
+   "last_seen": 1796769956,
    "local": true,
    "cat": {
     "k": "company",
@@ -290,7 +290,7 @@
    "id": "KARB-aae39d-1796766817",
    "kind": "departure",
    "time": 1796766817,
-   "last_seen": 1796769236,
+   "last_seen": 1796769896,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -401,7 +401,8 @@
     "label": "Company-owned",
     "op": "N9640V LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -439,7 +440,7 @@
    "id": "KYIP-a7c6d4-1796766037",
    "kind": "departure",
    "time": 1796766037,
-   "last_seen": 1796769656,
+   "last_seen": 1796769836,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -550,7 +551,7 @@
    "id": "KYIP-a95320-1796764810",
    "kind": "departure",
    "time": 1796764810,
-   "last_seen": 1796769656,
+   "last_seen": 1796769716,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -2664,7 +2665,7 @@
    "id": "KYIP-aa3446-1796751264",
    "kind": "ground",
    "time": 1796751264,
-   "last_seen": 1796769656,
+   "last_seen": 1796769956,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

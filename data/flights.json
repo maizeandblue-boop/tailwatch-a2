@@ -1,5 +1,5 @@
 {
- "updated": 1796783384,
+ "updated": 1796783639,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,43 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "ab7077",
+   "reg": "N836US",
+   "callsign": "JUS349",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab7077-1796783459",
+   "kind": "arrival",
+   "time": 1796783459,
+   "last_seen": 1796783459,
+   "other": {
+    "code": "KGYY",
+    "name": "Gary/Chicago International Airport",
+    "city": "Gary",
+    "region": "IN",
+    "lat": 41.6171,
+    "lon": -87.4132
+   },
+   "other_time": 1796771216,
+   "other_src": "tracked",
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "Call sign JUS349 belongs to USA Jet Airlines"
+   },
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/56"
+  },
+  {
    "airport": "KYIP",
    "hex": "a779d1",
    "reg": "N581C",
@@ -32,7 +69,7 @@
    "id": "KYIP-a779d1-1796782784",
    "kind": "departure",
    "time": 1796782784,
-   "last_seen": 1796783384,
+   "last_seen": 1796783459,
    "cat": {
     "k": "company",
     "label": "Company-owned",

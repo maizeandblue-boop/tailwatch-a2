@@ -1,5 +1,5 @@
 {
- "updated": 1796811513,
+ "updated": 1796811753,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-~31ed6e4473-1796811393",
    "kind": "arrival",
    "time": 1796811393,
-   "last_seen": 1796811513,
+   "last_seen": 1796811573,
    "other": {
     "code": "KRID",
     "name": "Richmond Municipal Airport",
@@ -68,7 +68,7 @@
    "id": "KYIP-0d0c07-1796811393",
    "kind": "arrival",
    "time": 1796811393,
-   "last_seen": 1796811513,
+   "last_seen": 1796811573,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

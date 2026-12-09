@@ -1,5 +1,5 @@
 {
- "updated": 1796857611,
+ "updated": 1796857851,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,38 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "aa9f0b",
+   "reg": "N7837U",
+   "callsign": "N7837U",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-aa9f0b-1796857791",
+   "kind": "arrival",
+   "time": 1796857791,
+   "last_seen": 1796857851,
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1796841686,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Commander Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a06094",
    "reg": "N123TV",
    "callsign": "N123TV",
@@ -32,7 +64,7 @@
    "id": "KYIP-a06094-1796857551",
    "kind": "departure",
    "time": 1796857551,
-   "last_seen": 1796857611,
+   "last_seen": 1796857671,
    "cat": {
     "k": "company",
     "label": "Company-owned",

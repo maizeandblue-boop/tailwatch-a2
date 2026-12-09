@@ -1,5 +1,5 @@
 {
- "updated": 1796783879,
+ "updated": 1796784179,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a6e327",
+   "reg": "N543AX",
+   "callsign": "AIP1218",
+   "type": "B190",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6e327-1796784179",
+   "kind": "departure",
+   "time": 1796784179,
+   "last_seen": 1796784179,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Alpine Air Express",
+    "why": "Call sign AIP1218 belongs to Alpine Air Express"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "ab7077",
    "reg": "N836US",
    "callsign": "JUS349",
@@ -32,7 +54,7 @@
    "id": "KYIP-ab7077-1796783759",
    "kind": "arrival",
    "time": 1796783759,
-   "last_seen": 1796783879,
+   "last_seen": 1796783999,
    "other": {
     "code": "KGYY",
     "name": "Gary/Chicago International Airport",

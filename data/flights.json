@@ -1,5 +1,5 @@
 {
- "updated": 1796820514,
+ "updated": 1796820754,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -123,13 +123,14 @@
    "id": "KYIP-a06094-1796818754",
    "kind": "departure",
    "time": 1796818754,
-   "last_seen": 1796818814,
+   "last_seen": 1796820754,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "In Flight Aircraft LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

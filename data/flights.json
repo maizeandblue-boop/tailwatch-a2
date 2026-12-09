@@ -1,5 +1,5 @@
 {
- "updated": 1796802512,
+ "updated": 1796802812,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -149,7 +149,16 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS91 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KLNK",
+    "name": "Lincoln Airport",
+    "city": "Lincoln",
+    "region": "NE",
+    "lat": 40.8449,
+    "lon": -96.7618
+   },
+   "other_time": 1796802812
   },
   {
    "airport": "KYIP",
@@ -648,7 +657,16 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KDFW",
+    "name": "Dallas Fort Worth International Airport",
+    "city": "Dallas-Fort Worth",
+    "region": "TX",
+    "lat": 32.8968,
+    "lon": -97.038
+   },
+   "other_time": 1796802572
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796845188,
+ "updated": 1796845488,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,61 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ac22a8",
+   "reg": "N881MJ",
+   "callsign": "KFS17",
+   "type": "LJ45",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ac22a8-1796845488",
+   "kind": "arrival",
+   "time": 1796845488,
+   "last_seen": 1796845488,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796842388,
+   "other_src": "tracked",
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS17 belongs to Kalitta Charters"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "aae39d",
+   "reg": "N800TY",
+   "callsign": "N800TY",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aae39d-1796845428",
+   "kind": "arrival",
+   "time": 1796845428,
+   "last_seen": 1796845488,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Avcorp Holdings Inc",
+    "why": "FAA owner record: registered to a company"
+   },
+   "local": true
+  },
   {
    "airport": "KYIP",
    "hex": "a8059b",
@@ -186,7 +241,7 @@
    "id": "KYIP-aa3446-1796844588",
    "kind": "ground",
    "time": 1796844588,
-   "last_seen": 1796845188,
+   "last_seen": 1796845428,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -443,7 +498,7 @@
    "id": "KYIP-a1f1b0-1796842808",
    "kind": "departure",
    "time": 1796842808,
-   "last_seen": 1796845188,
+   "last_seen": 1796845488,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -947,7 +1002,7 @@
    "id": "KARB-aa352b-1796840606",
    "kind": "arrival",
    "time": 1796840606,
-   "last_seen": 1796845188,
+   "last_seen": 1796845248,
    "local": true,
    "cat": {
     "k": "company",
@@ -1863,7 +1918,7 @@
    "id": "KARB-a3a2c2-1796833774",
    "kind": "departure",
    "time": 1796834866,
-   "last_seen": 1796845188,
+   "last_seen": 1796845488,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -1909,7 +1964,7 @@
    "id": "KYIP-a7c6d4-1796834562",
    "kind": "arrival",
    "time": 1796834562,
-   "last_seen": 1796845188,
+   "last_seen": 1796845308,
    "local": true,
    "cat": {
     "k": "company",

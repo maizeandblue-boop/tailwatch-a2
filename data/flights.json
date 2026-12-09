@@ -1,5 +1,5 @@
 {
- "updated": 1796789294,
+ "updated": 1796789549,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -30,9 +30,9 @@
    "hidden": false,
    "pia": false,
    "id": "KYIP-ab6909-1796789234",
-   "kind": "ground",
-   "time": 1796789234,
-   "last_seen": 1796789294,
+   "kind": "departure",
+   "time": 1796789429,
+   "last_seen": 1796789489,
    "other": {
     "code": "KCLE",
     "name": "Cleveland Hopkins International Airport",

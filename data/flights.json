@@ -1,5 +1,5 @@
 {
- "updated": 1796853449,
+ "updated": 1796853749,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,114 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a75757",
+   "reg": "N572RJ",
+   "callsign": "N572RJ",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a75757-1796852969",
+   "kind": "departure",
+   "time": 1796853749,
+   "last_seen": 1796853749,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a744f0",
+   "reg": "N568DC",
+   "callsign": "N568DC",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a744f0-1796853629",
+   "kind": "departure",
+   "time": 1796853629,
+   "last_seen": 1796853749,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Diamond Skies Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "adb2c9",
+   "reg": "N982CE",
+   "callsign": "N982CE",
+   "type": "H25B",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-adb2c9-1796853569",
+   "kind": "arrival",
+   "time": 1796853569,
+   "last_seen": 1796853689,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796827271,
+   "other_src": "tracked",
+   "cat": {
+    "k": "trust",
+    "label": "Held in trust",
+    "op": "TVPX Aircraft Solutions Inc Trustee, Wiseman Realty LLC, J&J Air LLC, TS Knutson LLC, RRR Aviation LLC, Epitec Inc",
+    "why": "FAA owner record: registered through a trustee, so the real owner isn't public"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a63097",
+   "reg": "N4983F",
+   "callsign": "N4983F",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a63097-1796853509",
+   "kind": "arrival",
+   "time": 1796853509,
+   "last_seen": 1796853749,
+   "other": {
+    "code": "KRMY",
+    "name": "Brooks Field",
+    "city": "Marshall",
+    "region": "MI",
+    "lat": 42.2512,
+    "lon": -84.9555
+   },
+   "other_time": 1796846424,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Skyventure Avaition LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "ad6d6e",
@@ -54,7 +162,7 @@
    "id": "KARB-a397ab-1796853209",
    "kind": "arrival",
    "time": 1796853209,
-   "last_seen": 1796853449,
+   "last_seen": 1796853749,
    "local": true,
    "cat": {
     "k": "company",
@@ -96,28 +204,6 @@
    }
   },
   {
-   "airport": "KARB",
-   "hex": "a75757",
-   "reg": "N572RJ",
-   "callsign": "N572RJ",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a75757-1796852969",
-   "kind": "ground",
-   "time": 1796852969,
-   "last_seen": 1796853269,
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers Inc",
-    "why": "FAA owner record: flight school or flying club"
-   }
-  },
-  {
    "airport": "KYIP",
    "hex": "a95320",
    "reg": "N70KK",
@@ -131,7 +217,7 @@
    "id": "KYIP-a95320-1796852849",
    "kind": "departure",
    "time": 1796852849,
-   "last_seen": 1796853449,
+   "last_seen": 1796853689,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -218,13 +304,14 @@
    "id": "KARB-a4731b-1796851377",
    "kind": "departure",
    "time": 1796851942,
-   "last_seen": 1796853449,
+   "last_seen": 1796853749,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Prospective Management LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

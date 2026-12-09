@@ -1,5 +1,5 @@
 {
- "updated": 1796795761,
+ "updated": 1796796061,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,54 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "~2b7bbf",
+   "reg": "",
+   "callsign": "",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-~2b7bbf-1796795881",
+   "kind": "arrival",
+   "time": 1796795881,
+   "last_seen": 1796796001
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a34fe1",
+   "reg": "N312ST",
+   "callsign": "N312ST",
+   "type": "B407",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a34fe1-1796795881",
+   "kind": "arrival",
+   "time": 1796795881,
+   "last_seen": 1796795941,
+   "other": {
+    "code": "KDET",
+    "name": "Coleman A. Young Municipal Airport",
+    "city": "Detroit",
+    "region": "MI",
+    "lat": 42.4092,
+    "lon": -83.0099
+   },
+   "other_time": 1796794364,
+   "other_src": "tracked",
+   "cat": {
+    "k": "government",
+    "label": "Government",
+    "op": "State of Michigan, Department of State Police",
+    "why": "FAA owner record: government owner"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "~5c08f02487",
    "reg": "",
    "callsign": "",
@@ -32,7 +80,7 @@
    "id": "KYIP-~5c08f02487-1796795761",
    "kind": "arrival",
    "time": 1796795761,
-   "last_seen": 1796795761,
+   "last_seen": 1796795941,
    "other": {
     "code": "KGRR",
     "name": "Gerald R. Ford International Airport",

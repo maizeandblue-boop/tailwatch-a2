@@ -1,5 +1,5 @@
 {
- "updated": 1796783639,
+ "updated": 1796783879,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,7 +19,7 @@
  "errors": [],
  "events": [
   {
-   "airport": "KARB",
+   "airport": "KYIP",
    "hex": "ab7077",
    "reg": "N836US",
    "callsign": "JUS349",
@@ -29,10 +29,10 @@
    "jet": false,
    "hidden": false,
    "pia": false,
-   "id": "KARB-ab7077-1796783459",
+   "id": "KYIP-ab7077-1796783759",
    "kind": "arrival",
-   "time": 1796783459,
-   "last_seen": 1796783459,
+   "time": 1796783759,
+   "last_seen": 1796783879,
    "other": {
     "code": "KGYY",
     "name": "Gary/Chicago International Airport",
@@ -53,7 +53,7 @@
     "key": "IN",
     "state": "Indiana"
    },
-   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/56"
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/57"
   },
   {
    "airport": "KYIP",
@@ -122,7 +122,7 @@
    "id": "KYIP-a8f4f2-1796781884",
    "kind": "arrival",
    "time": 1796781884,
-   "last_seen": 1796781944,
+   "last_seen": 1796783759,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",

@@ -1,5 +1,5 @@
 {
- "updated": 1796812653,
+ "updated": 1796812953,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -248,7 +248,16 @@
     "label": "Charter (cargo or passengers)",
     "op": "Berry Aviation",
     "why": "Call sign BYA561 belongs to Berry Aviation"
-   }
+   },
+   "other": {
+    "code": "KSHV",
+    "name": "Shreveport Regional Airport",
+    "city": "Shreveport",
+    "region": "LA",
+    "lat": 32.4447,
+    "lon": -93.8267
+   },
+   "other_time": 1796812833
   },
   {
    "airport": "KYIP",

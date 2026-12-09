@@ -1,5 +1,5 @@
 {
- "updated": 1796850716,
+ "updated": 1796851017,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,70 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a19dd0",
+   "reg": "N203GT",
+   "callsign": "N203GT",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a19dd0-1796850836",
+   "kind": "arrival",
+   "time": 1796850836,
+   "last_seen": 1796851017,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796849893,
+   "other_src": "tracked",
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a7f015",
+   "reg": "N610PT",
+   "callsign": "N610PT",
+   "type": "C510",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a7f015-1796850836",
+   "kind": "arrival",
+   "time": 1796850836,
+   "last_seen": 1796851017,
+   "other": {
+    "code": "KVTA",
+    "name": "Newark Heath Airport",
+    "city": "Newark",
+    "region": "OH",
+    "lat": 40.0247,
+    "lon": -82.4618
+   },
+   "other_time": 1796848846,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "N610PT LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a317c6",
    "reg": "N299JW",
    "callsign": "N299JW",
@@ -30,9 +94,9 @@
    "hidden": false,
    "pia": false,
    "id": "KARB-a317c6-1796850476",
-   "kind": "ground",
-   "time": 1796850476,
-   "last_seen": 1796850716,
+   "kind": "departure",
+   "time": 1796850776,
+   "last_seen": 1796850836,
    "other": {
     "code": "KFNT",
     "name": "Bishop International Airport",
@@ -448,7 +512,7 @@
    "id": "KYIP-a2cbbf-1796848147",
    "kind": "arrival",
    "time": 1796848147,
-   "last_seen": 1796848267,
+   "last_seen": 1796850836,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -607,7 +671,7 @@
    "id": "KARB-a11ca3-1796846758",
    "kind": "departure",
    "time": 1796847667,
-   "last_seen": 1796850716,
+   "last_seen": 1796850776,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",

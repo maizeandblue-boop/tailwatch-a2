@@ -1,5 +1,5 @@
 {
- "updated": 1796781284,
+ "updated": 1796781584,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ad444e",
+   "reg": "",
+   "callsign": "N954JC",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-ad444e-1796781464",
+   "kind": "departure",
+   "time": 1796781464,
+   "last_seen": 1796781524,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Skyline Aviation Services LLC",
+    "why": "Owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a431db",
@@ -54,7 +76,7 @@
    "id": "KYIP-a6803b-1796780126",
    "kind": "departure",
    "time": 1796780126,
-   "last_seen": 1796781284,
+   "last_seen": 1796781584,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -3952,7 +3974,16 @@
    "exit": {
     "lat": 42.437,
     "lon": -95.653
-   }
+   },
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796781524
   },
   {
    "airport": "KARB",

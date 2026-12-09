@@ -1,5 +1,5 @@
 {
- "updated": 1796855732,
+ "updated": 1796856032,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,61 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a2564c",
+   "reg": "N25MV",
+   "callsign": "N25MV",
+   "type": "SR22",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a2564c-1796856032",
+   "kind": "arrival",
+   "time": 1796856032,
+   "last_seen": 1796856032,
+   "other": {
+    "code": "KVLL",
+    "name": "Oakland Troy Airport",
+    "city": "Troy",
+    "region": "MI",
+    "lat": 42.5429,
+    "lon": -83.1779
+   },
+   "other_time": 1796838544,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Team Jet LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ab30d9",
+   "reg": "N82ZZ",
+   "callsign": "N82ZZ",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab30d9-1796855972",
+   "kind": "arrival",
+   "time": 1796855972,
+   "last_seen": 1796856032,
+   "local": true,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Shortt Aircraft Leasing LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a44192",
    "reg": "N3732D",
    "callsign": "N3732D",
@@ -32,7 +87,7 @@
    "id": "KARB-a44192-1796855492",
    "kind": "arrival",
    "time": 1796855492,
-   "last_seen": 1796855732,
+   "last_seen": 1796855972,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -53,7 +108,7 @@
    "id": "KYIP-a7c6d4-1796855492",
    "kind": "arrival",
    "time": 1796855492,
-   "last_seen": 1796855732,
+   "last_seen": 1796855792,
    "other": {
     "code": "KJYM",
     "name": "Hillsdale Municipal Airport",
@@ -213,7 +268,7 @@
    "id": "KYIP-ac6d56-1796854392",
    "kind": "arrival",
    "time": 1796854392,
-   "last_seen": 1796855732,
+   "last_seen": 1796856032,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -303,7 +358,7 @@
    "id": "KYIP-a77446-1796854004",
    "kind": "arrival",
    "time": 1796854004,
-   "last_seen": 1796855732,
+   "last_seen": 1796856032,
    "local": true,
    "cat": {
     "k": "company",
@@ -412,7 +467,7 @@
    "id": "KARB-a75757-1796852969",
    "kind": "departure",
    "time": 1796853749,
-   "last_seen": 1796855732,
+   "last_seen": 1796855852,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -435,7 +490,7 @@
    "id": "KYIP-a744f0-1796853629",
    "kind": "departure",
    "time": 1796853629,
-   "last_seen": 1796855672,
+   "last_seen": 1796856032,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -599,7 +654,7 @@
    "id": "KYIP-a95320-1796852849",
    "kind": "departure",
    "time": 1796852849,
-   "last_seen": 1796855732,
+   "last_seen": 1796855912,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -667,7 +722,7 @@
    "id": "KYIP-a5310d-1796852062",
    "kind": "departure",
    "time": 1796852062,
-   "last_seen": 1796855732,
+   "last_seen": 1796855972,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",

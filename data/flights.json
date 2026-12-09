@@ -1,5 +1,5 @@
 {
- "updated": 1796859856,
+ "updated": 1796860156,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,81 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a61b34",
+   "reg": "N49292",
+   "callsign": "N49292",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a61b34-1796860156",
+   "kind": "arrival",
+   "time": 1796860156,
+   "last_seen": 1796860156,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a2303b",
+   "reg": "N240CK",
+   "callsign": "KFS65",
+   "type": "FA20",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a2303b-1796860156",
+   "kind": "departure",
+   "time": 1796860156,
+   "last_seen": 1796860156,
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS65 belongs to Kalitta Charters"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a6cce2",
+   "reg": "N53703",
+   "callsign": "N53703",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6cce2-1796860096",
+   "kind": "arrival",
+   "time": 1796860096,
+   "last_seen": 1796860156,
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1796830075,
+   "other_src": "tracked",
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a0d44f",
@@ -75,33 +150,12 @@
    "id": "KARB-a4d0be-1796858536",
    "kind": "departure",
    "time": 1796859376,
-   "last_seen": 1796859796,
+   "last_seen": 1796860156,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Wings of Eagles LLC",
     "why": "FAA owner record: registered to a company"
-   }
-  },
-  {
-   "airport": "KYIP",
-   "hex": "a61b34",
-   "reg": "N49292",
-   "callsign": "N49292",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KYIP-a61b34-1796859076",
-   "kind": "arrival",
-   "time": 1796859076,
-   "last_seen": 1796859856,
-   "cat": {
-    "k": "private",
-    "label": "Private (individual owner)",
-    "why": "FAA owner record: registered to an individual"
    }
   },
   {
@@ -236,7 +290,7 @@
    "id": "KYIP-a1f1b0-1796858836",
    "kind": "departure",
    "time": 1796858836,
-   "last_seen": 1796859856,
+   "last_seen": 1796859976,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -258,7 +312,7 @@
    "id": "KYIP-~3f6c7ebcc4-1796858776",
    "kind": "departure",
    "time": 1796858776,
-   "last_seen": 1796859856,
+   "last_seen": 1796860156,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",

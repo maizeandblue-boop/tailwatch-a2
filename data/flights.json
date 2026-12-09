@@ -1,5 +1,5 @@
 {
- "updated": 1796793404,
+ "updated": 1796793704,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,7 +19,7 @@
  "errors": [],
  "events": [
   {
-   "airport": "KARB",
+   "airport": "KYIP",
    "hex": "0d0c9e",
    "reg": "XA-TBC",
    "callsign": "VTM948",
@@ -29,10 +29,10 @@
    "jet": false,
    "hidden": false,
    "pia": false,
-   "id": "KARB-0d0c9e-1796793284",
+   "id": "KYIP-0d0c9e-1796793464",
    "kind": "arrival",
-   "time": 1796793284,
-   "last_seen": 1796793404,
+   "time": 1796793464,
+   "last_seen": 1796793644,
    "other": {
     "code": "CYXU",
     "name": "London International Airport",

@@ -1,5 +1,5 @@
 {
- "updated": 1796780426,
+ "updated": 1796780684,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a431db-1796780366",
    "kind": "departure",
    "time": 1796780366,
-   "last_seen": 1796780426,
+   "last_seen": 1796780444,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -54,7 +54,7 @@
    "id": "KYIP-a6803b-1796780126",
    "kind": "departure",
    "time": 1796780126,
-   "last_seen": 1796780366,
+   "last_seen": 1796780684,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -146,7 +146,16 @@
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to an individual"
-   }
+   },
+   "other": {
+    "code": "KADG",
+    "name": "Lenawee County Airport",
+    "city": "Adrian",
+    "region": "MI",
+    "lat": 41.8662,
+    "lon": -84.078
+   },
+   "other_time": 1796780564
   },
   {
    "airport": "KYIP",

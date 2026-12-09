@@ -2292,5 +2292,414 @@
   },
   "other_time": 1796593839,
   "other_src": "history"
+ },
+ "KYIP-~bda5b83701-1796773852": {
+  "other": {
+   "code": "KBCB",
+   "name": "Virginia Tech Montgomery Executive Airport",
+   "city": "Blacksburg",
+   "region": "VA",
+   "lat": 37.2076,
+   "lon": -80.4078
+  },
+  "other_time": 1796769902,
+  "other_src": "history"
+ },
+ "KYIP-a0fee1-1796770796": {
+  "other": {
+   "code": "KJQF",
+   "name": "Concord-Padgett Regional Airport",
+   "city": "Concord",
+   "region": "NC",
+   "lat": 35.3878,
+   "lon": -80.7091
+  },
+  "other_time": 1796765894,
+  "other_src": "history"
+ },
+ "KARB-a3a2c2-1796768696": {
+  "other": {
+   "code": "KJXN",
+   "name": "Jackson County Airport/Reynolds Field",
+   "city": "Jackson",
+   "region": "MI",
+   "lat": 42.2605,
+   "lon": -84.463
+  },
+  "other_time": 1796770944,
+  "other_src": "history"
+ },
+ "KYIP-a03331-1796768497": {
+  "other": {
+   "code": "KRDU",
+   "name": "Raleigh-Durham International Airport",
+   "city": "Raleigh/Durham",
+   "region": "NC",
+   "lat": 35.8787,
+   "lon": -78.7873
+  },
+  "other_time": 1796763021,
+  "other_src": "history"
+ },
+ "KYIP-a744f0-1796766157": {
+  "local": true
+ },
+ "KYIP-a372d4-1796765170": {
+  "other": {
+   "code": "KJYM",
+   "name": "Hillsdale Municipal Airport",
+   "city": "Hillsdale",
+   "region": "MI",
+   "lat": 41.9213,
+   "lon": -84.5858
+  },
+  "other_time": 1796767595,
+  "other_src": "history"
+ },
+ "KYIP-ab9ab3-1796763730": {
+  "other": {
+   "code": "KEVV",
+   "name": "Evansville Regional Airport",
+   "city": "Evansville",
+   "region": "IN",
+   "lat": 38.037,
+   "lon": -87.5324
+  },
+  "other_time": 1796767414,
+  "other_src": "history"
+ },
+ "KYIP-a3c54f-1796761118": {
+  "other": {
+   "code": "KAPF",
+   "name": "Naples Municipal Airport",
+   "city": "Naples",
+   "region": "FL",
+   "lat": 26.1526,
+   "lon": -81.7753
+  },
+  "other_time": 1796751664,
+  "other_src": "history"
+ },
+ "KYIP-a2e332-1796757183": {
+  "other": {
+   "code": "KUES",
+   "name": "Waukesha County Airport",
+   "city": "Waukesha",
+   "region": "WI",
+   "lat": 43.041,
+   "lon": -88.2371
+  },
+  "other_time": 1796766335,
+  "other_src": "history"
+ },
+ "KARB-a2d4b2-1796755101": {
+  "other": {
+   "code": "KUSE",
+   "name": "Fulton County Airport",
+   "city": "Wauseon",
+   "region": "OH",
+   "lat": 41.6101,
+   "lon": -84.1272
+  },
+  "other_time": 1796753748,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-aad769-1796753481": {
+  "other": {
+   "code": "KUSE",
+   "name": "Fulton County Airport",
+   "city": "Wauseon",
+   "region": "OH",
+   "lat": 41.6101,
+   "lon": -84.1272
+  },
+  "other_time": 1796757902,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KARB-ab920d-1796751084": {
+  "local": true
+ },
+ "KYIP-a744f0-1796751624": {
+  "other": {
+   "code": "KOZW",
+   "name": "Livingston County Spencer J. Hardy Airport",
+   "city": "Howell",
+   "region": "MI",
+   "lat": 42.6292,
+   "lon": -83.9821
+  },
+  "other_time": 1796754053,
+  "other_src": "history"
+ },
+ "KYIP-~2b54e7-1796751324": {
+  "other": {
+   "code": "CYQG",
+   "name": "Windsor International Airport",
+   "city": "Windsor",
+   "region": "ON",
+   "lat": 42.2756,
+   "lon": -82.9556
+  },
+  "other_time": 1796753412,
+  "other_src": "history"
+ },
+ "KYIP-~bda5b83701-1796750964": {
+  "other": {
+   "code": "KAPF",
+   "name": "Naples Municipal Airport",
+   "city": "Naples",
+   "region": "FL",
+   "lat": 26.1526,
+   "lon": -81.7753
+  },
+  "other_time": 1796741766,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-ab742e-1796750498": {
+  "other": {
+   "code": "KSHV",
+   "name": "Shreveport Regional Airport",
+   "city": "Shreveport",
+   "region": "LA",
+   "lat": 32.4447,
+   "lon": -93.8267
+  },
+  "other_time": 1796758473,
+  "other_src": "history"
+ },
+ "KYIP-ab9ab3-1796749949": {
+  "other": {
+   "code": "KMMU",
+   "name": "Morristown Municipal Airport",
+   "city": "Morristown",
+   "region": "NJ",
+   "lat": 40.7991,
+   "lon": -74.4149
+  },
+  "other_time": 1796744310,
+  "other_src": "history"
+ },
+ "KYIP-0d0efb-1796749702": {
+  "other": {
+   "code": "KTOL",
+   "name": "Eugene F. Kranz Toledo Express Airport",
+   "city": "Toledo",
+   "region": "OH",
+   "lat": 41.5868,
+   "lon": -83.8078
+  },
+  "other_time": 1796748882,
+  "other_src": "history"
+ },
+ "KARB-a2d4b2-1796749462": {
+  "other": {
+   "code": "KADG",
+   "name": "Lenawee County Airport",
+   "city": "Adrian",
+   "region": "MI",
+   "lat": 41.8662,
+   "lon": -84.078
+  },
+  "other_time": 1796750994,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-~4379d959a4-1796748305": {
+  "other": {
+   "code": "KLAN",
+   "name": "Capital Region International Airport",
+   "city": "Lansing",
+   "region": "MI",
+   "lat": 42.7776,
+   "lon": -84.5857
+  },
+  "other_time": 1796750903,
+  "other_src": "history"
+ },
+ "KYIP-~06fed71526-1796747412": {
+  "local": true
+ },
+ "KARB-a1f36d-1796745811": {
+  "local": true
+ },
+ "KARB-a44192-1796745088": {
+  "other": {
+   "code": "KRMY",
+   "name": "Brooks Field",
+   "city": "Marshall",
+   "region": "MI",
+   "lat": 42.2512,
+   "lon": -84.9555
+  },
+  "other_time": 1796747938,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-a5a88c-1796744788": {
+  "other": {
+   "code": "KAEX",
+   "name": "Alexandria International Airport",
+   "city": "Alexandria",
+   "region": "LA",
+   "lat": 31.3258,
+   "lon": -92.5467
+  },
+  "other_time": 1796738262,
+  "other_src": "history"
+ },
+ "KYIP-a77446-1796743926": {
+  "local": true
+ },
+ "KYIP-~2607a52d48-1796742426": {
+  "other": {
+   "code": "KJYM",
+   "name": "Hillsdale Municipal Airport",
+   "city": "Hillsdale",
+   "region": "MI",
+   "lat": 41.9213,
+   "lon": -84.5858
+  },
+  "other_time": 1796745182,
+  "other_src": "history"
+ },
+ "KYIP-~69c6e0c10b-1796738728": {
+  "other": {
+   "code": "KMMU",
+   "name": "Morristown Municipal Airport",
+   "city": "Morristown",
+   "region": "NJ",
+   "lat": 40.7991,
+   "lon": -74.4149
+  },
+  "other_time": 1796733752,
+  "other_src": "history"
+ },
+ "KYIP-a4994f-1796737511": {
+  "other": {
+   "code": "KMCI",
+   "name": "Kansas City International Airport",
+   "city": "Kansas City",
+   "region": "MO",
+   "lat": 39.3017,
+   "lon": -94.7139
+  },
+  "other_time": 1796732561,
+  "other_src": "history"
+ },
+ "KYIP-a12051-1796734972": {
+  "local": true
+ },
+ "KYIP-0d09a2-1796734672": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796725636,
+  "other_src": "history"
+ },
+ "KYIP-0d0d1c-1796732497": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796723397,
+  "other_src": "history"
+ },
+ "KYIP-ab3117-1796712807": {
+  "other": {
+   "code": "KDCU",
+   "name": "Pryor Field Regional Airport",
+   "city": "Decatur",
+   "region": "AL",
+   "lat": 34.6527,
+   "lon": -86.9454
+  },
+  "other_time": 1796708460,
+  "other_src": "history"
+ },
+ "KYIP-a06a46-1796711829": {
+  "other": {
+   "code": "KMKE",
+   "name": "General Mitchell International Airport",
+   "city": "Milwaukee",
+   "region": "WI",
+   "lat": 42.9472,
+   "lon": -87.8966
+  },
+  "other_time": 1796715011,
+  "other_src": "history"
+ },
+ "KYIP-0d08d7-1796710209": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796700934,
+  "other_src": "history"
+ },
+ "KYIP-ab742e-1796707069": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796698059,
+  "other_src": "history"
+ },
+ "KYIP-a0a6bc-1796694638": {
+  "other": {
+   "code": "KLAN",
+   "name": "Capital Region International Airport",
+   "city": "Lansing",
+   "region": "MI",
+   "lat": 42.7776,
+   "lon": -84.5857
+  },
+  "other_time": 1796693234,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KARB-a6abf0-1796691623": {
+  "other": {
+   "code": "KADG",
+   "name": "Lenawee County Airport",
+   "city": "Adrian",
+   "region": "MI",
+   "lat": 41.8662,
+   "lon": -84.078
+  },
+  "other_time": 1796691105,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-0d0b20-1796689329": {
+  "other": {
+   "code": "KMQY",
+   "name": "Smyrna Airport",
+   "city": "Smyrna",
+   "region": "TN",
+   "lat": 36.009,
+   "lon": -86.5201
+  },
+  "other_time": 1796693651,
+  "other_src": "history"
  }
 }

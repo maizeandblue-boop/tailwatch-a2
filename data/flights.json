@@ -1,5 +1,5 @@
 {
- "updated": 1796839984,
+ "updated": 1796840246,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,66 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "ab6cc0",
+   "reg": "N835US",
+   "callsign": "JUS465",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab6cc0-1796840246",
+   "kind": "departure",
+   "time": 1796840246,
+   "last_seen": 1796840246,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "Call sign JUS465 belongs to USA Jet Airlines"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a45570",
+   "reg": "N379CD",
+   "callsign": "N379CD",
+   "type": "SR22",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a45570-1796840186",
+   "kind": "departure",
+   "time": 1796840186,
+   "last_seen": 1796840246
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a95320",
+   "reg": "N70KK",
+   "callsign": "N70KK",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a95320-1796840006",
+   "kind": "departure",
+   "time": 1796840006,
+   "last_seen": 1796840066,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "LMB Aire LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "~2cc70f038c",
    "reg": "",
    "callsign": "",
@@ -32,7 +92,7 @@
    "id": "KYIP-~2cc70f038c-1796839924",
    "kind": "arrival",
    "time": 1796839924,
-   "last_seen": 1796839984,
+   "last_seen": 1796840126,
    "other": {
     "code": "KUSE",
     "name": "Fulton County Airport",
@@ -527,7 +587,7 @@
    "id": "KARB-a6cce2-1796836203",
    "kind": "departure",
    "time": 1796836771,
-   "last_seen": 1796839984,
+   "last_seen": 1796840246,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -679,7 +739,7 @@
    "id": "KYIP-~07be7725a8-1796835787",
    "kind": "departure",
    "time": 1796835787,
-   "last_seen": 1796839984,
+   "last_seen": 1796840246,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -881,7 +941,7 @@
    "id": "KYIP-~2607a52d48-1796834502",
    "kind": "departure",
    "time": 1796834502,
-   "last_seen": 1796839984,
+   "last_seen": 1796840246,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",

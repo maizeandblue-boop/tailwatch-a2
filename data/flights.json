@@ -1,5 +1,5 @@
 {
- "updated": 1796847058,
+ "updated": 1796847359,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,38 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a52711",
+   "reg": "N431CK",
+   "callsign": "KFS42",
+   "type": "LJ35",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a52711-1796847118",
+   "kind": "arrival",
+   "time": 1796847118,
+   "last_seen": 1796847359,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796845308,
+   "other_src": "tracked",
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS42 belongs to Kalitta Charters"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a19dd0",
    "reg": "N203GT",
@@ -32,7 +64,7 @@
    "id": "KARB-a19dd0-1796846998",
    "kind": "ground",
    "time": 1796846998,
-   "last_seen": 1796847058,
+   "last_seen": 1796847239,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -96,7 +128,7 @@
    "id": "KARB-a3fa74-1796846878",
    "kind": "arrival",
    "time": 1796846878,
-   "last_seen": 1796847058,
+   "last_seen": 1796847359,
    "other": {
     "code": "KJYM",
     "name": "Hillsdale Municipal Airport",
@@ -127,7 +159,7 @@
    "id": "KARB-a11ca3-1796846758",
    "kind": "ground",
    "time": 1796846758,
-   "last_seen": 1796847058,
+   "last_seen": 1796847239,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -246,7 +278,7 @@
    "id": "KARB-a75757-1796846558",
    "kind": "arrival",
    "time": 1796846558,
-   "last_seen": 1796847058,
+   "last_seen": 1796847359,
    "local": true,
    "cat": {
     "k": "school",
@@ -522,13 +554,14 @@
    "id": "KYIP-a744f0-1796845008",
    "kind": "departure",
    "time": 1796845008,
-   "last_seen": 1796845068,
+   "last_seen": 1796847359,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Diamond Skies Aviation LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -642,7 +675,7 @@
    "id": "KYIP-aa3446-1796844588",
    "kind": "ground",
    "time": 1796844588,
-   "last_seen": 1796847058,
+   "last_seen": 1796847359,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -1413,7 +1446,7 @@
    "id": "KARB-aa352b-1796840606",
    "kind": "arrival",
    "time": 1796840606,
-   "last_seen": 1796847058,
+   "last_seen": 1796847359,
    "local": true,
    "cat": {
     "k": "company",
@@ -1586,7 +1619,7 @@
    "id": "KYIP-a431db-1796839564",
    "kind": "departure",
    "time": 1796839564,
-   "last_seen": 1796847058,
+   "last_seen": 1796847359,
    "cat": {
     "k": "company",
     "label": "Company-owned",

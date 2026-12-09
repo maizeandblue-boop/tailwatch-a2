@@ -1,5 +1,5 @@
 {
- "updated": 1796775308,
+ "updated": 1796775608,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,59 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a0e247",
+   "reg": "N156UM",
+   "callsign": "N156UM",
+   "type": "EC55",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0e247-1796775548",
+   "kind": "ground",
+   "time": 1796775548,
+   "last_seen": 1796775608,
+   "other": {
+    "code": "KLPR",
+    "name": "Lorain County Regional Airport",
+    "city": "Lorain/Elyria",
+    "region": "OH",
+    "lat": 41.3443,
+    "lon": -82.1776
+   },
+   "other_time": 1796715043,
+   "other_src": "tracked",
+   "cat": {
+    "k": "medical",
+    "label": "Medical",
+    "op": "Michigan Medicine Survival Flight",
+    "why": "FAA owner record: Michigan Medicine Survival Flight"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a36753",
+   "reg": "N3183J",
+   "callsign": "N3183J",
+   "type": "C150",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a36753-1796775488",
+   "kind": "arrival",
+   "time": 1796775488,
+   "last_seen": 1796775608,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "0d0e4e",
@@ -54,7 +107,7 @@
    "id": "KYIP-a4f783-1796775188",
    "kind": "arrival",
    "time": 1796775188,
-   "last_seen": 1796775308,
+   "last_seen": 1796775548,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -228,7 +281,7 @@
    "id": "KARB-a6cce2-1796771752",
    "kind": "departure",
    "time": 1796772472,
-   "last_seen": 1796775308,
+   "last_seen": 1796775368,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

@@ -1,5 +1,5 @@
 {
- "updated": 1796782184,
+ "updated": 1796782484,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-aa3bcd-1796782004",
    "kind": "arrival",
    "time": 1796782004,
-   "last_seen": 1796782184,
+   "last_seen": 1796782484,
    "other": {
     "code": "KADG",
     "name": "Lenawee County Airport",
@@ -139,7 +139,7 @@
    "id": "KYIP-a6803b-1796780126",
    "kind": "departure",
    "time": 1796780126,
-   "last_seen": 1796782184,
+   "last_seen": 1796782304,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -263,7 +263,16 @@
     "label": "Company-owned",
     "op": "Capital Affairs West LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KTOL",
+    "name": "Eugene F. Kranz Toledo Express Airport",
+    "city": "Toledo",
+    "region": "OH",
+    "lat": 41.5868,
+    "lon": -83.8078
+   },
+   "other_time": 1796782364
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796822139,
+ "updated": 1796822470,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,50 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "ad6d6e",
+   "reg": "N9640V",
+   "callsign": "N9640V",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ad6d6e-1796821939",
+   "kind": "departure",
+   "time": 1796822470,
+   "last_seen": 1796822470,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "N9640V LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a6de3c",
+   "reg": "N54115",
+   "callsign": "N54115",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6de3c-1796822230",
+   "kind": "departure",
+   "time": 1796822230,
+   "last_seen": 1796822350,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "Mang Aero Club Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "a4e3a2",
    "reg": "N414GR",
@@ -32,7 +76,7 @@
    "id": "KYIP-a4e3a2-1796822139",
    "kind": "arrival",
    "time": 1796822139,
-   "last_seen": 1796822139,
+   "last_seen": 1796822290,
    "other": {
     "code": "KGRR",
     "name": "Gerald R. Ford International Airport",
@@ -47,28 +91,6 @@
     "k": "company",
     "label": "Company-owned",
     "op": "Huron Mountain LLC",
-    "why": "FAA owner record: registered to a company"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "ad6d6e",
-   "reg": "N9640V",
-   "callsign": "N9640V",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-ad6d6e-1796821939",
-   "kind": "ground",
-   "time": 1796821939,
-   "last_seen": 1796822139,
-   "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "N9640V LLC",
     "why": "FAA owner record: registered to a company"
    }
   },

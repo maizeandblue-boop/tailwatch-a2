@@ -1,5 +1,5 @@
 {
- "updated": 1796844348,
+ "updated": 1796844648,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,93 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a06094",
+   "reg": "N123TV",
+   "callsign": "N123TV",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a06094-1796844648",
+   "kind": "departure",
+   "time": 1796844648,
+   "last_seen": 1796844648,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "In Flight Aircraft LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a99f92",
+   "reg": "N719XJ",
+   "callsign": "TCN719",
+   "type": "C750",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a99f92-1796844588",
+   "kind": "departure",
+   "time": 1796844588,
+   "last_seen": 1796844588,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "RLLT Jet LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "aa3446",
+   "reg": "N757CK",
+   "callsign": "0001",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-aa3446-1796844588",
+   "kind": "ground",
+   "time": 1796844588,
+   "last_seen": 1796844648,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Kalitta Charters II",
+    "why": "FAA owner record: Kalitta Charters II"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~2cc70f038c",
+   "reg": "",
+   "callsign": "",
+   "type": "C208",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~2cc70f038c-1796844408",
+   "kind": "departure",
+   "time": 1796844408,
+   "last_seen": 1796844528,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a1f528",
    "reg": "",
@@ -32,7 +119,7 @@
    "id": "KARB-a1f528-1796844348",
    "kind": "ground",
    "time": 1796844348,
-   "last_seen": 1796844348,
+   "last_seen": 1796844648,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -54,7 +141,7 @@
    "id": "KARB-a91be1-1796844348",
    "kind": "arrival",
    "time": 1796844348,
-   "last_seen": 1796844348,
+   "last_seen": 1796844648,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -129,7 +216,7 @@
    "id": "KARB-a397ab-1796843748",
    "kind": "ground",
    "time": 1796843748,
-   "last_seen": 1796844108,
+   "last_seen": 1796844588,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -290,13 +377,14 @@
    "id": "KYIP-a1f1b0-1796842808",
    "kind": "departure",
    "time": 1796842808,
-   "last_seen": 1796844348,
+   "last_seen": 1796844648,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Vector Flight Leasing LLC",
     "why": "Owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -522,7 +610,7 @@
    "id": "KARB-a5a038-1796841768",
    "kind": "arrival",
    "time": 1796841768,
-   "last_seen": 1796844348,
+   "last_seen": 1796844648,
    "local": true,
    "cat": {
     "k": "school",
@@ -793,7 +881,7 @@
    "id": "KARB-aa352b-1796840606",
    "kind": "arrival",
    "time": 1796840606,
-   "last_seen": 1796842508,
+   "last_seen": 1796844648,
    "local": true,
    "cat": {
     "k": "company",
@@ -966,7 +1054,7 @@
    "id": "KYIP-a431db-1796839564",
    "kind": "departure",
    "time": 1796839564,
-   "last_seen": 1796844348,
+   "last_seen": 1796844468,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -1709,7 +1797,7 @@
    "id": "KARB-a3a2c2-1796833774",
    "kind": "departure",
    "time": 1796834866,
-   "last_seen": 1796844348,
+   "last_seen": 1796844648,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

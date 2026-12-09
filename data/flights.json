@@ -1,5 +1,5 @@
 {
- "updated": 1796820754,
+ "updated": 1796821054,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,27 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "~ffec05fd0d",
+   "reg": "",
+   "callsign": "",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~ffec05fd0d-1796820994",
+   "kind": "departure",
+   "time": 1796820994,
+   "last_seen": 1796820994,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a507f5",
@@ -123,7 +144,7 @@
    "id": "KYIP-a06094-1796818754",
    "kind": "departure",
    "time": 1796818754,
-   "last_seen": 1796820754,
+   "last_seen": 1796820874,
    "cat": {
     "k": "company",
     "label": "Company-owned",

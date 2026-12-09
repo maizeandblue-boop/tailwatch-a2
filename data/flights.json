@@ -1,5 +1,5 @@
 {
- "updated": 1796854512,
+ "updated": 1796854812,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,81 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a567a2",
+   "reg": "N44747",
+   "callsign": "N44747",
+   "type": "PA32",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a567a2-1796854752",
+   "kind": "arrival",
+   "time": 1796854752,
+   "last_seen": 1796854812,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   },
+   "local": true
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a1f1b0",
+   "reg": "",
+   "callsign": "N224US",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-a1f1b0-1796854692",
+   "kind": "arrival",
+   "time": 1796854692,
+   "last_seen": 1796854812,
+   "other": {
+    "code": "KLAN",
+    "name": "Capital Region International Airport",
+    "city": "Lansing",
+    "region": "MI",
+    "lat": 42.7776,
+    "lon": -84.5857
+   },
+   "other_time": 1796852542,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Vector Flight Leasing LLC",
+    "why": "Owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a567a2",
+   "reg": "N44747",
+   "callsign": "N44747",
+   "type": "PA32",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a567a2-1796853929",
+   "kind": "departure",
+   "time": 1796854572,
+   "last_seen": 1796854692,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "ac6d56",
    "reg": "N90FF",
    "callsign": "N90FF",
@@ -32,7 +107,7 @@
    "id": "KYIP-ac6d56-1796854392",
    "kind": "arrival",
    "time": 1796854392,
-   "last_seen": 1796854512,
+   "last_seen": 1796854812,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -54,7 +129,7 @@
    "id": "KYIP-~4379d959a4-1796854272",
    "kind": "arrival",
    "time": 1796854272,
-   "last_seen": 1796854512,
+   "last_seen": 1796854692,
    "other": {
     "code": "KGWB",
     "name": "De Kalb County Airport",
@@ -133,27 +208,6 @@
   },
   {
    "airport": "KARB",
-   "hex": "a567a2",
-   "reg": "N44747",
-   "callsign": "N44747",
-   "type": "PA32",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a567a2-1796853929",
-   "kind": "ground",
-   "time": 1796853929,
-   "last_seen": 1796854512,
-   "cat": {
-    "k": "private",
-    "label": "Private (individual owner)",
-    "why": "FAA owner record: registered to an individual"
-   }
-  },
-  {
-   "airport": "KARB",
    "hex": "a3a2c2",
    "reg": "N333UM",
    "callsign": "N333UM",
@@ -166,7 +220,7 @@
    "id": "KARB-a3a2c2-1796853809",
    "kind": "arrival",
    "time": 1796853809,
-   "last_seen": 1796854512,
+   "last_seen": 1796854752,
    "local": true,
    "cat": {
     "k": "school",
@@ -274,7 +328,7 @@
    "id": "KYIP-a744f0-1796853629",
    "kind": "departure",
    "time": 1796853629,
-   "last_seen": 1796854512,
+   "last_seen": 1796854812,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -504,7 +558,7 @@
    "id": "KYIP-a5310d-1796852062",
    "kind": "departure",
    "time": 1796852062,
-   "last_seen": 1796854512,
+   "last_seen": 1796854812,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",

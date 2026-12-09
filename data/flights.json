@@ -1,5 +1,5 @@
 {
- "updated": 1796851017,
+ "updated": 1796851317,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,58 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "~cec86865c9",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~cec86865c9-1796851317",
+   "kind": "departure",
+   "time": 1796851317,
+   "last_seen": 1796851317,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "~cec86865c9",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KARB-~cec86865c9-1796851077",
+   "kind": "arrival",
+   "time": 1796851077,
+   "last_seen": 1796851197,
+   "other": {
+    "code": "KADG",
+    "name": "Lenawee County Airport",
+    "city": "Adrian",
+    "region": "MI",
+    "lat": 41.8662,
+    "lon": -84.078
+   },
+   "other_time": 1796850296,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a19dd0",
    "reg": "N203GT",
@@ -32,7 +84,7 @@
    "id": "KARB-a19dd0-1796850836",
    "kind": "arrival",
    "time": 1796850836,
-   "last_seen": 1796851017,
+   "last_seen": 1796851317,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -4803,10 +4855,10 @@
     "op": "Aeronaves TSM",
     "why": "Call sign VTM7723 belongs to Aeronaves TSM"
    },
-   "to_dir": "southwest",
+   "to_dir": "west",
    "exit": {
-    "lat": 28.041,
-    "lon": -103.225
+    "lat": 28.952,
+    "lon": -110.789
    }
   },
   {

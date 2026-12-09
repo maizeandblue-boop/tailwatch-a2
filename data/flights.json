@@ -1,5 +1,5 @@
 {
- "updated": 1796778626,
+ "updated": 1796778926,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,71 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "aa3bcd",
+   "reg": "N759DK",
+   "callsign": "N759DK",
+   "type": "C182",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa3bcd-1796778866",
+   "kind": "departure",
+   "time": 1796778926,
+   "last_seen": 1796778926,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a7d18a",
+   "reg": "N60233",
+   "callsign": "N60233",
+   "type": "C150",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a7d18a-1796778926",
+   "kind": "arrival",
+   "time": 1796778926,
+   "last_seen": 1796778926,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "C-150J LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a372d4",
+   "reg": "N321JE",
+   "callsign": "N321JE",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a372d4-1796778866",
+   "kind": "departure",
+   "time": 1796778866,
+   "last_seen": 1796778926,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "ab619b",
@@ -70,7 +135,7 @@
    "id": "KARB-a3a2c2-1796777408",
    "kind": "arrival",
    "time": 1796777408,
-   "last_seen": 1796778626,
+   "last_seen": 1796778926,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",

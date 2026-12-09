@@ -1,5 +1,5 @@
 {
- "updated": 1796821901,
+ "updated": 1796822139,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,60 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a4e3a2",
+   "reg": "N414GR",
+   "callsign": "N414GR",
+   "type": "C414",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4e3a2-1796822139",
+   "kind": "arrival",
+   "time": 1796822139,
+   "last_seen": 1796822139,
+   "other": {
+    "code": "KGRR",
+    "name": "Gerald R. Ford International Airport",
+    "city": "Grand Rapids",
+    "region": "MI",
+    "lat": 42.8808,
+    "lon": -85.5228
+   },
+   "other_time": 1796819914,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Huron Mountain LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "ad6d6e",
+   "reg": "N9640V",
+   "callsign": "N9640V",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ad6d6e-1796821939",
+   "kind": "ground",
+   "time": 1796821939,
+   "last_seen": 1796822139,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "N9640V LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~ffec05fd0d",

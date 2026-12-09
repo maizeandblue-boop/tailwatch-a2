@@ -1,5 +1,5 @@
 {
- "updated": 1796832571,
+ "updated": 1796832892,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,38 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "ab920d",
+   "reg": "N8447L",
+   "callsign": "N726DF",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab920d-1796832110",
+   "kind": "departure",
+   "time": 1796832772,
+   "last_seen": 1796832892
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~2b5223",
+   "reg": "",
+   "callsign": "",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-~2b5223-1796832772",
+   "kind": "departure",
+   "time": 1796832772,
+   "last_seen": 1796832772
+  },
+  {
    "airport": "KYIP",
    "hex": "a431db",
    "reg": "N37EE",
@@ -32,7 +64,7 @@
    "id": "KYIP-a431db-1796832408",
    "kind": "arrival",
    "time": 1796832408,
-   "last_seen": 1796832571,
+   "last_seen": 1796832892,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -76,29 +108,13 @@
    "id": "KYIP-ad1619-1796832270",
    "kind": "departure",
    "time": 1796832270,
-   "last_seen": 1796832571,
+   "last_seen": 1796832892,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Shortt Aircraft Leasing LLC",
     "why": "FAA owner record: registered to a company"
    }
-  },
-  {
-   "airport": "KARB",
-   "hex": "ab920d",
-   "reg": "N8447L",
-   "callsign": "N726DF",
-   "type": "P28A",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-ab920d-1796832110",
-   "kind": "ground",
-   "time": 1796832110,
-   "last_seen": 1796832330
   },
   {
    "airport": "KARB",

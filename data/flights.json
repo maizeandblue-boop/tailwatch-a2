@@ -1,5 +1,5 @@
 {
- "updated": 1796844888,
+ "updated": 1796845188,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,72 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a8059b",
+   "reg": "N616FX",
+   "callsign": "LXJ616",
+   "type": "E550",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a8059b-1796845068",
+   "kind": "departure",
+   "time": 1796845068,
+   "last_seen": 1796845068,
+   "cat": {
+    "k": "fractional",
+    "label": "Charter / fractional",
+    "op": "Flexjet",
+    "why": "Call sign LXJ616 belongs to Flexjet"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1f528-1796844348",
+   "kind": "departure",
+   "time": 1796845008,
+   "last_seen": 1796845128,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Cirrus Design Corp",
+    "why": "Owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a744f0",
+   "reg": "N568DC",
+   "callsign": "N568DC",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a744f0-1796845008",
+   "kind": "departure",
+   "time": 1796845008,
+   "last_seen": 1796845068,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Diamond Skies Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "ab30d9",
    "reg": "N82ZZ",
    "callsign": "N82ZZ",
@@ -32,7 +98,7 @@
    "id": "KYIP-ab30d9-1796844888",
    "kind": "departure",
    "time": 1796844888,
-   "last_seen": 1796844888,
+   "last_seen": 1796844948,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -120,7 +186,7 @@
    "id": "KYIP-aa3446-1796844588",
    "kind": "ground",
    "time": 1796844588,
-   "last_seen": 1796844888,
+   "last_seen": 1796845188,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -147,28 +213,6 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a1f528",
-   "reg": "",
-   "callsign": "N225SD",
-   "type": "",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": true,
-   "pia": false,
-   "id": "KARB-a1f528-1796844348",
-   "kind": "ground",
-   "time": 1796844348,
-   "last_seen": 1796844768,
-   "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "Cirrus Design Corp",
-    "why": "Owner record: registered to a company"
    }
   },
   {
@@ -399,7 +443,7 @@
    "id": "KYIP-a1f1b0-1796842808",
    "kind": "departure",
    "time": 1796842808,
-   "last_seen": 1796844888,
+   "last_seen": 1796845188,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -632,7 +676,7 @@
    "id": "KARB-a5a038-1796841768",
    "kind": "arrival",
    "time": 1796841768,
-   "last_seen": 1796844888,
+   "last_seen": 1796845128,
    "local": true,
    "cat": {
     "k": "school",
@@ -903,7 +947,7 @@
    "id": "KARB-aa352b-1796840606",
    "kind": "arrival",
    "time": 1796840606,
-   "last_seen": 1796844828,
+   "last_seen": 1796845188,
    "local": true,
    "cat": {
     "k": "company",
@@ -1819,7 +1863,7 @@
    "id": "KARB-a3a2c2-1796833774",
    "kind": "departure",
    "time": 1796834866,
-   "last_seen": 1796844888,
+   "last_seen": 1796845188,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -1865,7 +1909,7 @@
    "id": "KYIP-a7c6d4-1796834562",
    "kind": "arrival",
    "time": 1796834562,
-   "last_seen": 1796842628,
+   "last_seen": 1796845188,
    "local": true,
    "cat": {
     "k": "company",
@@ -1959,6 +2003,11 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   },
+   "to_dir": "south",
+   "exit": {
+    "lat": 26.295,
+    "lon": -79.979
    }
   },
   {

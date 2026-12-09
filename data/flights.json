@@ -1,5 +1,5 @@
 {
- "updated": 1796855432,
+ "updated": 1796855732,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,59 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a44192",
+   "reg": "N3732D",
+   "callsign": "N3732D",
+   "type": "C182",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a44192-1796855492",
+   "kind": "arrival",
+   "time": 1796855492,
+   "last_seen": 1796855732,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a7c6d4",
+   "reg": "N60VU",
+   "callsign": "N60VU",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a7c6d4-1796855492",
+   "kind": "arrival",
+   "time": 1796855492,
+   "last_seen": 1796855732,
+   "other": {
+    "code": "KJYM",
+    "name": "Hillsdale Municipal Airport",
+    "city": "Hillsdale",
+    "region": "MI",
+    "lat": 41.9213,
+    "lon": -84.5858
+   },
+   "other_time": 1796854004,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "~df7b7ac610",
    "reg": "",
@@ -32,7 +85,7 @@
    "id": "KYIP-~df7b7ac610-1796855432",
    "kind": "arrival",
    "time": 1796855432,
-   "last_seen": 1796855432,
+   "last_seen": 1796855492,
    "other": {
     "code": "KFNT",
     "name": "Bishop International Airport",
@@ -63,7 +116,7 @@
    "id": "KYIP-~bda5b83701-1796855252",
    "kind": "arrival",
    "time": 1796855252,
-   "last_seen": 1796855372,
+   "last_seen": 1796855492,
    "local": true,
    "cat": {
     "k": "optout",
@@ -160,7 +213,7 @@
    "id": "KYIP-ac6d56-1796854392",
    "kind": "arrival",
    "time": 1796854392,
-   "last_seen": 1796855312,
+   "last_seen": 1796855732,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -250,7 +303,7 @@
    "id": "KYIP-a77446-1796854004",
    "kind": "arrival",
    "time": 1796854004,
-   "last_seen": 1796854452,
+   "last_seen": 1796855732,
    "local": true,
    "cat": {
     "k": "company",
@@ -359,13 +412,14 @@
    "id": "KARB-a75757-1796852969",
    "kind": "departure",
    "time": 1796853749,
-   "last_seen": 1796855432,
+   "last_seen": 1796855732,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -381,13 +435,14 @@
    "id": "KYIP-a744f0-1796853629",
    "kind": "departure",
    "time": 1796853629,
-   "last_seen": 1796855372,
+   "last_seen": 1796855672,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Diamond Skies Aviation LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -544,13 +599,14 @@
    "id": "KYIP-a95320-1796852849",
    "kind": "departure",
    "time": 1796852849,
-   "last_seen": 1796853689,
+   "last_seen": 1796855732,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "LMB Aire LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -611,7 +667,7 @@
    "id": "KYIP-a5310d-1796852062",
    "kind": "departure",
    "time": 1796852062,
-   "last_seen": 1796855432,
+   "last_seen": 1796855732,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",

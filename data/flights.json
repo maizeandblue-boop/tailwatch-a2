@@ -1,5 +1,5 @@
 {
- "updated": 1796847359,
+ "updated": 1796847667,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,70 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a11ca3",
+   "reg": "N1708F",
+   "callsign": "N1708F",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a11ca3-1796846758",
+   "kind": "departure",
+   "time": 1796847667,
+   "last_seen": 1796847667,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~cf735974aa",
+   "reg": "",
+   "callsign": "",
+   "type": "B430",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~cf735974aa-1796847667",
+   "kind": "departure",
+   "time": 1796847667,
+   "last_seen": 1796847667,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a222bd",
+   "reg": "N237CK",
+   "callsign": "KFS84",
+   "type": "LJ35",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a222bd-1796847547",
+   "kind": "departure",
+   "time": 1796847547,
+   "last_seen": 1796847547,
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS84 belongs to Kalitta Charters"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "a52711",
    "reg": "N431CK",
@@ -32,7 +96,7 @@
    "id": "KYIP-a52711-1796847118",
    "kind": "arrival",
    "time": 1796847118,
-   "last_seen": 1796847359,
+   "last_seen": 1796847427,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -143,27 +207,6 @@
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to individuals"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a11ca3",
-   "reg": "N1708F",
-   "callsign": "N1708F",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a11ca3-1796846758",
-   "kind": "ground",
-   "time": 1796846758,
-   "last_seen": 1796847239,
-   "cat": {
-    "k": "private",
-    "label": "Private (individual owner)",
-    "why": "FAA owner record: registered to an individual"
    }
   },
   {
@@ -360,7 +403,16 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796847607
   },
   {
    "airport": "KYIP",
@@ -554,7 +606,7 @@
    "id": "KYIP-a744f0-1796845008",
    "kind": "departure",
    "time": 1796845008,
-   "last_seen": 1796847359,
+   "last_seen": 1796847607,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -675,7 +727,7 @@
    "id": "KYIP-aa3446-1796844588",
    "kind": "ground",
    "time": 1796844588,
-   "last_seen": 1796847359,
+   "last_seen": 1796847667,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -1446,7 +1498,7 @@
    "id": "KARB-aa352b-1796840606",
    "kind": "arrival",
    "time": 1796840606,
-   "last_seen": 1796847359,
+   "last_seen": 1796847667,
    "local": true,
    "cat": {
     "k": "company",
@@ -1619,7 +1671,7 @@
    "id": "KYIP-a431db-1796839564",
    "kind": "departure",
    "time": 1796839564,
-   "last_seen": 1796847359,
+   "last_seen": 1796847667,
    "cat": {
     "k": "company",
     "label": "Company-owned",

@@ -1,5 +1,5 @@
 {
- "updated": 1796836771,
+ "updated": 1796837011,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,113 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "aa352b",
+   "reg": "N757MP",
+   "callsign": "N757MP",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa352b-1796836891",
+   "kind": "ground",
+   "time": 1796836891,
+   "last_seen": 1796837011,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Avcorp Holdings Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a1a4f2",
+   "reg": "N205DS",
+   "callsign": "N205DS",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a1a4f2-1796836891",
+   "kind": "arrival",
+   "time": 1796836891,
+   "last_seen": 1796837011,
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1796836383,
+   "other_src": "tracked",
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a2b143",
+   "reg": "N2727M",
+   "callsign": "N2727M",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a2b143-1796836891",
+   "kind": "departure",
+   "time": 1796836891,
+   "last_seen": 1796837011,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Fly-n-style LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a4707d",
+   "reg": "N3852B",
+   "callsign": "N3852B",
+   "type": "C82S",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4707d-1796836831",
+   "kind": "arrival",
+   "time": 1796836831,
+   "last_seen": 1796837011,
+   "other": {
+    "code": "KADG",
+    "name": "Lenawee County Airport",
+    "city": "Adrian",
+    "region": "MI",
+    "lat": 41.8662,
+    "lon": -84.078
+   },
+   "other_time": 1796836005,
+   "other_src": "tracked",
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a6cce2",
    "reg": "N53703",
    "callsign": "N53703",
@@ -32,7 +139,7 @@
    "id": "KARB-a6cce2-1796836203",
    "kind": "departure",
    "time": 1796836771,
-   "last_seen": 1796836771,
+   "last_seen": 1796836831,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -161,7 +268,7 @@
    "id": "KYIP-a1f1b0-1796835936",
    "kind": "departure",
    "time": 1796835936,
-   "last_seen": 1796836771,
+   "last_seen": 1796837011,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -183,7 +290,7 @@
    "id": "KYIP-~07be7725a8-1796835787",
    "kind": "departure",
    "time": 1796835787,
-   "last_seen": 1796836263,
+   "last_seen": 1796837011,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -270,7 +377,7 @@
    "id": "KARB-a19dd0-1796834866",
    "kind": "departure",
    "time": 1796835217,
-   "last_seen": 1796836771,
+   "last_seen": 1796837011,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -382,12 +489,13 @@
    "id": "KYIP-~2607a52d48-1796834502",
    "kind": "departure",
    "time": 1796834502,
-   "last_seen": 1796834562,
+   "last_seen": 1796837011,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

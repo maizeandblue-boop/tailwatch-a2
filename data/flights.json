@@ -1,5 +1,5 @@
 {
- "updated": 1796844108,
+ "updated": 1796844348,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,60 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1f528-1796844348",
+   "kind": "ground",
+   "time": 1796844348,
+   "last_seen": 1796844348,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Cirrus Design Corp",
+    "why": "Owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a91be1",
+   "reg": "N6860H",
+   "callsign": "N6860H",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a91be1-1796844348",
+   "kind": "arrival",
+   "time": 1796844348,
+   "last_seen": 1796844348,
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1796843808,
+   "other_src": "tracked",
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~f8f26b06ff",
@@ -141,7 +195,7 @@
    "id": "KYIP-a20cd8-1796843136",
    "kind": "departure",
    "time": 1796843136,
-   "last_seen": 1796844108,
+   "last_seen": 1796844228,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -236,7 +290,7 @@
    "id": "KYIP-a1f1b0-1796842808",
    "kind": "departure",
    "time": 1796842808,
-   "last_seen": 1796844108,
+   "last_seen": 1796844348,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -468,7 +522,7 @@
    "id": "KARB-a5a038-1796841768",
    "kind": "arrival",
    "time": 1796841768,
-   "last_seen": 1796842328,
+   "last_seen": 1796844348,
    "local": true,
    "cat": {
     "k": "school",
@@ -912,7 +966,7 @@
    "id": "KYIP-a431db-1796839564",
    "kind": "departure",
    "time": 1796839564,
-   "last_seen": 1796842137,
+   "last_seen": 1796844348,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -1655,7 +1709,7 @@
    "id": "KARB-a3a2c2-1796833774",
    "kind": "departure",
    "time": 1796834866,
-   "last_seen": 1796844048,
+   "last_seen": 1796844348,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

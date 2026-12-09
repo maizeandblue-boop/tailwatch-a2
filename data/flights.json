@@ -1,5 +1,5 @@
 {
- "updated": 1796777108,
+ "updated": 1796777408,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,38 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a3a2c2",
+   "reg": "N333UM",
+   "callsign": "N333UM",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3a2c2-1796777408",
+   "kind": "arrival",
+   "time": 1796777408,
+   "last_seen": 1796777408,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796776508,
+   "other_src": "tracked",
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "~698552b253",
    "reg": "",
    "callsign": "",
@@ -32,7 +64,7 @@
    "id": "KARB-~698552b253-1796776448",
    "kind": "arrival",
    "time": 1796776448,
-   "last_seen": 1796776868,
+   "last_seen": 1796777408,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -85,7 +117,7 @@
    "id": "KARB-a0e247-1796775548",
    "kind": "departure",
    "time": 1796775668,
-   "last_seen": 1796777108,
+   "last_seen": 1796777288,
    "other": {
     "code": "KLPR",
     "name": "Lorain County Regional Airport",

@@ -1,5 +1,5 @@
 {
- "updated": 1796788994,
+ "updated": 1796789294,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ab6909",
+   "reg": "N834US",
+   "callsign": "JUS403",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab6909-1796789234",
+   "kind": "ground",
+   "time": 1796789234,
+   "last_seen": 1796789294,
+   "other": {
+    "code": "KCLE",
+    "name": "Cleveland Hopkins International Airport",
+    "city": "Cleveland",
+    "region": "OH",
+    "lat": 41.4117,
+    "lon": -81.8498
+   },
+   "other_time": 1796756558,
+   "other_src": "tracked",
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "Call sign JUS403 belongs to USA Jet Airlines"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~39ecf2b5db",

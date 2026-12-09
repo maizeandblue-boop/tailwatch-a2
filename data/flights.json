@@ -1,5 +1,5 @@
 {
- "updated": 1796852969,
+ "updated": 1796853209,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,61 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a397ab",
+   "reg": "N330VA",
+   "callsign": "N330VA",
+   "type": "P06T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a397ab-1796853209",
+   "kind": "arrival",
+   "time": 1796853209,
+   "last_seen": 1796853209,
+   "local": true,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "N330VA LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a222bd",
+   "reg": "N237CK",
+   "callsign": "KFS84",
+   "type": "LJ35",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a222bd-1796853209",
+   "kind": "arrival",
+   "time": 1796853209,
+   "last_seen": 1796853209,
+   "other": {
+    "code": "KFNT",
+    "name": "Bishop International Airport",
+    "city": "Flint",
+    "region": "MI",
+    "lat": 42.9693,
+    "lon": -83.7434
+   },
+   "other_time": 1796852242,
+   "other_src": "tracked",
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS84 belongs to Kalitta Charters"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a75757",
    "reg": "N572RJ",
    "callsign": "N572RJ",
@@ -32,7 +87,7 @@
    "id": "KARB-a75757-1796852969",
    "kind": "ground",
    "time": 1796852969,
-   "last_seen": 1796852969,
+   "last_seen": 1796853209,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -54,7 +109,7 @@
    "id": "KYIP-a95320-1796852849",
    "kind": "departure",
    "time": 1796852849,
-   "last_seen": 1796852969,
+   "last_seen": 1796853209,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -120,7 +175,7 @@
    "id": "KARB-ad6d6e-1796852062",
    "kind": "ground",
    "time": 1796852062,
-   "last_seen": 1796852669,
+   "last_seen": 1796853209,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -163,7 +218,7 @@
    "id": "KARB-a4731b-1796851377",
    "kind": "departure",
    "time": 1796851942,
-   "last_seen": 1796852969,
+   "last_seen": 1796853209,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -185,7 +240,7 @@
    "id": "KYIP-a397ab-1796851617",
    "kind": "arrival",
    "time": 1796851617,
-   "last_seen": 1796852969,
+   "last_seen": 1796853149,
    "cat": {
     "k": "company",
     "label": "Company-owned",

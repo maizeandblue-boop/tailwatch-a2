@@ -1,5 +1,5 @@
 {
- "updated": 1796833080,
+ "updated": 1796833365,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,44 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a779db",
+   "reg": "N581CK",
+   "callsign": "KFS10",
+   "type": "BE58",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a779db-1796833365",
+   "kind": "departure",
+   "time": 1796833365,
+   "last_seen": 1796833365,
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS10 belongs to Kalitta Charters"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~2b523a",
+   "reg": "",
+   "callsign": "",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-~2b523a-1796833211",
+   "kind": "arrival",
+   "time": 1796833211,
+   "last_seen": 1796833211
+  },
+  {
    "airport": "KARB",
    "hex": "aae39d",
    "reg": "N800TY",
@@ -32,7 +70,7 @@
    "id": "KARB-aae39d-1796833080",
    "kind": "departure",
    "time": 1796833080,
-   "last_seen": 1796833080,
+   "last_seen": 1796833211,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -70,7 +108,7 @@
    "id": "KARB-a6bee5-1796833012",
    "kind": "arrival",
    "time": 1796833012,
-   "last_seen": 1796833080,
+   "last_seen": 1796833305,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -102,7 +140,7 @@
    "id": "KARB-ad6d6e-1796832952",
    "kind": "ground",
    "time": 1796832952,
-   "last_seen": 1796833080,
+   "last_seen": 1796833365,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -156,7 +194,7 @@
    "id": "KYIP-a431db-1796832408",
    "kind": "arrival",
    "time": 1796832408,
-   "last_seen": 1796833080,
+   "last_seen": 1796833365,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -200,7 +238,7 @@
    "id": "KYIP-ad1619-1796832270",
    "kind": "departure",
    "time": 1796832270,
-   "last_seen": 1796833080,
+   "last_seen": 1796833211,
    "cat": {
     "k": "company",
     "label": "Company-owned",

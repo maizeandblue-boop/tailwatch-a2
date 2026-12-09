@@ -1,5 +1,5 @@
 {
- "updated": 1796828979,
+ "updated": 1796829219,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,28 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a0d44f",
+   "reg": "N1522V",
+   "callsign": "N1522V",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0d44f-1796829099",
+   "kind": "arrival",
+   "time": 1796829099,
+   "last_seen": 1796829219,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "Dawn Patrol Flying Club Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "a2d88b",
    "reg": "N28252",
@@ -32,7 +54,7 @@
    "id": "KYIP-a2d88b-1796828979",
    "kind": "arrival",
    "time": 1796828979,
-   "last_seen": 1796828979
+   "last_seen": 1796829219
   },
   {
    "airport": "KYIP",
@@ -48,7 +70,7 @@
    "id": "KYIP-a51fab-1796828799",
    "kind": "departure",
    "time": 1796828799,
-   "last_seen": 1796828979,
+   "last_seen": 1796829219,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -70,7 +92,7 @@
    "id": "KARB-a5a038-1796828668",
    "kind": "ground",
    "time": 1796828668,
-   "last_seen": 1796828979,
+   "last_seen": 1796829159,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -136,7 +158,7 @@
    "id": "KYIP-a1f1b0-1796828308",
    "kind": "arrival",
    "time": 1796828308,
-   "last_seen": 1796828979,
+   "last_seen": 1796829219,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -158,7 +180,7 @@
    "id": "KARB-a19dd0-1796827511",
    "kind": "departure",
    "time": 1796828248,
-   "last_seen": 1796828979,
+   "last_seen": 1796829219,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -299,7 +321,7 @@
    "id": "KYIP-~07be7725a8-1796826731",
    "kind": "departure",
    "time": 1796826731,
-   "last_seen": 1796828979,
+   "last_seen": 1796829219,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",

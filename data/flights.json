@@ -1,5 +1,5 @@
 {
- "updated": 1796841146,
+ "updated": 1796841446,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,146 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a3479e",
+   "reg": "N310JE",
+   "callsign": "VJA310",
+   "type": "CL35",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a3479e-1796841446",
+   "kind": "arrival",
+   "time": 1796841446,
+   "last_seen": 1796841446,
+   "cat": {
+    "k": "trust",
+    "label": "Held in trust",
+    "op": "TVPX Aircraft Solutions Inc Trustee",
+    "why": "FAA owner record: registered through a trustee, so the real owner isn't public"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a91be1",
+   "reg": "N6860H",
+   "callsign": "N6860H",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a91be1-1796840606",
+   "kind": "departure",
+   "time": 1796841266,
+   "last_seen": 1796841446,
+   "other": {
+    "code": "KPHN",
+    "name": "St Clair County International Airport",
+    "city": "Port Huron",
+    "region": "MI",
+    "lat": 42.911,
+    "lon": -82.5289
+   },
+   "other_time": 1796834926,
+   "other_src": "tracked",
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a1f36d",
+   "reg": "N22487",
+   "callsign": "N22487",
+   "type": "C150",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a1f36d-1796841206",
+   "kind": "arrival",
+   "time": 1796841206,
+   "last_seen": 1796841446,
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1796840546,
+   "other_src": "tracked",
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "Skyguard Instruction LLC",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a77446",
+   "reg": "N58HH",
+   "callsign": "N58HH",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a77446-1796841206",
+   "kind": "departure",
+   "time": 1796841206,
+   "last_seen": 1796841446,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "JR Aircraft Services LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a222bd",
+   "reg": "N237CK",
+   "callsign": "KFS84",
+   "type": "LJ35",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a222bd-1796841206",
+   "kind": "arrival",
+   "time": 1796841206,
+   "last_seen": 1796841326,
+   "other": {
+    "code": "KFNT",
+    "name": "Bishop International Airport",
+    "city": "Flint",
+    "region": "MI",
+    "lat": 42.9693,
+    "lon": -83.7434
+   },
+   "other_time": 1796840246,
+   "other_src": "tracked",
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS84 belongs to Kalitta Charters"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a77446",
@@ -38,7 +178,8 @@
     "label": "Company-owned",
     "op": "JR Aircraft Services LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",
@@ -129,45 +270,13 @@
    "id": "KARB-aa352b-1796840606",
    "kind": "arrival",
    "time": 1796840606,
-   "last_seen": 1796841146,
+   "last_seen": 1796841446,
    "local": true,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Avcorp Holdings Inc",
     "why": "FAA owner record: registered to a company"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a91be1",
-   "reg": "N6860H",
-   "callsign": "N6860H",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a91be1-1796840606",
-   "kind": "ground",
-   "time": 1796840606,
-   "last_seen": 1796840966,
-   "other": {
-    "code": "KPHN",
-    "name": "St Clair County International Airport",
-    "city": "Port Huron",
-    "region": "MI",
-    "lat": 42.911,
-    "lon": -82.5289
-   },
-   "other_time": 1796834926,
-   "other_src": "tracked",
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers",
-    "why": "FAA owner record: flight school or flying club"
    }
   },
   {
@@ -280,7 +389,7 @@
    "id": "KYIP-a95320-1796840006",
    "kind": "departure",
    "time": 1796840006,
-   "last_seen": 1796840066,
+   "last_seen": 1796841446,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -562,13 +671,14 @@
    "id": "KYIP-a744f0-1796838364",
    "kind": "departure",
    "time": 1796838364,
-   "last_seen": 1796841146,
+   "last_seen": 1796841446,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Diamond Skies Aviation LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -1107,7 +1217,7 @@
    "id": "KYIP-a7c6d4-1796834562",
    "kind": "arrival",
    "time": 1796834562,
-   "last_seen": 1796841146,
+   "last_seen": 1796841446,
    "local": true,
    "cat": {
     "k": "company",

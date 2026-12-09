@@ -1,5 +1,5 @@
 {
- "updated": 1796814172,
+ "updated": 1796814472,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,7 +19,7 @@
  "errors": [],
  "events": [
   {
-   "airport": "KARB",
+   "airport": "KYIP",
    "hex": "0d1077",
    "reg": "",
    "callsign": "VTM534",
@@ -29,10 +29,10 @@
    "jet": false,
    "hidden": true,
    "pia": false,
-   "id": "KARB-0d1077-1796814172",
+   "id": "KYIP-0d1077-1796814292",
    "kind": "arrival",
-   "time": 1796814172,
-   "last_seen": 1796814172,
+   "time": 1796814292,
+   "last_seen": 1796814472,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -216,7 +216,16 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM948 belongs to Aeronaves TSM"
-   }
+   },
+   "other": {
+    "code": "KSHV",
+    "name": "Shreveport Regional Airport",
+    "city": "Shreveport",
+    "region": "LA",
+    "lat": 32.4447,
+    "lon": -93.8267
+   },
+   "other_time": 1796814472
   },
   {
    "airport": "KYIP",

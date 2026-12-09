@@ -1,5 +1,5 @@
 {
- "updated": 1796781584,
+ "updated": 1796781884,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a8f4f2",
+   "reg": "N6764M",
+   "callsign": "N6764M",
+   "type": "C182",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a8f4f2-1796781884",
+   "kind": "arrival",
+   "time": 1796781884,
+   "last_seen": 1796781884,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796775488,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Kahuna Sky LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "ad444e",
@@ -76,7 +108,7 @@
    "id": "KYIP-a6803b-1796780126",
    "kind": "departure",
    "time": 1796780126,
-   "last_seen": 1796781584,
+   "last_seen": 1796781884,
    "cat": {
     "k": "company",
     "label": "Company-owned",

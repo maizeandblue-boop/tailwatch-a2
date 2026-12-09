@@ -1,5 +1,5 @@
 {
- "updated": 1796846424,
+ "updated": 1796846818,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,148 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a11ca3",
+   "reg": "N1708F",
+   "callsign": "N1708F",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a11ca3-1796846758",
+   "kind": "ground",
+   "time": 1796846758,
+   "last_seen": 1796846818,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a3b6b2",
+   "reg": "N3386A",
+   "callsign": "N3386A",
+   "type": "H25B",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a3b6b2-1796846758",
+   "kind": "arrival",
+   "time": 1796846758,
+   "last_seen": 1796846818,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Bcma LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a2b143",
+   "reg": "N2727M",
+   "callsign": "N2727M",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a2b143-1796846678",
+   "kind": "arrival",
+   "time": 1796846678,
+   "last_seen": 1796846818,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Fly-n-style LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "0d0a7d",
+   "reg": "XA-UZC",
+   "callsign": "VTM990",
+   "type": "MD82",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0a7d-1796846618",
+   "kind": "ground",
+   "time": 1796846618,
+   "last_seen": 1796846678,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Aeronaves TSM",
+    "why": "Call sign VTM990 belongs to Aeronaves TSM"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a4994f",
+   "reg": "N396CK",
+   "callsign": "KFS96",
+   "type": "FA20",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4994f-1796846618",
+   "kind": "ground",
+   "time": 1796846618,
+   "last_seen": 1796846618,
+   "other": {
+    "code": "KLPR",
+    "name": "Lorain County Regional Airport",
+    "city": "Lorain/Elyria",
+    "region": "OH",
+    "lat": 41.3443,
+    "lon": -82.1776
+   },
+   "other_time": 1796802872,
+   "other_src": "tracked",
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS96 belongs to Kalitta Charters"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a75757",
+   "reg": "N572RJ",
+   "callsign": "N572RJ",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a75757-1796846558",
+   "kind": "arrival",
+   "time": 1796846558,
+   "last_seen": 1796846818,
+   "local": true,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "a52a19",
    "reg": "N43161",
@@ -32,7 +174,7 @@
    "id": "KYIP-a52a19-1796846364",
    "kind": "arrival",
    "time": 1796846364,
-   "last_seen": 1796846424,
+   "last_seen": 1796846618,
    "other": {
     "code": "KIRS",
     "name": "Kirsch Municipal Airport",
@@ -405,7 +547,7 @@
    "id": "KYIP-aa3446-1796844588",
    "kind": "ground",
    "time": 1796844588,
-   "last_seen": 1796846424,
+   "last_seen": 1796846818,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -625,7 +767,8 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -1175,7 +1318,7 @@
    "id": "KARB-aa352b-1796840606",
    "kind": "arrival",
    "time": 1796840606,
-   "last_seen": 1796845248,
+   "last_seen": 1796846818,
    "local": true,
    "cat": {
     "k": "company",
@@ -1348,7 +1491,7 @@
    "id": "KYIP-a431db-1796839564",
    "kind": "departure",
    "time": 1796839564,
-   "last_seen": 1796844468,
+   "last_seen": 1796846818,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -3830,8 +3973,8 @@
    },
    "to_dir": "southwest",
    "exit": {
-    "lat": 31.445,
-    "lon": -97.115
+    "lat": 28.041,
+    "lon": -103.225
    }
   },
   {

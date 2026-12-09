@@ -1,5 +1,5 @@
 {
- "updated": 1796791289,
+ "updated": 1796791589,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,43 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a39544",
+   "reg": "N33UM",
+   "callsign": "N33UM",
+   "type": "C25B",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a39544-1796791589",
+   "kind": "arrival",
+   "time": 1796791589,
+   "last_seen": 1796791589,
+   "other": {
+    "code": "KMDW",
+    "name": "Chicago Midway International Airport",
+    "city": "Chicago",
+    "region": "IL",
+    "lat": 41.786,
+    "lon": -87.7524
+   },
+   "other_time": 1796789489,
+   "other_src": "tracked",
+   "cat": {
+    "k": "charter",
+    "label": "Charter",
+    "op": "First Charter Service Corp",
+    "why": "FAA owner record: registered to a charter company"
+   },
+   "watch": {
+    "key": "EVN",
+    "state": "Evanston area"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/60"
+  },
   {
    "airport": "KARB",
    "hex": "0d0a7d",
@@ -76,7 +113,7 @@
    "id": "KYIP-0d0a7d-1796791169",
    "kind": "arrival",
    "time": 1796791169,
-   "last_seen": 1796791169,
+   "last_seen": 1796791589,
    "other": {
     "code": "CYXU",
     "name": "London International Airport",

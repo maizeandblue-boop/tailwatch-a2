@@ -1,5 +1,5 @@
 {
- "updated": 1796842868,
+ "updated": 1796842988,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,27 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "~49ecbf084a",
+   "reg": "",
+   "callsign": "",
+   "type": "C82S",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~49ecbf084a-1796842988",
+   "kind": "departure",
+   "time": 1796842988,
+   "last_seen": 1796842988,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a1f1b0",
    "reg": "",
    "callsign": "N224US",
@@ -32,7 +53,7 @@
    "id": "KYIP-a1f1b0-1796842808",
    "kind": "departure",
    "time": 1796842808,
-   "last_seen": 1796842868,
+   "last_seen": 1796842988,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -54,7 +75,7 @@
    "id": "KYIP-a670de-1796842808",
    "kind": "arrival",
    "time": 1796842808,
-   "last_seen": 1796842868,
+   "last_seen": 1796842988,
    "other": {
     "code": "KMDW",
     "name": "Chicago Midway International Airport",
@@ -405,7 +426,7 @@
    "id": "KARB-a1f36d-1796841206",
    "kind": "arrival",
    "time": 1796841206,
-   "last_seen": 1796842868,
+   "last_seen": 1796842988,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",

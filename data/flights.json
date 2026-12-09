@@ -1,5 +1,5 @@
 {
- "updated": 1796854932,
+ "updated": 1796855192,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a567a2-1796854752",
    "kind": "arrival",
    "time": 1796854752,
-   "last_seen": 1796854932,
+   "last_seen": 1796855132,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -54,7 +54,7 @@
    "id": "KYIP-a1f1b0-1796854692",
    "kind": "arrival",
    "time": 1796854692,
-   "last_seen": 1796854932,
+   "last_seen": 1796855072,
    "other": {
     "code": "KLAN",
     "name": "Capital Region International Airport",
@@ -107,7 +107,7 @@
    "id": "KYIP-ac6d56-1796854392",
    "kind": "arrival",
    "time": 1796854392,
-   "last_seen": 1796854932,
+   "last_seen": 1796855192,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -328,7 +328,7 @@
    "id": "KYIP-a744f0-1796853629",
    "kind": "departure",
    "time": 1796853629,
-   "last_seen": 1796854932,
+   "last_seen": 1796855192,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -558,7 +558,7 @@
    "id": "KYIP-a5310d-1796852062",
    "kind": "departure",
    "time": 1796852062,
-   "last_seen": 1796854932,
+   "last_seen": 1796855192,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -1439,7 +1439,17 @@
    "exit": {
     "lat": 43.12,
     "lon": -83.841
-   }
+   },
+   "other": {
+    "code": "KARB",
+    "name": "Ann Arbor Municipal Airport",
+    "city": "Ann Arbor",
+    "region": "MI",
+    "lat": 42.223,
+    "lon": -83.7456
+   },
+   "other_time": 1796853509,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796785979,
+ "updated": 1796786279,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a52711",
+   "reg": "N431CK",
+   "callsign": "KFS50",
+   "type": "LJ35",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a52711-1796786159",
+   "kind": "departure",
+   "time": 1796786159,
+   "last_seen": 1796786159,
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS50 belongs to Kalitta Charters"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "adbe2c",
    "reg": "N985ES",
    "callsign": "AMF7273",
@@ -32,7 +54,7 @@
    "id": "KYIP-adbe2c-1796785979",
    "kind": "arrival",
    "time": 1796785979,
-   "last_seen": 1796785979,
+   "last_seen": 1796786099,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -54,7 +76,7 @@
    "id": "KYIP-0d0724-1796785859",
    "kind": "arrival",
    "time": 1796785859,
-   "last_seen": 1796785979,
+   "last_seen": 1796786039,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -850,7 +872,16 @@
     "label": "Cargo",
     "op": "Kalitta Charters II",
     "why": "Call sign KII336 belongs to Kalitta Charters II"
-   }
+   },
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796786219
   },
   {
    "airport": "KARB",

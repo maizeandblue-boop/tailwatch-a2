@@ -1,5 +1,5 @@
 {
- "updated": 1796840246,
+ "updated": 1796840546,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,59 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "~000a5e845b",
+   "reg": "",
+   "callsign": "",
+   "type": "BE33",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KARB-~000a5e845b-1796840546",
+   "kind": "ground",
+   "time": 1796840546,
+   "last_seen": 1796840546,
+   "other": {
+    "code": "KBTL",
+    "name": "Battle Creek Executive Airport at Kellogg Field",
+    "city": "Battle Creek",
+    "region": "MI",
+    "lat": 42.3073,
+    "lon": -85.2515
+   },
+   "other_time": 1796828799,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a397ab",
+   "reg": "N330VA",
+   "callsign": "N330VA",
+   "type": "P06T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a397ab-1796840486",
+   "kind": "ground",
+   "time": 1796840486,
+   "last_seen": 1796840546,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "N330VA LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "ab6cc0",
@@ -54,7 +107,7 @@
    "id": "KARB-a45570-1796840186",
    "kind": "departure",
    "time": 1796840186,
-   "last_seen": 1796840246
+   "last_seen": 1796840306
   },
   {
    "airport": "KYIP",
@@ -587,7 +640,7 @@
    "id": "KARB-a6cce2-1796836203",
    "kind": "departure",
    "time": 1796836771,
-   "last_seen": 1796840246,
+   "last_seen": 1796840546,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -739,7 +792,7 @@
    "id": "KYIP-~07be7725a8-1796835787",
    "kind": "departure",
    "time": 1796835787,
-   "last_seen": 1796840246,
+   "last_seen": 1796840366,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -850,7 +903,7 @@
    "id": "KARB-a3a2c2-1796833774",
    "kind": "departure",
    "time": 1796834866,
-   "last_seen": 1796838904,
+   "last_seen": 1796840546,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -941,7 +994,7 @@
    "id": "KYIP-~2607a52d48-1796834502",
    "kind": "departure",
    "time": 1796834502,
-   "last_seen": 1796840246,
+   "last_seen": 1796840486,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",

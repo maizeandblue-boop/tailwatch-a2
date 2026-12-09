@@ -1,5 +1,5 @@
 {
- "updated": 1796853929,
+ "updated": 1796854272,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,97 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "~4379d959a4",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~4379d959a4-1796854272",
+   "kind": "arrival",
+   "time": 1796854272,
+   "last_seen": 1796854272,
+   "other": {
+    "code": "KGWB",
+    "name": "De Kalb County Airport",
+    "city": "Auburn",
+    "region": "IN",
+    "lat": 41.3072,
+    "lon": -85.0644
+   },
+   "other_time": 1796851800,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   },
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/73"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a119ce",
+   "reg": "N170GL",
+   "callsign": "AIP1220",
+   "type": "B190",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a119ce-1796854152",
+   "kind": "arrival",
+   "time": 1796854152,
+   "last_seen": 1796854212,
+   "other": {
+    "code": "KGKY",
+    "name": "Arlington Municipal Airport",
+    "city": "Arlington",
+    "region": "TX",
+    "lat": 32.6639,
+    "lon": -97.0943
+   },
+   "other_time": 1796831046,
+   "other_src": "tracked",
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Alpine Air Express",
+    "why": "Call sign AIP1220 belongs to Alpine Air Express"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a77446",
+   "reg": "N58HH",
+   "callsign": "N58HH",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a77446-1796854004",
+   "kind": "arrival",
+   "time": 1796854004,
+   "last_seen": 1796854272,
+   "local": true,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "JR Aircraft Services LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a567a2",
    "reg": "N44747",
@@ -32,7 +123,7 @@
    "id": "KARB-a567a2-1796853929",
    "kind": "ground",
    "time": 1796853929,
-   "last_seen": 1796853929,
+   "last_seen": 1796854212,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -53,7 +144,7 @@
    "id": "KARB-a3a2c2-1796853809",
    "kind": "arrival",
    "time": 1796853809,
-   "last_seen": 1796853929,
+   "last_seen": 1796854272,
    "local": true,
    "cat": {
     "k": "school",
@@ -76,7 +167,7 @@
    "id": "KARB-a0d44f-1796853809",
    "kind": "arrival",
    "time": 1796853809,
-   "last_seen": 1796853929,
+   "last_seen": 1796854004,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -161,7 +252,7 @@
    "id": "KYIP-a744f0-1796853629",
    "kind": "departure",
    "time": 1796853629,
-   "last_seen": 1796853929,
+   "last_seen": 1796854272,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -215,7 +306,7 @@
    "id": "KYIP-a63097-1796853509",
    "kind": "arrival",
    "time": 1796853509,
-   "last_seen": 1796853929,
+   "last_seen": 1796854064,
    "other": {
     "code": "KRMY",
     "name": "Brooks Field",
@@ -292,7 +383,7 @@
    "id": "KYIP-a222bd-1796853209",
    "kind": "arrival",
    "time": 1796853209,
-   "last_seen": 1796853929,
+   "last_seen": 1796854064,
    "other": {
     "code": "KFNT",
     "name": "Bishop International Airport",
@@ -719,7 +810,8 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -2815,7 +2907,22 @@
    "id": "KARB-a45570-1796840186",
    "kind": "departure",
    "time": 1796840186,
-   "last_seen": 1796840306
+   "last_seen": 1796840306,
+   "other": {
+    "code": "KCLT",
+    "name": "Charlotte Douglas International Airport",
+    "city": "Charlotte",
+    "region": "NC",
+    "lat": 35.214,
+    "lon": -80.9431
+   },
+   "other_time": 1796851137,
+   "other_guess": true,
+   "watch": {
+    "key": "NC",
+    "state": "North Carolina"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/72"
   },
   {
    "airport": "KYIP",

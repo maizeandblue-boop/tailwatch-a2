@@ -1,5 +1,5 @@
 {
- "updated": 1796837884,
+ "updated": 1796838184,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-~49ecbf084a-1796837764",
    "kind": "arrival",
    "time": 1796837764,
-   "last_seen": 1796837884,
+   "last_seen": 1796838124,
    "other": {
     "code": "KCAK",
     "name": "Akron Canton Regional Airport",
@@ -352,7 +352,7 @@
    "id": "KYIP-a1f1b0-1796835936",
    "kind": "departure",
    "time": 1796835936,
-   "last_seen": 1796837884,
+   "last_seen": 1796838184,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -462,7 +462,7 @@
    "id": "KARB-a19dd0-1796834866",
    "kind": "departure",
    "time": 1796835217,
-   "last_seen": 1796837884,
+   "last_seen": 1796838184,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -485,7 +485,7 @@
    "id": "KARB-a3a2c2-1796833774",
    "kind": "departure",
    "time": 1796834866,
-   "last_seen": 1796837884,
+   "last_seen": 1796838184,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -531,7 +531,7 @@
    "id": "KYIP-a7c6d4-1796834562",
    "kind": "arrival",
    "time": 1796834562,
-   "last_seen": 1796837884,
+   "last_seen": 1796838064,
    "local": true,
    "cat": {
     "k": "company",
@@ -576,7 +576,7 @@
    "id": "KYIP-~2607a52d48-1796834502",
    "kind": "departure",
    "time": 1796834502,
-   "last_seen": 1796837884,
+   "last_seen": 1796838184,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",

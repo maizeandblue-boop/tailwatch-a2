@@ -1,5 +1,5 @@
 {
- "updated": 1796779526,
+ "updated": 1796779826,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,49 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "aa3446",
+   "reg": "N757CK",
+   "callsign": "0001",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-aa3446-1796779706",
+   "kind": "ground",
+   "time": 1796779706,
+   "last_seen": 1796779826,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Kalitta Charters II",
+    "why": "FAA owner record: Kalitta Charters II"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~39ecf2b5db",
+   "reg": "",
+   "callsign": "",
+   "type": "SF34",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~39ecf2b5db-1796779586",
+   "kind": "arrival",
+   "time": 1796779586,
+   "last_seen": 1796779766,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a7d18a",
    "reg": "N60233",
@@ -32,7 +75,7 @@
    "id": "KARB-a7d18a-1796779466",
    "kind": "arrival",
    "time": 1796779466,
-   "last_seen": 1796779526,
+   "last_seen": 1796779826,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -311,7 +354,16 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM708 belongs to Aeronaves TSM"
-   }
+   },
+   "other": {
+    "code": "KMQY",
+    "name": "Smyrna Airport",
+    "city": "Smyrna",
+    "region": "TN",
+    "lat": 36.009,
+    "lon": -86.5201
+   },
+   "other_time": 1796779826
   },
   {
    "airport": "KYIP",

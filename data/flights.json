@@ -1,5 +1,5 @@
 {
- "updated": 1796784179,
+ "updated": 1796784479,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a372d4",
+   "reg": "N321JE",
+   "callsign": "N321JE",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a372d4-1796784359",
+   "kind": "arrival",
+   "time": 1796784359,
+   "last_seen": 1796784479,
+   "other": {
+    "code": "KTOL",
+    "name": "Eugene F. Kranz Toledo Express Airport",
+    "city": "Toledo",
+    "region": "OH",
+    "lat": 41.5868,
+    "lon": -83.8078
+   },
+   "other_time": 1796782724,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a6e327",
@@ -182,7 +214,16 @@
     "label": "Company-owned",
     "op": "Skyline Aviation Services LLC",
     "why": "Owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KOSU",
+    "name": "The Ohio State University Airport - Don Scott Field",
+    "city": "Columbus",
+    "region": "OH",
+    "lat": 40.0798,
+    "lon": -83.073
+   },
+   "other_time": 1796784479
   },
   {
    "airport": "KYIP",

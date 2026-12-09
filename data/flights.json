@@ -1,5 +1,5 @@
 {
- "updated": 1796843562,
+ "updated": 1796843808,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,8 +16,55 @@
    "code": "KYIP"
   }
  },
- "errors": [],
+ "errors": [
+  "track a1f1b0: HTTP Error 429: Too Many Requests",
+  "track 0d0724: paused after rate limit"
+ ],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a397ab",
+   "reg": "N330VA",
+   "callsign": "N330VA",
+   "type": "P06T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a397ab-1796843748",
+   "kind": "ground",
+   "time": 1796843748,
+   "last_seen": 1796843808,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "N330VA LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "0d0724",
+   "reg": "XA-UQT",
+   "callsign": "VTM147",
+   "type": "DC93",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0724-1796843748",
+   "kind": "departure",
+   "time": 1796843748,
+   "last_seen": 1796843808,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Aeronaves TSM",
+    "why": "Call sign VTM147 belongs to Aeronaves TSM"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "adbe2c",
@@ -149,7 +196,7 @@
    "id": "KYIP-a1f1b0-1796842808",
    "kind": "departure",
    "time": 1796842808,
-   "last_seen": 1796843562,
+   "last_seen": 1796843808,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -1568,7 +1615,7 @@
    "id": "KARB-a3a2c2-1796833774",
    "kind": "departure",
    "time": 1796834866,
-   "last_seen": 1796841146,
+   "last_seen": 1796843808,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

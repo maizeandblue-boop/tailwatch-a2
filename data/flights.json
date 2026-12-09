@@ -1,5 +1,5 @@
 {
- "updated": 1796838784,
+ "updated": 1796839084,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,50 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a9559d",
+   "reg": "N700LW",
+   "callsign": "N700LW",
+   "type": "C650",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a9559d-1796839024",
+   "kind": "departure",
+   "time": 1796839024,
+   "last_seen": 1796839024,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Aircraft Resource Center Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a8059b",
+   "reg": "N616FX",
+   "callsign": "LXJ616",
+   "type": "E550",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a8059b-1796839024",
+   "kind": "arrival",
+   "time": 1796839024,
+   "last_seen": 1796839084,
+   "cat": {
+    "k": "fractional",
+    "label": "Charter / fractional",
+    "op": "Flexjet",
+    "why": "Call sign LXJ616 belongs to Flexjet"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a3fa74",
    "reg": "N3555N",
@@ -32,7 +76,7 @@
    "id": "KARB-a3fa74-1796838784",
    "kind": "departure",
    "time": 1796838784,
-   "last_seen": 1796838784,
+   "last_seen": 1796838904,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -53,7 +97,7 @@
    "id": "KYIP-a6803b-1796838724",
    "kind": "departure",
    "time": 1796838724,
-   "last_seen": 1796838784,
+   "last_seen": 1796838904,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -75,7 +119,7 @@
    "id": "KYIP-~06fed71526-1796838724",
    "kind": "arrival",
    "time": 1796838724,
-   "last_seen": 1796838784,
+   "last_seen": 1796838904,
    "local": true,
    "cat": {
     "k": "optout",
@@ -97,7 +141,7 @@
    "id": "KARB-ad6d6e-1796838604",
    "kind": "arrival",
    "time": 1796838604,
-   "last_seen": 1796838784,
+   "last_seen": 1796839084,
    "local": true,
    "cat": {
     "k": "company",
@@ -507,7 +551,7 @@
    "id": "KYIP-~07be7725a8-1796835787",
    "kind": "departure",
    "time": 1796835787,
-   "last_seen": 1796838784,
+   "last_seen": 1796839084,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -618,7 +662,7 @@
    "id": "KARB-a3a2c2-1796833774",
    "kind": "departure",
    "time": 1796834866,
-   "last_seen": 1796838784,
+   "last_seen": 1796838904,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -709,7 +753,7 @@
    "id": "KYIP-~2607a52d48-1796834502",
    "kind": "departure",
    "time": 1796834502,
-   "last_seen": 1796838784,
+   "last_seen": 1796839084,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",

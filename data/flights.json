@@ -1,5 +1,5 @@
 {
- "updated": 1796837584,
+ "updated": 1796837884,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,37 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "~49ecbf084a",
+   "reg": "",
+   "callsign": "",
+   "type": "C82S",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~49ecbf084a-1796837764",
+   "kind": "arrival",
+   "time": 1796837764,
+   "last_seen": 1796837884,
+   "other": {
+    "code": "KCAK",
+    "name": "Akron Canton Regional Airport",
+    "city": "Akron",
+    "region": "OH",
+    "lat": 40.9161,
+    "lon": -81.4422
+   },
+   "other_time": 1796832952,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "aa352b",
    "reg": "N757MP",
@@ -32,7 +63,7 @@
    "id": "KARB-aa352b-1796836891",
    "kind": "departure",
    "time": 1796837464,
-   "last_seen": 1796837584,
+   "last_seen": 1796837644,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -75,7 +106,7 @@
    "id": "KARB-a91be1-1796837164",
    "kind": "arrival",
    "time": 1796837164,
-   "last_seen": 1796837584,
+   "last_seen": 1796837824,
    "other": {
     "code": "KPHN",
     "name": "St Clair County International Airport",
@@ -224,7 +255,7 @@
    "id": "KYIP-ab30d9-1796836595",
    "kind": "departure",
    "time": 1796836595,
-   "last_seen": 1796837584,
+   "last_seen": 1796837764,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -321,13 +352,14 @@
    "id": "KYIP-a1f1b0-1796835936",
    "kind": "departure",
    "time": 1796835936,
-   "last_seen": 1796837584,
+   "last_seen": 1796837884,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Vector Flight Leasing LLC",
     "why": "Owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -430,7 +462,7 @@
    "id": "KARB-a19dd0-1796834866",
    "kind": "departure",
    "time": 1796835217,
-   "last_seen": 1796837584,
+   "last_seen": 1796837884,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -453,13 +485,14 @@
    "id": "KARB-a3a2c2-1796833774",
    "kind": "departure",
    "time": 1796834866,
-   "last_seen": 1796834986,
+   "last_seen": 1796837884,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -475,7 +508,7 @@
    "id": "KYIP-a77446-1796834866",
    "kind": "arrival",
    "time": 1796834866,
-   "last_seen": 1796837584,
+   "last_seen": 1796837644,
    "local": true,
    "cat": {
     "k": "company",
@@ -498,7 +531,7 @@
    "id": "KYIP-a7c6d4-1796834562",
    "kind": "arrival",
    "time": 1796834562,
-   "last_seen": 1796835217,
+   "last_seen": 1796837884,
    "local": true,
    "cat": {
     "k": "company",
@@ -543,7 +576,7 @@
    "id": "KYIP-~2607a52d48-1796834502",
    "kind": "departure",
    "time": 1796834502,
-   "last_seen": 1796837164,
+   "last_seen": 1796837884,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",

@@ -1,5 +1,5 @@
 {
- "updated": 1796841936,
+ "updated": 1796842328,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,125 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "aaffd1",
+   "reg": "N808CK",
+   "callsign": "KFS91",
+   "type": "FA20",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-aaffd1-1796842197",
+   "kind": "arrival",
+   "time": 1796842197,
+   "last_seen": 1796842328,
+   "other": {
+    "code": "KLNK",
+    "name": "Lincoln Airport",
+    "city": "Lincoln",
+    "region": "NE",
+    "lat": 40.8449,
+    "lon": -96.7618
+   },
+   "other_time": 1796822470,
+   "other_src": "tracked",
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS91 belongs to Kalitta Charters"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a00acb",
+   "reg": "N1010H",
+   "callsign": "N1010H",
+   "type": "AR15",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a00acb-1796842077",
+   "kind": "arrival",
+   "time": 1796842077,
+   "last_seen": 1796842328,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796840666,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "A2 Aero LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a317c6",
+   "reg": "N299JW",
+   "callsign": "N299JW",
+   "type": "SR22",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a317c6-1796842077",
+   "kind": "arrival",
+   "time": 1796842077,
+   "last_seen": 1796842328,
+   "other": {
+    "code": "KFNT",
+    "name": "Bishop International Airport",
+    "city": "Flint",
+    "region": "MI",
+    "lat": 42.9693,
+    "lon": -83.7434
+   },
+   "other_time": 1796841026,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Ras Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a6803b",
+   "reg": "N518MA",
+   "callsign": "N518MA",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6803b-1796842077",
+   "kind": "arrival",
+   "time": 1796842077,
+   "last_seen": 1796842328,
+   "local": true,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a75757",
    "reg": "N572RJ",
@@ -32,7 +151,7 @@
    "id": "KARB-a75757-1796841936",
    "kind": "ground",
    "time": 1796841936,
-   "last_seen": 1796841936,
+   "last_seen": 1796842328,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -54,7 +173,7 @@
    "id": "KARB-ad6d6e-1796841936",
    "kind": "ground",
    "time": 1796841936,
-   "last_seen": 1796841936,
+   "last_seen": 1796842137,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -76,7 +195,7 @@
    "id": "KYIP-a222bd-1796841936",
    "kind": "arrival",
    "time": 1796841936,
-   "last_seen": 1796841936,
+   "last_seen": 1796842077,
    "other": {
     "code": "KFNT",
     "name": "Bishop International Airport",
@@ -108,7 +227,7 @@
    "id": "KARB-a5a038-1796841768",
    "kind": "arrival",
    "time": 1796841768,
-   "last_seen": 1796841936,
+   "last_seen": 1796842328,
    "local": true,
    "cat": {
     "k": "school",
@@ -227,7 +346,7 @@
    "id": "KARB-a1f36d-1796841206",
    "kind": "arrival",
    "time": 1796841206,
-   "last_seen": 1796841936,
+   "last_seen": 1796842328,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -259,7 +378,7 @@
    "id": "KYIP-a77446-1796841206",
    "kind": "departure",
    "time": 1796841206,
-   "last_seen": 1796841936,
+   "last_seen": 1796842197,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -379,7 +498,7 @@
    "id": "KARB-aa352b-1796840606",
    "kind": "arrival",
    "time": 1796840606,
-   "last_seen": 1796841936,
+   "last_seen": 1796842328,
    "local": true,
    "cat": {
     "k": "company",
@@ -498,7 +617,7 @@
    "id": "KYIP-a95320-1796840006",
    "kind": "departure",
    "time": 1796840006,
-   "last_seen": 1796841936,
+   "last_seen": 1796842137,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -552,7 +671,7 @@
    "id": "KYIP-a431db-1796839564",
    "kind": "departure",
    "time": 1796839564,
-   "last_seen": 1796841936,
+   "last_seen": 1796842137,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -865,7 +984,8 @@
     "label": "Company-owned",
     "op": "Avcorp Holdings Inc",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -972,7 +1092,17 @@
     "label": "Company-owned",
     "op": "Fly-n-style LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KARB",
+    "name": "Ann Arbor Municipal Airport",
+    "city": "Ann Arbor",
+    "region": "MI",
+    "lat": 42.223,
+    "lon": -83.7456
+   },
+   "other_time": 1796837224,
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -1079,7 +1209,8 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -1328,7 +1459,7 @@
    "id": "KYIP-a7c6d4-1796834562",
    "kind": "arrival",
    "time": 1796834562,
-   "last_seen": 1796841768,
+   "last_seen": 1796842328,
    "local": true,
    "cat": {
     "k": "company",

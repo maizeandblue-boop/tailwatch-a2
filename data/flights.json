@@ -1,5 +1,5 @@
 {
- "updated": 1796831978,
+ "updated": 1796832270,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,88 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a1fb40",
+   "reg": "N227CM",
+   "callsign": "N227CM",
+   "type": "C182",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a1fb40-1796832205",
+   "kind": "departure",
+   "time": 1796832270,
+   "last_seen": 1796832270,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "MMKB Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ad1619",
+   "reg": "N942RM",
+   "callsign": "N942RM",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ad1619-1796832270",
+   "kind": "departure",
+   "time": 1796832270,
+   "last_seen": 1796832270,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Shortt Aircraft Leasing LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "ab920d",
+   "reg": "N8447L",
+   "callsign": "N726DF",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab920d-1796832110",
+   "kind": "ground",
+   "time": 1796832110,
+   "last_seen": 1796832270
+  },
+  {
+   "airport": "KARB",
+   "hex": "a91be1",
+   "reg": "N6860H",
+   "callsign": "N6860H",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a91be1-1796831125",
+   "kind": "departure",
+   "time": 1796832045,
+   "last_seen": 1796832270,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "~4379d959a4",
    "reg": "",
@@ -32,7 +114,7 @@
    "id": "KYIP-~4379d959a4-1796831918",
    "kind": "arrival",
    "time": 1796831918,
-   "last_seen": 1796831978,
+   "last_seen": 1796832110,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -150,33 +232,11 @@
    "id": "KARB-ad0c69-1796831192",
    "kind": "departure",
    "time": 1796831192,
-   "last_seen": 1796831978,
+   "last_seen": 1796832110,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to an individual"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a91be1",
-   "reg": "N6860H",
-   "callsign": "N6860H",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a91be1-1796831125",
-   "kind": "ground",
-   "time": 1796831125,
-   "last_seen": 1796831585,
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers",
-    "why": "FAA owner record: flight school or flying club"
    }
   },
   {
@@ -346,7 +406,16 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796832205
   },
   {
    "airport": "KARB",
@@ -362,7 +431,7 @@
    "id": "KARB-a5a038-1796828668",
    "kind": "departure",
    "time": 1796829699,
-   "last_seen": 1796831978,
+   "last_seen": 1796832270,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

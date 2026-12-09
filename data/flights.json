@@ -1,5 +1,5 @@
 {
- "updated": 1796842628,
+ "updated": 1796842868,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,65 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a1f1b0",
+   "reg": "",
+   "callsign": "N224US",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-a1f1b0-1796842808",
+   "kind": "departure",
+   "time": 1796842808,
+   "last_seen": 1796842868,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Vector Flight Leasing LLC",
+    "why": "Owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a670de",
+   "reg": "N514FX",
+   "callsign": "LXJ514",
+   "type": "CL35",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a670de-1796842808",
+   "kind": "arrival",
+   "time": 1796842808,
+   "last_seen": 1796842868,
+   "other": {
+    "code": "KMDW",
+    "name": "Chicago Midway International Airport",
+    "city": "Chicago",
+    "region": "IL",
+    "lat": 41.786,
+    "lon": -87.7524
+   },
+   "other_time": 1796840546,
+   "other_src": "tracked",
+   "cat": {
+    "k": "fractional",
+    "label": "Charter / fractional",
+    "op": "Flexjet",
+    "why": "Call sign LXJ514 belongs to Flexjet"
+   },
+   "watch": {
+    "key": "EVN",
+    "state": "Evanston area"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/70"
+  },
+  {
    "airport": "KARB",
    "hex": "ad6d6e",
    "reg": "N9640V",
@@ -32,7 +91,7 @@
    "id": "KARB-ad6d6e-1796841936",
    "kind": "departure",
    "time": 1796842628,
-   "last_seen": 1796842628,
+   "last_seen": 1796842688,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -173,7 +232,7 @@
    "id": "KARB-a75757-1796841936",
    "kind": "ground",
    "time": 1796841936,
-   "last_seen": 1796842628,
+   "last_seen": 1796842688,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -346,7 +405,7 @@
    "id": "KARB-a1f36d-1796841206",
    "kind": "arrival",
    "time": 1796841206,
-   "last_seen": 1796842628,
+   "last_seen": 1796842868,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",

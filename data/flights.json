@@ -1,5 +1,5 @@
 {
- "updated": 1796854272,
+ "updated": 1796854512,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "ac6d56",
+   "reg": "N90FF",
+   "callsign": "N90FF",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ac6d56-1796854392",
+   "kind": "arrival",
+   "time": 1796854392,
+   "last_seen": 1796854512,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Shortt Aircraft Leasing LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "~4379d959a4",
    "reg": "",
    "callsign": "",
@@ -32,7 +54,7 @@
    "id": "KYIP-~4379d959a4-1796854272",
    "kind": "arrival",
    "time": 1796854272,
-   "last_seen": 1796854272,
+   "last_seen": 1796854512,
    "other": {
     "code": "KGWB",
     "name": "De Kalb County Airport",
@@ -100,7 +122,7 @@
    "id": "KYIP-a77446-1796854004",
    "kind": "arrival",
    "time": 1796854004,
-   "last_seen": 1796854272,
+   "last_seen": 1796854452,
    "local": true,
    "cat": {
     "k": "company",
@@ -123,7 +145,7 @@
    "id": "KARB-a567a2-1796853929",
    "kind": "ground",
    "time": 1796853929,
-   "last_seen": 1796854212,
+   "last_seen": 1796854512,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -144,7 +166,7 @@
    "id": "KARB-a3a2c2-1796853809",
    "kind": "arrival",
    "time": 1796853809,
-   "last_seen": 1796854272,
+   "last_seen": 1796854512,
    "local": true,
    "cat": {
     "k": "school",
@@ -252,7 +274,7 @@
    "id": "KYIP-a744f0-1796853629",
    "kind": "departure",
    "time": 1796853629,
-   "last_seen": 1796854272,
+   "last_seen": 1796854512,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -482,12 +504,13 @@
    "id": "KYIP-a5310d-1796852062",
    "kind": "departure",
    "time": 1796852062,
-   "last_seen": 1796852122,
+   "last_seen": 1796854512,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to individuals"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",

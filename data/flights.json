@@ -1,5 +1,5 @@
 {
- "updated": 1796849229,
+ "updated": 1796849529,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,72 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a3a2c2",
+   "reg": "N333UM",
+   "callsign": "N333UM",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3a2c2-1796849349",
+   "kind": "ground",
+   "time": 1796849349,
+   "last_seen": 1796849529,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a1f1b0",
+   "reg": "",
+   "callsign": "N224US",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-a1f1b0-1796849289",
+   "kind": "departure",
+   "time": 1796849289,
+   "last_seen": 1796849469,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Vector Flight Leasing LLC",
+    "why": "Owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a11ca3",
+   "reg": "N1708F",
+   "callsign": "N1708F",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a11ca3-1796849289",
+   "kind": "arrival",
+   "time": 1796849289,
+   "last_seen": 1796849529,
+   "local": true,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "a95320",
    "reg": "N70KK",
@@ -32,7 +98,7 @@
    "id": "KYIP-a95320-1796849229",
    "kind": "arrival",
    "time": 1796849229,
-   "last_seen": 1796849229,
+   "last_seen": 1796849529,
    "local": true,
    "cat": {
     "k": "company",
@@ -364,7 +430,16 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796849469
   },
   {
    "airport": "KARB",
@@ -408,7 +483,8 @@
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to an individual"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

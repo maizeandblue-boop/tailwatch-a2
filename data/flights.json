@@ -1,5 +1,5 @@
 {
- "updated": 1796832270,
+ "updated": 1796832571,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,28 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a431db",
+   "reg": "N37EE",
+   "callsign": "N37EE",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a431db-1796832408",
+   "kind": "arrival",
+   "time": 1796832408,
+   "last_seen": 1796832571,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a1fb40",
    "reg": "N227CM",
@@ -32,7 +54,7 @@
    "id": "KARB-a1fb40-1796832205",
    "kind": "departure",
    "time": 1796832270,
-   "last_seen": 1796832270,
+   "last_seen": 1796832330,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -54,7 +76,7 @@
    "id": "KYIP-ad1619-1796832270",
    "kind": "departure",
    "time": 1796832270,
-   "last_seen": 1796832270,
+   "last_seen": 1796832571,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -76,7 +98,7 @@
    "id": "KARB-ab920d-1796832110",
    "kind": "ground",
    "time": 1796832110,
-   "last_seen": 1796832270
+   "last_seen": 1796832330
   },
   {
    "airport": "KARB",
@@ -232,7 +254,7 @@
    "id": "KARB-ad0c69-1796831192",
    "kind": "departure",
    "time": 1796831192,
-   "last_seen": 1796832110,
+   "last_seen": 1796832571,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -431,7 +453,7 @@
    "id": "KARB-a5a038-1796828668",
    "kind": "departure",
    "time": 1796829699,
-   "last_seen": 1796832270,
+   "last_seen": 1796832330,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

@@ -1,5 +1,5 @@
 {
- "updated": 1796827091,
+ "updated": 1796827331,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-~4379d959a4-1796827091",
    "kind": "departure",
    "time": 1796827091,
-   "last_seen": 1796827091,
+   "last_seen": 1796827151,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -53,7 +53,7 @@
    "id": "KARB-ad6d6e-1796826911",
    "kind": "arrival",
    "time": 1796826911,
-   "last_seen": 1796827091,
+   "last_seen": 1796827331,
    "local": true,
    "cat": {
     "k": "company",
@@ -98,7 +98,7 @@
    "id": "KYIP-~07be7725a8-1796826731",
    "kind": "departure",
    "time": 1796826731,
-   "last_seen": 1796827091,
+   "last_seen": 1796827331,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -119,7 +119,7 @@
    "id": "KARB-a567a2-1796826671",
    "kind": "ground",
    "time": 1796826671,
-   "last_seen": 1796827091,
+   "last_seen": 1796827331,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -184,7 +184,16 @@
     "label": "Company-owned",
     "op": "Wingsleasing LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1796827151
   },
   {
    "airport": "KYIP",
@@ -243,13 +252,14 @@
    "id": "KYIP-a744f0-1796825231",
    "kind": "departure",
    "time": 1796825231,
-   "last_seen": 1796825351,
+   "last_seen": 1796827331,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Diamond Skies Aviation LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -449,7 +459,8 @@
     "label": "Company-owned",
     "op": "N9640V LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

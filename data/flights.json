@@ -1,5 +1,5 @@
 {
- "updated": 1796853749,
+ "updated": 1796853929,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,113 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a567a2",
+   "reg": "N44747",
+   "callsign": "N44747",
+   "type": "PA32",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a567a2-1796853929",
+   "kind": "ground",
+   "time": 1796853929,
+   "last_seen": 1796853929,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a3a2c2",
+   "reg": "N333UM",
+   "callsign": "N333UM",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3a2c2-1796853809",
+   "kind": "arrival",
+   "time": 1796853809,
+   "last_seen": 1796853929,
+   "local": true,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a0d44f",
+   "reg": "N1522V",
+   "callsign": "N1522V",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0d44f-1796853809",
+   "kind": "arrival",
+   "time": 1796853809,
+   "last_seen": 1796853929,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796850176,
+   "other_src": "tracked",
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "Dawn Patrol Flying Club Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a56b90",
+   "reg": "N4486S",
+   "callsign": "N4486S",
+   "type": "BE35",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a56b90-1796853809",
+   "kind": "arrival",
+   "time": 1796853809,
+   "last_seen": 1796853869,
+   "other": {
+    "code": "KDET",
+    "name": "Coleman A. Young Municipal Airport",
+    "city": "Detroit",
+    "region": "MI",
+    "lat": 42.4092,
+    "lon": -83.0099
+   },
+   "other_time": 1796853089,
+   "other_src": "tracked",
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a75757",
    "reg": "N572RJ",
    "callsign": "N572RJ",
@@ -32,7 +139,7 @@
    "id": "KARB-a75757-1796852969",
    "kind": "departure",
    "time": 1796853749,
-   "last_seen": 1796853749,
+   "last_seen": 1796853929,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -54,7 +161,7 @@
    "id": "KYIP-a744f0-1796853629",
    "kind": "departure",
    "time": 1796853629,
-   "last_seen": 1796853749,
+   "last_seen": 1796853929,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -108,7 +215,7 @@
    "id": "KYIP-a63097-1796853509",
    "kind": "arrival",
    "time": 1796853509,
-   "last_seen": 1796853749,
+   "last_seen": 1796853929,
    "other": {
     "code": "KRMY",
     "name": "Brooks Field",
@@ -185,7 +292,7 @@
    "id": "KYIP-a222bd-1796853209",
    "kind": "arrival",
    "time": 1796853209,
-   "last_seen": 1796853329,
+   "last_seen": 1796853929,
    "other": {
     "code": "KFNT",
     "name": "Bishop International Airport",
@@ -267,7 +374,8 @@
     "label": "Company-owned",
     "op": "Capital Affairs West LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -304,7 +412,7 @@
    "id": "KARB-a4731b-1796851377",
    "kind": "departure",
    "time": 1796851942,
-   "last_seen": 1796853749,
+   "last_seen": 1796853869,
    "cat": {
     "k": "company",
     "label": "Company-owned",

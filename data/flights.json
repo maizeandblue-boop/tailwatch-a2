@@ -1,5 +1,5 @@
 {
- "updated": 1796845728,
+ "updated": 1796845968,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,42 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "~4bb8c943cb",
+   "reg": "",
+   "callsign": "",
+   "type": "P46T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~4bb8c943cb-1796845908",
+   "kind": "arrival",
+   "time": 1796845908,
+   "last_seen": 1796845968,
+   "other": {
+    "code": "KMIE",
+    "name": "Delaware County Johnson Field",
+    "city": "Muncie",
+    "region": "IN",
+    "lat": 40.2423,
+    "lon": -85.3959
+   },
+   "other_time": 1796842688,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   },
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/71"
+  },
+  {
    "airport": "KARB",
    "hex": "aa6fb2",
    "reg": "N7714R",
@@ -32,7 +68,7 @@
    "id": "KARB-aa6fb2-1796845728",
    "kind": "arrival",
    "time": 1796845728,
-   "last_seen": 1796845728,
+   "last_seen": 1796845848,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -284,7 +320,7 @@
    "id": "KYIP-aa3446-1796844588",
    "kind": "ground",
    "time": 1796844588,
-   "last_seen": 1796845728,
+   "last_seen": 1796845968,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -550,7 +586,7 @@
    "id": "KYIP-a1f1b0-1796842808",
    "kind": "departure",
    "time": 1796842808,
-   "last_seen": 1796845728,
+   "last_seen": 1796845788,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -1887,6 +1923,11 @@
     "label": "Airline",
     "op": "Air Wisconsin",
     "why": "Call sign AWI7291 belongs to Air Wisconsin"
+   },
+   "to_dir": "southwest",
+   "exit": {
+    "lat": 32.07,
+    "lon": -91.966
    }
   },
   {
@@ -1975,7 +2016,7 @@
    "id": "KARB-a3a2c2-1796833774",
    "kind": "departure",
    "time": 1796834866,
-   "last_seen": 1796845728,
+   "last_seen": 1796845968,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -3230,6 +3271,11 @@
     "label": "Company-owned",
     "op": "Jet Out Co-owner 148439 LLC, Jet Out Co-owner 313648 LLC, Jet Out Co-owner 379217 LLC, Jet Out Co-owner 681487 LLC, Jet Out Co-owner 448388 LLC, Jet Out Co-owner 423423 LLC",
     "why": "FAA owner record: registered to companies"
+   },
+   "to_dir": "west",
+   "exit": {
+    "lat": 40.659,
+    "lon": -88.945
    }
   },
   {

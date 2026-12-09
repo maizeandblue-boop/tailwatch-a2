@@ -1,5 +1,5 @@
 {
- "updated": 1796778326,
+ "updated": 1796778626,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-ab619b-1796778326",
    "kind": "arrival",
    "time": 1796778326,
-   "last_seen": 1796778326,
+   "last_seen": 1796778506,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -70,7 +70,7 @@
    "id": "KARB-a3a2c2-1796777408",
    "kind": "arrival",
    "time": 1796777408,
-   "last_seen": 1796778326,
+   "last_seen": 1796778626,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -893,7 +893,21 @@
    "exit": {
     "lat": 41.646,
     "lon": -85.73
-   }
+   },
+   "other": {
+    "code": "KMDW",
+    "name": "Chicago Midway International Airport",
+    "city": "Chicago",
+    "region": "IL",
+    "lat": 41.786,
+    "lon": -87.7524
+   },
+   "other_time": 1796778626,
+   "watch": {
+    "key": "EVN",
+    "state": "Evanston area"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/55"
   },
   {
    "airport": "KARB",

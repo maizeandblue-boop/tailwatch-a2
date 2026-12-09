@@ -1,5 +1,5 @@
 {
- "updated": 1796850416,
+ "updated": 1796850716,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a317c6",
+   "reg": "N299JW",
+   "callsign": "N299JW",
+   "type": "SR22",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a317c6-1796850476",
+   "kind": "ground",
+   "time": 1796850476,
+   "last_seen": 1796850716,
+   "other": {
+    "code": "KFNT",
+    "name": "Bishop International Airport",
+    "city": "Flint",
+    "region": "MI",
+    "lat": 42.9693,
+    "lon": -83.7434
+   },
+   "other_time": 1796841026,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Ras Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "ab742e",
@@ -575,7 +607,7 @@
    "id": "KARB-a11ca3-1796846758",
    "kind": "departure",
    "time": 1796847667,
-   "last_seen": 1796850416,
+   "last_seen": 1796850716,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -1013,7 +1045,17 @@
     "label": "Company-owned",
     "op": "LMB Aire LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KARB",
+    "name": "Ann Arbor Municipal Airport",
+    "city": "Ann Arbor",
+    "region": "MI",
+    "lat": 42.223,
+    "lon": -83.7456
+   },
+   "other_time": 1796848989,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

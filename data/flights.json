@@ -1,5 +1,5 @@
 {
- "updated": 1796774392,
+ "updated": 1796774512,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,7 +16,10 @@
    "code": "KYIP"
   }
  },
- "errors": [],
+ "errors": [
+  "track aa26e7: paused after rate limit",
+  "track a3ff61: paused after rate limit"
+ ],
  "events": [
   {
    "airport": "KYIP",
@@ -855,7 +858,7 @@
    "id": "KYIP-a95320-1796764810",
    "kind": "departure",
    "time": 1796764810,
-   "last_seen": 1796774392,
+   "last_seen": 1796774512,
    "cat": {
     "k": "company",
     "label": "Company-owned",

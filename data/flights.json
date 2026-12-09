@@ -1,5 +1,5 @@
 {
- "updated": 1796795204,
+ "updated": 1796795461,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,27 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ab8264",
+   "reg": "N8401R",
+   "callsign": "N8401R",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab8264-1796795341",
+   "kind": "departure",
+   "time": 1796795341,
+   "last_seen": 1796795461,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to individuals"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a72c46",

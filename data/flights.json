@@ -1,5 +1,5 @@
 {
- "updated": 1796775908,
+ "updated": 1796776208,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a4f783-1796775728",
    "kind": "arrival",
    "time": 1796775728,
-   "last_seen": 1796775908,
+   "last_seen": 1796776088,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -64,7 +64,7 @@
    "id": "KARB-a0e247-1796775548",
    "kind": "departure",
    "time": 1796775668,
-   "last_seen": 1796775908,
+   "last_seen": 1796776208,
    "other": {
     "code": "KLPR",
     "name": "Lorain County Regional Airport",

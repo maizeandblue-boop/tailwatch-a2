@@ -1,5 +1,5 @@
 {
- "updated": 1796792249,
+ "updated": 1796792504,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -127,7 +127,17 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM990 belongs to Aeronaves TSM"
-   }
+   },
+   "other": {
+    "code": "KYIP",
+    "name": "Willow Run Airport",
+    "city": "Detroit",
+    "region": "MI",
+    "lat": 42.2379,
+    "lon": -83.5304
+   },
+   "other_time": 1796791589,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

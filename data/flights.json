@@ -1,5 +1,5 @@
 {
- "updated": 1796810313,
+ "updated": 1796810613,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ab891a",
+   "reg": "N842US",
+   "callsign": "",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab891a-1796810613",
+   "kind": "departure",
+   "time": 1796810613,
+   "last_seen": 1796810613,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "FAA owner record: USA Jet Airlines"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a05bda",

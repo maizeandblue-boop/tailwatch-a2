@@ -1,5 +1,5 @@
 {
- "updated": 1796834986,
+ "updated": 1796835353,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,25 +19,25 @@
  "errors": [],
  "events": [
   {
-   "airport": "KARB",
-   "hex": "a3a2c2",
-   "reg": "N333UM",
-   "callsign": "N333UM",
-   "type": "C152",
+   "airport": "KYIP",
+   "hex": "a222bd",
+   "reg": "N237CK",
+   "callsign": "KFS84",
+   "type": "LJ35",
    "desc": "",
    "owner": "",
-   "jet": false,
+   "jet": true,
    "hidden": false,
    "pia": false,
-   "id": "KARB-a3a2c2-1796833774",
+   "id": "KYIP-a222bd-1796835353",
    "kind": "departure",
-   "time": 1796834866,
-   "last_seen": 1796834986,
+   "time": 1796835353,
+   "last_seen": 1796835353,
    "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers Inc",
-    "why": "FAA owner record: flight school or flying club"
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS84 belongs to Kalitta Charters"
    }
   },
   {
@@ -52,9 +52,31 @@
    "hidden": false,
    "pia": false,
    "id": "KARB-a19dd0-1796834866",
-   "kind": "ground",
+   "kind": "departure",
+   "time": 1796835217,
+   "last_seen": 1796835353,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a3a2c2",
+   "reg": "N333UM",
+   "callsign": "N333UM",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3a2c2-1796833774",
+   "kind": "departure",
    "time": 1796834866,
-   "last_seen": 1796834926,
+   "last_seen": 1796834986,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -99,7 +121,7 @@
    "id": "KYIP-a7c6d4-1796834562",
    "kind": "arrival",
    "time": 1796834562,
-   "last_seen": 1796834986,
+   "last_seen": 1796835217,
    "local": true,
    "cat": {
     "k": "company",
@@ -213,7 +235,16 @@
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to an individual"
-   }
+   },
+   "other": {
+    "code": "KADG",
+    "name": "Lenawee County Airport",
+    "city": "Adrian",
+    "region": "MI",
+    "lat": 41.8662,
+    "lon": -84.078
+   },
+   "other_time": 1796835217
   },
   {
    "airport": "KARB",
@@ -359,7 +390,7 @@
    "id": "KARB-ab920d-1796832110",
    "kind": "departure",
    "time": 1796832772,
-   "last_seen": 1796834986,
+   "last_seen": 1796835217,
    "local": true
   },
   {

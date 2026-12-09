@@ -1,5 +1,5 @@
 {
- "updated": 1796788694,
+ "updated": 1796788994,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -103,7 +103,21 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS50 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KDPA",
+    "name": "Dupage Airport",
+    "city": "Chicago/West Chicago",
+    "region": "IL",
+    "lat": 41.9078,
+    "lon": -88.2486
+   },
+   "other_time": 1796788934,
+   "watch": {
+    "key": "EVN",
+    "state": "Evanston area"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/58"
   },
   {
    "airport": "KYIP",

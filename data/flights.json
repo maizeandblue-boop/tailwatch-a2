@@ -1,5 +1,5 @@
 {
- "updated": 1796852182,
+ "updated": 1796852422,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a7c6d4-1796852122",
    "kind": "arrival",
    "time": 1796852122,
-   "last_seen": 1796852182,
+   "last_seen": 1796852302,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -54,7 +54,7 @@
    "id": "KARB-ad6d6e-1796852062",
    "kind": "ground",
    "time": 1796852062,
-   "last_seen": 1796852182,
+   "last_seen": 1796852422,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -97,7 +97,7 @@
    "id": "KARB-a4731b-1796851377",
    "kind": "departure",
    "time": 1796851942,
-   "last_seen": 1796852182,
+   "last_seen": 1796852422,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -119,7 +119,7 @@
    "id": "KYIP-a397ab-1796851617",
    "kind": "arrival",
    "time": 1796851617,
-   "last_seen": 1796852182,
+   "last_seen": 1796852422,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -164,7 +164,7 @@
    "id": "KYIP-~07be7725a8-1796851557",
    "kind": "arrival",
    "time": 1796851557,
-   "last_seen": 1796852182,
+   "last_seen": 1796852422,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -195,7 +195,7 @@
    "id": "KYIP-~cec86865c9-1796851317",
    "kind": "departure",
    "time": 1796851317,
-   "last_seen": 1796852182,
+   "last_seen": 1796852422,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -755,7 +755,16 @@
     "label": "Charter / fractional",
     "op": "Flexjet",
     "why": "Call sign LXJ514 belongs to Flexjet"
-   }
+   },
+   "other": {
+    "code": "KHPN",
+    "name": "Westchester County Airport",
+    "city": "White Plains",
+    "region": "NY",
+    "lat": 41.067,
+    "lon": -73.7076
+   },
+   "other_time": 1796852362
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796848966,
+ "updated": 1796849229,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,13 +16,31 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "national scan: 2/2 type lookups failed",
-  "track a45aa3: paused after rate limit",
-  "track a45570: paused after rate limit",
-  "track a779db: paused after rate limit"
- ],
+ "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a95320",
+   "reg": "N70KK",
+   "callsign": "N70KK",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a95320-1796849229",
+   "kind": "arrival",
+   "time": 1796849229,
+   "last_seen": 1796849229,
+   "local": true,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "LMB Aire LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a45aa3",
@@ -37,7 +55,7 @@
    "id": "KYIP-a45aa3-1796848906",
    "kind": "departure",
    "time": 1796848906,
-   "last_seen": 1796848966,
+   "last_seen": 1796848989,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -212,7 +230,7 @@
    "id": "KYIP-ab30d9-1796848267",
    "kind": "arrival",
    "time": 1796848267,
-   "last_seen": 1796848966,
+   "last_seen": 1796849169,
    "cat": {
     "k": "company",
     "label": "Company-owned",

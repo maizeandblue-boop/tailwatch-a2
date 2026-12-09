@@ -1,5 +1,5 @@
 {
- "updated": 1796836443,
+ "updated": 1796836771,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,37 +19,6 @@
  "errors": [],
  "events": [
   {
-   "airport": "KYIP",
-   "hex": "adc9e2",
-   "reg": "N988LM",
-   "callsign": "N988LM",
-   "type": "",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KYIP-adc9e2-1796836443",
-   "kind": "arrival",
-   "time": 1796836443,
-   "last_seen": 1796836443,
-   "other": {
-    "code": "KLAN",
-    "name": "Capital Region International Airport",
-    "city": "Lansing",
-    "region": "MI",
-    "lat": 42.7776,
-    "lon": -84.5857
-   },
-   "other_time": 1796834926,
-   "other_src": "tracked",
-   "cat": {
-    "k": "private",
-    "label": "Private (individual owner)",
-    "why": "FAA owner record: registered to an individual"
-   }
-  },
-  {
    "airport": "KARB",
    "hex": "a6cce2",
    "reg": "N53703",
@@ -61,9 +30,9 @@
    "hidden": false,
    "pia": false,
    "id": "KARB-a6cce2-1796836203",
-   "kind": "ground",
-   "time": 1796836203,
-   "last_seen": 1796836383,
+   "kind": "departure",
+   "time": 1796836771,
+   "last_seen": 1796836771,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -79,6 +48,81 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ab30d9",
+   "reg": "N82ZZ",
+   "callsign": "N82ZZ",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab30d9-1796836595",
+   "kind": "departure",
+   "time": 1796836595,
+   "last_seen": 1796836655,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Shortt Aircraft Leasing LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796835727",
+   "kind": "departure",
+   "time": 1796836535,
+   "last_seen": 1796836771,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "adc9e2",
+   "reg": "N988LM",
+   "callsign": "N988LM",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-adc9e2-1796836443",
+   "kind": "arrival",
+   "time": 1796836443,
+   "last_seen": 1796836655,
+   "other": {
+    "code": "KLAN",
+    "name": "Capital Region International Airport",
+    "city": "Lansing",
+    "region": "MI",
+    "lat": 42.7776,
+    "lon": -84.5857
+   },
+   "other_time": 1796834926,
+   "other_src": "tracked",
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
    }
   },
   {
@@ -117,7 +161,7 @@
    "id": "KYIP-a1f1b0-1796835936",
    "kind": "departure",
    "time": 1796835936,
-   "last_seen": 1796836443,
+   "last_seen": 1796836771,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -144,28 +188,6 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a5a038",
-   "reg": "N4614B",
-   "callsign": "N4614B",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a5a038-1796835727",
-   "kind": "ground",
-   "time": 1796835727,
-   "last_seen": 1796836443,
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers",
-    "why": "FAA owner record: flight school or flying club"
    }
   },
   {
@@ -248,7 +270,7 @@
    "id": "KARB-a19dd0-1796834866",
    "kind": "departure",
    "time": 1796835217,
-   "last_seen": 1796836443,
+   "last_seen": 1796836771,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

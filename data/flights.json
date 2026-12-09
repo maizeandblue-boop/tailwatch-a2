@@ -1,5 +1,5 @@
 {
- "updated": 1796821054,
+ "updated": 1796821301,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,7 +16,11 @@
    "code": "KYIP"
   }
  },
- "errors": [],
+ "errors": [
+  "track 0d09a2: paused after rate limit",
+  "track 0d0c07: paused after rate limit",
+  "track 0d0d1c: paused after rate limit"
+ ],
  "events": [
   {
    "airport": "KYIP",

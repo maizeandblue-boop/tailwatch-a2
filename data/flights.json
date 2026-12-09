@@ -1,5 +1,5 @@
 {
- "updated": 1796833365,
+ "updated": 1796833692,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -140,7 +140,7 @@
    "id": "KARB-ad6d6e-1796832952",
    "kind": "ground",
    "time": 1796832952,
-   "last_seen": 1796833365,
+   "last_seen": 1796833692,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -194,7 +194,7 @@
    "id": "KYIP-a431db-1796832408",
    "kind": "arrival",
    "time": 1796832408,
-   "last_seen": 1796833365,
+   "last_seen": 1796833692,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -378,13 +378,14 @@
    "id": "KYIP-a744f0-1796831252",
    "kind": "departure",
    "time": 1796831252,
-   "last_seen": 1796831372,
+   "last_seen": 1796833692,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Diamond Skies Aviation LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",
@@ -1388,7 +1389,22 @@
    "exit": {
     "lat": 37.645,
     "lon": -77.682
-   }
+   },
+   "other": {
+    "code": "KCLT",
+    "name": "Charlotte Douglas International Airport",
+    "city": "Charlotte",
+    "region": "NC",
+    "lat": 35.214,
+    "lon": -80.9431
+   },
+   "other_time": 1796831585,
+   "other_guess": true,
+   "watch": {
+    "key": "NC",
+    "state": "North Carolina"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/68"
   },
   {
    "airport": "KYIP",

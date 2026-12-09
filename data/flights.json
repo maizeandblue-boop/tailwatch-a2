@@ -1,5 +1,5 @@
 {
- "updated": 1796856632,
+ "updated": 1796856932,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,59 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "adb2c9",
+   "reg": "N982CE",
+   "callsign": "N982CE",
+   "type": "H25B",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-adb2c9-1796856932",
+   "kind": "arrival",
+   "time": 1796856932,
+   "last_seen": 1796856932,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796827271,
+   "other_src": "tracked",
+   "cat": {
+    "k": "trust",
+    "label": "Held in trust",
+    "op": "TVPX Aircraft Solutions Inc Trustee, Wiseman Realty LLC, J&J Air LLC, TS Knutson LLC, RRR Aviation LLC, Epitec Inc",
+    "why": "FAA owner record: registered through a trustee, so the real owner isn't public"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ad2a42",
+   "reg": "N9475T",
+   "callsign": "N9475T",
+   "type": "PA38",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ad2a42-1796856932",
+   "kind": "departure",
+   "time": 1796856932,
+   "last_seen": 1796856932,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a20cd8",
@@ -53,7 +106,7 @@
    "id": "KARB-ad6d6e-1796856332",
    "kind": "arrival",
    "time": 1796856332,
-   "last_seen": 1796856632,
+   "last_seen": 1796856932,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -76,7 +129,7 @@
    "id": "KARB-a2564c-1796856032",
    "kind": "arrival",
    "time": 1796856032,
-   "last_seen": 1796856632,
+   "last_seen": 1796856692,
    "other": {
     "code": "KVLL",
     "name": "Oakland Troy Airport",

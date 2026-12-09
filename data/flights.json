@@ -1,5 +1,5 @@
 {
- "updated": 1796856332,
+ "updated": 1796856632,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,27 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a20cd8",
+   "reg": "N231GL",
+   "callsign": "N231GL",
+   "type": "M20P",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a20cd8-1796856452",
+   "kind": "arrival",
+   "time": 1796856452,
+   "last_seen": 1796856632,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "ad6d6e",
    "reg": "N9640V",
@@ -32,13 +53,14 @@
    "id": "KARB-ad6d6e-1796856332",
    "kind": "arrival",
    "time": 1796856332,
-   "last_seen": 1796856332,
+   "last_seen": 1796856632,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "N9640V LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",
@@ -54,7 +76,7 @@
    "id": "KARB-a2564c-1796856032",
    "kind": "arrival",
    "time": 1796856032,
-   "last_seen": 1796856332,
+   "last_seen": 1796856632,
    "other": {
     "code": "KVLL",
     "name": "Oakland Troy Airport",
@@ -512,7 +534,7 @@
    "id": "KYIP-a744f0-1796853629",
    "kind": "departure",
    "time": 1796853629,
-   "last_seen": 1796856332,
+   "last_seen": 1796856572,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -605,7 +627,8 @@
     "label": "Company-owned",
     "op": "N9640V LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",
@@ -1095,6 +1118,11 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   },
+   "to_dir": "west",
+   "exit": {
+    "lat": 41.53,
+    "lon": -94.632
    }
   },
   {
@@ -2265,6 +2293,11 @@
     "label": "Company-owned",
     "op": "RLLT Jet LLC",
     "why": "FAA owner record: registered to a company"
+   },
+   "to_dir": "west",
+   "exit": {
+    "lat": 41.898,
+    "lon": -111.24
    }
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated": 1796850013,
+ "updated": 1796850416,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,60 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "ab742e",
+   "reg": "N837US",
+   "callsign": "JUS434",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab742e-1796850356",
+   "kind": "departure",
+   "time": 1796850356,
+   "last_seen": 1796850356,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "Call sign JUS434 belongs to USA Jet Airlines"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a1f36d",
+   "reg": "N22487",
+   "callsign": "N22487",
+   "type": "C150",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a1f36d-1796850176",
+   "kind": "arrival",
+   "time": 1796850176,
+   "last_seen": 1796850356,
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1796849529,
+   "other_src": "tracked",
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "Skyguard Instruction LLC",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a3a2c2",
    "reg": "N333UM",
@@ -32,7 +86,7 @@
    "id": "KARB-a3a2c2-1796849349",
    "kind": "departure",
    "time": 1796850013,
-   "last_seen": 1796850013,
+   "last_seen": 1796850296,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -521,7 +575,7 @@
    "id": "KARB-a11ca3-1796846758",
    "kind": "departure",
    "time": 1796847667,
-   "last_seen": 1796847847,
+   "last_seen": 1796850416,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -1036,7 +1090,16 @@
     "label": "Charter / fractional",
     "op": "Flexjet",
     "why": "Call sign LXJ616 belongs to Flexjet"
-   }
+   },
+   "other": {
+    "code": "KBOS",
+    "name": "Boston Logan International Airport",
+    "city": "Boston",
+    "region": "MA",
+    "lat": 42.362,
+    "lon": -71.0079
+   },
+   "other_time": 1796850296
   },
   {
    "airport": "KARB",

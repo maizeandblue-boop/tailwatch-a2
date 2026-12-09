@@ -1,5 +1,5 @@
 {
- "updated": 1796832892,
+ "updated": 1796833080,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,98 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "aae39d",
+   "reg": "N800TY",
+   "callsign": "N800TY",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aae39d-1796833080",
+   "kind": "departure",
+   "time": 1796833080,
+   "last_seen": 1796833080,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Avcorp Holdings Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a2d88b",
+   "reg": "N28252",
+   "callsign": "DOJ86",
+   "type": "B738",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a2d88b-1796833080",
+   "kind": "departure",
+   "time": 1796833080,
+   "last_seen": 1796833080
+  },
+  {
+   "airport": "KARB",
+   "hex": "a6bee5",
+   "reg": "N5337F",
+   "callsign": "N5337F",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6bee5-1796833012",
+   "kind": "arrival",
+   "time": 1796833012,
+   "last_seen": 1796833080,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796832045,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Ixi LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "ad6d6e",
+   "reg": "N9640V",
+   "callsign": "N9640V",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ad6d6e-1796832952",
+   "kind": "ground",
+   "time": 1796832952,
+   "last_seen": 1796833080,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "N9640V LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "ab920d",
@@ -64,7 +156,7 @@
    "id": "KYIP-a431db-1796832408",
    "kind": "arrival",
    "time": 1796832408,
-   "last_seen": 1796832892,
+   "last_seen": 1796833080,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -108,7 +200,7 @@
    "id": "KYIP-ad1619-1796832270",
    "kind": "departure",
    "time": 1796832270,
-   "last_seen": 1796832892,
+   "last_seen": 1796833080,
    "cat": {
     "k": "company",
     "label": "Company-owned",

@@ -1,5 +1,5 @@
 {
- "updated": 1796845488,
+ "updated": 1796845728,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,49 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "aa6fb2",
+   "reg": "N7714R",
+   "callsign": "N7714R",
+   "type": "BE35",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa6fb2-1796845728",
+   "kind": "arrival",
+   "time": 1796845728,
+   "last_seen": 1796845728,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a95320",
+   "reg": "N70KK",
+   "callsign": "",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a95320-1796845548",
+   "kind": "departure",
+   "time": 1796845548,
+   "last_seen": 1796845548,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "LMB Aire LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "ac22a8",
    "reg": "N881MJ",
@@ -32,7 +75,7 @@
    "id": "KYIP-ac22a8-1796845488",
    "kind": "arrival",
    "time": 1796845488,
-   "last_seen": 1796845488,
+   "last_seen": 1796845668,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -64,7 +107,7 @@
    "id": "KARB-aae39d-1796845428",
    "kind": "arrival",
    "time": 1796845428,
-   "last_seen": 1796845488,
+   "last_seen": 1796845548,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -241,7 +284,7 @@
    "id": "KYIP-aa3446-1796844588",
    "kind": "ground",
    "time": 1796844588,
-   "last_seen": 1796845428,
+   "last_seen": 1796845728,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -482,7 +525,16 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KMTC",
+    "name": "Selfridge Air National Guard Base Airport",
+    "city": "Mount Clemens",
+    "region": "MI",
+    "lat": 42.6135,
+    "lon": -82.8369
+   },
+   "other_time": 1796845608
   },
   {
    "airport": "KYIP",
@@ -498,7 +550,7 @@
    "id": "KYIP-a1f1b0-1796842808",
    "kind": "departure",
    "time": 1796842808,
-   "last_seen": 1796845488,
+   "last_seen": 1796845728,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -1857,6 +1909,11 @@
     "label": "Cargo",
     "op": "USA Jet Airlines",
     "why": "Call sign JUS410 belongs to USA Jet Airlines"
+   },
+   "to_dir": "southwest",
+   "exit": {
+    "lat": 32.917,
+    "lon": -93.576
    }
   },
   {
@@ -1918,7 +1975,7 @@
    "id": "KARB-a3a2c2-1796833774",
    "kind": "departure",
    "time": 1796834866,
-   "last_seen": 1796845488,
+   "last_seen": 1796845728,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

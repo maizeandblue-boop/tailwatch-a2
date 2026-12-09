@@ -1,5 +1,5 @@
 {
- "updated": 1796840546,
+ "updated": 1796840846,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -30,9 +30,9 @@
    "hidden": true,
    "pia": true,
    "id": "KARB-~000a5e845b-1796840546",
-   "kind": "ground",
-   "time": 1796840546,
-   "last_seen": 1796840546,
+   "kind": "departure",
+   "time": 1796840846,
+   "last_seen": 1796840846,
    "other": {
     "code": "KBTL",
     "name": "Battle Creek Executive Airport at Kellogg Field",
@@ -51,6 +51,141 @@
   },
   {
    "airport": "KARB",
+   "hex": "aae39d",
+   "reg": "N800TY",
+   "callsign": "N800TY",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aae39d-1796840786",
+   "kind": "departure",
+   "time": 1796840786,
+   "last_seen": 1796840846,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Avcorp Holdings Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a9bf60",
+   "reg": "N727US",
+   "callsign": "JUS727",
+   "type": "B722",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a9bf60-1796840726",
+   "kind": "departure",
+   "time": 1796840726,
+   "last_seen": 1796840726,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "Call sign JUS727 belongs to USA Jet Airlines"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "aa352b",
+   "reg": "N757MP",
+   "callsign": "N757MP",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa352b-1796840606",
+   "kind": "arrival",
+   "time": 1796840606,
+   "last_seen": 1796840846,
+   "local": true,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Avcorp Holdings Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a91be1",
+   "reg": "N6860H",
+   "callsign": "N6860H",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a91be1-1796840606",
+   "kind": "ground",
+   "time": 1796840606,
+   "last_seen": 1796840846,
+   "other": {
+    "code": "KPHN",
+    "name": "St Clair County International Airport",
+    "city": "Port Huron",
+    "region": "MI",
+    "lat": 42.911,
+    "lon": -82.5289
+   },
+   "other_time": 1796834926,
+   "other_src": "tracked",
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~3f6c7ebcc4",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~3f6c7ebcc4-1796840606",
+   "kind": "arrival",
+   "time": 1796840606,
+   "last_seen": 1796840846,
+   "other": {
+    "code": "KGWB",
+    "name": "De Kalb County Airport",
+    "city": "Auburn",
+    "region": "IN",
+    "lat": 41.3072,
+    "lon": -85.0644
+   },
+   "other_time": 1796837824,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   },
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/69"
+  },
+  {
+   "airport": "KARB",
    "hex": "a397ab",
    "reg": "N330VA",
    "callsign": "N330VA",
@@ -63,7 +198,7 @@
    "id": "KARB-a397ab-1796840486",
    "kind": "ground",
    "time": 1796840486,
-   "last_seen": 1796840546,
+   "last_seen": 1796840846,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -427,13 +562,14 @@
    "id": "KYIP-ab5884-1796838364",
    "kind": "departure",
    "time": 1796838364,
-   "last_seen": 1796839984,
+   "last_seen": 1796840846,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Shortt Aircraft Leasing LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -640,7 +776,7 @@
    "id": "KARB-a6cce2-1796836203",
    "kind": "departure",
    "time": 1796836771,
-   "last_seen": 1796840546,
+   "last_seen": 1796840846,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -903,7 +1039,7 @@
    "id": "KARB-a3a2c2-1796833774",
    "kind": "departure",
    "time": 1796834866,
-   "last_seen": 1796840546,
+   "last_seen": 1796840666,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -949,7 +1085,7 @@
    "id": "KYIP-a7c6d4-1796834562",
    "kind": "arrival",
    "time": 1796834562,
-   "last_seen": 1796838064,
+   "last_seen": 1796840846,
    "local": true,
    "cat": {
     "k": "company",
@@ -1117,6 +1253,11 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS10 belongs to Kalitta Charters"
+   },
+   "to_dir": "south",
+   "exit": {
+    "lat": 40.578,
+    "lon": -83.157
    }
   },
   {

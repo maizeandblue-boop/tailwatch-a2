@@ -1,5 +1,5 @@
 {
- "updated": 1796792804,
+ "updated": 1796793104,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ad444e",
+   "reg": "",
+   "callsign": "N954JC",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-ad444e-1796793044",
+   "kind": "arrival",
+   "time": 1796793044,
+   "last_seen": 1796793104,
+   "other": {
+    "code": "KOSU",
+    "name": "The Ohio State University Airport - Don Scott Field",
+    "city": "Columbus",
+    "region": "OH",
+    "lat": 40.0798,
+    "lon": -83.073
+   },
+   "other_time": 1796789909,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Skyline Aviation Services LLC",
+    "why": "Owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~31ed6e4473",
@@ -364,7 +396,16 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS57 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KLIT",
+    "name": "Bill & Hillary Clinton National Airport/Adams Field",
+    "city": "Little Rock",
+    "region": "AR",
+    "lat": 34.7292,
+    "lon": -92.2236
+   },
+   "other_time": 1796793104
   },
   {
    "airport": "KYIP",

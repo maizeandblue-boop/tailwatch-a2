@@ -1,5 +1,5 @@
 {
- "updated": 1796826791,
+ "updated": 1796827091,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,50 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "~4379d959a4",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~4379d959a4-1796827091",
+   "kind": "departure",
+   "time": 1796827091,
+   "last_seen": 1796827091,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "ad6d6e",
+   "reg": "N9640V",
+   "callsign": "N9640V",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ad6d6e-1796826911",
+   "kind": "arrival",
+   "time": 1796826911,
+   "last_seen": 1796827091,
+   "local": true,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "N9640V LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a6cce2",
    "reg": "N53703",
@@ -32,7 +76,7 @@
    "id": "KARB-a6cce2-1796826731",
    "kind": "ground",
    "time": 1796826731,
-   "last_seen": 1796826791,
+   "last_seen": 1796827091,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -54,7 +98,7 @@
    "id": "KYIP-~07be7725a8-1796826731",
    "kind": "departure",
    "time": 1796826731,
-   "last_seen": 1796826791,
+   "last_seen": 1796827091,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -75,7 +119,7 @@
    "id": "KARB-a567a2-1796826671",
    "kind": "ground",
    "time": 1796826671,
-   "last_seen": 1796826791,
+   "last_seen": 1796827091,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -265,7 +309,7 @@
    "id": "KYIP-a9eb01-1796824376",
    "kind": "departure",
    "time": 1796824376,
-   "last_seen": 1796826791,
+   "last_seen": 1796826851,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -292,7 +336,17 @@
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to an individual"
-   }
+   },
+   "other": {
+    "code": "KRMY",
+    "name": "Brooks Field",
+    "city": "Marshall",
+    "region": "MI",
+    "lat": 42.2512,
+    "lon": -84.9555
+   },
+   "other_time": 1796825591,
+   "other_guess": true
   },
   {
    "airport": "KARB",

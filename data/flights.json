@@ -1,5 +1,5 @@
 {
- "updated": 1796799557,
+ "updated": 1796799857,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -746,7 +746,16 @@
     "label": "Cargo",
     "op": "Alpine Air Express",
     "why": "Call sign AIP1218 belongs to Alpine Air Express"
-   }
+   },
+   "other": {
+    "code": "KGKY",
+    "name": "Arlington Municipal Airport",
+    "city": "Arlington",
+    "region": "TX",
+    "lat": 32.6639,
+    "lon": -97.0943
+   },
+   "other_time": 1796799677
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796819974,
+ "updated": 1796820274,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,38 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a507f5",
+   "reg": "N423NE",
+   "callsign": "CRE423",
+   "type": "C25C",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a507f5-1796820034",
+   "kind": "arrival",
+   "time": 1796820034,
+   "last_seen": 1796820274,
+   "other": {
+    "code": "KMKE",
+    "name": "General Mitchell International Airport",
+    "city": "Milwaukee",
+    "region": "WI",
+    "lat": 42.9472,
+    "lon": -87.8966
+   },
+   "other_time": 1796782064,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Jet Out Co-owner 148439 LLC, Jet Out Co-owner 313648 LLC, Jet Out Co-owner 379217 LLC, Jet Out Co-owner 681487 LLC, Jet Out Co-owner 448388 LLC, Jet Out Co-owner 423423 LLC",
+    "why": "FAA owner record: registered to companies"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "ab3117",
    "reg": "N820CK",
    "callsign": "KFS57",
@@ -32,7 +64,7 @@
    "id": "KYIP-ab3117-1796819854",
    "kind": "arrival",
    "time": 1796819854,
-   "last_seen": 1796819974,
+   "last_seen": 1796820214,
    "other": {
     "code": "KJVY",
     "name": "Clark Regional Airport",

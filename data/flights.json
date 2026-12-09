@@ -1,5 +1,5 @@
 {
- "updated": 1796818934,
+ "updated": 1796819194,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -237,7 +237,16 @@
     "label": "Cargo",
     "op": "USA Jet Airlines",
     "why": "Call sign JUS301 belongs to USA Jet Airlines"
-   }
+   },
+   "other": {
+    "code": "KSHV",
+    "name": "Shreveport Regional Airport",
+    "city": "Shreveport",
+    "region": "LA",
+    "lat": 32.4447,
+    "lon": -93.8267
+   },
+   "other_time": 1796819074
   },
   {
    "airport": "KYIP",

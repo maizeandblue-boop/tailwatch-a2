@@ -437,6 +437,10 @@ def opensky_origins(now, events, state, errors):
 
 # States on the watch list. Any flight to or from an airport in one of these states is flagged.
 WATCH = [
+    # Plane entries: every flight by these planes is flagged, wherever it goes. Opted-out (LADD) planes
+    # are listed by their public token (the "hex" shown in flights.json), never by tail number or real hex,
+    # and the site shows only the neutral name. Tokens depend on the key in the cached tracking state.
+    {"key": "JET1", "name": "Watched jet", "planes": {"~ab077fa0fb"}},   # opted-out Phenom 300 based at KYIP
     {"key": "CA", "name": "California"},
     {"key": "IN", "name": "Indiana"},
     {"key": "AL", "name": "Alabama"},
@@ -450,6 +454,7 @@ WATCH = [
      "skip": {"airline", "cargo"}},
 ]
 ALERT_MAX_AGE = 12 * 3600       # never alert about flights older than this (e.g. ones filled in days later)
+PLANE_ALERT_MAX_AGE = 36 * 3600  # watched planes wait for the origin/destination city, so allow the nightly backfill
 
 
 def tag_watch(events):
@@ -458,6 +463,8 @@ def tag_watch(events):
         k = (e.get("cat") or {}).get("k")
 
         def hit(w):
+            if "planes" in w:
+                return e.get("hex") in w["planes"]
             if "airports" in w:
                 return o.get("code") in w["airports"] and k not in w.get("skip", ())
             return o.get("region") == w["key"] and str(o.get("code", "")).startswith("K")
@@ -475,22 +482,27 @@ def send_alerts(now, events, errors):
     for e in events:
         if not e.get("watch") or e.get("alerted"):
             continue
-        if now - e["time"] > ALERT_MAX_AGE or not token or not repo:
-            e["alerted"] = "skipped" if now - e["time"] > ALERT_MAX_AGE else e.get("alerted")
+        w, o = e["watch"], e.get("other") or {}
+        plane = any(x["key"] == w["key"] and "planes" in x for x in WATCH)
+        max_age = PLANE_ALERT_MAX_AGE if plane else ALERT_MAX_AGE
+        if now - e["time"] > max_age or not token or not repo:
+            e["alerted"] = "skipped" if now - e["time"] > max_age else e.get("alerted")
             continue
-        w, o = e["watch"], e["other"]
+        if plane and (not o.get("code") or e.get("other_guess")):
+            continue   # wait until the city is known (tracking or the nightly backfill) instead of alerting "unknown"
         city = f"{o.get('city') or o.get('name') or o.get('code')}, {o.get('region')}"
         field = AIRPORTS[e["airport"]]["name"] if "name" in AIRPORTS[e["airport"]] else e["airport"]
         verb = {"arrival": "landed at", "ground": "is parked at", "departure": "left"}[e["kind"]]
         tail = e.get("reg") or "A plane with a hidden tail number"
         dirw = "to" if e["kind"] == "departure" else "from"
-        title = f"{w['state']} flight: {tail} {verb} {field} {dirw} {city}"
+        title = f"{w['state']}{'' if plane else ' flight'}: {tail} {verb} {field} {dirw} {city}"
         from datetime import datetime
         from zoneinfo import ZoneInfo
         when = datetime.fromtimestamp(e["time"], ZoneInfo("America/Detroit")).strftime("%-I:%M %p ET on %a %b %-d")
         body = (f"**{tail}**{' (' + e['type'] + ')' if e.get('type') else ''} {verb} {field} {dirw} "
                 f"**{city}** ({o.get('code')}, {o.get('name', '')}) at {when}.\n\n"
-                f"Flagged because it flew {dirw} {w['state']}, one of the watch-list places.\n\n"
+                + ("Flagged because this plane is on the watch list.\n\n" if plane else
+                   f"Flagged because it flew {dirw} {w['state']}, one of the watch-list places.\n\n") +
                 f"Operator: {(e.get('cat') or {}).get('op') or e.get('owner') or e.get('callsign') or 'not broadcast'}\n\n"
                 f"Category: {(e.get('cat') or {}).get('label') or 'not known'}\n\n"
                 f"Site: https://maizeandblue-boop.github.io/tailwatch-a2/")

@@ -1,5 +1,5 @@
 {
- "updated": 1796859316,
+ "updated": 1796859556,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,49 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "~07be7725a8",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~07be7725a8-1796859496",
+   "kind": "departure",
+   "time": 1796859496,
+   "last_seen": 1796859556,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a4d0be",
+   "reg": "N4092R",
+   "callsign": "N4092R",
+   "type": "PA32",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a4d0be-1796858536",
+   "kind": "departure",
+   "time": 1796859376,
+   "last_seen": 1796859556,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Wings of Eagles LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a61b34",
    "reg": "N49292",
    "callsign": "N49292",
@@ -32,7 +75,7 @@
    "id": "KYIP-a61b34-1796859076",
    "kind": "arrival",
    "time": 1796859076,
-   "last_seen": 1796859316,
+   "last_seen": 1796859556,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -171,7 +214,7 @@
    "id": "KYIP-a1f1b0-1796858836",
    "kind": "departure",
    "time": 1796858836,
-   "last_seen": 1796859316,
+   "last_seen": 1796859556,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -193,7 +236,7 @@
    "id": "KYIP-~3f6c7ebcc4-1796858776",
    "kind": "departure",
    "time": 1796858776,
-   "last_seen": 1796859316,
+   "last_seen": 1796859556,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -219,28 +262,6 @@
     "k": "company",
     "label": "Company-owned",
     "op": "LMB Aire LLC",
-    "why": "FAA owner record: registered to a company"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a4d0be",
-   "reg": "N4092R",
-   "callsign": "N4092R",
-   "type": "PA32",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a4d0be-1796858536",
-   "kind": "ground",
-   "time": 1796858536,
-   "last_seen": 1796859316,
-   "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "Wings of Eagles LLC",
     "why": "FAA owner record: registered to a company"
    }
   },
@@ -290,13 +311,14 @@
    "id": "KYIP-a06094-1796857551",
    "kind": "departure",
    "time": 1796857551,
-   "last_seen": 1796857671,
+   "last_seen": 1796859556,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "In Flight Aircraft LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

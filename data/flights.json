@@ -1,5 +1,5 @@
 {
- "updated": 1796825711,
+ "updated": 1796826011,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,50 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a9113a",
+   "reg": "N68334",
+   "callsign": "N68334",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a9113a-1796826011",
+   "kind": "ground",
+   "time": 1796826011,
+   "last_seen": 1796826011,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a407b6",
+   "reg": "N359RC",
+   "callsign": "N359RC",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a407b6-1796826011",
+   "kind": "departure",
+   "time": 1796826011,
+   "last_seen": 1796826011,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Wingsleasing LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "~2607a52d48",
    "reg": "",
@@ -32,7 +76,7 @@
    "id": "KYIP-~2607a52d48-1796825651",
    "kind": "departure",
    "time": 1796825651,
-   "last_seen": 1796825711,
+   "last_seen": 1796825771,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -141,7 +185,7 @@
    "id": "KYIP-a9eb01-1796824376",
    "kind": "departure",
    "time": 1796824376,
-   "last_seen": 1796825711,
+   "last_seen": 1796826011,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",

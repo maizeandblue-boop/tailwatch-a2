@@ -1,5 +1,5 @@
 {
- "updated": 1796827331,
+ "updated": 1796827631,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,50 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a19dd0",
+   "reg": "N203GT",
+   "callsign": "N203GT",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a19dd0-1796827511",
+   "kind": "ground",
+   "time": 1796827511,
+   "last_seen": 1796827631,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a6cce2",
+   "reg": "N53703",
+   "callsign": "N53703",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6cce2-1796826731",
+   "kind": "departure",
+   "time": 1796827391,
+   "last_seen": 1796827511,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~4379d959a4",
@@ -53,35 +97,13 @@
    "id": "KARB-ad6d6e-1796826911",
    "kind": "arrival",
    "time": 1796826911,
-   "last_seen": 1796827331,
+   "last_seen": 1796827631,
    "local": true,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "N9640V LLC",
     "why": "FAA owner record: registered to a company"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a6cce2",
-   "reg": "N53703",
-   "callsign": "N53703",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a6cce2-1796826731",
-   "kind": "ground",
-   "time": 1796826731,
-   "last_seen": 1796827091,
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers Inc",
-    "why": "FAA owner record: flight school or flying club"
    }
   },
   {
@@ -98,7 +120,7 @@
    "id": "KYIP-~07be7725a8-1796826731",
    "kind": "departure",
    "time": 1796826731,
-   "last_seen": 1796827331,
+   "last_seen": 1796827631,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -119,7 +141,7 @@
    "id": "KARB-a567a2-1796826671",
    "kind": "ground",
    "time": 1796826671,
-   "last_seen": 1796827331,
+   "last_seen": 1796827631,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -252,7 +274,7 @@
    "id": "KYIP-a744f0-1796825231",
    "kind": "departure",
    "time": 1796825231,
-   "last_seen": 1796827331,
+   "last_seen": 1796827631,
    "cat": {
     "k": "company",
     "label": "Company-owned",

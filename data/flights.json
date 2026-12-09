@@ -1,5 +1,5 @@
 {
- "updated": 1796859016,
+ "updated": 1796859316,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,27 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a61b34",
+   "reg": "N49292",
+   "callsign": "N49292",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a61b34-1796859076",
+   "kind": "arrival",
+   "time": 1796859076,
+   "last_seen": 1796859316,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a6cce2",
    "reg": "N53703",
@@ -32,7 +53,7 @@
    "id": "KARB-a6cce2-1796858236",
    "kind": "departure",
    "time": 1796859016,
-   "last_seen": 1796859016,
+   "last_seen": 1796859256,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -64,7 +85,7 @@
    "id": "KARB-a0ecc3-1796859016",
    "kind": "arrival",
    "time": 1796859016,
-   "last_seen": 1796859016,
+   "last_seen": 1796859076,
    "other": {
     "code": "KHYX",
     "name": "Saginaw County H.W. Browne Airport",
@@ -96,7 +117,7 @@
    "id": "KARB-a83232-1796858896",
    "kind": "arrival",
    "time": 1796858896,
-   "last_seen": 1796859016,
+   "last_seen": 1796859196,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -118,7 +139,7 @@
    "id": "KARB-aae39d-1796858836",
    "kind": "arrival",
    "time": 1796858836,
-   "last_seen": 1796859016,
+   "last_seen": 1796859076,
    "other": {
     "code": "KPHN",
     "name": "St Clair County International Airport",
@@ -150,33 +171,12 @@
    "id": "KYIP-a1f1b0-1796858836",
    "kind": "departure",
    "time": 1796858836,
-   "last_seen": 1796859016,
+   "last_seen": 1796859316,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Vector Flight Leasing LLC",
     "why": "Owner record: registered to a company"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a61b34",
-   "reg": "N49292",
-   "callsign": "N49292",
-   "type": "C152",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a61b34-1796858776",
-   "kind": "arrival",
-   "time": 1796858776,
-   "last_seen": 1796858956,
-   "cat": {
-    "k": "private",
-    "label": "Private (individual owner)",
-    "why": "FAA owner record: registered to an individual"
    }
   },
   {
@@ -193,7 +193,7 @@
    "id": "KYIP-~3f6c7ebcc4-1796858776",
    "kind": "departure",
    "time": 1796858776,
-   "last_seen": 1796859016,
+   "last_seen": 1796859316,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -236,7 +236,7 @@
    "id": "KARB-a4d0be-1796858536",
    "kind": "ground",
    "time": 1796858536,
-   "last_seen": 1796858776,
+   "last_seen": 1796859316,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -4361,8 +4361,8 @@
    },
    "to_dir": "southwest",
    "exit": {
-    "lat": 32.917,
-    "lon": -93.576
+    "lat": 25.523,
+    "lon": -101.08
    }
   },
   {

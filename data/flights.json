@@ -1,5 +1,5 @@
 {
- "updated": 1796827931,
+ "updated": 1796828188,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,49 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a701ec",
+   "reg": "N5501F",
+   "callsign": "N5501F",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a701ec-1796828128",
+   "kind": "ground",
+   "time": 1796828128,
+   "last_seen": 1796828188,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to individuals"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a62d4b",
+   "reg": "N4976H",
+   "callsign": "N4976H",
+   "type": "C25A",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a62d4b-1796828008",
+   "kind": "arrival",
+   "time": 1796828008,
+   "last_seen": 1796828188,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Sky Blue Aviation Sales LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "a7c6d4",
    "reg": "N60VU",
@@ -32,7 +75,7 @@
    "id": "KYIP-a7c6d4-1796827691",
    "kind": "departure",
    "time": 1796827691,
-   "last_seen": 1796827931,
+   "last_seen": 1796827948,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -54,7 +97,7 @@
    "id": "KARB-a19dd0-1796827511",
    "kind": "ground",
    "time": 1796827511,
-   "last_seen": 1796827931,
+   "last_seen": 1796828188,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -119,7 +162,7 @@
    "id": "KARB-ad6d6e-1796826911",
    "kind": "arrival",
    "time": 1796826911,
-   "last_seen": 1796827931,
+   "last_seen": 1796828188,
    "local": true,
    "cat": {
     "k": "company",
@@ -142,7 +185,7 @@
    "id": "KYIP-~07be7725a8-1796826731",
    "kind": "departure",
    "time": 1796826731,
-   "last_seen": 1796827931,
+   "last_seen": 1796828188,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -222,7 +265,7 @@
    "id": "KYIP-a407b6-1796826011",
    "kind": "departure",
    "time": 1796826011,
-   "last_seen": 1796826191,
+   "last_seen": 1796828008,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -258,7 +301,16 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KLAN",
+    "name": "Capital Region International Airport",
+    "city": "Lansing",
+    "region": "MI",
+    "lat": 42.7776,
+    "lon": -84.5857
+   },
+   "other_time": 1796827948
   },
   {
    "airport": "KYIP",
@@ -743,7 +795,17 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM558 belongs to Aeronaves TSM"
-   }
+   },
+   "other": {
+    "code": "KSHV",
+    "name": "Shreveport Regional Airport",
+    "city": "Shreveport",
+    "region": "LA",
+    "lat": 32.4447,
+    "lon": -93.8267
+   },
+   "other_time": 1796826911,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

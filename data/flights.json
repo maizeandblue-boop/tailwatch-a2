@@ -1,5 +1,5 @@
 {
- "updated": 1796846244,
+ "updated": 1796846424,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,60 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a52a19",
+   "reg": "N43161",
+   "callsign": "N43161",
+   "type": "P32R",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a52a19-1796846364",
+   "kind": "arrival",
+   "time": 1796846364,
+   "last_seen": 1796846424,
+   "other": {
+    "code": "KIRS",
+    "name": "Kirsch Municipal Airport",
+    "city": "Sturgis",
+    "region": "MI",
+    "lat": 41.8133,
+    "lon": -85.439
+   },
+   "other_time": 1796844468,
+   "other_src": "tracked",
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a397ab",
+   "reg": "N330VA",
+   "callsign": "N330VA",
+   "type": "P06T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a397ab-1796846304",
+   "kind": "arrival",
+   "time": 1796846304,
+   "last_seen": 1796846364,
+   "local": true,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "N330VA LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "~4379d959a4",
    "reg": "",
    "callsign": "",
@@ -32,7 +86,7 @@
    "id": "KYIP-~4379d959a4-1796846184",
    "kind": "departure",
    "time": 1796846184,
-   "last_seen": 1796846244,
+   "last_seen": 1796846364,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -164,7 +218,7 @@
    "id": "KARB-aae39d-1796845428",
    "kind": "arrival",
    "time": 1796845428,
-   "last_seen": 1796845548,
+   "last_seen": 1796846304,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -281,7 +335,8 @@
     "label": "Company-owned",
     "op": "N330VA LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -303,7 +358,16 @@
     "label": "Company-owned",
     "op": "In Flight Aircraft LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KJYM",
+    "name": "Hillsdale Municipal Airport",
+    "city": "Hillsdale",
+    "region": "MI",
+    "lat": 41.9213,
+    "lon": -84.5858
+   },
+   "other_time": 1796846304
   },
   {
    "airport": "KYIP",
@@ -341,7 +405,7 @@
    "id": "KYIP-aa3446-1796844588",
    "kind": "ground",
    "time": 1796844588,
-   "last_seen": 1796846244,
+   "last_seen": 1796846424,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -2037,7 +2101,7 @@
    "id": "KARB-a3a2c2-1796833774",
    "kind": "departure",
    "time": 1796834866,
-   "last_seen": 1796846244,
+   "last_seen": 1796846364,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

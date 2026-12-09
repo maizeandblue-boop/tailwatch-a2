@@ -1,5 +1,5 @@
 {
- "updated": 1796782484,
+ "updated": 1796782784,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,28 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a779d1",
+   "reg": "N581C",
+   "callsign": "N581C",
+   "type": "SR20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a779d1-1796782784",
+   "kind": "departure",
+   "time": 1796782784,
+   "last_seen": 1796782784,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "On Call Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "aa3bcd",
    "reg": "N759DK",
@@ -32,7 +54,7 @@
    "id": "KARB-aa3bcd-1796782004",
    "kind": "arrival",
    "time": 1796782004,
-   "last_seen": 1796782484,
+   "last_seen": 1796782724,
    "other": {
     "code": "KADG",
     "name": "Lenawee County Airport",

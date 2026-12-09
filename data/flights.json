@@ -1,5 +1,5 @@
 {
- "updated": 1796851617,
+ "updated": 1796851920,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,13 +32,14 @@
    "id": "KYIP-a397ab-1796851617",
    "kind": "arrival",
    "time": 1796851617,
-   "last_seen": 1796851617,
+   "last_seen": 1796851920,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "N330VA LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -76,7 +77,7 @@
    "id": "KYIP-~07be7725a8-1796851557",
    "kind": "arrival",
    "time": 1796851557,
-   "last_seen": 1796851617,
+   "last_seen": 1796851920,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -107,7 +108,7 @@
    "id": "KARB-a4731b-1796851377",
    "kind": "ground",
    "time": 1796851377,
-   "last_seen": 1796851617,
+   "last_seen": 1796851920,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -1665,7 +1666,17 @@
     "label": "Cargo",
     "op": "Ameriflight",
     "why": "Call sign AMF7159 belongs to Ameriflight"
-   }
+   },
+   "other": {
+    "code": "KMRC",
+    "name": "Maury County Airport",
+    "city": "Columbia/Mount Pleasant",
+    "region": "TN",
+    "lat": 35.5541,
+    "lon": -87.1789
+   },
+   "other_time": 1796850656,
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -3513,7 +3524,16 @@
    "exit": {
     "lat": 39.59,
     "lon": -80.733
-   }
+   },
+   "other": {
+    "code": "KOKC",
+    "name": "OKC Will Rogers World Airport",
+    "city": "Oklahoma City",
+    "region": "OK",
+    "lat": 35.3934,
+    "lon": -97.5982
+   },
+   "other_time": 1796851860
   },
   {
    "airport": "KARB",

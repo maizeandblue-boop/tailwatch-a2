@@ -1,5 +1,5 @@
 {
- "updated": 1796844648,
+ "updated": 1796844888,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,50 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "ab30d9",
+   "reg": "N82ZZ",
+   "callsign": "N82ZZ",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab30d9-1796844888",
+   "kind": "departure",
+   "time": 1796844888,
+   "last_seen": 1796844888,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Shortt Aircraft Leasing LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a397ab",
+   "reg": "N330VA",
+   "callsign": "N330VA",
+   "type": "P06T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a397ab-1796843748",
+   "kind": "departure",
+   "time": 1796844768,
+   "last_seen": 1796844828,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "N330VA LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a06094",
    "reg": "N123TV",
    "callsign": "N123TV",
@@ -32,7 +76,7 @@
    "id": "KYIP-a06094-1796844648",
    "kind": "departure",
    "time": 1796844648,
-   "last_seen": 1796844648,
+   "last_seen": 1796844708,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -76,7 +120,7 @@
    "id": "KYIP-aa3446-1796844588",
    "kind": "ground",
    "time": 1796844588,
-   "last_seen": 1796844648,
+   "last_seen": 1796844888,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -119,7 +163,7 @@
    "id": "KARB-a1f528-1796844348",
    "kind": "ground",
    "time": 1796844348,
-   "last_seen": 1796844648,
+   "last_seen": 1796844768,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -141,7 +185,7 @@
    "id": "KARB-a91be1-1796844348",
    "kind": "arrival",
    "time": 1796844348,
-   "last_seen": 1796844648,
+   "last_seen": 1796844888,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -200,28 +244,6 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS42 belongs to Kalitta Charters"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a397ab",
-   "reg": "N330VA",
-   "callsign": "N330VA",
-   "type": "P06T",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a397ab-1796843748",
-   "kind": "ground",
-   "time": 1796843748,
-   "last_seen": 1796844588,
-   "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "N330VA LLC",
-    "why": "FAA owner record: registered to a company"
    }
   },
   {
@@ -377,7 +399,7 @@
    "id": "KYIP-a1f1b0-1796842808",
    "kind": "departure",
    "time": 1796842808,
-   "last_seen": 1796844648,
+   "last_seen": 1796844888,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -610,7 +632,7 @@
    "id": "KARB-a5a038-1796841768",
    "kind": "arrival",
    "time": 1796841768,
-   "last_seen": 1796844648,
+   "last_seen": 1796844888,
    "local": true,
    "cat": {
     "k": "school",
@@ -881,7 +903,7 @@
    "id": "KARB-aa352b-1796840606",
    "kind": "arrival",
    "time": 1796840606,
-   "last_seen": 1796844648,
+   "last_seen": 1796844828,
    "local": true,
    "cat": {
     "k": "company",
@@ -1797,7 +1819,7 @@
    "id": "KARB-a3a2c2-1796833774",
    "kind": "departure",
    "time": 1796834866,
-   "last_seen": 1796844648,
+   "last_seen": 1796844888,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

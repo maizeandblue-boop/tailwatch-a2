@@ -1,5 +1,5 @@
 {
- "updated": 1796840846,
+ "updated": 1796841146,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a77446",
+   "reg": "N58HH",
+   "callsign": "N58HH",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a77446-1796840906",
+   "kind": "arrival",
+   "time": 1796840906,
+   "last_seen": 1796840966,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "JR Aircraft Services LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "~000a5e845b",
    "reg": "",
    "callsign": "",
@@ -32,7 +54,7 @@
    "id": "KARB-~000a5e845b-1796840546",
    "kind": "departure",
    "time": 1796840846,
-   "last_seen": 1796840846,
+   "last_seen": 1796840906,
    "other": {
     "code": "KBTL",
     "name": "Battle Creek Executive Airport at Kellogg Field",
@@ -63,7 +85,7 @@
    "id": "KARB-aae39d-1796840786",
    "kind": "departure",
    "time": 1796840786,
-   "last_seen": 1796840846,
+   "last_seen": 1796840966,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -107,7 +129,7 @@
    "id": "KARB-aa352b-1796840606",
    "kind": "arrival",
    "time": 1796840606,
-   "last_seen": 1796840846,
+   "last_seen": 1796841146,
    "local": true,
    "cat": {
     "k": "company",
@@ -130,7 +152,7 @@
    "id": "KARB-a91be1-1796840606",
    "kind": "ground",
    "time": 1796840606,
-   "last_seen": 1796840846,
+   "last_seen": 1796840966,
    "other": {
     "code": "KPHN",
     "name": "St Clair County International Airport",
@@ -162,7 +184,7 @@
    "id": "KYIP-~3f6c7ebcc4-1796840606",
    "kind": "arrival",
    "time": 1796840606,
-   "last_seen": 1796840846,
+   "last_seen": 1796841026,
    "other": {
     "code": "KGWB",
     "name": "De Kalb County Airport",
@@ -198,7 +220,7 @@
    "id": "KARB-a397ab-1796840486",
    "kind": "ground",
    "time": 1796840486,
-   "last_seen": 1796840846,
+   "last_seen": 1796840906,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -540,7 +562,7 @@
    "id": "KYIP-a744f0-1796838364",
    "kind": "departure",
    "time": 1796838364,
-   "last_seen": 1796838484,
+   "last_seen": 1796841146,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -562,7 +584,7 @@
    "id": "KYIP-ab5884-1796838364",
    "kind": "departure",
    "time": 1796838364,
-   "last_seen": 1796840846,
+   "last_seen": 1796840966,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -776,7 +798,7 @@
    "id": "KARB-a6cce2-1796836203",
    "kind": "departure",
    "time": 1796836771,
-   "last_seen": 1796840846,
+   "last_seen": 1796841086,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -1039,7 +1061,7 @@
    "id": "KARB-a3a2c2-1796833774",
    "kind": "departure",
    "time": 1796834866,
-   "last_seen": 1796840666,
+   "last_seen": 1796841146,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -1085,7 +1107,7 @@
    "id": "KYIP-a7c6d4-1796834562",
    "kind": "arrival",
    "time": 1796834562,
-   "last_seen": 1796840846,
+   "last_seen": 1796841146,
    "local": true,
    "cat": {
     "k": "company",

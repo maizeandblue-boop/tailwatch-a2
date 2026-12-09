@@ -1,5 +1,5 @@
 {
- "updated": 1796848546,
+ "updated": 1796848846,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,50 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a0d44f",
+   "reg": "N1522V",
+   "callsign": "N1522V",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0d44f-1796848846",
+   "kind": "departure",
+   "time": 1796848846,
+   "last_seen": 1796848846,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "Dawn Patrol Flying Club Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a779d1",
+   "reg": "N581C",
+   "callsign": "",
+   "type": "SR20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a779d1-1796848846",
+   "kind": "arrival",
+   "time": 1796848846,
+   "last_seen": 1796848846,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "On Call Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "a06094",
    "reg": "N123TV",
@@ -32,7 +76,7 @@
    "id": "KYIP-a06094-1796848546",
    "kind": "arrival",
    "time": 1796848546,
-   "last_seen": 1796848546,
+   "last_seen": 1796848666,
    "other": {
     "code": "KJYM",
     "name": "Hillsdale Municipal Airport",
@@ -64,7 +108,7 @@
    "id": "KARB-a1f528-1796848327",
    "kind": "arrival",
    "time": 1796848327,
-   "last_seen": 1796848546,
+   "last_seen": 1796848786,
    "local": true,
    "cat": {
     "k": "company",
@@ -87,7 +131,7 @@
    "id": "KYIP-a7c6d4-1796848327",
    "kind": "arrival",
    "time": 1796848327,
-   "last_seen": 1796848546,
+   "last_seen": 1796848726,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -142,7 +186,7 @@
    "id": "KYIP-ab30d9-1796848267",
    "kind": "arrival",
    "time": 1796848267,
-   "last_seen": 1796848447,
+   "last_seen": 1796848846,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -214,7 +258,16 @@
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to an individual"
-   }
+   },
+   "other": {
+    "code": "KDET",
+    "name": "Coleman A. Young Municipal Airport",
+    "city": "Detroit",
+    "region": "MI",
+    "lat": 42.4092,
+    "lon": -83.0099
+   },
+   "other_time": 1796848846
   },
   {
    "airport": "KARB",
@@ -627,7 +680,7 @@
    "id": "KYIP-a397ab-1796846304",
    "kind": "arrival",
    "time": 1796846304,
-   "last_seen": 1796848546,
+   "last_seen": 1796848726,
    "local": true,
    "cat": {
     "k": "company",
@@ -716,7 +769,7 @@
    "id": "KARB-aa6fb2-1796845728",
    "kind": "arrival",
    "time": 1796845728,
-   "last_seen": 1796848546,
+   "last_seen": 1796848786,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -842,7 +895,8 @@
     "label": "Company-owned",
     "op": "Cirrus Design Corp",
     "why": "Owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -979,7 +1033,7 @@
    "id": "KYIP-aa3446-1796844588",
    "kind": "ground",
    "time": 1796844588,
-   "last_seen": 1796848546,
+   "last_seen": 1796848666,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -1146,6 +1200,11 @@
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to an individual"
+   },
+   "to_dir": "northwest",
+   "exit": {
+    "lat": 43.979,
+    "lon": -84.947
    }
   },
   {

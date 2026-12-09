@@ -1,5 +1,5 @@
 {
- "updated": 1796779226,
+ "updated": 1796779526,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a7d18a",
+   "reg": "N60233",
+   "callsign": "N60233",
+   "type": "C150",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a7d18a-1796779466",
+   "kind": "arrival",
+   "time": 1796779466,
+   "last_seen": 1796779526,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "C-150J LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "aa3bcd",
    "reg": "N759DK",
    "callsign": "N759DK",
@@ -37,28 +59,6 @@
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to an individual"
-   }
-  },
-  {
-   "airport": "KYIP",
-   "hex": "a7d18a",
-   "reg": "N60233",
-   "callsign": "N60233",
-   "type": "C150",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KYIP-a7d18a-1796778926",
-   "kind": "arrival",
-   "time": 1796778926,
-   "last_seen": 1796779226,
-   "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "C-150J LLC",
-    "why": "FAA owner record: registered to a company"
    }
   },
   {
@@ -135,7 +135,7 @@
    "id": "KARB-a3a2c2-1796777408",
    "kind": "arrival",
    "time": 1796777408,
-   "last_seen": 1796779226,
+   "last_seen": 1796779286,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",

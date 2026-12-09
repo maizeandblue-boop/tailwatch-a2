@@ -1,5 +1,5 @@
 {
- "updated": 1796847967,
+ "updated": 1796848267,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,72 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "ab30d9",
+   "reg": "N82ZZ",
+   "callsign": "N82ZZ",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab30d9-1796848267",
+   "kind": "arrival",
+   "time": 1796848267,
+   "last_seen": 1796848267,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Shortt Aircraft Leasing LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a2cbbf",
+   "reg": "N28BD",
+   "callsign": "N28BD",
+   "type": "B350",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a2cbbf-1796848147",
+   "kind": "arrival",
+   "time": 1796848147,
+   "last_seen": 1796848267,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Southern Illinois Helicopters LLC, GG Aviation LLC",
+    "why": "FAA owner record: registered to companies"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a670de",
+   "reg": "N514FX",
+   "callsign": "LXJ514",
+   "type": "CL35",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a670de-1796848027",
+   "kind": "departure",
+   "time": 1796848027,
+   "last_seen": 1796848027,
+   "cat": {
+    "k": "fractional",
+    "label": "Charter / fractional",
+    "op": "Flexjet",
+    "why": "Call sign LXJ514 belongs to Flexjet"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a56b90",
    "reg": "N4486S",
    "callsign": "N4486S",
@@ -32,7 +98,7 @@
    "id": "KYIP-a56b90-1796847847",
    "kind": "departure",
    "time": 1796847847,
-   "last_seen": 1796847907,
+   "last_seen": 1796848147,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -84,7 +150,7 @@
    "id": "KARB-a19dd0-1796846998",
    "kind": "departure",
    "time": 1796847727,
-   "last_seen": 1796847847,
+   "last_seen": 1796848027,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -106,7 +172,7 @@
    "id": "KARB-ad6d6e-1796847727",
    "kind": "arrival",
    "time": 1796847727,
-   "last_seen": 1796847967,
+   "last_seen": 1796848267,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -646,7 +712,7 @@
    "id": "KARB-aae39d-1796845428",
    "kind": "arrival",
    "time": 1796845428,
-   "last_seen": 1796847967,
+   "last_seen": 1796848147,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -713,7 +779,7 @@
    "id": "KYIP-a744f0-1796845008",
    "kind": "departure",
    "time": 1796845008,
-   "last_seen": 1796847967,
+   "last_seen": 1796848027,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -834,7 +900,7 @@
    "id": "KYIP-aa3446-1796844588",
    "kind": "ground",
    "time": 1796844588,
-   "last_seen": 1796847907,
+   "last_seen": 1796848267,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -1605,7 +1671,7 @@
    "id": "KARB-aa352b-1796840606",
    "kind": "arrival",
    "time": 1796840606,
-   "last_seen": 1796847967,
+   "last_seen": 1796848267,
    "local": true,
    "cat": {
     "k": "company",
@@ -1778,7 +1844,7 @@
    "id": "KYIP-a431db-1796839564",
    "kind": "departure",
    "time": 1796839564,
-   "last_seen": 1796847967,
+   "last_seen": 1796848207,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -1882,7 +1948,16 @@
     "label": "Company-owned",
     "op": "Aircraft Resource Center Inc",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KBCT",
+    "name": "Boca Raton Airport",
+    "city": "Boca Raton",
+    "region": "FL",
+    "lat": 26.3785,
+    "lon": -80.1077
+   },
+   "other_time": 1796848087
   },
   {
    "airport": "KYIP",

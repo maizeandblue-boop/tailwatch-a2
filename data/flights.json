@@ -1,5 +1,5 @@
 {
- "updated": 1796843262,
+ "updated": 1796843562,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "adbe2c",
+   "reg": "N985ES",
+   "callsign": "AMF7159",
+   "type": "SF34",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-adbe2c-1796843442",
+   "kind": "departure",
+   "time": 1796843442,
+   "last_seen": 1796843442,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Ameriflight",
+    "why": "Call sign AMF7159 belongs to Ameriflight"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a20cd8",
    "reg": "N231GL",
    "callsign": "N231GL",
@@ -32,7 +54,7 @@
    "id": "KYIP-a20cd8-1796843136",
    "kind": "departure",
    "time": 1796843136,
-   "last_seen": 1796843262,
+   "last_seen": 1796843502,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -53,7 +75,7 @@
    "id": "KYIP-~4379d959a4-1796843136",
    "kind": "arrival",
    "time": 1796843136,
-   "last_seen": 1796843262,
+   "last_seen": 1796843322,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -127,7 +149,7 @@
    "id": "KYIP-a1f1b0-1796842808",
    "kind": "departure",
    "time": 1796842808,
-   "last_seen": 1796843262,
+   "last_seen": 1796843562,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -478,7 +500,7 @@
    "id": "KARB-a1f36d-1796841206",
    "kind": "arrival",
    "time": 1796841206,
-   "last_seen": 1796843262,
+   "last_seen": 1796843502,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",

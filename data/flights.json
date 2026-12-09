@@ -1,5 +1,5 @@
 {
- "updated": 1796790089,
+ "updated": 1796790389,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,82 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a9d651",
+   "reg": "N733BH",
+   "callsign": "PKW917",
+   "type": "SW4",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a9d651-1796790389",
+   "kind": "departure",
+   "time": 1796790389,
+   "last_seen": 1796790389,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Career Aviation Company Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a9d651",
+   "reg": "N733BH",
+   "callsign": "PKW917",
+   "type": "SW4",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a9d651-1796790209",
+   "kind": "arrival",
+   "time": 1796790209,
+   "last_seen": 1796790209,
+   "other": {
+    "code": "KVLL",
+    "name": "Oakland Troy Airport",
+    "city": "Troy",
+    "region": "MI",
+    "lat": 42.5429,
+    "lon": -83.1779
+   },
+   "other_time": 1796789369,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Career Aviation Company Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ab6cc0",
+   "reg": "N835US",
+   "callsign": "JUS332",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab6cc0-1796790209",
+   "kind": "arrival",
+   "time": 1796790209,
+   "last_seen": 1796790389,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "Call sign JUS332 belongs to USA Jet Airlines"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "ab6909",

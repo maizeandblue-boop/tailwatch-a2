@@ -1,5 +1,5 @@
 {
- "updated": 1796775008,
+ "updated": 1796775308,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,60 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "0d0e4e",
+   "reg": "XA-VEZ",
+   "callsign": "VTM708",
+   "type": "CRJ2",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0e4e-1796775308",
+   "kind": "departure",
+   "time": 1796775308,
+   "last_seen": 1796775308,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Aeronaves TSM",
+    "why": "Call sign VTM708 belongs to Aeronaves TSM"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a4f783",
+   "reg": "N419W",
+   "callsign": "N419W",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4f783-1796775188",
+   "kind": "arrival",
+   "time": 1796775188,
+   "last_seen": 1796775308,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796773972,
+   "other_src": "tracked",
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "Ann Arbor Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a03331",
    "reg": "N11164",
    "callsign": "UCA1480",
@@ -32,7 +86,7 @@
    "id": "KYIP-a03331-1796775008",
    "kind": "departure",
    "time": 1796775008,
-   "last_seen": 1796775008,
+   "last_seen": 1796775068,
    "cat": {
     "k": "airline",
     "label": "Airline",
@@ -174,7 +228,7 @@
    "id": "KARB-a6cce2-1796771752",
    "kind": "departure",
    "time": 1796772472,
-   "last_seen": 1796775008,
+   "last_seen": 1796775308,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

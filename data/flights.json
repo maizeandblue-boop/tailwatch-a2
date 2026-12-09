@@ -1,5 +1,5 @@
 {
- "updated": 1796843808,
+ "updated": 1796844108,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,11 +16,51 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "track a1f1b0: HTTP Error 429: Too Many Requests",
-  "track 0d0724: paused after rate limit"
- ],
+ "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "~f8f26b06ff",
+   "reg": "",
+   "callsign": "",
+   "type": "C750",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~f8f26b06ff-1796843988",
+   "kind": "departure",
+   "time": 1796843988,
+   "last_seen": 1796843988,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a52711",
+   "reg": "N431CK",
+   "callsign": "KFS42",
+   "type": "LJ35",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a52711-1796843928",
+   "kind": "departure",
+   "time": 1796843928,
+   "last_seen": 1796843928,
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS42 belongs to Kalitta Charters"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a397ab",
@@ -35,7 +75,7 @@
    "id": "KARB-a397ab-1796843748",
    "kind": "ground",
    "time": 1796843748,
-   "last_seen": 1796843808,
+   "last_seen": 1796844108,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -101,7 +141,7 @@
    "id": "KYIP-a20cd8-1796843136",
    "kind": "departure",
    "time": 1796843136,
-   "last_seen": 1796843502,
+   "last_seen": 1796844108,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -196,7 +236,7 @@
    "id": "KYIP-a1f1b0-1796842808",
    "kind": "departure",
    "time": 1796842808,
-   "last_seen": 1796843808,
+   "last_seen": 1796844108,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -1615,7 +1655,7 @@
    "id": "KARB-a3a2c2-1796833774",
    "kind": "departure",
    "time": 1796834866,
-   "last_seen": 1796843808,
+   "last_seen": 1796844048,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

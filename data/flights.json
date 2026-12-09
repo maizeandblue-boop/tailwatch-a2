@@ -1,5 +1,5 @@
 {
- "updated": 1796851317,
+ "updated": 1796851617,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,103 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a397ab",
+   "reg": "N330VA",
+   "callsign": "N330VA",
+   "type": "P06T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a397ab-1796851617",
+   "kind": "arrival",
+   "time": 1796851617,
+   "last_seen": 1796851617,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "N330VA LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a62d4b",
+   "reg": "N4976H",
+   "callsign": "N4976H",
+   "type": "C25A",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a62d4b-1796851557",
+   "kind": "departure",
+   "time": 1796851557,
+   "last_seen": 1796851557,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Sky Blue Aviation Sales LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~07be7725a8",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~07be7725a8-1796851557",
+   "kind": "arrival",
+   "time": 1796851557,
+   "last_seen": 1796851617,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796849289,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a4731b",
+   "reg": "N386RR",
+   "callsign": "N386RR",
+   "type": "SR22",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a4731b-1796851377",
+   "kind": "ground",
+   "time": 1796851377,
+   "last_seen": 1796851617,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Prospective Management LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~cec86865c9",
@@ -772,6 +869,11 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS84 belongs to Kalitta Charters"
+   },
+   "to_dir": "north",
+   "exit": {
+    "lat": 43.12,
+    "lon": -83.841
    }
   },
   {

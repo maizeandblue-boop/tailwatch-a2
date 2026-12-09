@@ -1,5 +1,5 @@
 {
- "updated": 1796793104,
+ "updated": 1796793404,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,38 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "0d0c9e",
+   "reg": "XA-TBC",
+   "callsign": "VTM948",
+   "type": "MD83",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-0d0c9e-1796793284",
+   "kind": "arrival",
+   "time": 1796793284,
+   "last_seen": 1796793404,
+   "other": {
+    "code": "CYXU",
+    "name": "London International Airport",
+    "city": "London",
+    "region": "ON",
+    "lat": 43.0328,
+    "lon": -81.149
+   },
+   "other_time": 1796791529,
+   "other_guess": true,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Aeronaves TSM",
+    "why": "Call sign VTM948 belongs to Aeronaves TSM"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "ad444e",
    "reg": "",
@@ -32,7 +64,7 @@
    "id": "KYIP-ad444e-1796793044",
    "kind": "arrival",
    "time": 1796793044,
-   "last_seen": 1796793104,
+   "last_seen": 1796793164,
    "other": {
     "code": "KOSU",
     "name": "The Ohio State University Airport - Don Scott Field",
@@ -1207,7 +1239,17 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KBCB",
+    "name": "Virginia Tech Montgomery Executive Airport",
+    "city": "Blacksburg",
+    "region": "VA",
+    "lat": 37.2076,
+    "lon": -80.4078
+   },
+   "other_time": 1796769902,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1395,7 +1437,22 @@
    "id": "KYIP-a0fee1-1796770796",
    "kind": "arrival",
    "time": 1796770796,
-   "last_seen": 1796770976
+   "last_seen": 1796770976,
+   "other": {
+    "code": "KJQF",
+    "name": "Concord-Padgett Regional Airport",
+    "city": "Concord",
+    "region": "NC",
+    "lat": 35.3878,
+    "lon": -80.7091
+   },
+   "other_time": 1796765894,
+   "other_src": "history",
+   "watch": {
+    "key": "NC",
+    "state": "North Carolina"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/61"
   },
   {
    "airport": "KYIP",
@@ -1503,7 +1560,17 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796770944,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -1593,7 +1660,22 @@
     "label": "Airline",
     "op": "CommuteAir",
     "why": "Call sign UCA1581 belongs to CommuteAir"
-   }
+   },
+   "other": {
+    "code": "KRDU",
+    "name": "Raleigh-Durham International Airport",
+    "city": "Raleigh/Durham",
+    "region": "NC",
+    "lat": 35.8787,
+    "lon": -78.7873
+   },
+   "other_time": 1796763021,
+   "other_src": "history",
+   "watch": {
+    "key": "NC",
+    "state": "North Carolina"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/62"
   },
   {
    "airport": "KYIP",
@@ -1889,7 +1971,8 @@
     "label": "Company-owned",
     "op": "Diamond Skies Aviation LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -1987,7 +2070,17 @@
     "label": "Company-owned",
     "op": "Capital Affairs West LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KJYM",
+    "name": "Hillsdale Municipal Airport",
+    "city": "Hillsdale",
+    "region": "MI",
+    "lat": 41.9213,
+    "lon": -84.5858
+   },
+   "other_time": 1796767595,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -2135,7 +2228,22 @@
    "exit": {
     "lat": 38.945,
     "lon": -86.617
-   }
+   },
+   "other": {
+    "code": "KEVV",
+    "name": "Evansville Regional Airport",
+    "city": "Evansville",
+    "region": "IN",
+    "lat": 38.037,
+    "lon": -87.5324
+   },
+   "other_time": 1796767414,
+   "other_src": "history",
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/63"
   },
   {
    "airport": "KYIP",
@@ -2587,7 +2695,17 @@
     "label": "Charter / fractional",
     "op": "Flexjet",
     "why": "Call sign LXJ342 belongs to Flexjet"
-   }
+   },
+   "other": {
+    "code": "KAPF",
+    "name": "Naples Municipal Airport",
+    "city": "Naples",
+    "region": "FL",
+    "lat": 26.1526,
+    "lon": -81.7753
+   },
+   "other_time": 1796751664,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -3154,7 +3272,17 @@
     "label": "Held in trust",
     "op": "Lane Jeffrey A Trustee, Lane Peggy E Trustee",
     "why": "FAA owner record: registered through a trustee, so the real owner isn't public"
-   }
+   },
+   "other": {
+    "code": "KUES",
+    "name": "Waukesha County Airport",
+    "city": "Waukesha",
+    "region": "WI",
+    "lat": 43.041,
+    "lon": -88.2371
+   },
+   "other_time": 1796766335,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -3550,7 +3678,18 @@
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to an individual"
-   }
+   },
+   "other": {
+    "code": "KUSE",
+    "name": "Fulton County Airport",
+    "city": "Wauseon",
+    "region": "OH",
+    "lat": 41.6101,
+    "lon": -84.1272
+   },
+   "other_time": 1796753748,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -3722,7 +3861,18 @@
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to an individual"
-   }
+   },
+   "other": {
+    "code": "KUSE",
+    "name": "Fulton County Airport",
+    "city": "Wauseon",
+    "region": "OH",
+    "lat": 41.6101,
+    "lon": -84.1272
+   },
+   "other_time": 1796757902,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KARB",
@@ -3977,7 +4127,8 @@
    "id": "KARB-ab920d-1796751084",
    "kind": "departure",
    "time": 1796751624,
-   "last_seen": 1796751804
+   "last_seen": 1796751804,
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -3999,7 +4150,17 @@
     "label": "Company-owned",
     "op": "Diamond Skies Aviation LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796754053,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -4124,7 +4285,17 @@
    "id": "KYIP-~2b54e7-1796751324",
    "kind": "departure",
    "time": 1796751324,
-   "last_seen": 1796751384
+   "last_seen": 1796751384,
+   "other": {
+    "code": "CYQG",
+    "name": "Windsor International Airport",
+    "city": "Windsor",
+    "region": "ON",
+    "lat": 42.2756,
+    "lon": -82.9556
+   },
+   "other_time": 1796753412,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -4190,7 +4361,18 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KAPF",
+    "name": "Naples Municipal Airport",
+    "city": "Naples",
+    "region": "FL",
+    "lat": 26.1526,
+    "lon": -81.7753
+   },
+   "other_time": 1796741766,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -4235,7 +4417,17 @@
     "label": "Cargo",
     "op": "USA Jet Airlines",
     "why": "Call sign JUS318 belongs to USA Jet Airlines"
-   }
+   },
+   "other": {
+    "code": "KSHV",
+    "name": "Shreveport Regional Airport",
+    "city": "Shreveport",
+    "region": "LA",
+    "lat": 32.4447,
+    "lon": -93.8267
+   },
+   "other_time": 1796758473,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -4376,7 +4568,17 @@
     "label": "Company-owned",
     "op": "JML Jet II LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KMMU",
+    "name": "Morristown Municipal Airport",
+    "city": "Morristown",
+    "region": "NJ",
+    "lat": 40.7991,
+    "lon": -74.4149
+   },
+   "other_time": 1796744310,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -4398,7 +4600,17 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM599 belongs to Aeronaves TSM"
-   }
+   },
+   "other": {
+    "code": "KTOL",
+    "name": "Eugene F. Kranz Toledo Express Airport",
+    "city": "Toledo",
+    "region": "OH",
+    "lat": 41.5868,
+    "lon": -83.8078
+   },
+   "other_time": 1796748882,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -4419,7 +4631,18 @@
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to an individual"
-   }
+   },
+   "other": {
+    "code": "KADG",
+    "name": "Lenawee County Airport",
+    "city": "Adrian",
+    "region": "MI",
+    "lat": 41.8662,
+    "lon": -84.078
+   },
+   "other_time": 1796750994,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -4530,7 +4753,17 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KLAN",
+    "name": "Capital Region International Airport",
+    "city": "Lansing",
+    "region": "MI",
+    "lat": 42.7776,
+    "lon": -84.5857
+   },
+   "other_time": 1796750903,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -4620,7 +4853,8 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -4979,7 +5213,8 @@
     "label": "Flight school / club",
     "op": "Skyguard Instruction LLC",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",
@@ -5000,7 +5235,18 @@
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to an individual"
-   }
+   },
+   "other": {
+    "code": "KRMY",
+    "name": "Brooks Field",
+    "city": "Marshall",
+    "region": "MI",
+    "lat": 42.2512,
+    "lon": -84.9555
+   },
+   "other_time": 1796747938,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -5090,7 +5336,17 @@
     "label": "Airline",
     "op": "Air Wisconsin",
     "why": "Call sign AWI7181 belongs to Air Wisconsin"
-   }
+   },
+   "other": {
+    "code": "KAEX",
+    "name": "Alexandria International Airport",
+    "city": "Alexandria",
+    "region": "LA",
+    "lat": 31.3258,
+    "lon": -92.5467
+   },
+   "other_time": 1796738262,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -5158,7 +5414,8 @@
     "label": "Company-owned",
     "op": "JR Aircraft Services LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",
@@ -5310,7 +5567,17 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KJYM",
+    "name": "Hillsdale Municipal Airport",
+    "city": "Hillsdale",
+    "region": "MI",
+    "lat": 41.9213,
+    "lon": -84.5858
+   },
+   "other_time": 1796745182,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -5522,7 +5789,17 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KMMU",
+    "name": "Morristown Municipal Airport",
+    "city": "Morristown",
+    "region": "NJ",
+    "lat": 40.7991,
+    "lon": -74.4149
+   },
+   "other_time": 1796733752,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -5598,7 +5875,17 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS57 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KMCI",
+    "name": "Kansas City International Airport",
+    "city": "Kansas City",
+    "region": "MO",
+    "lat": 39.3017,
+    "lon": -94.7139
+   },
+   "other_time": 1796732561,
+   "other_src": "history"
   },
   {
    "airport": "KARB",
@@ -5838,7 +6125,8 @@
     "label": "Flight school / club",
     "op": "Dawn Patrol Flying Club",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -5860,7 +6148,17 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM558 belongs to Aeronaves TSM"
-   }
+   },
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796725636,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -5975,7 +6273,17 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM945 belongs to Aeronaves TSM"
-   }
+   },
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796723397,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -6232,7 +6540,22 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS22 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KDCU",
+    "name": "Pryor Field Regional Airport",
+    "city": "Decatur",
+    "region": "AL",
+    "lat": 34.6527,
+    "lon": -86.9454
+   },
+   "other_time": 1796708460,
+   "other_src": "history",
+   "watch": {
+    "key": "AL",
+    "state": "Alabama"
+   },
+   "alerted": "skipped"
   },
   {
    "airport": "KYIP",
@@ -6254,7 +6577,17 @@
     "label": "Cargo",
     "op": "Freight Runners Express",
     "why": "Call sign FRG9126 belongs to Freight Runners Express"
-   }
+   },
+   "other": {
+    "code": "KMKE",
+    "name": "General Mitchell International Airport",
+    "city": "Milwaukee",
+    "region": "WI",
+    "lat": 42.9472,
+    "lon": -87.8966
+   },
+   "other_time": 1796715011,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -6276,7 +6609,17 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM663 belongs to Aeronaves TSM"
-   }
+   },
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796700934,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -6298,7 +6641,17 @@
     "label": "Cargo",
     "op": "USA Jet Airlines",
     "why": "Call sign JUS241 belongs to USA Jet Airlines"
-   }
+   },
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796698059,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",
@@ -6682,7 +7035,18 @@
     "label": "Company-owned",
     "op": "In Flight Aircraft LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KLAN",
+    "name": "Capital Region International Airport",
+    "city": "Lansing",
+    "region": "MI",
+    "lat": 42.7776,
+    "lon": -84.5857
+   },
+   "other_time": 1796693234,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KYIP",
@@ -6757,7 +7121,18 @@
     "label": "Company-owned",
     "op": "Flynimbus Inc",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KADG",
+    "name": "Lenawee County Airport",
+    "city": "Adrian",
+    "region": "MI",
+    "lat": 41.8662,
+    "lon": -84.078
+   },
+   "other_time": 1796691105,
+   "other_src": "history",
+   "other_guess": true
   },
   {
    "airport": "KARB",
@@ -6810,7 +7185,17 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM356 belongs to Aeronaves TSM"
-   }
+   },
+   "other": {
+    "code": "KMQY",
+    "name": "Smyrna Airport",
+    "city": "Smyrna",
+    "region": "TN",
+    "lat": 36.009,
+    "lon": -86.5201
+   },
+   "other_time": 1796693651,
+   "other_src": "history"
   },
   {
    "airport": "KYIP",

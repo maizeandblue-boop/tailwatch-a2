@@ -1,5 +1,5 @@
 {
- "updated": 1796846818,
+ "updated": 1796847058,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,101 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a19dd0",
+   "reg": "N203GT",
+   "callsign": "N203GT",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a19dd0-1796846998",
+   "kind": "ground",
+   "time": 1796846998,
+   "last_seen": 1796847058,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a701ec",
+   "reg": "N5501F",
+   "callsign": "N5501F",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a701ec-1796846938",
+   "kind": "departure",
+   "time": 1796846938,
+   "last_seen": 1796846998,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to individuals"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~07be7725a8",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~07be7725a8-1796846938",
+   "kind": "departure",
+   "time": 1796846938,
+   "last_seen": 1796847058,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a3fa74",
+   "reg": "N3555N",
+   "callsign": "N3555N",
+   "type": "M20P",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3fa74-1796846878",
+   "kind": "arrival",
+   "time": 1796846878,
+   "last_seen": 1796847058,
+   "other": {
+    "code": "KJYM",
+    "name": "Hillsdale Municipal Airport",
+    "city": "Hillsdale",
+    "region": "MI",
+    "lat": 41.9213,
+    "lon": -84.5858
+   },
+   "other_time": 1796845788,
+   "other_src": "tracked",
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to individuals"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a11ca3",
    "reg": "N1708F",
    "callsign": "N1708F",
@@ -32,7 +127,7 @@
    "id": "KARB-a11ca3-1796846758",
    "kind": "ground",
    "time": 1796846758,
-   "last_seen": 1796846818,
+   "last_seen": 1796847058,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -53,7 +148,7 @@
    "id": "KYIP-a3b6b2-1796846758",
    "kind": "arrival",
    "time": 1796846758,
-   "last_seen": 1796846818,
+   "last_seen": 1796846998,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -75,7 +170,7 @@
    "id": "KYIP-a2b143-1796846678",
    "kind": "arrival",
    "time": 1796846678,
-   "last_seen": 1796846818,
+   "last_seen": 1796846998,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -151,7 +246,7 @@
    "id": "KARB-a75757-1796846558",
    "kind": "arrival",
    "time": 1796846558,
-   "last_seen": 1796846818,
+   "last_seen": 1796847058,
    "local": true,
    "cat": {
     "k": "school",
@@ -547,7 +642,7 @@
    "id": "KYIP-aa3446-1796844588",
    "kind": "ground",
    "time": 1796844588,
-   "last_seen": 1796846818,
+   "last_seen": 1796847058,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -1318,7 +1413,7 @@
    "id": "KARB-aa352b-1796840606",
    "kind": "arrival",
    "time": 1796840606,
-   "last_seen": 1796846818,
+   "last_seen": 1796847058,
    "local": true,
    "cat": {
     "k": "company",
@@ -1491,7 +1586,7 @@
    "id": "KYIP-a431db-1796839564",
    "kind": "departure",
    "time": 1796839564,
-   "last_seen": 1796846818,
+   "last_seen": 1796847058,
    "cat": {
     "k": "company",
     "label": "Company-owned",

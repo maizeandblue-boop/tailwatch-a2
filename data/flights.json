@@ -1,5 +1,5 @@
 {
- "updated": 1796836203,
+ "updated": 1796836443,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,37 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "adc9e2",
+   "reg": "N988LM",
+   "callsign": "N988LM",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-adc9e2-1796836443",
+   "kind": "arrival",
+   "time": 1796836443,
+   "last_seen": 1796836443,
+   "other": {
+    "code": "KLAN",
+    "name": "Capital Region International Airport",
+    "city": "Lansing",
+    "region": "MI",
+    "lat": 42.7776,
+    "lon": -84.5857
+   },
+   "other_time": 1796834926,
+   "other_src": "tracked",
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a6cce2",
    "reg": "N53703",
@@ -32,7 +63,7 @@
    "id": "KARB-a6cce2-1796836203",
    "kind": "ground",
    "time": 1796836203,
-   "last_seen": 1796836203,
+   "last_seen": 1796836383,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -86,7 +117,7 @@
    "id": "KYIP-a1f1b0-1796835936",
    "kind": "departure",
    "time": 1796835936,
-   "last_seen": 1796836203,
+   "last_seen": 1796836443,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -108,7 +139,7 @@
    "id": "KYIP-~07be7725a8-1796835787",
    "kind": "departure",
    "time": 1796835787,
-   "last_seen": 1796836203,
+   "last_seen": 1796836263,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -129,7 +160,7 @@
    "id": "KARB-a5a038-1796835727",
    "kind": "ground",
    "time": 1796835727,
-   "last_seen": 1796836005,
+   "last_seen": 1796836443,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -217,7 +248,7 @@
    "id": "KARB-a19dd0-1796834866",
    "kind": "departure",
    "time": 1796835217,
-   "last_seen": 1796836203,
+   "last_seen": 1796836443,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -505,7 +536,12 @@
    "id": "KYIP-a2d88b-1796833080",
    "kind": "departure",
    "time": 1796833080,
-   "last_seen": 1796833080
+   "last_seen": 1796833080,
+   "to_dir": "southeast",
+   "exit": {
+    "lat": 39.59,
+    "lon": -80.733
+   }
   },
   {
    "airport": "KARB",

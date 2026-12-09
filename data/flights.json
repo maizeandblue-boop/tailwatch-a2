@@ -1,5 +1,5 @@
 {
- "updated": 1796841446,
+ "updated": 1796841686,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,80 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "~ffec05fd0d",
+   "reg": "",
+   "callsign": "",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~ffec05fd0d-1796841626",
+   "kind": "arrival",
+   "time": 1796841626,
+   "last_seen": 1796841686,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a18120",
+   "reg": "N1962N",
+   "callsign": "N1962N",
+   "type": "C140",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a18120-1796841566",
+   "kind": "departure",
+   "time": 1796841566,
+   "last_seen": 1796841686,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to individuals"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a222bd",
+   "reg": "N237CK",
+   "callsign": "KFS84",
+   "type": "LJ35",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a222bd-1796841506",
+   "kind": "arrival",
+   "time": 1796841506,
+   "last_seen": 1796841506,
+   "other": {
+    "code": "KFNT",
+    "name": "Bishop International Airport",
+    "city": "Flint",
+    "region": "MI",
+    "lat": 42.9693,
+    "lon": -83.7434
+   },
+   "other_time": 1796840246,
+   "other_src": "tracked",
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS84 belongs to Kalitta Charters"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a3479e",
    "reg": "N310JE",
    "callsign": "VJA310",
@@ -32,7 +106,7 @@
    "id": "KYIP-a3479e-1796841446",
    "kind": "arrival",
    "time": 1796841446,
-   "last_seen": 1796841446,
+   "last_seen": 1796841686,
    "cat": {
     "k": "trust",
     "label": "Held in trust",
@@ -86,7 +160,7 @@
    "id": "KARB-a1f36d-1796841206",
    "kind": "arrival",
    "time": 1796841206,
-   "last_seen": 1796841446,
+   "last_seen": 1796841686,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -118,44 +192,12 @@
    "id": "KYIP-a77446-1796841206",
    "kind": "departure",
    "time": 1796841206,
-   "last_seen": 1796841446,
+   "last_seen": 1796841686,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "JR Aircraft Services LLC",
     "why": "FAA owner record: registered to a company"
-   }
-  },
-  {
-   "airport": "KYIP",
-   "hex": "a222bd",
-   "reg": "N237CK",
-   "callsign": "KFS84",
-   "type": "LJ35",
-   "desc": "",
-   "owner": "",
-   "jet": true,
-   "hidden": false,
-   "pia": false,
-   "id": "KYIP-a222bd-1796841206",
-   "kind": "arrival",
-   "time": 1796841206,
-   "last_seen": 1796841326,
-   "other": {
-    "code": "KFNT",
-    "name": "Bishop International Airport",
-    "city": "Flint",
-    "region": "MI",
-    "lat": 42.9693,
-    "lon": -83.7434
-   },
-   "other_time": 1796840246,
-   "other_src": "tracked",
-   "cat": {
-    "k": "mixed",
-    "label": "Charter (cargo or passengers)",
-    "op": "Kalitta Charters",
-    "why": "Call sign KFS84 belongs to Kalitta Charters"
    }
   },
   {
@@ -270,7 +312,7 @@
    "id": "KARB-aa352b-1796840606",
    "kind": "arrival",
    "time": 1796840606,
-   "last_seen": 1796841446,
+   "last_seen": 1796841686,
    "local": true,
    "cat": {
     "k": "company",
@@ -389,7 +431,7 @@
    "id": "KYIP-a95320-1796840006",
    "kind": "departure",
    "time": 1796840006,
-   "last_seen": 1796841446,
+   "last_seen": 1796841626,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -442,13 +484,14 @@
    "id": "KYIP-a431db-1796839564",
    "kind": "departure",
    "time": 1796839564,
-   "last_seen": 1796839624,
+   "last_seen": 1796841686,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Capital Affairs West LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",
@@ -671,7 +714,7 @@
    "id": "KYIP-a744f0-1796838364",
    "kind": "departure",
    "time": 1796838364,
-   "last_seen": 1796841446,
+   "last_seen": 1796841686,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -1217,7 +1260,7 @@
    "id": "KYIP-a7c6d4-1796834562",
    "kind": "arrival",
    "time": 1796834562,
-   "last_seen": 1796841446,
+   "last_seen": 1796841686,
    "local": true,
    "cat": {
     "k": "company",

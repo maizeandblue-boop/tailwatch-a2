@@ -1,5 +1,5 @@
 {
- "updated": 1796778926,
+ "updated": 1796779226,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-aa3bcd-1796778866",
    "kind": "departure",
    "time": 1796778926,
-   "last_seen": 1796778926,
+   "last_seen": 1796778986,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -53,7 +53,7 @@
    "id": "KYIP-a7d18a-1796778926",
    "kind": "arrival",
    "time": 1796778926,
-   "last_seen": 1796778926,
+   "last_seen": 1796779226,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -75,7 +75,7 @@
    "id": "KYIP-a372d4-1796778866",
    "kind": "departure",
    "time": 1796778866,
-   "last_seen": 1796778926,
+   "last_seen": 1796778986,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -135,7 +135,7 @@
    "id": "KARB-a3a2c2-1796777408",
    "kind": "arrival",
    "time": 1796777408,
-   "last_seen": 1796778926,
+   "last_seen": 1796779226,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -333,7 +333,16 @@
     "label": "Airline",
     "op": "CommuteAir",
     "why": "Call sign UCA1480 belongs to CommuteAir"
-   }
+   },
+   "other": {
+    "code": "KTEB",
+    "name": "Teterboro Airport",
+    "city": "Teterboro",
+    "region": "NJ",
+    "lat": 40.8501,
+    "lon": -74.0608
+   },
+   "other_time": 1796779106
   },
   {
    "airport": "KYIP",

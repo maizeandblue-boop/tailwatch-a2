@@ -1,5 +1,5 @@
 {
- "updated": 1796775608,
+ "updated": 1796775908,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,38 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a4f783",
+   "reg": "N419W",
+   "callsign": "N419W",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a4f783-1796775728",
+   "kind": "arrival",
+   "time": 1796775728,
+   "last_seen": 1796775908,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796773972,
+   "other_src": "tracked",
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "Ann Arbor Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a0e247",
    "reg": "N156UM",
    "callsign": "N156UM",
@@ -30,9 +62,9 @@
    "hidden": false,
    "pia": false,
    "id": "KARB-a0e247-1796775548",
-   "kind": "ground",
-   "time": 1796775548,
-   "last_seen": 1796775608,
+   "kind": "departure",
+   "time": 1796775668,
+   "last_seen": 1796775908,
    "other": {
     "code": "KLPR",
     "name": "Lorain County Regional Airport",
@@ -51,6 +83,38 @@
    }
   },
   {
+   "airport": "KYIP",
+   "hex": "a6e327",
+   "reg": "N543AX",
+   "callsign": "AIP1218",
+   "type": "B190",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6e327-1796775668",
+   "kind": "arrival",
+   "time": 1796775668,
+   "last_seen": 1796775788,
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796679963,
+   "other_src": "tracked",
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Alpine Air Express",
+    "why": "Call sign AIP1218 belongs to Alpine Air Express"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a36753",
    "reg": "N3183J",
@@ -64,7 +128,7 @@
    "id": "KARB-a36753-1796775488",
    "kind": "arrival",
    "time": 1796775488,
-   "last_seen": 1796775608,
+   "last_seen": 1796775908,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -91,38 +155,6 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM708 belongs to Aeronaves TSM"
-   }
-  },
-  {
-   "airport": "KYIP",
-   "hex": "a4f783",
-   "reg": "N419W",
-   "callsign": "N419W",
-   "type": "P28A",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KYIP-a4f783-1796775188",
-   "kind": "arrival",
-   "time": 1796775188,
-   "last_seen": 1796775548,
-   "other": {
-    "code": "KJXN",
-    "name": "Jackson County Airport/Reynolds Field",
-    "city": "Jackson",
-    "region": "MI",
-    "lat": 42.2605,
-    "lon": -84.463
-   },
-   "other_time": 1796773972,
-   "other_src": "tracked",
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "Ann Arbor Flyers Inc",
-    "why": "FAA owner record: flight school or flying club"
    }
   },
   {

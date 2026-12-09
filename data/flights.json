@@ -1,5 +1,5 @@
 {
- "updated": 1796824916,
+ "updated": 1796825231,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,72 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a744f0",
+   "reg": "N568DC",
+   "callsign": "N568DC",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a744f0-1796825231",
+   "kind": "departure",
+   "time": 1796825231,
+   "last_seen": 1796825231,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Diamond Skies Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a1f36d",
+   "reg": "N22487",
+   "callsign": "N22487",
+   "type": "C150",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a1f36d-1796825231",
+   "kind": "arrival",
+   "time": 1796825231,
+   "last_seen": 1796825231,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "Skyguard Instruction LLC",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a06094",
+   "reg": "N123TV",
+   "callsign": "N123TV",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a06094-1796825051",
+   "kind": "departure",
+   "time": 1796825051,
+   "last_seen": 1796825111,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "In Flight Aircraft LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a9eb01",
    "reg": "N738YZ",
    "callsign": "N738YZ",
@@ -32,7 +98,7 @@
    "id": "KYIP-a9eb01-1796824376",
    "kind": "departure",
    "time": 1796824376,
-   "last_seen": 1796824916,
+   "last_seen": 1796825231,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -96,7 +162,7 @@
    "id": "KARB-a1012c-1796823628",
    "kind": "arrival",
    "time": 1796823628,
-   "last_seen": 1796823956
+   "last_seen": 1796825171
   },
   {
    "airport": "KYIP",

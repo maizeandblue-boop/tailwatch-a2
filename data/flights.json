@@ -1,5 +1,5 @@
 {
- "updated": 1796774768,
+ "updated": 1796775008,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a03331",
+   "reg": "N11164",
+   "callsign": "UCA1480",
+   "type": "E45X",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a03331-1796775008",
+   "kind": "departure",
+   "time": 1796775008,
+   "last_seen": 1796775008,
+   "cat": {
+    "k": "airline",
+    "label": "Airline",
+    "op": "CommuteAir",
+    "why": "Call sign UCA1480 belongs to CommuteAir"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a4994f",
@@ -152,7 +174,7 @@
    "id": "KARB-a6cce2-1796771752",
    "kind": "departure",
    "time": 1796772472,
-   "last_seen": 1796772712,
+   "last_seen": 1796775008,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

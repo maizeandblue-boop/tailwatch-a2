@@ -1,5 +1,5 @@
 {
- "updated": 1796787494,
+ "updated": 1796787794,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -796,7 +796,16 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS22 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KDRT",
+    "name": "Del Rio International Airport",
+    "city": "Del Rio",
+    "region": "TX",
+    "lat": 29.3742,
+    "lon": -100.927
+   },
+   "other_time": 1796787734
   },
   {
    "airport": "KYIP",

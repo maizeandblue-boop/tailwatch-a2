@@ -1,5 +1,5 @@
 {
- "updated": 1796814772,
+ "updated": 1796815072,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -60,7 +60,16 @@
     "label": "Cargo",
     "op": "Freight Runners Express",
     "why": "Call sign FRG9122 belongs to Freight Runners Express"
-   }
+   },
+   "other": {
+    "code": "KMKE",
+    "name": "General Mitchell International Airport",
+    "city": "Milwaukee",
+    "region": "WI",
+    "lat": 42.9472,
+    "lon": -87.8966
+   },
+   "other_time": 1796815012
   },
   {
    "airport": "KYIP",

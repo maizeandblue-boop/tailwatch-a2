@@ -1,5 +1,5 @@
 {
- "updated": 1796831125,
+ "updated": 1796831432,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,49 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a744f0",
+   "reg": "N568DC",
+   "callsign": "N568DC",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a744f0-1796831252",
+   "kind": "departure",
+   "time": 1796831252,
+   "last_seen": 1796831372,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Diamond Skies Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "ad0c69",
+   "reg": "N94SK",
+   "callsign": "N94SK",
+   "type": "CH2T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ad0c69-1796831192",
+   "kind": "departure",
+   "time": 1796831192,
+   "last_seen": 1796831432,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a91be1",
    "reg": "N6860H",
@@ -32,7 +75,7 @@
    "id": "KARB-a91be1-1796831125",
    "kind": "ground",
    "time": 1796831125,
-   "last_seen": 1796831125,
+   "last_seen": 1796831432,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -54,7 +97,7 @@
    "id": "KARB-a6cce2-1796830986",
    "kind": "departure",
    "time": 1796830986,
-   "last_seen": 1796831125,
+   "last_seen": 1796831432,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -223,7 +266,7 @@
    "id": "KARB-a5a038-1796828668",
    "kind": "departure",
    "time": 1796829699,
-   "last_seen": 1796831125,
+   "last_seen": 1796831432,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

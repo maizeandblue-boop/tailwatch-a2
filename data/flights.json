@@ -1,5 +1,5 @@
 {
- "updated": 1796848267,
+ "updated": 1796848546,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,116 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a06094",
+   "reg": "N123TV",
+   "callsign": "N123TV",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a06094-1796848546",
+   "kind": "arrival",
+   "time": 1796848546,
+   "last_seen": 1796848546,
+   "other": {
+    "code": "KJYM",
+    "name": "Hillsdale Municipal Airport",
+    "city": "Hillsdale",
+    "region": "MI",
+    "lat": 41.9213,
+    "lon": -84.5858
+   },
+   "other_time": 1796846558,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "In Flight Aircraft LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1f528-1796848327",
+   "kind": "arrival",
+   "time": 1796848327,
+   "last_seen": 1796848546,
+   "local": true,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Cirrus Design Corp",
+    "why": "Owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a7c6d4",
+   "reg": "N60VU",
+   "callsign": "N60VU",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a7c6d4-1796848327",
+   "kind": "arrival",
+   "time": 1796848327,
+   "last_seen": 1796848546,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   },
+   "local": true
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a78500",
+   "reg": "N584CK",
+   "callsign": "KFS10",
+   "type": "BE58",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a78500-1796848327",
+   "kind": "arrival",
+   "time": 1796848327,
+   "last_seen": 1796848447,
+   "other": {
+    "code": "KLCK",
+    "name": "Rickenbacker International Airport",
+    "city": "Columbus",
+    "region": "OH",
+    "lat": 39.8138,
+    "lon": -82.9278
+   },
+   "other_time": 1796844828,
+   "other_src": "tracked",
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS10 belongs to Kalitta Charters"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "ab30d9",
    "reg": "N82ZZ",
    "callsign": "N82ZZ",
@@ -32,13 +142,14 @@
    "id": "KYIP-ab30d9-1796848267",
    "kind": "arrival",
    "time": 1796848267,
-   "last_seen": 1796848267,
+   "last_seen": 1796848447,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Shortt Aircraft Leasing LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -180,38 +291,6 @@
     "why": "FAA owner record: registered to a company"
    },
    "local": true
-  },
-  {
-   "airport": "KARB",
-   "hex": "a06094",
-   "reg": "N123TV",
-   "callsign": "N123TV",
-   "type": "DA40",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a06094-1796847727",
-   "kind": "arrival",
-   "time": 1796847727,
-   "last_seen": 1796847727,
-   "other": {
-    "code": "KJYM",
-    "name": "Hillsdale Municipal Airport",
-    "city": "Hillsdale",
-    "region": "MI",
-    "lat": 41.9213,
-    "lon": -84.5858
-   },
-   "other_time": 1796846558,
-   "other_src": "tracked",
-   "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "In Flight Aircraft LLC",
-    "why": "FAA owner record: registered to a company"
-   }
   },
   {
    "airport": "KARB",
@@ -548,7 +627,7 @@
    "id": "KYIP-a397ab-1796846304",
    "kind": "arrival",
    "time": 1796846304,
-   "last_seen": 1796846364,
+   "last_seen": 1796848546,
    "local": true,
    "cat": {
     "k": "company",
@@ -637,7 +716,7 @@
    "id": "KARB-aa6fb2-1796845728",
    "kind": "arrival",
    "time": 1796845728,
-   "last_seen": 1796845848,
+   "last_seen": 1796848546,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -900,7 +979,7 @@
    "id": "KYIP-aa3446-1796844588",
    "kind": "ground",
    "time": 1796844588,
-   "last_seen": 1796848267,
+   "last_seen": 1796848546,
    "cat": {
     "k": "cargo",
     "label": "Cargo",
@@ -1671,7 +1750,7 @@
    "id": "KARB-aa352b-1796840606",
    "kind": "arrival",
    "time": 1796840606,
-   "last_seen": 1796848267,
+   "last_seen": 1796848447,
    "local": true,
    "cat": {
     "k": "company",

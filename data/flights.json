@@ -1,5 +1,5 @@
 {
- "updated": 1796858476,
+ "updated": 1796858716,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,50 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a95320",
+   "reg": "N70KK",
+   "callsign": "N70KK",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a95320-1796858656",
+   "kind": "departure",
+   "time": 1796858656,
+   "last_seen": 1796858716,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "LMB Aire LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a4d0be",
+   "reg": "N4092R",
+   "callsign": "N4092R",
+   "type": "PA32",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a4d0be-1796858536",
+   "kind": "ground",
+   "time": 1796858536,
+   "last_seen": 1796858716,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Wings of Eagles LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a6cce2",
    "reg": "N53703",
@@ -32,7 +76,7 @@
    "id": "KARB-a6cce2-1796858236",
    "kind": "ground",
    "time": 1796858236,
-   "last_seen": 1796858476,
+   "last_seen": 1796858596,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -1203,7 +1247,16 @@
     "label": "Cargo",
     "op": "USA Jet Airlines",
     "why": "Call sign JUS434 belongs to USA Jet Airlines"
-   }
+   },
+   "other": {
+    "code": "KSHV",
+    "name": "Shreveport Regional Airport",
+    "city": "Shreveport",
+    "region": "LA",
+    "lat": 32.4447,
+    "lon": -93.8267
+   },
+   "other_time": 1796858596
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796851920,
+ "updated": 1796852182,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,93 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a7c6d4",
+   "reg": "N60VU",
+   "callsign": "N60VU",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a7c6d4-1796852122",
+   "kind": "arrival",
+   "time": 1796852122,
+   "last_seen": 1796852182,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "ad6d6e",
+   "reg": "N9640V",
+   "callsign": "N9640V",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ad6d6e-1796852062",
+   "kind": "ground",
+   "time": 1796852062,
+   "last_seen": 1796852182,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "N9640V LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a5310d",
+   "reg": "N4333J",
+   "callsign": "N4333J",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a5310d-1796852062",
+   "kind": "departure",
+   "time": 1796852062,
+   "last_seen": 1796852122,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to individuals"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a4731b",
+   "reg": "N386RR",
+   "callsign": "N386RR",
+   "type": "SR22",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a4731b-1796851377",
+   "kind": "departure",
+   "time": 1796851942,
+   "last_seen": 1796852182,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Prospective Management LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a397ab",
    "reg": "N330VA",
    "callsign": "N330VA",
@@ -32,7 +119,7 @@
    "id": "KYIP-a397ab-1796851617",
    "kind": "arrival",
    "time": 1796851617,
-   "last_seen": 1796851920,
+   "last_seen": 1796852182,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -77,7 +164,7 @@
    "id": "KYIP-~07be7725a8-1796851557",
    "kind": "arrival",
    "time": 1796851557,
-   "last_seen": 1796851920,
+   "last_seen": 1796852182,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -95,28 +182,6 @@
    }
   },
   {
-   "airport": "KARB",
-   "hex": "a4731b",
-   "reg": "N386RR",
-   "callsign": "N386RR",
-   "type": "SR22",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a4731b-1796851377",
-   "kind": "ground",
-   "time": 1796851377,
-   "last_seen": 1796851920,
-   "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "Prospective Management LLC",
-    "why": "FAA owner record: registered to a company"
-   }
-  },
-  {
    "airport": "KYIP",
    "hex": "~cec86865c9",
    "reg": "",
@@ -130,7 +195,7 @@
    "id": "KYIP-~cec86865c9-1796851317",
    "kind": "departure",
    "time": 1796851317,
-   "last_seen": 1796851317,
+   "last_seen": 1796852182,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -949,7 +1014,8 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",

@@ -1,5 +1,5 @@
 {
- "updated": 1796830355,
+ "updated": 1796830595,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,13 +16,30 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "wide scan: HTTP Error 429: Too Many Requests",
-  "national scan: 2/2 type lookups failed",
-  "track a51fab: paused after rate limit",
-  "track a5a038: paused after rate limit"
- ],
+ "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a83bab",
+   "reg": "N63CX",
+   "callsign": "N63CX",
+   "type": "C414",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a83bab-1796829699",
+   "kind": "departure",
+   "time": 1796830415,
+   "last_seen": 1796830535,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Aerodata LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~2607a52d48",
@@ -37,7 +54,7 @@
    "id": "KYIP-~2607a52d48-1796830355",
    "kind": "arrival",
    "time": 1796830355,
-   "last_seen": 1796830355,
+   "last_seen": 1796830535,
    "other": {
     "code": "KLAN",
     "name": "Capital Region International Airport",
@@ -68,7 +85,7 @@
    "id": "KARB-~000a5e845b-1796830295",
    "kind": "departure",
    "time": 1796830295,
-   "last_seen": 1796830355,
+   "last_seen": 1796830595,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -131,34 +148,12 @@
    "id": "KARB-a5a038-1796828668",
    "kind": "departure",
    "time": 1796829699,
-   "last_seen": 1796830355,
+   "last_seen": 1796830595,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
     "op": "University of Michigan Flyers",
     "why": "FAA owner record: flight school or flying club"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a83bab",
-   "reg": "N63CX",
-   "callsign": "N63CX",
-   "type": "C414",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a83bab-1796829699",
-   "kind": "ground",
-   "time": 1796829699,
-   "last_seen": 1796830355,
-   "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "Aerodata LLC",
-    "why": "FAA owner record: registered to a company"
    }
   },
   {
@@ -257,7 +252,7 @@
    "id": "KYIP-a51fab-1796828799",
    "kind": "departure",
    "time": 1796828799,
-   "last_seen": 1796830355,
+   "last_seen": 1796830595,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -323,7 +318,7 @@
    "id": "KYIP-a1f1b0-1796828308",
    "kind": "arrival",
    "time": 1796828308,
-   "last_seen": 1796830355,
+   "last_seen": 1796830595,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -345,7 +340,7 @@
    "id": "KARB-a19dd0-1796827511",
    "kind": "departure",
    "time": 1796828248,
-   "last_seen": 1796830355,
+   "last_seen": 1796830595,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -487,7 +482,7 @@
    "id": "KYIP-~07be7725a8-1796826731",
    "kind": "departure",
    "time": 1796826731,
-   "last_seen": 1796830355,
+   "last_seen": 1796830415,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",

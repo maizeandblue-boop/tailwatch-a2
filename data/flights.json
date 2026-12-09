@@ -1,5 +1,5 @@
 {
- "updated": 1796819674,
+ "updated": 1796819974,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,28 +20,6 @@
  "events": [
   {
    "airport": "KYIP",
-   "hex": "0d0c07",
-   "reg": "XA-VDL",
-   "callsign": "VTM787",
-   "type": "CRJ2",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KYIP-0d0c07-1796819674",
-   "kind": "departure",
-   "time": 1796819674,
-   "last_seen": 1796819674,
-   "cat": {
-    "k": "cargo",
-    "label": "Cargo",
-    "op": "Aeronaves TSM",
-    "why": "Call sign VTM787 belongs to Aeronaves TSM"
-   }
-  },
-  {
-   "airport": "KARB",
    "hex": "ab3117",
    "reg": "N820CK",
    "callsign": "KFS57",
@@ -51,10 +29,10 @@
    "jet": true,
    "hidden": false,
    "pia": false,
-   "id": "KARB-ab3117-1796819554",
+   "id": "KYIP-ab3117-1796819854",
    "kind": "arrival",
-   "time": 1796819554,
-   "last_seen": 1796819674,
+   "time": 1796819854,
+   "last_seen": 1796819974,
    "other": {
     "code": "KJVY",
     "name": "Clark Regional Airport",
@@ -75,7 +53,29 @@
     "key": "IN",
     "state": "Indiana"
    },
-   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/66"
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/67"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "0d0c07",
+   "reg": "XA-VDL",
+   "callsign": "VTM787",
+   "type": "CRJ2",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0c07-1796819674",
+   "kind": "departure",
+   "time": 1796819674,
+   "last_seen": 1796819734,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Aeronaves TSM",
+    "why": "Call sign VTM787 belongs to Aeronaves TSM"
+   }
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796848846,
+ "updated": 1796848966,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,8 +16,34 @@
    "code": "KYIP"
   }
  },
- "errors": [],
+ "errors": [
+  "national scan: 2/2 type lookups failed",
+  "track a45aa3: paused after rate limit",
+  "track a45570: paused after rate limit",
+  "track a779db: paused after rate limit"
+ ],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a45aa3",
+   "reg": "N38TJ",
+   "callsign": "N38TJ",
+   "type": "EVOP",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a45aa3-1796848906",
+   "kind": "departure",
+   "time": 1796848906,
+   "last_seen": 1796848966,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a0d44f",
@@ -32,7 +58,7 @@
    "id": "KARB-a0d44f-1796848846",
    "kind": "departure",
    "time": 1796848846,
-   "last_seen": 1796848846,
+   "last_seen": 1796848906,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -44,7 +70,7 @@
    "airport": "KYIP",
    "hex": "a779d1",
    "reg": "N581C",
-   "callsign": "",
+   "callsign": "N581C",
    "type": "SR20",
    "desc": "",
    "owner": "",
@@ -54,7 +80,7 @@
    "id": "KYIP-a779d1-1796848846",
    "kind": "arrival",
    "time": 1796848846,
-   "last_seen": 1796848846,
+   "last_seen": 1796848966,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -186,7 +212,7 @@
    "id": "KYIP-ab30d9-1796848267",
    "kind": "arrival",
    "time": 1796848267,
-   "last_seen": 1796848846,
+   "last_seen": 1796848966,
    "cat": {
     "k": "company",
     "label": "Company-owned",

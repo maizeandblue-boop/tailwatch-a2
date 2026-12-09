@@ -1,5 +1,5 @@
 {
- "updated": 1796781884,
+ "updated": 1796782184,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,37 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "aa3bcd",
+   "reg": "N759DK",
+   "callsign": "N759DK",
+   "type": "C182",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa3bcd-1796782004",
+   "kind": "arrival",
+   "time": 1796782004,
+   "last_seen": 1796782184,
+   "other": {
+    "code": "KADG",
+    "name": "Lenawee County Airport",
+    "city": "Adrian",
+    "region": "MI",
+    "lat": 41.8662,
+    "lon": -84.078
+   },
+   "other_time": 1796781224,
+   "other_src": "tracked",
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "a8f4f2",
    "reg": "N6764M",
@@ -32,7 +63,7 @@
    "id": "KYIP-a8f4f2-1796781884",
    "kind": "arrival",
    "time": 1796781884,
-   "last_seen": 1796781884,
+   "last_seen": 1796781944,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",
@@ -108,13 +139,14 @@
    "id": "KYIP-a6803b-1796780126",
    "kind": "departure",
    "time": 1796780126,
-   "last_seen": 1796781884,
+   "last_seen": 1796782184,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Capital Affairs West LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

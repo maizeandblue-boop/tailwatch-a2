@@ -1,5 +1,5 @@
 {
- "updated": 1796901714,
+ "updated": 1796902014,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a0756b",
+   "reg": "N129CZ",
+   "callsign": "FRG9129",
+   "type": "E120",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a0756b-1796901834",
+   "kind": "departure",
+   "time": 1796901834,
+   "last_seen": 1796901834,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Freight Runners Express",
+    "why": "Call sign FRG9129 belongs to Freight Runners Express"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "0d0aa8",

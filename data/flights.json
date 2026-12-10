@@ -1,5 +1,5 @@
 {
- "updated": 1796911222,
+ "updated": 1796911521,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,38 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a2b143",
+   "reg": "N2727M",
+   "callsign": "N2727M",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a2b143-1796911341",
+   "kind": "arrival",
+   "time": 1796911341,
+   "last_seen": 1796911401,
+   "other": {
+    "code": "KADG",
+    "name": "Lenawee County Airport",
+    "city": "Adrian",
+    "region": "MI",
+    "lat": 41.8662,
+    "lon": -84.078
+   },
+   "other_time": 1796910562,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Fly-n-style LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a0e247",
    "reg": "N156UM",
    "callsign": "N156UM",
@@ -32,7 +64,7 @@
    "id": "KARB-a0e247-1796911162",
    "kind": "ground",
    "time": 1796911162,
-   "last_seen": 1796911162,
+   "last_seen": 1796911461,
    "cat": {
     "k": "medical",
     "label": "Medical",

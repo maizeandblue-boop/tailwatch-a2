@@ -1,5 +1,5 @@
 {
- "updated": 1796904913,
+ "updated": 1796905213,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a57ed1",
+   "reg": "N453S",
+   "callsign": "PXG453",
+   "type": "C550",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a57ed1-1796904973",
+   "kind": "arrival",
+   "time": 1796904973,
+   "last_seen": 1796905093,
+   "other": {
+    "code": "KBKL",
+    "name": "Burke Lakefront Airport",
+    "city": "Cleveland",
+    "region": "OH",
+    "lat": 41.5175,
+    "lon": -81.6833
+   },
+   "other_time": 1796903533,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Meanr LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a16fd5",

@@ -1,5 +1,5 @@
 {
- "updated": 1796930900,
+ "updated": 1796931165,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,74 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a95348",
+   "reg": "N0M",
+   "callsign": "N70M",
+   "type": "SF50",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a95348-1796931105",
+   "kind": "departure",
+   "time": 1796931165,
+   "last_seen": 1796931165,
+   "other": {
+    "code": "KTYQ",
+    "name": "Indianapolis Executive Airport",
+    "city": "Indianapolis",
+    "region": "IN",
+    "lat": 40.0307,
+    "lon": -86.2514
+   },
+   "other_time": 1796920634,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "HVR Air LLC",
+    "why": "FAA owner record: registered to a company"
+   },
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/90"
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~2607a52d48",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~2607a52d48-1796930960",
+   "kind": "arrival",
+   "time": 1796930960,
+   "last_seen": 1796931165,
+   "other": {
+    "code": "KLAN",
+    "name": "Capital Region International Airport",
+    "city": "Lansing",
+    "region": "MI",
+    "lat": 42.7776,
+    "lon": -84.5857
+   },
+   "other_time": 1796927388,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "ab75bc",
    "reg": "N8377V",
    "callsign": "N8377V",
@@ -32,7 +100,7 @@
    "id": "KARB-ab75bc-1796930660",
    "kind": "departure",
    "time": 1796930660,
-   "last_seen": 1796930840,
+   "last_seen": 1796931020,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -254,7 +322,7 @@
    "id": "KYIP-a1f36d-1796929561",
    "kind": "arrival",
    "time": 1796929561,
-   "last_seen": 1796930900,
+   "last_seen": 1796931165,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -313,7 +381,7 @@
    "id": "KARB-a098aa-1796929303",
    "kind": "departure",
    "time": 1796929303,
-   "last_seen": 1796930840,
+   "last_seen": 1796931020,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -1158,7 +1226,8 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",
@@ -1333,7 +1402,17 @@
     "label": "Cargo",
     "op": "Ameristar",
     "why": "Call sign AJI124 belongs to Ameristar"
-   }
+   },
+   "other": {
+    "code": "KRYY",
+    "name": "Cobb County International Airport-McCollum Field",
+    "city": "Atlanta",
+    "region": "GA",
+    "lat": 34.0132,
+    "lon": -84.5972
+   },
+   "other_time": 1796930120,
+   "other_guess": true
   },
   {
    "airport": "KARB",
@@ -1802,7 +1881,7 @@
    "id": "KARB-a19dd0-1796920694",
    "kind": "departure",
    "time": 1796921354,
-   "last_seen": 1796930900,
+   "last_seen": 1796931165,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

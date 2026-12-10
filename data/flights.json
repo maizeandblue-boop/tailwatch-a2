@@ -1,5 +1,5 @@
 {
- "updated": 1796897855,
+ "updated": 1796898155,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -38,7 +38,16 @@
     "label": "Cargo",
     "op": "USA Jet Airlines",
     "why": "Call sign JUS518 belongs to USA Jet Airlines"
-   }
+   },
+   "other": {
+    "code": "KDAY",
+    "name": "James M. Cox Dayton International Airport",
+    "city": "Dayton",
+    "region": "OH",
+    "lat": 39.9024,
+    "lon": -84.2194
+   },
+   "other_time": 1796898155
   },
   {
    "airport": "KYIP",

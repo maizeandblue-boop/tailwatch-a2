@@ -1,5 +1,5 @@
 {
- "updated": 1796930060,
+ "updated": 1796930300,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,102 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "ab219a",
+   "reg": "N816W",
+   "callsign": "N816W",
+   "type": "FDCT",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab219a-1796930300",
+   "kind": "arrival",
+   "time": 1796930300,
+   "last_seen": 1796930300,
+   "local": true,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to individuals"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a20cd8",
+   "reg": "N231GL",
+   "callsign": "N231GL",
+   "type": "M20P",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a20cd8-1796930300",
+   "kind": "departure",
+   "time": 1796930300,
+   "last_seen": 1796930300,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1f528-1796930240",
+   "kind": "arrival",
+   "time": 1796930240,
+   "last_seen": 1796930300,
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796929017,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Cirrus Design Corp",
+    "why": "Owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "addcc7",
+   "reg": "N9922Z",
+   "callsign": "N9922Z",
+   "type": "FDCT",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-addcc7-1796930240",
+   "kind": "arrival",
+   "time": 1796930240,
+   "last_seen": 1796930300,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "~4379d959a4",
    "reg": "",
@@ -32,7 +128,7 @@
    "id": "KYIP-~4379d959a4-1796929880",
    "kind": "arrival",
    "time": 1796929880,
-   "last_seen": 1796930060,
+   "last_seen": 1796930180,
    "other": {
     "code": "KGWB",
     "name": "De Kalb County Airport",
@@ -68,7 +164,7 @@
    "id": "KYIP-a1f36d-1796929561",
    "kind": "arrival",
    "time": 1796929561,
-   "last_seen": 1796930060,
+   "last_seen": 1796930180,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -1528,7 +1624,7 @@
    "id": "KARB-a6cce2-1796921114",
    "kind": "departure",
    "time": 1796921820,
-   "last_seen": 1796930060,
+   "last_seen": 1796930240,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

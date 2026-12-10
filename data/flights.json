@@ -1,5 +1,5 @@
 {
- "updated": 1796870630,
+ "updated": 1796870930,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a1f528-1796870510",
    "kind": "arrival",
    "time": 1796870510,
-   "last_seen": 1796870630,
+   "last_seen": 1796870930,
    "other": {
     "code": "KBTL",
     "name": "Battle Creek Executive Airport at Kellogg Field",
@@ -129,7 +129,8 @@
     "label": "Company-owned",
     "op": "Cirrus Design Corp",
     "why": "Owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

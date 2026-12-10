@@ -1,5 +1,5 @@
 {
- "updated": 1796913113,
+ "updated": 1796913413,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,8 +16,32 @@
    "code": "KYIP"
   }
  },
- "errors": [],
+ "errors": [
+  "track ad6ef0: HTTP Error 429: Too Many Requests",
+  "track a57ed1: paused after rate limit"
+ ],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "acad9d",
+   "reg": "N916GT",
+   "callsign": "N916GT",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-acad9d-1796913353",
+   "kind": "departure",
+   "time": 1796913353,
+   "last_seen": 1796913353,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a90539",

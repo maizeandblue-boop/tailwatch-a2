@@ -1,5 +1,5 @@
 {
- "updated": 1796883362,
+ "updated": 1796883662,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "0d0efd",
+   "reg": "XA-VGB",
+   "callsign": "VTM723",
+   "type": "B734",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0efd-1796883602",
+   "kind": "arrival",
+   "time": 1796883602,
+   "last_seen": 1796883662,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Aeronaves TSM",
+    "why": "Call sign VTM723 belongs to Aeronaves TSM"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "ac6d0a",
    "reg": "N90CE",
    "callsign": "STY90",
@@ -32,7 +54,7 @@
    "id": "KYIP-ac6d0a-1796883362",
    "kind": "arrival",
    "time": 1796883362,
-   "last_seen": 1796883362,
+   "last_seen": 1796883482,
    "cat": {
     "k": "company",
     "label": "Company-owned",

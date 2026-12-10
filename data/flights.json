@@ -1,5 +1,5 @@
 {
- "updated": 1796931945,
+ "updated": 1796932185,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,50 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "ab7077",
+   "reg": "N836US",
+   "callsign": "JUS532",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab7077-1796932185",
+   "kind": "departure",
+   "time": 1796932185,
+   "last_seen": 1796932185,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "Call sign JUS532 belongs to USA Jet Airlines"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a75757",
+   "reg": "N572RJ",
+   "callsign": "N572RJ",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a75757-1796932125",
+   "kind": "ground",
+   "time": 1796932125,
+   "last_seen": 1796932185,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "ac6d56",
    "reg": "N90FF",
    "callsign": "N90FF",
@@ -32,7 +76,7 @@
    "id": "KYIP-ac6d56-1796931765",
    "kind": "arrival",
    "time": 1796931765,
-   "last_seen": 1796931945,
+   "last_seen": 1796932185,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -120,7 +164,7 @@
    "id": "KYIP-a1f1b0-1796931585",
    "kind": "arrival",
    "time": 1796931585,
-   "last_seen": 1796931945,
+   "last_seen": 1796932005,
    "other": {
     "code": "KLAN",
     "name": "Capital Region International Airport",
@@ -578,7 +622,7 @@
    "id": "KYIP-a1f36d-1796929561",
    "kind": "arrival",
    "time": 1796929561,
-   "last_seen": 1796931885,
+   "last_seen": 1796932185,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -910,7 +954,16 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM599 belongs to Aeronaves TSM"
-   }
+   },
+   "other": {
+    "code": "KCHA",
+    "name": "Chattanooga Metropolitan Airport (Lovell Field)",
+    "city": "Chattanooga",
+    "region": "TN",
+    "lat": 35.0353,
+    "lon": -85.2038
+   },
+   "other_time": 1796932005
   },
   {
    "airport": "KARB",

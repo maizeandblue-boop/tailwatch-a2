@@ -1,5 +1,5 @@
 {
- "updated": 1796932480,
+ "updated": 1796932780,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,131 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a222d5",
+   "reg": "N237DJ",
+   "callsign": "N237DJ",
+   "type": "B47G",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a222d5-1796932780",
+   "kind": "departure",
+   "time": 1796932780,
+   "last_seen": 1796932780,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~2b7858",
+   "reg": "",
+   "callsign": "",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-~2b7858-1796932720",
+   "kind": "departure",
+   "time": 1796932720,
+   "last_seen": 1796932780
+  },
+  {
+   "airport": "KARB",
+   "hex": "a75757",
+   "reg": "N572RJ",
+   "callsign": "N572RJ",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a75757-1796932125",
+   "kind": "departure",
+   "time": 1796932600,
+   "last_seen": 1796932660,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a90539",
+   "reg": "N680WP",
+   "callsign": "N680WP",
+   "type": "C680",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a90539-1796932600",
+   "kind": "departure",
+   "time": 1796932600,
+   "last_seen": 1796932600,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "B Squared Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a4994f",
+   "reg": "N396CK",
+   "callsign": "KFS96",
+   "type": "FA20",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4994f-1796932600",
+   "kind": "arrival",
+   "time": 1796932600,
+   "last_seen": 1796932780,
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS96 belongs to Kalitta Charters"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a77446",
+   "reg": "N58HH",
+   "callsign": "N58HH",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a77446-1796932540",
+   "kind": "departure",
+   "time": 1796932540,
+   "last_seen": 1796932540,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "JR Aircraft Services LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "ab5884",
    "reg": "N830BS",
    "callsign": "N830BS",
@@ -32,7 +157,7 @@
    "id": "KYIP-ab5884-1796932480",
    "kind": "departure",
    "time": 1796932480,
-   "last_seen": 1796932480,
+   "last_seen": 1796932600,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -63,28 +188,6 @@
    }
   },
   {
-   "airport": "KARB",
-   "hex": "a75757",
-   "reg": "N572RJ",
-   "callsign": "N572RJ",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a75757-1796932125",
-   "kind": "ground",
-   "time": 1796932125,
-   "last_seen": 1796932360,
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers Inc",
-    "why": "FAA owner record: flight school or flying club"
-   }
-  },
-  {
    "airport": "KYIP",
    "hex": "ac6d56",
    "reg": "N90FF",
@@ -98,7 +201,7 @@
    "id": "KYIP-ac6d56-1796931765",
    "kind": "arrival",
    "time": 1796931765,
-   "last_seen": 1796932480,
+   "last_seen": 1796932780,
    "cat": {
     "k": "company",
     "label": "Company-owned",

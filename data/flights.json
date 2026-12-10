@@ -1,5 +1,5 @@
 {
- "updated": 1796930600,
+ "updated": 1796930900,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,59 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "ab75bc",
+   "reg": "N8377V",
+   "callsign": "N8377V",
+   "type": "CH7A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab75bc-1796930660",
+   "kind": "departure",
+   "time": 1796930660,
+   "last_seen": 1796930840,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to individuals"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a9d651",
+   "reg": "N733BH",
+   "callsign": "PKW988",
+   "type": "SW4",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a9d651-1796930660",
+   "kind": "arrival",
+   "time": 1796930660,
+   "last_seen": 1796930780,
+   "other": {
+    "code": "CYHM",
+    "name": "John C. Munro Hamilton International Airport",
+    "city": "Hamilton",
+    "region": "ON",
+    "lat": 43.1713,
+    "lon": -79.9294
+   },
+   "other_time": 1796921820,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Career Aviation Company Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~2b744e",
@@ -112,7 +165,7 @@
    "id": "KARB-a1f528-1796930240",
    "kind": "arrival",
    "time": 1796930240,
-   "last_seen": 1796930600,
+   "last_seen": 1796930720,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -201,7 +254,7 @@
    "id": "KYIP-a1f36d-1796929561",
    "kind": "arrival",
    "time": 1796929561,
-   "last_seen": 1796930600,
+   "last_seen": 1796930900,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -260,7 +313,7 @@
    "id": "KARB-a098aa-1796929303",
    "kind": "departure",
    "time": 1796929303,
-   "last_seen": 1796929303,
+   "last_seen": 1796930840,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -868,7 +921,8 @@
     "label": "Company-owned",
     "op": "Cirrus Design Corp",
     "why": "Owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -1671,7 +1725,7 @@
    "id": "KARB-a6cce2-1796921114",
    "kind": "departure",
    "time": 1796921820,
-   "last_seen": 1796930600,
+   "last_seen": 1796930840,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -1748,7 +1802,7 @@
    "id": "KARB-a19dd0-1796920694",
    "kind": "departure",
    "time": 1796921354,
-   "last_seen": 1796930600,
+   "last_seen": 1796930900,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

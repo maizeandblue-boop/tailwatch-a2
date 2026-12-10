@@ -1,5 +1,5 @@
 {
- "updated": 1796878342,
+ "updated": 1796878642,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,37 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "~9804c85452",
+   "reg": "",
+   "callsign": "",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~9804c85452-1796878402",
+   "kind": "arrival",
+   "time": 1796878402,
+   "last_seen": 1796878642,
+   "other": {
+    "code": "KTRI",
+    "name": "Tri-Cities Regional TN/VA Airport",
+    "city": "Blountville",
+    "region": "TN",
+    "lat": 36.4752,
+    "lon": -82.4074
+   },
+   "other_time": 1796874124,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a0e247",

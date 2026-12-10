@@ -1,5 +1,5 @@
 {
- "updated": 1796920438,
+ "updated": 1796920754,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,50 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a19dd0",
+   "reg": "N203GT",
+   "callsign": "N203GT",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a19dd0-1796920694",
+   "kind": "ground",
+   "time": 1796920694,
+   "last_seen": 1796920754,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796920634",
+   "kind": "ground",
+   "time": 1796920634,
+   "last_seen": 1796920754,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~2b6332",
@@ -101,7 +145,7 @@
    "id": "KARB-~3f6c7ebcc4-1796919759",
    "kind": "arrival",
    "time": 1796919759,
-   "last_seen": 1796920438,
+   "last_seen": 1796920754,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -159,7 +203,8 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",
@@ -175,7 +220,7 @@
    "id": "KARB-a3a2c2-1796918548",
    "kind": "departure",
    "time": 1796919399,
-   "last_seen": 1796920438,
+   "last_seen": 1796920754,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -218,7 +263,7 @@
    "id": "KARB-a9113a-1796918668",
    "kind": "departure",
    "time": 1796918728,
-   "last_seen": 1796920438,
+   "last_seen": 1796920574,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -361,7 +406,7 @@
    "id": "KYIP-ab30d9-1796917744",
    "kind": "departure",
    "time": 1796917744,
-   "last_seen": 1796920438,
+   "last_seen": 1796920574,
    "cat": {
     "k": "company",
     "label": "Company-owned",

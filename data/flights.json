@@ -1,5 +1,5 @@
 {
- "updated": 1796865313,
+ "updated": 1796865613,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a6cce2-1796864953",
    "kind": "arrival",
    "time": 1796864953,
-   "last_seen": 1796865313,
+   "last_seen": 1796865433,
    "other": {
     "code": "KFNT",
     "name": "Bishop International Airport",

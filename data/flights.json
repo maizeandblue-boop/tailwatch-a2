@@ -1,5 +1,5 @@
 {
- "updated": 1796863857,
+ "updated": 1796864113,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,38 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a43723",
+   "reg": "N3707L",
+   "callsign": "N3707L",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a43723-1796863933",
+   "kind": "arrival",
+   "time": 1796863933,
+   "last_seen": 1796863993,
+   "other": {
+    "code": "KIKW",
+    "name": "Jack Barstow Airport",
+    "city": "Midland",
+    "region": "MI",
+    "lat": 43.6631,
+    "lon": -84.2586
+   },
+   "other_time": 1796860276,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Propwash Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a5a038",
    "reg": "N4614B",
@@ -32,7 +64,7 @@
    "id": "KARB-a5a038-1796863557",
    "kind": "arrival",
    "time": 1796863557,
-   "last_seen": 1796863857,
+   "last_seen": 1796863993,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -54,7 +86,7 @@
    "id": "KARB-a0d44f-1796863137",
    "kind": "arrival",
    "time": 1796863137,
-   "last_seen": 1796863317,
+   "last_seen": 1796863933,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",

@@ -1,5 +1,5 @@
 {
- "updated": 1796921054,
+ "updated": 1796921354,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,28 +20,6 @@
  "events": [
   {
    "airport": "KARB",
-   "hex": "ad6d6e",
-   "reg": "N9640V",
-   "callsign": "N9640V",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-ad6d6e-1796920119",
-   "kind": "departure",
-   "time": 1796920874,
-   "last_seen": 1796921054,
-   "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "N9640V LLC",
-    "why": "FAA owner record: registered to a company"
-   }
-  },
-  {
-   "airport": "KARB",
    "hex": "a19dd0",
    "reg": "N203GT",
    "callsign": "N203GT",
@@ -52,9 +30,9 @@
    "hidden": false,
    "pia": false,
    "id": "KARB-a19dd0-1796920694",
-   "kind": "ground",
-   "time": 1796920694,
-   "last_seen": 1796920874,
+   "kind": "departure",
+   "time": 1796921354,
+   "last_seen": 1796921354,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -74,14 +52,79 @@
    "hidden": false,
    "pia": false,
    "id": "KARB-a5a038-1796920634",
-   "kind": "ground",
-   "time": 1796920634,
-   "last_seen": 1796920874,
+   "kind": "departure",
+   "time": 1796921294,
+   "last_seen": 1796921354,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
     "op": "University of Michigan Flyers",
     "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "addcc7",
+   "reg": "N9922Z",
+   "callsign": "N9922Z",
+   "type": "FDCT",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-addcc7-1796921174",
+   "kind": "departure",
+   "time": 1796921174,
+   "last_seen": 1796921174,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a6cce2",
+   "reg": "N53703",
+   "callsign": "N53703",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6cce2-1796921114",
+   "kind": "ground",
+   "time": 1796921114,
+   "last_seen": 1796921354,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "ad6d6e",
+   "reg": "N9640V",
+   "callsign": "N9640V",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ad6d6e-1796920119",
+   "kind": "departure",
+   "time": 1796920874,
+   "last_seen": 1796921054,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "N9640V LLC",
+    "why": "FAA owner record: registered to a company"
    }
   },
   {
@@ -145,7 +188,7 @@
    "id": "KARB-~3f6c7ebcc4-1796919759",
    "kind": "arrival",
    "time": 1796919759,
-   "last_seen": 1796921054,
+   "last_seen": 1796921354,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -220,13 +263,14 @@
    "id": "KARB-a3a2c2-1796918548",
    "kind": "departure",
    "time": 1796919399,
-   "last_seen": 1796921054,
+   "last_seen": 1796921354,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -242,7 +286,7 @@
    "id": "KYIP-ac2fc4-1796919039",
    "kind": "arrival",
    "time": 1796919039,
-   "last_seen": 1796921054,
+   "last_seen": 1796921114,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -285,7 +329,7 @@
    "id": "KYIP-a7c6d4-1796918728",
    "kind": "departure",
    "time": 1796918728,
-   "last_seen": 1796921054,
+   "last_seen": 1796921174,
    "cat": {
     "k": "company",
     "label": "Company-owned",

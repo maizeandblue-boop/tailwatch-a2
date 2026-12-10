@@ -1,5 +1,5 @@
 {
- "updated": 1796931405,
+ "updated": 1796931705,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,114 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a1f1b0",
+   "reg": "",
+   "callsign": "N224US",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-a1f1b0-1796931585",
+   "kind": "arrival",
+   "time": 1796931585,
+   "last_seen": 1796931705,
+   "other": {
+    "code": "KLAN",
+    "name": "Capital Region International Airport",
+    "city": "Lansing",
+    "region": "MI",
+    "lat": 42.7776,
+    "lon": -84.5857
+   },
+   "other_time": 1796929681,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Vector Flight Leasing LLC",
+    "why": "Owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~2b75f2",
+   "reg": "",
+   "callsign": "",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-~2b75f2-1796931525",
+   "kind": "arrival",
+   "time": 1796931525,
+   "last_seen": 1796931525
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a744f0",
+   "reg": "N568DC",
+   "callsign": "N568DC",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a744f0-1796931525",
+   "kind": "departure",
+   "time": 1796931525,
+   "last_seen": 1796931645,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Diamond Skies Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a7c6d4",
+   "reg": "N60VU",
+   "callsign": "N60VU",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a7c6d4-1796931525",
+   "kind": "departure",
+   "time": 1796931525,
+   "last_seen": 1796931705,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~2b75d6",
+   "reg": "",
+   "callsign": "",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-~2b75d6-1796931465",
+   "kind": "arrival",
+   "time": 1796931465,
+   "last_seen": 1796931465
+  },
+  {
    "airport": "KARB",
    "hex": "a397ab",
    "reg": "N330VA",
@@ -32,7 +140,7 @@
    "id": "KARB-a397ab-1796931405",
    "kind": "ground",
    "time": 1796931405,
-   "last_seen": 1796931405,
+   "last_seen": 1796931705,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -70,7 +178,7 @@
    "id": "KYIP-ab30d9-1796931405",
    "kind": "departure",
    "time": 1796931405,
-   "last_seen": 1796931405,
+   "last_seen": 1796931525,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -382,7 +490,7 @@
    "id": "KYIP-a1f36d-1796929561",
    "kind": "arrival",
    "time": 1796929561,
-   "last_seen": 1796931405,
+   "last_seen": 1796931705,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -1965,7 +2073,7 @@
    "id": "KARB-a19dd0-1796920694",
    "kind": "departure",
    "time": 1796921354,
-   "last_seen": 1796931405,
+   "last_seen": 1796931585,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

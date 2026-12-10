@@ -1,5 +1,5 @@
 {
- "updated": 1796902314,
+ "updated": 1796902573,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a4c3e8",
+   "reg": "N406LC",
+   "callsign": "LYC406",
+   "type": "C130",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4c3e8-1796902513",
+   "kind": "departure",
+   "time": 1796902513,
+   "last_seen": 1796902513,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Lynden Aircargo LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a0756b",

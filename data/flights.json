@@ -1,5 +1,5 @@
 {
- "updated": 1796914754,
+ "updated": 1796915054,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a4fbf1",
+   "reg": "N420DG",
+   "callsign": "CTA420",
+   "type": "PC12",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4fbf1-1796914934",
+   "kind": "departure",
+   "time": 1796914934,
+   "last_seen": 1796914994,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "DG + Ag LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a2f71f",
@@ -90,7 +112,16 @@
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to individuals"
-   }
+   },
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796914814
   },
   {
    "airport": "KYIP",

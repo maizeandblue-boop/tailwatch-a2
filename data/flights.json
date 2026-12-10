@@ -1,5 +1,5 @@
 {
- "updated": 1796865013,
+ "updated": 1796865313,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-a6cce2-1796864953",
    "kind": "arrival",
    "time": 1796864953,
-   "last_seen": 1796865013,
+   "last_seen": 1796865313,
    "other": {
     "code": "KFNT",
     "name": "Bishop International Airport",
@@ -264,7 +264,21 @@
     "label": "Company-owned",
     "op": "Capital Affairs West LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KFWA",
+    "name": "Fort Wayne International Airport",
+    "city": "Fort Wayne",
+    "region": "IN",
+    "lat": 40.9789,
+    "lon": -85.1945
+   },
+   "other_time": 1796865073,
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/75"
   },
   {
    "airport": "KYIP",

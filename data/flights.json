@@ -1,5 +1,5 @@
 {
- "updated": 1796930300,
+ "updated": 1796930600,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,43 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "~2b744e",
+   "reg": "",
+   "callsign": "",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-~2b744e-1796930600",
+   "kind": "departure",
+   "time": 1796930600,
+   "last_seen": 1796930600
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ab75bc",
+   "reg": "N8377V",
+   "callsign": "N8377V",
+   "type": "CH7A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab75bc-1796930360",
+   "kind": "departure",
+   "time": 1796930360,
+   "last_seen": 1796930540,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to individuals"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "ab219a",
@@ -54,7 +91,7 @@
    "id": "KYIP-a20cd8-1796930300",
    "kind": "departure",
    "time": 1796930300,
-   "last_seen": 1796930300,
+   "last_seen": 1796930420,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -75,7 +112,7 @@
    "id": "KARB-a1f528-1796930240",
    "kind": "arrival",
    "time": 1796930240,
-   "last_seen": 1796930300,
+   "last_seen": 1796930600,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -107,7 +144,7 @@
    "id": "KYIP-addcc7-1796930240",
    "kind": "arrival",
    "time": 1796930240,
-   "last_seen": 1796930300,
+   "last_seen": 1796930420,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -164,7 +201,7 @@
    "id": "KYIP-a1f36d-1796929561",
    "kind": "arrival",
    "time": 1796929561,
-   "last_seen": 1796930180,
+   "last_seen": 1796930600,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -249,7 +286,17 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KDUH",
+    "name": "Toledo Suburban Airport",
+    "city": "Lambertville",
+    "region": "MI",
+    "lat": 41.7359,
+    "lon": -83.6554
+   },
+   "other_time": 1796929197,
+   "other_guess": true
   },
   {
    "airport": "KARB",
@@ -1624,7 +1671,7 @@
    "id": "KARB-a6cce2-1796921114",
    "kind": "departure",
    "time": 1796921820,
-   "last_seen": 1796930240,
+   "last_seen": 1796930600,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -1701,7 +1748,7 @@
    "id": "KARB-a19dd0-1796920694",
    "kind": "departure",
    "time": 1796921354,
-   "last_seen": 1796928837,
+   "last_seen": 1796930600,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

@@ -1,5 +1,5 @@
 {
- "updated": 1796896655,
+ "updated": 1796896955,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -125,7 +125,21 @@
     "label": "Charter",
     "op": "Executive Air Taxi Corp",
     "why": "FAA owner record: registered to a charter company"
-   }
+   },
+   "other": {
+    "code": "KMDW",
+    "name": "Chicago Midway International Airport",
+    "city": "Chicago",
+    "region": "IL",
+    "lat": 41.786,
+    "lon": -87.7524
+   },
+   "other_time": 1796896835,
+   "watch": {
+    "key": "EVN",
+    "state": "Evanston area"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/85"
   },
   {
    "airport": "KYIP",

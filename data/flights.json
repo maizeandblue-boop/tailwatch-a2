@@ -1,5 +1,5 @@
 {
- "updated": 1796926178,
+ "updated": 1796926492,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,119 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "~2b6d0d",
+   "reg": "",
+   "callsign": "",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-~2b6d0d-1796926432",
+   "kind": "arrival",
+   "time": 1796926432,
+   "last_seen": 1796926432
+  },
+  {
+   "airport": "KYIP",
+   "hex": "adba37",
+   "reg": "N984CE",
+   "callsign": "N984CE",
+   "type": "H25B",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-adba37-1796926432",
+   "kind": "arrival",
+   "time": 1796926432,
+   "last_seen": 1796926492,
+   "cat": {
+    "k": "medical",
+    "label": "Medical",
+    "op": "SJ2 Enterprises LLC, S4HAWK LLC, Sdy Leasing LLC, Mclaren Health Care Corp, Abvinsm LLC, Serra Automotive Inc",
+    "why": "FAA owner record: SJ2 Enterprises LLC, S4HAWK LLC, Sdy Leasing LLC, Mclaren Health Care Corp, Abvinsm LLC, Serra Automotive Inc"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a1f1b0",
+   "reg": "",
+   "callsign": "N224US",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-a1f1b0-1796926353",
+   "kind": "departure",
+   "time": 1796926353,
+   "last_seen": 1796926492,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Vector Flight Leasing LLC",
+    "why": "Owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a0d44f",
+   "reg": "N1522V",
+   "callsign": "N1522V",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a0d44f-1796926293",
+   "kind": "departure",
+   "time": 1796926293,
+   "last_seen": 1796926492,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "Dawn Patrol Flying Club Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~ed893ca153",
+   "reg": "",
+   "callsign": "",
+   "type": "C56X",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~ed893ca153-1796926293",
+   "kind": "arrival",
+   "time": 1796926293,
+   "last_seen": 1796926492,
+   "other": {
+    "code": "KMSY",
+    "name": "Louis Armstrong New Orleans International Airport",
+    "city": "New Orleans",
+    "region": "LA",
+    "lat": 29.9934,
+    "lon": -90.2647
+   },
+   "other_time": 1796911641,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a744f0",
    "reg": "N568DC",
@@ -32,7 +145,7 @@
    "id": "KARB-a744f0-1796926118",
    "kind": "departure",
    "time": 1796926118,
-   "last_seen": 1796926118,
+   "last_seen": 1796926353,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -222,7 +335,7 @@
    "id": "KYIP-a06094-1796925113",
    "kind": "departure",
    "time": 1796925113,
-   "last_seen": 1796926178,
+   "last_seen": 1796926432,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -275,7 +388,7 @@
    "id": "KARB-a4a4cb-1796924753",
    "kind": "arrival",
    "time": 1796924753,
-   "last_seen": 1796925293,
+   "last_seen": 1796926492,
    "other": {
     "code": "KTEB",
     "name": "Teterboro Airport",
@@ -471,7 +584,7 @@
    "id": "KARB-a9efb1-1796923853",
    "kind": "departure",
    "time": 1796923853,
-   "last_seen": 1796926178,
+   "last_seen": 1796926432,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -626,7 +739,7 @@
    "id": "KYIP-a6803b-1796923103",
    "kind": "departure",
    "time": 1796923103,
-   "last_seen": 1796926118,
+   "last_seen": 1796926432,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -794,7 +907,7 @@
    "id": "KYIP-a5310d-1796922383",
    "kind": "departure",
    "time": 1796922383,
-   "last_seen": 1796926178,
+   "last_seen": 1796926492,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -1177,7 +1290,7 @@
    "id": "KARB-a3a2c2-1796918548",
    "kind": "departure",
    "time": 1796919399,
-   "last_seen": 1796926178,
+   "last_seen": 1796926492,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

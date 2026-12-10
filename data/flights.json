@@ -1,5 +1,5 @@
 {
- "updated": 1796890735,
+ "updated": 1796891035,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -54,7 +54,7 @@
    "id": "KYIP-0d0019-1796890675",
    "kind": "arrival",
    "time": 1796890675,
-   "last_seen": 1796890735,
+   "last_seen": 1796890915,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

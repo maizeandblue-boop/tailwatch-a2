@@ -1,5 +1,5 @@
 {
- "updated": 1796908792,
+ "updated": 1796909032,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,12 +16,30 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "track a2dadf: paused after rate limit",
-  "track ad6ef0: paused after rate limit",
-  "track a4c3e8: paused after rate limit"
- ],
+ "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a2b143",
+   "reg": "N2727M",
+   "callsign": "N2727M",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a2b143-1796908912",
+   "kind": "departure",
+   "time": 1796908912,
+   "last_seen": 1796909032,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Fly-n-style LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a57ed1",

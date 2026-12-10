@@ -1,5 +1,5 @@
 {
- "updated": 1796893992,
+ "updated": 1796894292,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a1e24c",
+   "reg": "N220PF",
+   "callsign": "N220PF",
+   "type": "H25B",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a1e24c-1796894232",
+   "kind": "departure",
+   "time": 1796894232,
+   "last_seen": 1796894232,
+   "cat": {
+    "k": "charter",
+    "label": "Charter",
+    "op": "Executive Air Taxi Corp",
+    "why": "FAA owner record: registered to a charter company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a16fd5",

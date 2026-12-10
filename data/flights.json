@@ -1,5 +1,5 @@
 {
- "updated": 1796890177,
+ "updated": 1796890477,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -69,7 +69,7 @@
    "id": "KYIP-aa594a-1796888917",
    "kind": "arrival",
    "time": 1796888917,
-   "last_seen": 1796889037,
+   "last_seen": 1796890477,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",

@@ -1,5 +1,5 @@
 {
- "updated": 1796890477,
+ "updated": 1796890735,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,50 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "0d0efd",
+   "reg": "XA-VGB",
+   "callsign": "VTM723",
+   "type": "B734",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0efd-1796890675",
+   "kind": "departure",
+   "time": 1796890675,
+   "last_seen": 1796890675,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Aeronaves TSM",
+    "why": "Call sign VTM723 belongs to Aeronaves TSM"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "0d0019",
+   "reg": "XA-ECA",
+   "callsign": "VTM024",
+   "type": "B733",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0019-1796890675",
+   "kind": "arrival",
+   "time": 1796890675,
+   "last_seen": 1796890735,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Aeronaves TSM",
+    "why": "Call sign VTM024 belongs to Aeronaves TSM"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a79f25",
@@ -284,7 +328,16 @@
     "label": "Company-owned",
     "op": "Career Aviation Company Inc",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KLNK",
+    "name": "Lincoln Airport",
+    "city": "Lincoln",
+    "region": "NE",
+    "lat": 40.8449,
+    "lon": -96.7618
+   },
+   "other_time": 1796890555
   },
   {
    "airport": "KYIP",

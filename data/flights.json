@@ -1,5 +1,5 @@
 {
- "updated": 1796900214,
+ "updated": 1796900514,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ac6d0a",
+   "reg": "N90CE",
+   "callsign": "STY90",
+   "type": "LJ60",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ac6d0a-1796900394",
+   "kind": "departure",
+   "time": 1796900394,
+   "last_seen": 1796900394,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Billy Hero LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~d683e1bf5d",

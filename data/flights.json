@@ -1,5 +1,5 @@
 {
- "updated": 1796933320,
+ "updated": 1796933620,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,50 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a91be1",
+   "reg": "N6860H",
+   "callsign": "N6860H",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a91be1-1796933620",
+   "kind": "ground",
+   "time": 1796933620,
+   "last_seen": 1796933620,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a3a2c2",
+   "reg": "N333UM",
+   "callsign": "N333UM",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a3a2c2-1796933620",
+   "kind": "ground",
+   "time": 1796933620,
+   "last_seen": 1796933620,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a9efb1",
    "reg": "N7396N",
    "callsign": "N7396N",
@@ -32,7 +76,7 @@
    "id": "KARB-a9efb1-1796933320",
    "kind": "arrival",
    "time": 1796933320,
-   "last_seen": 1796933320,
+   "last_seen": 1796933620,
    "other": {
     "code": "KADG",
     "name": "Lenawee County Airport",
@@ -64,7 +108,7 @@
    "id": "KYIP-a3136e-1796933320",
    "kind": "arrival",
    "time": 1796933320,
-   "last_seen": 1796933320,
+   "last_seen": 1796933500,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -128,7 +172,7 @@
    "id": "KARB-a5a038-1796933080",
    "kind": "arrival",
    "time": 1796933080,
-   "last_seen": 1796933320,
+   "last_seen": 1796933620,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -413,7 +457,7 @@
    "id": "KYIP-ac6d56-1796931765",
    "kind": "arrival",
    "time": 1796931765,
-   "last_seen": 1796933320,
+   "last_seen": 1796933620,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -555,7 +599,17 @@
     "label": "Company-owned",
     "op": "Diamond Skies Aviation LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1796932240,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

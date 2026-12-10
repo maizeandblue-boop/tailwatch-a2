@@ -1,5 +1,5 @@
 {
- "updated": 1796878642,
+ "updated": 1796878897,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-~9804c85452-1796878402",
    "kind": "arrival",
    "time": 1796878402,
-   "last_seen": 1796878642,
+   "last_seen": 1796878717,
    "other": {
     "code": "KTRI",
     "name": "Tri-Cities Regional TN/VA Airport",

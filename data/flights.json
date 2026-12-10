@@ -1,5 +1,5 @@
 {
- "updated": 1796868873,
+ "updated": 1796869173,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,43 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a1e24c",
+   "reg": "N220PF",
+   "callsign": "N220PF",
+   "type": "H25B",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a1e24c-1796869173",
+   "kind": "arrival",
+   "time": 1796869173,
+   "last_seen": 1796869173,
+   "other": {
+    "code": "KMDW",
+    "name": "Chicago Midway International Airport",
+    "city": "Chicago",
+    "region": "IL",
+    "lat": 41.786,
+    "lon": -87.7524
+   },
+   "other_time": 1796867013,
+   "other_src": "tracked",
+   "cat": {
+    "k": "charter",
+    "label": "Charter",
+    "op": "Executive Air Taxi Corp",
+    "why": "FAA owner record: registered to a charter company"
+   },
+   "watch": {
+    "key": "EVN",
+    "state": "Evanston area"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/77"
+  },
   {
    "airport": "KYIP",
    "hex": "a43723",
@@ -136,7 +173,17 @@
     "label": "Medical",
     "op": "Michigan Medicine Survival Flight",
     "why": "FAA owner record: Michigan Medicine Survival Flight"
-   }
+   },
+   "other": {
+    "code": "KMOP",
+    "name": "Mount Pleasant Municipal Airport",
+    "city": "Mount Pleasant",
+    "region": "MI",
+    "lat": 43.6217,
+    "lon": -84.7375
+   },
+   "other_time": 1796868153,
+   "other_guess": true
   },
   {
    "airport": "KARB",

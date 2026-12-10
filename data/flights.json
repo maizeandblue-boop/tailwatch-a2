@@ -1,5 +1,5 @@
 {
- "updated": 1796863137,
+ "updated": 1796863437,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,7 +16,11 @@
    "code": "KYIP"
   }
  },
- "errors": [],
+ "errors": [
+  "track 0d0724: paused after rate limit",
+  "track a99f92: paused after rate limit",
+  "track a119ce: paused after rate limit"
+ ],
  "events": [
   {
    "airport": "KARB",
@@ -32,7 +36,7 @@
    "id": "KARB-a0d44f-1796863137",
    "kind": "arrival",
    "time": 1796863137,
-   "last_seen": 1796863137,
+   "last_seen": 1796863317,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -64,7 +68,7 @@
    "id": "KYIP-a95320-1796863137",
    "kind": "arrival",
    "time": 1796863137,
-   "last_seen": 1796863137,
+   "last_seen": 1796863437,
    "other": {
     "code": "KOZW",
     "name": "Livingston County Spencer J. Hardy Airport",

@@ -1,5 +1,5 @@
 {
- "updated": 1796896392,
+ "updated": 1796896655,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,50 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ab6cc0",
+   "reg": "N835US",
+   "callsign": "JUS518",
+   "type": "MD88",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab6cc0-1796896475",
+   "kind": "departure",
+   "time": 1796896475,
+   "last_seen": 1796896475,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "Call sign JUS518 belongs to USA Jet Airlines"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ad6ef0",
+   "reg": "N965CE",
+   "callsign": "VTS2835",
+   "type": "MD83",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ad6ef0-1796896475",
+   "kind": "arrival",
+   "time": 1796896475,
+   "last_seen": 1796896655,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Arctic One LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~c8a435ff15",

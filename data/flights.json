@@ -1,5 +1,5 @@
 {
- "updated": 1796898455,
+ "updated": 1796898755,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a4c3e8",
+   "reg": "N406LC",
+   "callsign": "LYC406",
+   "type": "C130",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a4c3e8-1796898515",
+   "kind": "arrival",
+   "time": 1796898515,
+   "last_seen": 1796898755,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Lynden Aircargo LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a0756b",
    "reg": "N129CZ",
    "callsign": "FRG877",
@@ -32,7 +54,7 @@
    "id": "KYIP-a0756b-1796898335",
    "kind": "arrival",
    "time": 1796898335,
-   "last_seen": 1796898455,
+   "last_seen": 1796898515,
    "other": {
     "code": "KMKE",
     "name": "General Mitchell International Airport",
@@ -255,7 +277,16 @@
     "label": "Cargo",
     "op": "Aeronaves TSM",
     "why": "Call sign VTM723 belongs to Aeronaves TSM"
-   }
+   },
+   "other": {
+    "code": "KSHV",
+    "name": "Shreveport Regional Airport",
+    "city": "Shreveport",
+    "region": "LA",
+    "lat": 32.4447,
+    "lon": -93.8267
+   },
+   "other_time": 1796898575
   },
   {
    "airport": "KYIP",

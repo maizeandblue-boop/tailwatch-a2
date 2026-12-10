@@ -1,5 +1,5 @@
 {
- "updated": 1796864113,
+ "updated": 1796864413,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a7f475",
+   "reg": "N611WM",
+   "callsign": "WMU61",
+   "type": "SR20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a7f475-1796864173",
+   "kind": "departure",
+   "time": 1796864173,
+   "last_seen": 1796864173,
+   "cat": {
+    "k": "org",
+    "label": "Organization-owned",
+    "op": "Board of Trustees of Western Michigan University",
+    "why": "FAA owner record: registered to a university, museum or similar organization"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a43723",

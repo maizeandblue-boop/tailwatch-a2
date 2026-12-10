@@ -1,5 +1,5 @@
 {
- "updated": 1796922623,
+ "updated": 1796922923,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,82 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a08181",
+   "reg": "N13115",
+   "callsign": "N13115",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a08181-1796921760",
+   "kind": "departure",
+   "time": 1796922863,
+   "last_seen": 1796922923,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "KKMJJ LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ad1ed0",
+   "reg": "N9443L",
+   "callsign": "N9443L",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ad1ed0-1796922863",
+   "kind": "arrival",
+   "time": 1796922863,
+   "last_seen": 1796922923,
+   "other": {
+    "code": "KPTK",
+    "name": "Oakland County International Airport",
+    "city": "Pontiac",
+    "region": "MI",
+    "lat": 42.6655,
+    "lon": -83.4201
+   },
+   "other_time": 1796921760,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "TDZ Aircraft Holdings LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a5a88c",
+   "reg": "N464AW",
+   "callsign": "AWI7299",
+   "type": "CRJ2",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a5a88c-1796922683",
+   "kind": "departure",
+   "time": 1796922683,
+   "last_seen": 1796922683,
+   "cat": {
+    "k": "airline",
+    "label": "Airline",
+    "op": "Air Wisconsin",
+    "why": "Call sign AWI7299 belongs to Air Wisconsin"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a779d1",
@@ -151,28 +227,6 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a08181",
-   "reg": "N13115",
-   "callsign": "N13115",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a08181-1796921760",
-   "kind": "ground",
-   "time": 1796921760,
-   "last_seen": 1796922443,
-   "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "KKMJJ LLC",
-    "why": "FAA owner record: registered to a company"
    }
   },
   {
@@ -376,7 +430,7 @@
    "id": "KARB-~3f6c7ebcc4-1796919759",
    "kind": "arrival",
    "time": 1796919759,
-   "last_seen": 1796922623,
+   "last_seen": 1796922923,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",

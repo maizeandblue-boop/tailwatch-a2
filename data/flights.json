@@ -1,5 +1,5 @@
 {
- "updated": 1796927868,
+ "updated": 1796928168,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,49 +19,6 @@
  "errors": [],
  "events": [
   {
-   "airport": "KYIP",
-   "hex": "ac6d56",
-   "reg": "N90FF",
-   "callsign": "N90FF",
-   "type": "DV20",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KYIP-ac6d56-1796927808",
-   "kind": "arrival",
-   "time": 1796927808,
-   "last_seen": 1796927868,
-   "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "Shortt Aircraft Leasing LLC",
-    "why": "FAA owner record: registered to a company"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a57060",
-   "reg": "N45GG",
-   "callsign": "N45GG",
-   "type": "SA30",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a57060-1796927688",
-   "kind": "arrival",
-   "time": 1796927688,
-   "last_seen": 1796927868,
-   "cat": {
-    "k": "private",
-    "label": "Private (individual owner)",
-    "why": "FAA owner record: registered to an individual"
-   }
-  },
-  {
    "airport": "KARB",
    "hex": "a5a038",
    "reg": "N4614B",
@@ -73,9 +30,9 @@
    "hidden": false,
    "pia": false,
    "id": "KARB-a5a038-1796927628",
-   "kind": "ground",
-   "time": 1796927628,
-   "last_seen": 1796927868,
+   "kind": "departure",
+   "time": 1796928168,
+   "last_seen": 1796928168,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -95,6 +52,50 @@
   },
   {
    "airport": "KYIP",
+   "hex": "ac6d56",
+   "reg": "N90FF",
+   "callsign": "N90FF",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ac6d56-1796927808",
+   "kind": "arrival",
+   "time": 1796927808,
+   "last_seen": 1796928048,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Shortt Aircraft Leasing LLC",
+    "why": "FAA owner record: registered to a company"
+   },
+   "local": true
+  },
+  {
+   "airport": "KARB",
+   "hex": "a57060",
+   "reg": "N45GG",
+   "callsign": "N45GG",
+   "type": "SA30",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a57060-1796927688",
+   "kind": "arrival",
+   "time": 1796927688,
+   "last_seen": 1796928048,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "~06fed71526",
    "reg": "",
    "callsign": "",
@@ -107,7 +108,7 @@
    "id": "KYIP-~06fed71526-1796927568",
    "kind": "departure",
    "time": 1796927568,
-   "last_seen": 1796927868,
+   "last_seen": 1796927928,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -150,7 +151,7 @@
    "id": "KARB-a95320-1796926912",
    "kind": "arrival",
    "time": 1796926912,
-   "last_seen": 1796927868,
+   "last_seen": 1796928168,
    "local": true,
    "cat": {
     "k": "company",
@@ -237,7 +238,7 @@
    "id": "KARB-a0de90-1796926852",
    "kind": "ground",
    "time": 1796926852,
-   "last_seen": 1796927868,
+   "last_seen": 1796927988,
    "cat": {
     "k": "medical",
     "label": "Medical",
@@ -439,7 +440,7 @@
    "id": "KYIP-a744f0-1796925832",
    "kind": "departure",
    "time": 1796925832,
-   "last_seen": 1796927868,
+   "last_seen": 1796928168,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -505,7 +506,7 @@
    "id": "KYIP-a7c6d4-1796925538",
    "kind": "departure",
    "time": 1796925538,
-   "last_seen": 1796927868,
+   "last_seen": 1796928108,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -550,13 +551,14 @@
    "id": "KYIP-ab30d9-1796925233",
    "kind": "departure",
    "time": 1796925233,
-   "last_seen": 1796925413,
+   "last_seen": 1796928168,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Shortt Aircraft Leasing LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -1290,7 +1292,7 @@
    "id": "KARB-a6cce2-1796921114",
    "kind": "departure",
    "time": 1796921820,
-   "last_seen": 1796927868,
+   "last_seen": 1796927928,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -1367,7 +1369,7 @@
    "id": "KARB-a19dd0-1796920694",
    "kind": "departure",
    "time": 1796921354,
-   "last_seen": 1796927628,
+   "last_seen": 1796928168,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

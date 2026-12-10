@@ -1,5 +1,5 @@
 {
- "updated": 1796892235,
+ "updated": 1796892535,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -210,7 +210,16 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS57 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KLNK",
+    "name": "Lincoln Airport",
+    "city": "Lincoln",
+    "region": "NE",
+    "lat": 40.8449,
+    "lon": -96.7618
+   },
+   "other_time": 1796892415
   },
   {
    "airport": "KYIP",

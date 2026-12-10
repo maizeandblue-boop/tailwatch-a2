@@ -1,5 +1,5 @@
 {
- "updated": 1796865913,
+ "updated": 1796866213,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "0d0efb",
+   "reg": "XA-VGC",
+   "callsign": "VTM599",
+   "type": "CRJ2",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0efb-1796866033",
+   "kind": "arrival",
+   "time": 1796866033,
+   "last_seen": 1796866213,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Aeronaves TSM",
+    "why": "Call sign VTM599 belongs to Aeronaves TSM"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a0e247",
@@ -54,7 +76,7 @@
    "id": "KARB-a1f528-1796865793",
    "kind": "ground",
    "time": 1796865793,
-   "last_seen": 1796865913,
+   "last_seen": 1796866153,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -3198,7 +3220,21 @@
    "exit": {
     "lat": 41.898,
     "lon": -111.24
-   }
+   },
+   "other": {
+    "code": "KNUQ",
+    "name": "Moffett Federal Airfield",
+    "city": "Mountain View",
+    "region": "CA",
+    "lat": 37.4161,
+    "lon": -122.049
+   },
+   "other_time": 1796866093,
+   "watch": {
+    "key": "CA",
+    "state": "California"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/76"
   },
   {
    "airport": "KYIP",

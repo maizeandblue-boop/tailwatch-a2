@@ -1,5 +1,5 @@
 {
- "updated": 1796928168,
+ "updated": 1796928477,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,29 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a95320",
+   "reg": "N70KK",
+   "callsign": "N70KK",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a95320-1796928297",
+   "kind": "arrival",
+   "time": 1796928297,
+   "last_seen": 1796928477,
+   "local": true,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "LMB Aire LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a5a038",
    "reg": "N4614B",
@@ -32,7 +55,7 @@
    "id": "KARB-a5a038-1796927628",
    "kind": "departure",
    "time": 1796928168,
-   "last_seen": 1796928168,
+   "last_seen": 1796928297,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -238,7 +261,7 @@
    "id": "KARB-a0de90-1796926852",
    "kind": "ground",
    "time": 1796926852,
-   "last_seen": 1796927988,
+   "last_seen": 1796928417,
    "cat": {
     "k": "medical",
     "label": "Medical",
@@ -440,7 +463,7 @@
    "id": "KYIP-a744f0-1796925832",
    "kind": "departure",
    "time": 1796925832,
-   "last_seen": 1796928168,
+   "last_seen": 1796928477,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -506,7 +529,7 @@
    "id": "KYIP-a7c6d4-1796925538",
    "kind": "departure",
    "time": 1796925538,
-   "last_seen": 1796928108,
+   "last_seen": 1796928417,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -535,7 +558,8 @@
     "label": "Company-owned",
     "op": "LMB Aire LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -665,7 +689,7 @@
    "id": "KARB-a4a4cb-1796924753",
    "kind": "arrival",
    "time": 1796924753,
-   "last_seen": 1796926552,
+   "last_seen": 1796928477,
    "other": {
     "code": "KTEB",
     "name": "Teterboro Airport",
@@ -1369,7 +1393,7 @@
    "id": "KARB-a19dd0-1796920694",
    "kind": "departure",
    "time": 1796921354,
-   "last_seen": 1796928168,
+   "last_seen": 1796928477,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

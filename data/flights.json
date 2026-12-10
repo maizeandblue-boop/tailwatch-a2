@@ -1,5 +1,5 @@
 {
- "updated": 1796929077,
+ "updated": 1796929197,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -785,7 +785,7 @@
    "id": "KARB-a4a4cb-1796924753",
    "kind": "arrival",
    "time": 1796924753,
-   "last_seen": 1796929017,
+   "last_seen": 1796929197,
    "other": {
     "code": "KTEB",
     "name": "Teterboro Airport",

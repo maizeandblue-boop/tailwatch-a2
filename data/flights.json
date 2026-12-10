@@ -1,5 +1,5 @@
 {
- "updated": 1796871230,
+ "updated": 1796871530,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a7f015",
+   "reg": "N610PT",
+   "callsign": "N610PT",
+   "type": "C510",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a7f015-1796871530",
+   "kind": "departure",
+   "time": 1796871530,
+   "last_seen": 1796871530,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "N610PT LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a6803b",
    "reg": "N518MA",
    "callsign": "N518MA",
@@ -32,7 +54,7 @@
    "id": "KYIP-a6803b-1796871230",
    "kind": "arrival",
    "time": 1796871230,
-   "last_seen": 1796871230,
+   "last_seen": 1796871410,
    "other": {
     "code": "KBTL",
     "name": "Battle Creek Executive Airport at Kellogg Field",
@@ -64,7 +86,7 @@
    "id": "KARB-a1f528-1796870510",
    "kind": "arrival",
    "time": 1796870510,
-   "last_seen": 1796871230,
+   "last_seen": 1796871350,
    "other": {
     "code": "KBTL",
     "name": "Battle Creek Executive Airport at Kellogg Field",

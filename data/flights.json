@@ -1,5 +1,5 @@
 {
- "updated": 1796922032,
+ "updated": 1796922323,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,22 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a0fee1",
+   "reg": "",
+   "callsign": "FWR1006",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-a0fee1-1796922263",
+   "kind": "departure",
+   "time": 1796922263,
+   "last_seen": 1796922263
+  },
+  {
+   "airport": "KYIP",
    "hex": "a372d4",
    "reg": "N321JE",
    "callsign": "N321JE",
@@ -32,7 +48,7 @@
    "id": "KYIP-a372d4-1796921972",
    "kind": "arrival",
    "time": 1796921972,
-   "last_seen": 1796922032,
+   "last_seen": 1796922104,
    "other": {
     "code": "KFNT",
     "name": "Bishop International Airport",
@@ -64,7 +80,7 @@
    "id": "KYIP-a3136e-1796921880",
    "kind": "departure",
    "time": 1796921880,
-   "last_seen": 1796922032,
+   "last_seen": 1796922104,
    "cat": {
     "k": "mixed",
     "label": "Charter (cargo or passengers)",
@@ -108,7 +124,7 @@
    "id": "KARB-a08181-1796921760",
    "kind": "ground",
    "time": 1796921760,
-   "last_seen": 1796922032,
+   "last_seen": 1796922323,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -202,7 +218,16 @@
     "label": "Flight school / club",
     "op": "University of Michigan Flyers",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1796922263
   },
   {
    "airport": "KYIP",
@@ -308,7 +333,7 @@
    "id": "KARB-~3f6c7ebcc4-1796919759",
    "kind": "arrival",
    "time": 1796919759,
-   "last_seen": 1796922032,
+   "last_seen": 1796922323,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -427,7 +452,7 @@
    "id": "KARB-a9113a-1796918668",
    "kind": "departure",
    "time": 1796918728,
-   "last_seen": 1796921474,
+   "last_seen": 1796922323,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

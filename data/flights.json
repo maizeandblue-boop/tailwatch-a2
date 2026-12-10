@@ -1,5 +1,5 @@
 {
- "updated": 1796933860,
+ "updated": 1796934160,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-~4379d959a4-1796933860",
    "kind": "departure",
    "time": 1796933860,
-   "last_seen": 1796933860,
+   "last_seen": 1796933920,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -53,7 +53,7 @@
    "id": "KARB-a91be1-1796933620",
    "kind": "ground",
    "time": 1796933620,
-   "last_seen": 1796933860,
+   "last_seen": 1796934160,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -75,7 +75,7 @@
    "id": "KARB-a3a2c2-1796933620",
    "kind": "ground",
    "time": 1796933620,
-   "last_seen": 1796933860,
+   "last_seen": 1796934040,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -97,7 +97,7 @@
    "id": "KARB-a9efb1-1796933320",
    "kind": "arrival",
    "time": 1796933320,
-   "last_seen": 1796933860,
+   "last_seen": 1796933980,
    "other": {
     "code": "KADG",
     "name": "Lenawee County Airport",
@@ -129,7 +129,7 @@
    "id": "KYIP-a3136e-1796933320",
    "kind": "arrival",
    "time": 1796933320,
-   "last_seen": 1796933500,
+   "last_seen": 1796934100,
    "other": {
     "code": "KJXN",
     "name": "Jackson County Airport/Reynolds Field",
@@ -346,7 +346,7 @@
    "id": "KARB-a75757-1796932125",
    "kind": "departure",
    "time": 1796932600,
-   "last_seen": 1796932660,
+   "last_seen": 1796934160,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

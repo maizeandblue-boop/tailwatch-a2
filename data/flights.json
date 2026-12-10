@@ -1,5 +1,5 @@
 {
- "updated": 1796928777,
+ "updated": 1796929077,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -75,7 +75,7 @@
    "id": "KYIP-~07be7725a8-1796928597",
    "kind": "arrival",
    "time": 1796928597,
-   "last_seen": 1796928777,
+   "last_seen": 1796928897,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -128,7 +128,7 @@
    "id": "KYIP-a95320-1796928297",
    "kind": "arrival",
    "time": 1796928297,
-   "last_seen": 1796928777,
+   "last_seen": 1796928837,
    "local": true,
    "cat": {
     "k": "company",
@@ -731,7 +731,7 @@
    "id": "KYIP-a06094-1796925113",
    "kind": "departure",
    "time": 1796925113,
-   "last_seen": 1796928777,
+   "last_seen": 1796929017,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -785,7 +785,7 @@
    "id": "KARB-a4a4cb-1796924753",
    "kind": "arrival",
    "time": 1796924753,
-   "last_seen": 1796928777,
+   "last_seen": 1796929017,
    "other": {
     "code": "KTEB",
     "name": "Teterboro Airport",
@@ -1489,7 +1489,7 @@
    "id": "KARB-a19dd0-1796920694",
    "kind": "departure",
    "time": 1796921354,
-   "last_seen": 1796928777,
+   "last_seen": 1796928837,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

@@ -1,5 +1,5 @@
 {
- "updated": 1796914253,
+ "updated": 1796914514,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-~81a544ca2c-1796914193",
    "kind": "arrival",
    "time": 1796914193,
-   "last_seen": 1796914253,
+   "last_seen": 1796914394,
    "other": {
     "code": "KTPA",
     "name": "Tampa International Airport",

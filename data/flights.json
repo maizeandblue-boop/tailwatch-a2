@@ -1,5 +1,5 @@
 {
- "updated": 1796929501,
+ "updated": 1796929681,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a1f36d",
+   "reg": "N22487",
+   "callsign": "N22487",
+   "type": "C150",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a1f36d-1796929561",
+   "kind": "arrival",
+   "time": 1796929561,
+   "last_seen": 1796929681,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "Skyguard Instruction LLC",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "ab5de4",
    "reg": "N831US",
    "callsign": "JUS525",
@@ -32,7 +54,7 @@
    "id": "KYIP-ab5de4-1796929363",
    "kind": "arrival",
    "time": 1796929363,
-   "last_seen": 1796929501,
+   "last_seen": 1796929561,
    "other": {
     "code": "KFWA",
     "name": "Fort Wayne International Airport",
@@ -1049,7 +1071,7 @@
    "id": "KARB-a9efb1-1796923853",
    "kind": "departure",
    "time": 1796923853,
-   "last_seen": 1796929501,
+   "last_seen": 1796929561,
    "cat": {
     "k": "company",
     "label": "Company-owned",

@@ -1,5 +1,5 @@
 {
- "updated": 1796912076,
+ "updated": 1796912256,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,15 +16,7 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "KARB: paused after rate limit",
-  "KYIP: paused after rate limit",
-  "wide scan: paused after rate limit",
-  "national scan: 2/2 type lookups failed",
-  "track a57ed1: paused after rate limit",
-  "track a4dbd3: paused after rate limit",
-  "track ad6ef0: paused after rate limit"
- ],
+ "errors": [],
  "events": [
   {
    "airport": "KYIP",
@@ -40,7 +32,7 @@
    "id": "KYIP-a2b143-1796912016",
    "kind": "arrival",
    "time": 1796912016,
-   "last_seen": 1796912016,
+   "last_seen": 1796912196,
    "other": {
     "code": "KADG",
     "name": "Lenawee County Airport",
@@ -72,7 +64,7 @@
    "id": "KARB-a1a4f2-1796911941",
    "kind": "ground",
    "time": 1796911941,
-   "last_seen": 1796912016,
+   "last_seen": 1796912196,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

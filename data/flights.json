@@ -1,5 +1,5 @@
 {
- "updated": 1796872130,
+ "updated": 1796872430,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -2242,7 +2242,16 @@
    "exit": {
     "lat": 41.53,
     "lon": -94.632
-   }
+   },
+   "other": {
+    "code": "KAPA",
+    "name": "Centennial Airport",
+    "city": "Denver",
+    "region": "CO",
+    "lat": 39.5701,
+    "lon": -104.849
+   },
+   "other_time": 1796872190
   },
   {
    "airport": "KYIP",

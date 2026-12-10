@@ -1,5 +1,5 @@
 {
- "updated": 1796923223,
+ "updated": 1796923493,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,95 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a6de3c",
+   "reg": "N54115",
+   "callsign": "N54115",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6de3c-1796923433",
+   "kind": "departure",
+   "time": 1796923433,
+   "last_seen": 1796923493,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "Mang Aero Club Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a77446",
+   "reg": "N58HH",
+   "callsign": "N58HH",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a77446-1796923373",
+   "kind": "arrival",
+   "time": 1796923373,
+   "last_seen": 1796923493,
+   "local": true,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "JR Aircraft Services LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ab59c9",
+   "reg": "N830QS",
+   "callsign": "EJA830",
+   "type": "C700",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab59c9-1796923373",
+   "kind": "arrival",
+   "time": 1796923373,
+   "last_seen": 1796923493,
+   "cat": {
+    "k": "fractional",
+    "label": "Charter / fractional",
+    "op": "NetJets",
+    "why": "Call sign EJA830 belongs to NetJets"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~3f6c7ebcc4",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~3f6c7ebcc4-1796923253",
+   "kind": "arrival",
+   "time": 1796923253,
+   "last_seen": 1796923493,
+   "local": true,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "a6de3c",
    "reg": "N54115",
@@ -32,7 +121,7 @@
    "id": "KYIP-a6de3c-1796923163",
    "kind": "departure",
    "time": 1796923163,
-   "last_seen": 1796923223,
+   "last_seen": 1796923253,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -76,7 +165,7 @@
    "id": "KARB-a95348-1796922983",
    "kind": "arrival",
    "time": 1796922983,
-   "last_seen": 1796923223,
+   "last_seen": 1796923313,
    "other": {
     "code": "KTYQ",
     "name": "Indianapolis Executive Airport",
@@ -368,13 +457,14 @@
    "id": "KARB-a19dd0-1796920694",
    "kind": "departure",
    "time": 1796921354,
-   "last_seen": 1796921474,
+   "last_seen": 1796923493,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
     "op": "University of Michigan Flyers Inc",
     "why": "FAA owner record: flight school or flying club"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",
@@ -586,7 +676,7 @@
    "id": "KARB-a3a2c2-1796918548",
    "kind": "departure",
    "time": 1796919399,
-   "last_seen": 1796923223,
+   "last_seen": 1796923313,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

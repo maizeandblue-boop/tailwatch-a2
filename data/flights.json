@@ -1,5 +1,5 @@
 {
- "updated": 1796932185,
+ "updated": 1796932480,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ab5884",
+   "reg": "N830BS",
+   "callsign": "N830BS",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab5884-1796932480",
+   "kind": "departure",
+   "time": 1796932480,
+   "last_seen": 1796932480,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Shortt Aircraft Leasing LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "ab7077",
@@ -54,7 +76,7 @@
    "id": "KARB-a75757-1796932125",
    "kind": "ground",
    "time": 1796932125,
-   "last_seen": 1796932185,
+   "last_seen": 1796932360,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -76,7 +98,7 @@
    "id": "KYIP-ac6d56-1796931765",
    "kind": "arrival",
    "time": 1796931765,
-   "last_seen": 1796932185,
+   "last_seen": 1796932480,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -622,7 +644,7 @@
    "id": "KYIP-a1f36d-1796929561",
    "kind": "arrival",
    "time": 1796929561,
-   "last_seen": 1796932185,
+   "last_seen": 1796932480,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

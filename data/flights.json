@@ -1,5 +1,5 @@
 {
- "updated": 1796867673,
+ "updated": 1796867973,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a43723",
+   "reg": "N3707L",
+   "callsign": "N3707L",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a43723-1796867973",
+   "kind": "departure",
+   "time": 1796867973,
+   "last_seen": 1796867973,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Propwash Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a1f528",
@@ -4976,7 +4998,16 @@
    "exit": {
     "lat": 25.523,
     "lon": -101.08
-   }
+   },
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796867853
   },
   {
    "airport": "KYIP",

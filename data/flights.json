@@ -1,5 +1,5 @@
 {
- "updated": 1796874784,
+ "updated": 1796875084,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,29 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a0e247",
+   "reg": "N156UM",
+   "callsign": "N156UM",
+   "type": "EC55",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0e247-1796874904",
+   "kind": "arrival",
+   "time": 1796874904,
+   "last_seen": 1796874964,
+   "local": true,
+   "cat": {
+    "k": "medical",
+    "label": "Medical",
+    "op": "Michigan Medicine Survival Flight",
+    "why": "FAA owner record: Michigan Medicine Survival Flight"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "ab6cc0",
@@ -594,7 +617,16 @@
     "label": "Cargo",
     "op": "Alpine Air Express",
     "why": "Call sign AIP1220 belongs to Alpine Air Express"
-   }
+   },
+   "other": {
+    "code": "KGKY",
+    "name": "Arlington Municipal Airport",
+    "city": "Arlington",
+    "region": "TX",
+    "lat": 32.6639,
+    "lon": -97.0943
+   },
+   "other_time": 1796874844
   },
   {
    "airport": "KYIP",

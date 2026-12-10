@@ -1,5 +1,5 @@
 {
- "updated": 1796870930,
+ "updated": 1796871230,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,38 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a6803b",
+   "reg": "N518MA",
+   "callsign": "N518MA",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6803b-1796871230",
+   "kind": "arrival",
+   "time": 1796871230,
+   "last_seen": 1796871230,
+   "other": {
+    "code": "KBTL",
+    "name": "Battle Creek Executive Airport at Kellogg Field",
+    "city": "Battle Creek",
+    "region": "MI",
+    "lat": 42.3073,
+    "lon": -85.2515
+   },
+   "other_time": 1796868573,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a1f528",
    "reg": "",
@@ -32,7 +64,7 @@
    "id": "KARB-a1f528-1796870510",
    "kind": "arrival",
    "time": 1796870510,
-   "last_seen": 1796870930,
+   "last_seen": 1796871230,
    "other": {
     "code": "KBTL",
     "name": "Battle Creek Executive Airport at Kellogg Field",
@@ -1010,7 +1042,16 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS00 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796871230
   },
   {
    "airport": "KYIP",

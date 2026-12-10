@@ -1,5 +1,5 @@
 {
- "updated": 1796920119,
+ "updated": 1796920199,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KARB-ad6d6e-1796920119",
    "kind": "ground",
    "time": 1796920119,
-   "last_seen": 1796920119,
+   "last_seen": 1796920199,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -54,7 +54,7 @@
    "id": "KARB-~3f6c7ebcc4-1796919759",
    "kind": "arrival",
    "time": 1796919759,
-   "last_seen": 1796920119,
+   "last_seen": 1796920199,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -128,7 +128,7 @@
    "id": "KARB-a3a2c2-1796918548",
    "kind": "departure",
    "time": 1796919399,
-   "last_seen": 1796920119,
+   "last_seen": 1796920199,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -314,13 +314,14 @@
    "id": "KYIP-ab30d9-1796917744",
    "kind": "departure",
    "time": 1796917744,
-   "last_seen": 1796917804,
+   "last_seen": 1796920199,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Shortt Aircraft Leasing LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -432,7 +433,7 @@
    "id": "KARB-aa352b-1796916122",
    "kind": "departure",
    "time": 1796916589,
-   "last_seen": 1796920119,
+   "last_seen": 1796920199,
    "cat": {
     "k": "company",
     "label": "Company-owned",

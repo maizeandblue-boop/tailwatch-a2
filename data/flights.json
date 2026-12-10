@@ -1,5 +1,5 @@
 {
- "updated": 1796931705,
+ "updated": 1796931945,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,94 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "ac6d56",
+   "reg": "N90FF",
+   "callsign": "N90FF",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ac6d56-1796931765",
+   "kind": "arrival",
+   "time": 1796931765,
+   "last_seen": 1796931945,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Shortt Aircraft Leasing LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a95320",
+   "reg": "N70KK",
+   "callsign": "N70KK",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a95320-1796931765",
+   "kind": "departure",
+   "time": 1796931765,
+   "last_seen": 1796931825,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "LMB Aire LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a372d4",
+   "reg": "N321JE",
+   "callsign": "N321JE",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a372d4-1796931765",
+   "kind": "departure",
+   "time": 1796931765,
+   "last_seen": 1796931885,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "adc913",
+   "reg": "N988CE",
+   "callsign": "N988CE",
+   "type": "H25B",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-adc913-1796931765",
+   "kind": "arrival",
+   "time": 1796931765,
+   "last_seen": 1796931825,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Eagle Capital LLC, Carmela One LLC, AER007 LLC, 900 XP Special Partnership I LLC, Plastic Development Group LLC",
+    "why": "FAA owner record: registered to companies"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a1f1b0",
    "reg": "",
    "callsign": "N224US",
@@ -32,7 +120,7 @@
    "id": "KYIP-a1f1b0-1796931585",
    "kind": "arrival",
    "time": 1796931585,
-   "last_seen": 1796931705,
+   "last_seen": 1796931945,
    "other": {
     "code": "KLAN",
     "name": "Capital Region International Airport",
@@ -140,7 +228,7 @@
    "id": "KARB-a397ab-1796931405",
    "kind": "ground",
    "time": 1796931405,
-   "last_seen": 1796931705,
+   "last_seen": 1796931945,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -490,7 +578,7 @@
    "id": "KYIP-a1f36d-1796929561",
    "kind": "arrival",
    "time": 1796929561,
-   "last_seen": 1796931705,
+   "last_seen": 1796931885,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -670,7 +758,17 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS84 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796930240,
+   "other_guess": true
   },
   {
    "airport": "KYIP",

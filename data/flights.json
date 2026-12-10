@@ -1,5 +1,5 @@
 {
- "updated": 1796928477,
+ "updated": 1796928777,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,102 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "~5300a8b989",
+   "reg": "",
+   "callsign": "",
+   "type": "B733",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~5300a8b989-1796928657",
+   "kind": "departure",
+   "time": 1796928657,
+   "last_seen": 1796928657,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "ab140d",
+   "reg": "N81260",
+   "callsign": "N81260",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-ab140d-1796928597",
+   "kind": "departure",
+   "time": 1796928597,
+   "last_seen": 1796928597,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Trusty Archer LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~07be7725a8",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~07be7725a8-1796928597",
+   "kind": "arrival",
+   "time": 1796928597,
+   "last_seen": 1796928777,
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1796928108,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a3136e",
+   "reg": "N298CK",
+   "callsign": "KFS84",
+   "type": "LJ35",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a3136e-1796928537",
+   "kind": "departure",
+   "time": 1796928537,
+   "last_seen": 1796928537,
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS84 belongs to Kalitta Charters"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a95320",
    "reg": "N70KK",
    "callsign": "N70KK",
@@ -32,7 +128,7 @@
    "id": "KYIP-a95320-1796928297",
    "kind": "arrival",
    "time": 1796928297,
-   "last_seen": 1796928477,
+   "last_seen": 1796928777,
    "local": true,
    "cat": {
     "k": "company",
@@ -110,7 +206,7 @@
    "id": "KARB-a57060-1796927688",
    "kind": "arrival",
    "time": 1796927688,
-   "last_seen": 1796928048,
+   "last_seen": 1796928717,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -463,7 +559,7 @@
    "id": "KYIP-a744f0-1796925832",
    "kind": "departure",
    "time": 1796925832,
-   "last_seen": 1796928477,
+   "last_seen": 1796928777,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -635,7 +731,7 @@
    "id": "KYIP-a06094-1796925113",
    "kind": "departure",
    "time": 1796925113,
-   "last_seen": 1796927508,
+   "last_seen": 1796928777,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -689,7 +785,7 @@
    "id": "KARB-a4a4cb-1796924753",
    "kind": "arrival",
    "time": 1796924753,
-   "last_seen": 1796928477,
+   "last_seen": 1796928777,
    "other": {
     "code": "KTEB",
     "name": "Teterboro Airport",
@@ -1393,7 +1489,7 @@
    "id": "KARB-a19dd0-1796920694",
    "kind": "departure",
    "time": 1796921354,
-   "last_seen": 1796928477,
+   "last_seen": 1796928777,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

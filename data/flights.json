@@ -1,5 +1,5 @@
 {
- "updated": 1796934713,
+ "updated": 1796935013,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,49 @@
  "events": [
   {
    "airport": "KARB",
+   "hex": "a6cce2",
+   "reg": "N53703",
+   "callsign": "N53703",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a6cce2-1796934340",
+   "kind": "departure",
+   "time": 1796935013,
+   "last_seen": 1796935013,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~4bb8c943cb",
+   "reg": "",
+   "callsign": "",
+   "type": "P46T",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~4bb8c943cb-1796934833",
+   "kind": "departure",
+   "time": 1796934833,
+   "last_seen": 1796934833,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a19dd0",
    "reg": "N203GT",
    "callsign": "N203GT",
@@ -32,7 +75,7 @@
    "id": "KARB-a19dd0-1796934713",
    "kind": "ground",
    "time": 1796934713,
-   "last_seen": 1796934713,
+   "last_seen": 1796935013,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -54,7 +97,7 @@
    "id": "KARB-aa352b-1796934713",
    "kind": "ground",
    "time": 1796934713,
-   "last_seen": 1796934713,
+   "last_seen": 1796934953,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -76,7 +119,7 @@
    "id": "KYIP-a744f0-1796934713",
    "kind": "arrival",
    "time": 1796934713,
-   "last_seen": 1796934713,
+   "last_seen": 1796935013,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -108,7 +151,7 @@
    "id": "KARB-a91be1-1796933620",
    "kind": "departure",
    "time": 1796934653,
-   "last_seen": 1796934713,
+   "last_seen": 1796934833,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -130,7 +173,7 @@
    "id": "KYIP-ab30d9-1796934653",
    "kind": "departure",
    "time": 1796934653,
-   "last_seen": 1796934653,
+   "last_seen": 1796934953,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -152,7 +195,7 @@
    "id": "KYIP-a95320-1796934580",
    "kind": "arrival",
    "time": 1796934580,
-   "last_seen": 1796934713,
+   "last_seen": 1796935013,
    "local": true,
    "cat": {
     "k": "company",
@@ -225,28 +268,6 @@
     "label": "Company-owned",
     "op": "Avcorp Holdings Inc",
     "why": "FAA owner record: registered to a company"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a6cce2",
-   "reg": "N53703",
-   "callsign": "N53703",
-   "type": "C172",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": false,
-   "pia": false,
-   "id": "KARB-a6cce2-1796934340",
-   "kind": "ground",
-   "time": 1796934340,
-   "last_seen": 1796934580,
-   "cat": {
-    "k": "school",
-    "label": "Flight school / club",
-    "op": "University of Michigan Flyers Inc",
-    "why": "FAA owner record: flight school or flying club"
    }
   },
   {
@@ -496,7 +517,7 @@
    "id": "KYIP-a222d5-1796932780",
    "kind": "departure",
    "time": 1796932780,
-   "last_seen": 1796934653,
+   "last_seen": 1796935013,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -534,7 +555,7 @@
    "id": "KARB-a75757-1796932125",
    "kind": "departure",
    "time": 1796932600,
-   "last_seen": 1796934713,
+   "last_seen": 1796935013,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -563,6 +584,11 @@
     "label": "Company-owned",
     "op": "B Squared Aviation LLC",
     "why": "FAA owner record: registered to a company"
+   },
+   "to_dir": "west",
+   "exit": {
+    "lat": 42.216,
+    "lon": -84.527
    }
   },
   {
@@ -601,7 +627,7 @@
    "id": "KYIP-a77446-1796932540",
    "kind": "departure",
    "time": 1796932540,
-   "last_seen": 1796932540,
+   "last_seen": 1796935013,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -623,13 +649,14 @@
    "id": "KYIP-ab5884-1796932480",
    "kind": "departure",
    "time": 1796932480,
-   "last_seen": 1796932600,
+   "last_seen": 1796935013,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Shortt Aircraft Leasing LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",

@@ -1,5 +1,5 @@
 {
- "updated": 1796881177,
+ "updated": 1796881477,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a9d651",
+   "reg": "N733BH",
+   "callsign": "PKW917",
+   "type": "SW4",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a9d651-1796881477",
+   "kind": "departure",
+   "time": 1796881477,
+   "last_seen": 1796881477,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Career Aviation Company Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a03331",
@@ -54,7 +76,7 @@
    "id": "KYIP-a4fbf1-1796879677",
    "kind": "arrival",
    "time": 1796879677,
-   "last_seen": 1796880037,
+   "last_seen": 1796881297,
    "cat": {
     "k": "company",
     "label": "Company-owned",

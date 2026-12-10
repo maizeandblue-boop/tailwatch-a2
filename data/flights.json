@@ -1,5 +1,5 @@
 {
- "updated": 1796896332,
+ "updated": 1796896392,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -103,7 +103,16 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS91 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KLNS",
+    "name": "Lancaster Airport",
+    "city": "Lancaster",
+    "region": "PA",
+    "lat": 40.1217,
+    "lon": -76.2961
+   },
+   "other_time": 1796896392
   },
   {
    "airport": "KYIP",

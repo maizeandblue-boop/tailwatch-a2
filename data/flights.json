@@ -1,5 +1,5 @@
 {
- "updated": 1796926912,
+ "updated": 1796927328,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,28 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "0d0efb",
+   "reg": "XA-VGC",
+   "callsign": "VTM599",
+   "type": "CRJ2",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0efb-1796927328",
+   "kind": "departure",
+   "time": 1796927328,
+   "last_seen": 1796927328,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Aeronaves TSM",
+    "why": "Call sign VTM599 belongs to Aeronaves TSM"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "a95320",
    "reg": "N70KK",
@@ -32,7 +54,7 @@
    "id": "KARB-a95320-1796926912",
    "kind": "arrival",
    "time": 1796926912,
-   "last_seen": 1796926912,
+   "last_seen": 1796927328,
    "local": true,
    "cat": {
     "k": "company",
@@ -55,7 +77,7 @@
    "id": "KYIP-a6a46e-1796926912",
    "kind": "arrival",
    "time": 1796926912,
-   "last_seen": 1796926912,
+   "last_seen": 1796927094,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -119,7 +141,7 @@
    "id": "KARB-a0de90-1796926852",
    "kind": "ground",
    "time": 1796926852,
-   "last_seen": 1796926912,
+   "last_seen": 1796927328,
    "cat": {
     "k": "medical",
     "label": "Medical",
@@ -246,7 +268,7 @@
    "id": "KYIP-a0d44f-1796926293",
    "kind": "departure",
    "time": 1796926293,
-   "last_seen": 1796926912,
+   "last_seen": 1796927328,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -321,7 +343,7 @@
    "id": "KYIP-a744f0-1796925832",
    "kind": "departure",
    "time": 1796925832,
-   "last_seen": 1796925832,
+   "last_seen": 1796927328,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -489,13 +511,14 @@
    "id": "KYIP-a06094-1796925113",
    "kind": "departure",
    "time": 1796925113,
-   "last_seen": 1796926672,
+   "last_seen": 1796927328,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "In Flight Aircraft LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -574,7 +597,7 @@
    "id": "KYIP-ab5884-1796924753",
    "kind": "departure",
    "time": 1796924753,
-   "last_seen": 1796924813,
+   "last_seen": 1796927328,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -722,7 +745,16 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1796927094
   },
   {
    "airport": "KARB",
@@ -1159,7 +1191,7 @@
    "id": "KARB-a6cce2-1796921114",
    "kind": "departure",
    "time": 1796921820,
-   "last_seen": 1796924633,
+   "last_seen": 1796927328,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

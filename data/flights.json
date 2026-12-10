@@ -1,5 +1,5 @@
 {
- "updated": 1796920199,
+ "updated": 1796920438,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,53 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "~2b6332",
+   "reg": "",
+   "callsign": "",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KYIP-~2b6332-1796920318",
+   "kind": "arrival",
+   "time": 1796920318,
+   "last_seen": 1796920318
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~07be7725a8",
+   "reg": "",
+   "callsign": "",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~07be7725a8-1796920258",
+   "kind": "arrival",
+   "time": 1796920258,
+   "last_seen": 1796920438,
+   "other": {
+    "code": "KLAN",
+    "name": "Capital Region International Airport",
+    "city": "Lansing",
+    "region": "MI",
+    "lat": 42.7776,
+    "lon": -84.5857
+   },
+   "other_time": 1796918284,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
    "airport": "KARB",
    "hex": "ad6d6e",
    "reg": "N9640V",
@@ -32,7 +79,7 @@
    "id": "KARB-ad6d6e-1796920119",
    "kind": "ground",
    "time": 1796920119,
-   "last_seen": 1796920199,
+   "last_seen": 1796920438,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -54,7 +101,7 @@
    "id": "KARB-~3f6c7ebcc4-1796919759",
    "kind": "arrival",
    "time": 1796919759,
-   "last_seen": 1796920199,
+   "last_seen": 1796920438,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -128,7 +175,7 @@
    "id": "KARB-a3a2c2-1796918548",
    "kind": "departure",
    "time": 1796919399,
-   "last_seen": 1796920199,
+   "last_seen": 1796920438,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -171,7 +218,7 @@
    "id": "KARB-a9113a-1796918668",
    "kind": "departure",
    "time": 1796918728,
-   "last_seen": 1796919519,
+   "last_seen": 1796920438,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -314,7 +361,7 @@
    "id": "KYIP-ab30d9-1796917744",
    "kind": "departure",
    "time": 1796917744,
-   "last_seen": 1796920199,
+   "last_seen": 1796920438,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -433,7 +480,7 @@
    "id": "KARB-aa352b-1796916122",
    "kind": "departure",
    "time": 1796916589,
-   "last_seen": 1796920199,
+   "last_seen": 1796920318,
    "cat": {
     "k": "company",
     "label": "Company-owned",

@@ -1,5 +1,5 @@
 {
- "updated": 1796922323,
+ "updated": 1796922623,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,49 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a779d1",
+   "reg": "N581C",
+   "callsign": "N581C",
+   "type": "SR20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a779d1-1796922443",
+   "kind": "departure",
+   "time": 1796922443,
+   "last_seen": 1796922563,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "On Call Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a5310d",
+   "reg": "N4333J",
+   "callsign": "N4333J",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a5310d-1796922383",
+   "kind": "departure",
+   "time": 1796922383,
+   "last_seen": 1796922503,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to individuals"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a0fee1",
@@ -80,7 +123,7 @@
    "id": "KYIP-a3136e-1796921880",
    "kind": "departure",
    "time": 1796921880,
-   "last_seen": 1796922104,
+   "last_seen": 1796922563,
    "cat": {
     "k": "mixed",
     "label": "Charter (cargo or passengers)",
@@ -124,7 +167,7 @@
    "id": "KARB-a08181-1796921760",
    "kind": "ground",
    "time": 1796921760,
-   "last_seen": 1796922323,
+   "last_seen": 1796922443,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -333,7 +376,7 @@
    "id": "KARB-~3f6c7ebcc4-1796919759",
    "kind": "arrival",
    "time": 1796919759,
-   "last_seen": 1796922323,
+   "last_seen": 1796922623,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -1021,7 +1064,22 @@
     "k": "private",
     "label": "Private (individual owner)",
     "why": "FAA owner record: registered to an individual"
-   }
+   },
+   "other": {
+    "code": "KJVY",
+    "name": "Clark Regional Airport",
+    "city": "Jeffersonville",
+    "region": "IN",
+    "lat": 38.3654,
+    "lon": -85.7382
+   },
+   "other_time": 1796921234,
+   "other_guess": true,
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/86"
   },
   {
    "airport": "KYIP",

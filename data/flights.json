@@ -1,5 +1,5 @@
 {
- "updated": 1796862597,
+ "updated": 1796862897,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -223,7 +223,21 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS65 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KLAF",
+    "name": "Purdue University Airport",
+    "city": "West Lafayette",
+    "region": "IN",
+    "lat": 40.4129,
+    "lon": -86.9394
+   },
+   "other_time": 1796862897,
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/74"
   },
   {
    "airport": "KYIP",

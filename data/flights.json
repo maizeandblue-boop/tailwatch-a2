@@ -1,5 +1,5 @@
 {
- "updated": 1796866513,
+ "updated": 1796866813,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a744f0",
+   "reg": "N568DC",
+   "callsign": "N568DC",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a744f0-1796866753",
+   "kind": "arrival",
+   "time": 1796866753,
+   "last_seen": 1796866813,
+   "other": {
+    "code": "KMBS",
+    "name": "MBS International Airport",
+    "city": "Freeland",
+    "region": "MI",
+    "lat": 43.5332,
+    "lon": -84.0831
+   },
+   "other_time": 1796864113,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Diamond Skies Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "0d0efb",
@@ -76,7 +108,7 @@
    "id": "KARB-a1f528-1796865793",
    "kind": "ground",
    "time": 1796865793,
-   "last_seen": 1796866513,
+   "last_seen": 1796866813,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -4133,7 +4165,16 @@
    "exit": {
     "lat": 32.865,
     "lon": -105.008
-   }
+   },
+   "other": {
+    "code": "KBNA",
+    "name": "Nashville International Airport",
+    "city": "Nashville",
+    "region": "TN",
+    "lat": 36.1245,
+    "lon": -86.6782
+   },
+   "other_time": 1796866753
   },
   {
    "airport": "KARB",

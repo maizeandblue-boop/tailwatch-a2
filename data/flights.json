@@ -1,5 +1,5 @@
 {
- "updated": 1796887520,
+ "updated": 1796887777,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,43 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a2303b",
+   "reg": "N240CK",
+   "callsign": "KFS65",
+   "type": "FA20",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a2303b-1796887777",
+   "kind": "arrival",
+   "time": 1796887777,
+   "last_seen": 1796887777,
+   "other": {
+    "code": "KLAF",
+    "name": "Purdue University Airport",
+    "city": "West Lafayette",
+    "region": "IN",
+    "lat": 40.4129,
+    "lon": -86.9394
+   },
+   "other_time": 1796885840,
+   "other_src": "tracked",
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS65 belongs to Kalitta Charters"
+   },
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/83"
+  },
   {
    "airport": "KYIP",
    "hex": "aaffd1",

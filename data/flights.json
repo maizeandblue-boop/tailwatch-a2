@@ -1,5 +1,5 @@
 {
- "updated": 1796922923,
+ "updated": 1796923223,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,87 @@
  "errors": [],
  "events": [
   {
+   "airport": "KYIP",
+   "hex": "a6de3c",
+   "reg": "N54115",
+   "callsign": "N54115",
+   "type": "C172",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6de3c-1796923163",
+   "kind": "departure",
+   "time": 1796923163,
+   "last_seen": 1796923223,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "Mang Aero Club Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a6803b",
+   "reg": "N518MA",
+   "callsign": "N518MA",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6803b-1796923103",
+   "kind": "departure",
+   "time": 1796923103,
+   "last_seen": 1796923163,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a95348",
+   "reg": "N0M",
+   "callsign": "N70M",
+   "type": "SF50",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a95348-1796922983",
+   "kind": "arrival",
+   "time": 1796922983,
+   "last_seen": 1796923223,
+   "other": {
+    "code": "KTYQ",
+    "name": "Indianapolis Executive Airport",
+    "city": "Indianapolis",
+    "region": "IN",
+    "lat": 40.0307,
+    "lon": -86.2514
+   },
+   "other_time": 1796920634,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "HVR Air LLC",
+    "why": "FAA owner record: registered to a company"
+   },
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/87"
+  },
+  {
    "airport": "KARB",
    "hex": "a08181",
    "reg": "N13115",
@@ -32,7 +113,7 @@
    "id": "KARB-a08181-1796921760",
    "kind": "departure",
    "time": 1796922863,
-   "last_seen": 1796922923,
+   "last_seen": 1796922983,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -54,7 +135,7 @@
    "id": "KYIP-ad1ed0-1796922863",
    "kind": "arrival",
    "time": 1796922863,
-   "last_seen": 1796922923,
+   "last_seen": 1796923043,
    "other": {
     "code": "KPTK",
     "name": "Oakland County International Airport",
@@ -430,7 +511,7 @@
    "id": "KARB-~3f6c7ebcc4-1796919759",
    "kind": "arrival",
    "time": 1796919759,
-   "last_seen": 1796922923,
+   "last_seen": 1796923043,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -505,7 +586,7 @@
    "id": "KARB-a3a2c2-1796918548",
    "kind": "departure",
    "time": 1796919399,
-   "last_seen": 1796921414,
+   "last_seen": 1796923223,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

@@ -2701,5 +2701,718 @@
   },
   "other_time": 1796693651,
   "other_src": "history"
+ },
+ "KARB-a83232-1796858896": {
+  "other": {
+   "code": "KRMY",
+   "name": "Brooks Field",
+   "city": "Marshall",
+   "region": "MI",
+   "lat": 42.2512,
+   "lon": -84.9555
+  },
+  "other_time": 1796857325,
+  "other_src": "history"
+ },
+ "KYIP-a95320-1796858656": {
+  "other": {
+   "code": "KOZW",
+   "name": "Livingston County Spencer J. Hardy Airport",
+   "city": "Howell",
+   "region": "MI",
+   "lat": 42.6292,
+   "lon": -83.9821
+  },
+  "other_time": 1796860613,
+  "other_src": "history"
+ },
+ "KYIP-a20cd8-1796856452": {
+  "other": {
+   "code": "KTVC",
+   "name": "Cherry Capital Airport",
+   "city": "Traverse City",
+   "region": "MI",
+   "lat": 44.7414,
+   "lon": -85.5822
+  },
+  "other_time": 1796851979,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KARB-a44192-1796855492": {
+  "other": {
+   "code": "KBTL",
+   "name": "Battle Creek Executive Airport at Kellogg Field",
+   "city": "Battle Creek",
+   "region": "MI",
+   "lat": 42.3073,
+   "lon": -85.2515
+  },
+  "other_time": 1796853780,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-a62d4b-1796851557": {
+  "other": {
+   "code": "KBHM",
+   "name": "Birmingham-Shuttlesworth International Airport",
+   "city": "Birmingham",
+   "region": "AL",
+   "lat": 33.5629,
+   "lon": -86.7507
+  },
+  "other_time": 1796858799,
+  "other_src": "history"
+ },
+ "KYIP-~cec86865c9-1796851317": {
+  "other": {
+   "code": "KPTK",
+   "name": "Oakland County International Airport",
+   "city": "Pontiac",
+   "region": "MI",
+   "lat": 42.6655,
+   "lon": -83.4201
+  },
+  "other_time": 1796854244,
+  "other_src": "history"
+ },
+ "KYIP-a77446-1796849773": {
+  "local": true
+ },
+ "KYIP-a1f1b0-1796849289": {
+  "other": {
+   "code": "KLAN",
+   "name": "Capital Region International Airport",
+   "city": "Lansing",
+   "region": "MI",
+   "lat": 42.7776,
+   "lon": -84.5857
+  },
+  "other_time": 1796851348,
+  "other_src": "history"
+ },
+ "KYIP-a45aa3-1796848906": {
+  "other": {
+   "code": "KUMP",
+   "name": "Indianapolis Metropolitan Airport",
+   "city": "Indianapolis",
+   "region": "IN",
+   "lat": 39.9352,
+   "lon": -86.045
+  },
+  "other_time": 1796852082,
+  "other_src": "history"
+ },
+ "KARB-a0d44f-1796848846": {
+  "other": {
+   "code": "KJXN",
+   "name": "Jackson County Airport/Reynolds Field",
+   "city": "Jackson",
+   "region": "MI",
+   "lat": 42.2605,
+   "lon": -84.463
+  },
+  "other_time": 1796849970,
+  "other_src": "history"
+ },
+ "KYIP-a2cbbf-1796848147": {
+  "other": {
+   "code": "KJKA",
+   "name": "Jack Edwards National Airport",
+   "city": "Gulf Shores",
+   "region": "AL",
+   "lat": 30.2905,
+   "lon": -87.6718
+  },
+  "other_time": 1796838284,
+  "other_src": "history"
+ },
+ "KARB-a701ec-1796846938": {
+  "other": {
+   "code": "KADG",
+   "name": "Lenawee County Airport",
+   "city": "Adrian",
+   "region": "MI",
+   "lat": 41.8662,
+   "lon": -84.078
+  },
+  "other_time": 1796849749,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-a3b6b2-1796846758": {
+  "other": {
+   "code": "KPTK",
+   "name": "Oakland County International Airport",
+   "city": "Pontiac",
+   "region": "MI",
+   "lat": 42.6655,
+   "lon": -83.4201
+  },
+  "other_time": 1796846294,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-a2b143-1796846678": {
+  "other": {
+   "code": "KOEB",
+   "name": "Branch County Memorial Airport",
+   "city": "Coldwater",
+   "region": "MI",
+   "lat": 41.9334,
+   "lon": -85.0526
+  },
+  "other_time": 1796844244,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-ab30d9-1796844888": {
+  "local": true
+ },
+ "KYIP-~2cc70f038c-1796844408": {
+  "other": {
+   "code": "KUSE",
+   "name": "Fulton County Airport",
+   "city": "Wauseon",
+   "region": "OH",
+   "lat": 41.6101,
+   "lon": -84.1272
+  },
+  "other_time": 1796845530,
+  "other_src": "history"
+ },
+ "KYIP-~f8f26b06ff-1796843988": {
+  "other": {
+   "code": "KSHV",
+   "name": "Shreveport Regional Airport",
+   "city": "Shreveport",
+   "region": "LA",
+   "lat": 32.4447,
+   "lon": -93.8267
+  },
+  "other_time": 1796851592,
+  "other_src": "history"
+ },
+ "KYIP-a52711-1796843928": {
+  "other": {
+   "code": "KJXN",
+   "name": "Jackson County Airport/Reynolds Field",
+   "city": "Jackson",
+   "region": "MI",
+   "lat": 42.2605,
+   "lon": -84.463
+  },
+  "other_time": 1796845249,
+  "other_src": "history"
+ },
+ "KYIP-a20cd8-1796843136": {
+  "other": {
+   "code": "KTVC",
+   "name": "Cherry Capital Airport",
+   "city": "Traverse City",
+   "region": "MI",
+   "lat": 44.7414,
+   "lon": -85.5822
+  },
+  "other_time": 1796851979,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KARB-ad6d6e-1796841936": {
+  "local": true
+ },
+ "KYIP-~ffec05fd0d-1796841626": {
+  "other": {
+   "code": "KCLT",
+   "name": "Charlotte Douglas International Airport",
+   "city": "Charlotte",
+   "region": "NC",
+   "lat": 35.214,
+   "lon": -80.9431
+  },
+  "other_time": 1796837156,
+  "other_src": "history"
+ },
+ "KYIP-a3479e-1796841446": {
+  "other": {
+   "code": "KBED",
+   "name": "Laurence G Hanscom Field",
+   "city": "Bedford",
+   "region": "MA",
+   "lat": 42.47,
+   "lon": -71.289
+  },
+  "other_time": 1796834916,
+  "other_src": "history"
+ },
+ "KARB-aae39d-1796840786": {
+  "local": true
+ },
+ "KYIP-a9bf60-1796840726": {
+  "other": {
+   "code": "KSHV",
+   "name": "Shreveport Regional Airport",
+   "city": "Shreveport",
+   "region": "LA",
+   "lat": 32.4447,
+   "lon": -93.8267
+  },
+  "other_time": 1796848704,
+  "other_src": "history"
+ },
+ "KYIP-~f8f26b06ff-1796839204": {
+  "other": {
+   "code": "KSHV",
+   "name": "Shreveport Regional Airport",
+   "city": "Shreveport",
+   "region": "LA",
+   "lat": 32.4447,
+   "lon": -93.8267
+  },
+  "other_time": 1796833856,
+  "other_src": "history"
+ },
+ "KARB-a00acb-1796839144": {
+  "other": {
+   "code": "KOZW",
+   "name": "Livingston County Spencer J. Hardy Airport",
+   "city": "Howell",
+   "region": "MI",
+   "lat": 42.6292,
+   "lon": -83.9821
+  },
+  "other_time": 1796840264,
+  "other_src": "history"
+ },
+ "KYIP-a8059b-1796839024": {
+  "other": {
+   "code": "KBDR",
+   "name": "Igor I Sikorsky Memorial Airport",
+   "city": "Bridgeport",
+   "region": "CT",
+   "lat": 41.1635,
+   "lon": -73.1262
+  },
+  "other_time": 1796832929,
+  "other_src": "history"
+ },
+ "KARB-a3fa74-1796838784": {
+  "other": {
+   "code": "KADG",
+   "name": "Lenawee County Airport",
+   "city": "Adrian",
+   "region": "MI",
+   "lat": 41.8662,
+   "lon": -84.078
+  },
+  "other_time": 1796840456,
+  "other_src": "history"
+ },
+ "KYIP-~4379d959a4-1796837404": {
+  "other": {
+   "code": "KPTK",
+   "name": "Oakland County International Airport",
+   "city": "Pontiac",
+   "region": "MI",
+   "lat": 42.6655,
+   "lon": -83.4201
+  },
+  "other_time": 1796841668,
+  "other_src": "history"
+ },
+ "KYIP-ab30d9-1796836595": {
+  "local": true
+ },
+ "KYIP-a9559d-1796836083": {
+  "other": {
+   "code": "KFCM",
+   "name": "Flying Cloud Airport",
+   "city": "Minneapolis",
+   "region": "MN",
+   "lat": 44.8272,
+   "lon": -93.4571
+  },
+  "other_time": 1796831555,
+  "other_src": "history"
+ },
+ "KYIP-a5a88c-1796835607": {
+  "other": {
+   "code": "KAEX",
+   "name": "Alexandria International Airport",
+   "city": "Alexandria",
+   "region": "LA",
+   "lat": 31.3258,
+   "lon": -92.5467
+  },
+  "other_time": 1796844521,
+  "other_src": "history"
+ },
+ "KYIP-a222bd-1796835353": {
+  "other": {
+   "code": "KFNT",
+   "name": "Bishop International Airport",
+   "city": "Flint",
+   "region": "MI",
+   "lat": 42.9693,
+   "lon": -83.7434
+  },
+  "other_time": 1796836289,
+  "other_src": "history"
+ },
+ "KARB-ad6d6e-1796832952": {
+  "local": true
+ },
+ "KYIP-a99f92-1796834502": {
+  "other": {
+   "code": "KMMU",
+   "name": "Morristown Municipal Airport",
+   "city": "Morristown",
+   "region": "NJ",
+   "lat": 40.7991,
+   "lon": -74.4149
+  },
+  "other_time": 1796829871,
+  "other_src": "history"
+ },
+ "KYIP-~bda5b83701-1796834198": {
+  "other": {
+   "code": "KOPF",
+   "name": "Miami-Opa Locka Executive Airport",
+   "city": "Miami",
+   "region": "FL",
+   "lat": 25.907,
+   "lon": -80.2784
+  },
+  "other_time": 1796843873,
+  "other_src": "history"
+ },
+ "KYIP-a779db-1796833365": {
+  "other": {
+   "code": "KLCK",
+   "name": "Rickenbacker International Airport",
+   "city": "Columbus",
+   "region": "OH",
+   "lat": 39.8138,
+   "lon": -82.9278
+  },
+  "other_time": 1796836656,
+  "other_src": "history"
+ },
+ "KARB-aae39d-1796833080": {
+  "local": true
+ },
+ "KARB-a91be1-1796831125": {
+  "other": {
+   "code": "KPHN",
+   "name": "St Clair County International Airport",
+   "city": "Port Huron",
+   "region": "MI",
+   "lat": 42.911,
+   "lon": -82.5289
+  },
+  "other_time": 1796834376,
+  "other_src": "history"
+ },
+ "KYIP-a77446-1796831683": {
+  "local": true
+ },
+ "KYIP-a7c6d4-1796831683": {
+  "local": true
+ },
+ "KYIP-adc9e2-1796831585": {
+  "other": {
+   "code": "KLAN",
+   "name": "Capital Region International Airport",
+   "city": "Lansing",
+   "region": "MI",
+   "lat": 42.7776,
+   "lon": -84.5857
+  },
+  "other_time": 1796833903,
+  "other_src": "history"
+ },
+ "KARB-a83bab-1796829699": {
+  "local": true
+ },
+ "KYIP-~06fed71526-1796830015": {
+  "local": true
+ },
+ "KYIP-a4e3a2-1796829399": {
+  "other": {
+   "code": "KGRR",
+   "name": "Gerald R. Ford International Airport",
+   "city": "Grand Rapids",
+   "region": "MI",
+   "lat": 42.8808,
+   "lon": -85.5228
+  },
+  "other_time": 1796831646,
+  "other_src": "history"
+ },
+ "KYIP-a5a88c-1796829399": {
+  "other": {
+   "code": "KAEX",
+   "name": "Alexandria International Airport",
+   "city": "Alexandria",
+   "region": "LA",
+   "lat": 31.3258,
+   "lon": -92.5467
+  },
+  "other_time": 1796823283,
+  "other_src": "history"
+ },
+ "KYIP-a2d88b-1796828979": {
+  "other": {
+   "code": "KOKC",
+   "name": "OKC Will Rogers World Airport",
+   "city": "Oklahoma City",
+   "region": "OK",
+   "lat": 35.3934,
+   "lon": -97.5982
+  },
+  "other_time": 1796823067,
+  "other_src": "history"
+ },
+ "KARB-a701ec-1796828128": {
+  "other": {
+   "code": "KPTK",
+   "name": "Oakland County International Airport",
+   "city": "Pontiac",
+   "region": "MI",
+   "lat": 42.6655,
+   "lon": -83.4201
+  },
+  "other_time": 1796829260,
+  "other_src": "history"
+ },
+ "KYIP-a62d4b-1796828008": {
+  "other": {
+   "code": "KBHM",
+   "name": "Birmingham-Shuttlesworth International Airport",
+   "city": "Birmingham",
+   "region": "AL",
+   "lat": 33.5629,
+   "lon": -86.7507
+  },
+  "other_time": 1796822107,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-~4379d959a4-1796827091": {
+  "local": true
+ },
+ "KYIP-a507f5-1796825351": {
+  "other": {
+   "code": "KDAL",
+   "name": "Dallas Love Field",
+   "city": "Dallas",
+   "region": "TX",
+   "lat": 32.8448,
+   "lon": -96.8477
+  },
+  "other_time": 1796835408,
+  "other_src": "history"
+ },
+ "KYIP-a06094-1796825051": {
+  "local": true
+ },
+ "KYIP-a7c6d4-1796823088": {
+  "local": true
+ },
+ "KYIP-0d1020-1796818514": {
+  "other": {
+   "code": "KSAT",
+   "name": "San Antonio International Airport",
+   "city": "San Antonio",
+   "region": "TX",
+   "lat": 29.5337,
+   "lon": -98.4698
+  },
+  "other_time": 1796830751,
+  "other_src": "history"
+ },
+ "KYIP-0d1077-1796814292": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796805990,
+  "other_src": "history"
+ },
+ "KYIP-0d0c07-1796811393": {
+  "other": {
+   "code": "KMCI",
+   "name": "Kansas City International Airport",
+   "city": "Kansas City",
+   "region": "MO",
+   "lat": 39.3017,
+   "lon": -94.7139
+  },
+  "other_time": 1796806816,
+  "other_src": "history"
+ },
+ "KYIP-0d0ba2-1796806443": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796798006,
+  "other_src": "history"
+ },
+ "KYIP-ab742e-1796800337": {
+  "other": {
+   "code": "KBNA",
+   "name": "Nashville International Airport",
+   "city": "Nashville",
+   "region": "TN",
+   "lat": 36.1245,
+   "lon": -86.6782
+  },
+  "other_time": 1796796543,
+  "other_src": "history"
+ },
+ "KYIP-~2b7bbf-1796795881": {
+  "other": {
+   "code": "KDET",
+   "name": "Coleman A. Young Municipal Airport",
+   "city": "Detroit",
+   "region": "MI",
+   "lat": 42.4092,
+   "lon": -83.0099
+  },
+  "other_time": 1796795440,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-ab8264-1796795341": {
+  "other": {
+   "code": "KMTC",
+   "name": "Selfridge Air National Guard Base Airport",
+   "city": "Mount Clemens",
+   "region": "MI",
+   "lat": 42.6135,
+   "lon": -82.8369
+  },
+  "other_time": 1796838203,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-a72c46-1796794244": {
+  "other": {
+   "code": "KMCI",
+   "name": "Kansas City International Airport",
+   "city": "Kansas City",
+   "region": "MO",
+   "lat": 39.3017,
+   "lon": -94.7139
+  },
+  "other_time": 1796788203,
+  "other_src": "history"
+ },
+ "KYIP-ab6cc0-1796790209": {
+  "other": {
+   "code": "KAFW",
+   "name": "Perot Field/Fort Worth Alliance Airport",
+   "city": "Fort Worth",
+   "region": "TX",
+   "lat": 32.9904,
+   "lon": -97.3195
+  },
+  "other_time": 1796783764,
+  "other_src": "history"
+ },
+ "KYIP-a0756b-1796788034": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796776363,
+  "other_src": "history"
+ },
+ "KYIP-0d0724-1796785859": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796777095,
+  "other_src": "history"
+ },
+ "KYIP-a431db-1796785139": {
+  "other": {
+   "code": "KTTF",
+   "name": "Custer Airport",
+   "city": "Monroe",
+   "region": "MI",
+   "lat": 41.9399,
+   "lon": -83.4347
+  },
+  "other_time": 1796784797,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-~2b757b-1796778086": {
+  "other": {
+   "code": "KDET",
+   "name": "Coleman A. Young Municipal Airport",
+   "city": "Detroit",
+   "region": "MI",
+   "lat": 42.4092,
+   "lon": -83.0099
+  },
+  "other_time": 1796782982,
+  "other_src": "history"
+ },
+ "KARB-a36753-1796775488": {
+  "other": {
+   "code": "KPTK",
+   "name": "Oakland County International Airport",
+   "city": "Pontiac",
+   "region": "MI",
+   "lat": 42.6655,
+   "lon": -83.4201
+  },
+  "other_time": 1796774400,
+  "other_src": "history",
+  "other_guess": true
+ },
+ "KYIP-~39ecf2b5db-1796779586": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796765345,
+  "other_src": "history"
+ },
+ "KYIP-ab619b-1796778326": {
+  "other": {
+   "code": "KLRD",
+   "name": "Laredo International Airport",
+   "city": "Laredo",
+   "region": "TX",
+   "lat": 27.5438,
+   "lon": -99.4616
+  },
+  "other_time": 1796769353,
+  "other_src": "history"
  }
 }

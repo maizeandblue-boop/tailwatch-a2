@@ -1,5 +1,5 @@
 {
- "updated": 1796925538,
+ "updated": 1796925832,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,71 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a744f0",
+   "reg": "N568DC",
+   "callsign": "N568DC",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a744f0-1796925832",
+   "kind": "departure",
+   "time": 1796925832,
+   "last_seen": 1796925832,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Diamond Skies Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~c5d6505ef4",
+   "reg": "",
+   "callsign": "",
+   "type": "B350",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~c5d6505ef4-1796925832",
+   "kind": "departure",
+   "time": 1796925832,
+   "last_seen": 1796925832,
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1f528-1796924993",
+   "kind": "departure",
+   "time": 1796925712,
+   "last_seen": 1796925772,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Cirrus Design Corp",
+    "why": "Owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a7c6d4",
    "reg": "N60VU",
    "callsign": "N60VU",
@@ -32,7 +97,7 @@
    "id": "KYIP-a7c6d4-1796925538",
    "kind": "departure",
    "time": 1796925538,
-   "last_seen": 1796925538,
+   "last_seen": 1796925602,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -114,7 +179,7 @@
    "id": "KYIP-ac2fc4-1796925173",
    "kind": "arrival",
    "time": 1796925173,
-   "last_seen": 1796925538,
+   "last_seen": 1796925602,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -141,28 +206,6 @@
     "label": "Company-owned",
     "op": "In Flight Aircraft LLC",
     "why": "FAA owner record: registered to a company"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a1f528",
-   "reg": "",
-   "callsign": "N225SD",
-   "type": "",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": true,
-   "pia": false,
-   "id": "KARB-a1f528-1796924993",
-   "kind": "ground",
-   "time": 1796924993,
-   "last_seen": 1796925538,
-   "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "Cirrus Design Corp",
-    "why": "Owner record: registered to a company"
    }
   },
   {
@@ -330,7 +373,7 @@
    "id": "KARB-ad6d6e-1796924393",
    "kind": "arrival",
    "time": 1796924393,
-   "last_seen": 1796925538,
+   "last_seen": 1796925772,
    "local": true,
    "cat": {
     "k": "company",
@@ -406,7 +449,7 @@
    "id": "KARB-a9efb1-1796923853",
    "kind": "departure",
    "time": 1796923853,
-   "last_seen": 1796925478,
+   "last_seen": 1796925712,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -561,13 +604,14 @@
    "id": "KYIP-a6803b-1796923103",
    "kind": "departure",
    "time": 1796923103,
-   "last_seen": 1796923163,
+   "last_seen": 1796925832,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "Capital Affairs West LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KARB",
@@ -703,7 +747,16 @@
     "label": "Company-owned",
     "op": "On Call Aviation LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796925602
   },
   {
    "airport": "KYIP",
@@ -719,7 +772,7 @@
    "id": "KYIP-a5310d-1796922383",
    "kind": "departure",
    "time": 1796922383,
-   "last_seen": 1796925538,
+   "last_seen": 1796925832,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -1102,7 +1155,7 @@
    "id": "KARB-a3a2c2-1796918548",
    "kind": "departure",
    "time": 1796919399,
-   "last_seen": 1796924033,
+   "last_seen": 1796925832,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

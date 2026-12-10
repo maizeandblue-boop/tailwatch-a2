@@ -1,5 +1,5 @@
 {
- "updated": 1796898155,
+ "updated": 1796898455,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a0756b",
+   "reg": "N129CZ",
+   "callsign": "FRG877",
+   "type": "E120",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a0756b-1796898335",
+   "kind": "arrival",
+   "time": 1796898335,
+   "last_seen": 1796898455,
+   "other": {
+    "code": "KMKE",
+    "name": "General Mitchell International Airport",
+    "city": "Milwaukee",
+    "region": "WI",
+    "lat": 42.9472,
+    "lon": -87.8966
+   },
+   "other_time": 1796864233,
+   "other_src": "tracked",
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Freight Runners Express",
+    "why": "Call sign FRG877 belongs to Freight Runners Express"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "ab6cc0",

@@ -1,5 +1,5 @@
 {
- "updated": 1796925293,
+ "updated": 1796925538,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,50 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a7c6d4",
+   "reg": "N60VU",
+   "callsign": "N60VU",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a7c6d4-1796925538",
+   "kind": "departure",
+   "time": 1796925538,
+   "last_seen": 1796925538,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a95320",
+   "reg": "N70KK",
+   "callsign": "N70KK",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a95320-1796925353",
+   "kind": "departure",
+   "time": 1796925353,
+   "last_seen": 1796925413,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "LMB Aire LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "ab30d9",
    "reg": "N82ZZ",
    "callsign": "N82ZZ",
@@ -32,7 +76,7 @@
    "id": "KYIP-ab30d9-1796925233",
    "kind": "departure",
    "time": 1796925233,
-   "last_seen": 1796925293,
+   "last_seen": 1796925413,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -70,7 +114,7 @@
    "id": "KYIP-ac2fc4-1796925173",
    "kind": "arrival",
    "time": 1796925173,
-   "last_seen": 1796925293,
+   "last_seen": 1796925538,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -113,7 +157,7 @@
    "id": "KARB-a1f528-1796924993",
    "kind": "ground",
    "time": 1796924993,
-   "last_seen": 1796925293,
+   "last_seen": 1796925538,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -286,7 +330,7 @@
    "id": "KARB-ad6d6e-1796924393",
    "kind": "arrival",
    "time": 1796924393,
-   "last_seen": 1796925293,
+   "last_seen": 1796925538,
    "local": true,
    "cat": {
     "k": "company",
@@ -362,7 +406,7 @@
    "id": "KARB-a9efb1-1796923853",
    "kind": "departure",
    "time": 1796923853,
-   "last_seen": 1796925173,
+   "last_seen": 1796925478,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -576,7 +620,7 @@
    "id": "KARB-a08181-1796921760",
    "kind": "departure",
    "time": 1796922863,
-   "last_seen": 1796925293,
+   "last_seen": 1796925413,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -675,7 +719,7 @@
    "id": "KYIP-a5310d-1796922383",
    "kind": "departure",
    "time": 1796922383,
-   "last_seen": 1796925293,
+   "last_seen": 1796925538,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -839,7 +883,7 @@
    "id": "KARB-a19dd0-1796920694",
    "kind": "departure",
    "time": 1796921354,
-   "last_seen": 1796925293,
+   "last_seen": 1796925353,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -1590,7 +1634,16 @@
     "label": "Charter (cargo or passengers)",
     "op": "Berry Aviation",
     "why": "Call sign BYA290 belongs to Berry Aviation"
-   }
+   },
+   "other": {
+    "code": "KSHV",
+    "name": "Shreveport Regional Airport",
+    "city": "Shreveport",
+    "region": "LA",
+    "lat": 32.4447,
+    "lon": -93.8267
+   },
+   "other_time": 1796925538
   },
   {
    "airport": "KYIP",

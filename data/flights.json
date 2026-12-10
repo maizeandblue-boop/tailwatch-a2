@@ -1,5 +1,5 @@
 {
- "updated": 1796887777,
+ "updated": 1796888077,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -32,7 +32,7 @@
    "id": "KYIP-a2303b-1796887777",
    "kind": "arrival",
    "time": 1796887777,
-   "last_seen": 1796887777,
+   "last_seen": 1796887957,
    "other": {
     "code": "KLAF",
     "name": "Purdue University Airport",

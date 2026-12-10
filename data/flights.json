@@ -1,5 +1,5 @@
 {
- "updated": 1796926792,
+ "updated": 1796926912,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,115 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a95320",
+   "reg": "N70KK",
+   "callsign": "N70KK",
+   "type": "DV20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a95320-1796926912",
+   "kind": "arrival",
+   "time": 1796926912,
+   "last_seen": 1796926912,
+   "local": true,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "LMB Aire LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a6a46e",
+   "reg": "N527RH",
+   "callsign": "N527RH",
+   "type": "R22",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a6a46e-1796926912",
+   "kind": "arrival",
+   "time": 1796926912,
+   "last_seen": 1796926912,
+   "other": {
+    "code": "KTTF",
+    "name": "Custer Airport",
+    "city": "Monroe",
+    "region": "MI",
+    "lat": 41.9399,
+    "lon": -83.4347
+   },
+   "other_time": 1796926353,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Arrow Helicopter LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a779d1",
+   "reg": "N581C",
+   "callsign": "N581C",
+   "type": "SR20",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a779d1-1796926912",
+   "kind": "arrival",
+   "time": 1796926912,
+   "last_seen": 1796926912,
+   "other": {
+    "code": "KOZW",
+    "name": "Livingston County Spencer J. Hardy Airport",
+    "city": "Howell",
+    "region": "MI",
+    "lat": 42.6292,
+    "lon": -83.9821
+   },
+   "other_time": 1796925772,
+   "other_src": "tracked",
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "On Call Aviation LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a0de90",
+   "reg": "N155UM",
+   "callsign": "N155UM",
+   "type": "EC55",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a0de90-1796926852",
+   "kind": "ground",
+   "time": 1796926852,
+   "last_seen": 1796926912,
+   "cat": {
+    "k": "medical",
+    "label": "Medical",
+    "op": "Michigan Medicine Survival Flight",
+    "why": "FAA owner record: Michigan Medicine Survival Flight"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "a6de3c",
    "reg": "N54115",
@@ -32,7 +141,7 @@
    "id": "KYIP-a6de3c-1796926612",
    "kind": "arrival",
    "time": 1796926612,
-   "last_seen": 1796926792,
+   "last_seen": 1796926912,
    "local": true,
    "cat": {
     "k": "school",
@@ -137,7 +246,7 @@
    "id": "KYIP-a0d44f-1796926293",
    "kind": "departure",
    "time": 1796926293,
-   "last_seen": 1796926792,
+   "last_seen": 1796926912,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -629,7 +738,7 @@
    "id": "KARB-a9efb1-1796923853",
    "kind": "departure",
    "time": 1796923853,
-   "last_seen": 1796926792,
+   "last_seen": 1796926852,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -1101,7 +1210,17 @@
     "k": "optout",
     "label": "Private (owner opt-out)",
     "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
-   }
+   },
+   "other": {
+    "code": "KJXN",
+    "name": "Jackson County Airport/Reynolds Field",
+    "city": "Jackson",
+    "region": "MI",
+    "lat": 42.2605,
+    "lon": -84.463
+   },
+   "other_time": 1796923103,
+   "other_guess": true
   },
   {
    "airport": "KARB",
@@ -1846,6 +1965,11 @@
     "label": "Company-owned",
     "op": "DG + Ag LLC",
     "why": "FAA owner record: registered to a company"
+   },
+   "to_dir": "west",
+   "exit": {
+    "lat": 39.316,
+    "lon": -95.405
    }
   },
   {

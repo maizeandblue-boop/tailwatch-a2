@@ -1,5 +1,5 @@
 {
- "updated": 1796866813,
+ "updated": 1796867073,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,28 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1f528-1796865793",
+   "kind": "departure",
+   "time": 1796866833,
+   "last_seen": 1796866953,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Cirrus Design Corp",
+    "why": "Owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "a744f0",
    "reg": "N568DC",
@@ -32,7 +54,7 @@
    "id": "KYIP-a744f0-1796866753",
    "kind": "arrival",
    "time": 1796866753,
-   "last_seen": 1796866813,
+   "last_seen": 1796867013,
    "other": {
     "code": "KMBS",
     "name": "MBS International Airport",
@@ -92,28 +114,6 @@
     "label": "Medical",
     "op": "Michigan Medicine Survival Flight",
     "why": "FAA owner record: Michigan Medicine Survival Flight"
-   }
-  },
-  {
-   "airport": "KARB",
-   "hex": "a1f528",
-   "reg": "",
-   "callsign": "N225SD",
-   "type": "",
-   "desc": "",
-   "owner": "",
-   "jet": false,
-   "hidden": true,
-   "pia": false,
-   "id": "KARB-a1f528-1796865793",
-   "kind": "ground",
-   "time": 1796865793,
-   "last_seen": 1796866813,
-   "cat": {
-    "k": "company",
-    "label": "Company-owned",
-    "op": "Cirrus Design Corp",
-    "why": "Owner record: registered to a company"
    }
   },
   {

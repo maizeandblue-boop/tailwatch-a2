@@ -1,5 +1,5 @@
 {
- "updated": 1796880577,
+ "updated": 1796880877,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a03331",
+   "reg": "N11164",
+   "callsign": "UCA1480",
+   "type": "E45X",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a03331-1796880817",
+   "kind": "arrival",
+   "time": 1796880817,
+   "last_seen": 1796880877,
+   "cat": {
+    "k": "airline",
+    "label": "Airline",
+    "op": "CommuteAir",
+    "why": "Call sign UCA1480 belongs to CommuteAir"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "a4fbf1",

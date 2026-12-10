@@ -1,5 +1,5 @@
 {
- "updated": 1796917041,
+ "updated": 1796917221,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,28 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a372d4",
+   "reg": "N321JE",
+   "callsign": "N321JE",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a372d4-1796917221",
+   "kind": "departure",
+   "time": 1796917221,
+   "last_seen": 1796917221,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Capital Affairs West LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a5a88c",
    "reg": "N464AW",
    "callsign": "AWI7199",
@@ -32,7 +54,7 @@
    "id": "KYIP-a5a88c-1796916981",
    "kind": "arrival",
    "time": 1796916981,
-   "last_seen": 1796917041,
+   "last_seen": 1796917161,
    "cat": {
     "k": "airline",
     "label": "Airline",
@@ -103,7 +125,16 @@
     "label": "Charter (cargo or passengers)",
     "op": "Kalitta Charters",
     "why": "Call sign KFS84 belongs to Kalitta Charters"
-   }
+   },
+   "other": {
+    "code": "KFNT",
+    "name": "Bishop International Airport",
+    "city": "Flint",
+    "region": "MI",
+    "lat": 42.9693,
+    "lon": -83.7434
+   },
+   "other_time": 1796917161
   },
   {
    "airport": "KYIP",

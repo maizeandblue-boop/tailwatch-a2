@@ -1,5 +1,5 @@
 {
- "updated": 1796923493,
+ "updated": 1796923793,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,28 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "a1e676",
+   "reg": "N221TW",
+   "callsign": "AJI124",
+   "type": "FA20",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a1e676-1796923793",
+   "kind": "departure",
+   "time": 1796923793,
+   "last_seen": 1796923793,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Ameristar",
+    "why": "Call sign AJI124 belongs to Ameristar"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a6de3c",
@@ -54,7 +76,7 @@
    "id": "KYIP-a77446-1796923373",
    "kind": "arrival",
    "time": 1796923373,
-   "last_seen": 1796923493,
+   "last_seen": 1796923793,
    "local": true,
    "cat": {
     "k": "company",
@@ -99,7 +121,7 @@
    "id": "KYIP-~3f6c7ebcc4-1796923253",
    "kind": "arrival",
    "time": 1796923253,
-   "last_seen": 1796923493,
+   "last_seen": 1796923613,
    "local": true,
    "cat": {
     "k": "optout",
@@ -457,7 +479,7 @@
    "id": "KARB-a19dd0-1796920694",
    "kind": "departure",
    "time": 1796921354,
-   "last_seen": 1796923493,
+   "last_seen": 1796923793,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -676,7 +698,7 @@
    "id": "KARB-a3a2c2-1796918548",
    "kind": "departure",
    "time": 1796919399,
-   "last_seen": 1796923313,
+   "last_seen": 1796923793,
    "cat": {
     "k": "school",
     "label": "Flight school / club",
@@ -720,7 +742,7 @@
    "id": "KARB-a9113a-1796918668",
    "kind": "departure",
    "time": 1796918728,
-   "last_seen": 1796922323,
+   "last_seen": 1796923793,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

@@ -1,5 +1,5 @@
 {
- "updated": 1796900814,
+ "updated": 1796901114,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,50 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "ad6ef0",
+   "reg": "N965CE",
+   "callsign": "VTS2835",
+   "type": "MD83",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ad6ef0-1796901054",
+   "kind": "departure",
+   "time": 1796901054,
+   "last_seen": 1796901054,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Arctic One LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "0d0aa8",
+   "reg": "XA-UZI",
+   "callsign": "VTM287",
+   "type": "MD83",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-0d0aa8-1796900874",
+   "kind": "arrival",
+   "time": 1796900874,
+   "last_seen": 1796900874,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Aeronaves TSM",
+    "why": "Call sign VTM287 belongs to Aeronaves TSM"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a1e676",
    "reg": "N221TW",
    "callsign": "AJI123",
@@ -32,7 +76,7 @@
    "id": "KYIP-a1e676-1796900754",
    "kind": "departure",
    "time": 1796900754,
-   "last_seen": 1796900814,
+   "last_seen": 1796900994,
    "cat": {
     "k": "cargo",
     "label": "Cargo",

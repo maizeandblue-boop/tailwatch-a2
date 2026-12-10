@@ -1,5 +1,5 @@
 {
- "updated": 1796873584,
+ "updated": 1796873884,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -38,7 +38,16 @@
     "label": "Company-owned",
     "op": "N610PT LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KVTA",
+    "name": "Newark Heath Airport",
+    "city": "Newark",
+    "region": "OH",
+    "lat": 40.0247,
+    "lon": -82.4618
+   },
+   "other_time": 1796873644
   },
   {
    "airport": "KYIP",

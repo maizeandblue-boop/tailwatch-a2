@@ -1,5 +1,5 @@
 {
- "updated": 1796863437,
+ "updated": 1796863737,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,12 +16,30 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "track 0d0724: paused after rate limit",
-  "track a99f92: paused after rate limit",
-  "track a119ce: paused after rate limit"
- ],
+ "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a5a038",
+   "reg": "N4614B",
+   "callsign": "N4614B",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a5a038-1796863557",
+   "kind": "arrival",
+   "time": 1796863557,
+   "last_seen": 1796863737,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
   {
    "airport": "KARB",
    "hex": "a0d44f",

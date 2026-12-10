@@ -1,5 +1,5 @@
 {
- "updated": 1796913413,
+ "updated": 1796913653,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,11 +16,29 @@
    "code": "KYIP"
   }
  },
- "errors": [
-  "track ad6ef0: HTTP Error 429: Too Many Requests",
-  "track a57ed1: paused after rate limit"
- ],
+ "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "a701ec",
+   "reg": "N5501F",
+   "callsign": "N5501F",
+   "type": "P28A",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a701ec-1796913533",
+   "kind": "ground",
+   "time": 1796913533,
+   "last_seen": 1796913533,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to individuals"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "acad9d",
@@ -35,7 +53,7 @@
    "id": "KYIP-acad9d-1796913353",
    "kind": "departure",
    "time": 1796913353,
-   "last_seen": 1796913353,
+   "last_seen": 1796913533,
    "cat": {
     "k": "private",
     "label": "Private (individual owner)",
@@ -562,7 +580,16 @@
     "label": "Company-owned",
     "op": "Arctic One LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "other": {
+    "code": "KLRD",
+    "name": "Laredo International Airport",
+    "city": "Laredo",
+    "region": "TX",
+    "lat": 27.5438,
+    "lon": -99.4616
+   },
+   "other_time": 1796913533
   },
   {
    "airport": "KYIP",

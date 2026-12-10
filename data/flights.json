@@ -1,5 +1,5 @@
 {
- "updated": 1796860636,
+ "updated": 1796860876,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -20,6 +20,50 @@
  "events": [
   {
    "airport": "KYIP",
+   "hex": "a119ce",
+   "reg": "N170GL",
+   "callsign": "AIP1220",
+   "type": "B190",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a119ce-1796860876",
+   "kind": "departure",
+   "time": 1796860876,
+   "last_seen": 1796860876,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Alpine Air Express",
+    "why": "Call sign AIP1220 belongs to Alpine Air Express"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a2f71f",
+   "reg": "N290SW",
+   "callsign": "BYA290",
+   "type": "E120",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a2f71f-1796860876",
+   "kind": "arrival",
+   "time": 1796860876,
+   "last_seen": 1796860876,
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Berry Aviation",
+    "why": "Call sign BYA290 belongs to Berry Aviation"
+   }
+  },
+  {
+   "airport": "KYIP",
    "hex": "a744f0",
    "reg": "N568DC",
    "callsign": "N568DC",
@@ -32,7 +76,7 @@
    "id": "KYIP-a744f0-1796860576",
    "kind": "departure",
    "time": 1796860576,
-   "last_seen": 1796860636,
+   "last_seen": 1796860756,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -182,7 +226,7 @@
    "id": "KYIP-~07be7725a8-1796859496",
    "kind": "departure",
    "time": 1796859496,
-   "last_seen": 1796860636,
+   "last_seen": 1796860756,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -203,7 +247,7 @@
    "id": "KARB-a4d0be-1796858536",
    "kind": "departure",
    "time": 1796859376,
-   "last_seen": 1796860636,
+   "last_seen": 1796860876,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -365,7 +409,7 @@
    "id": "KYIP-~3f6c7ebcc4-1796858776",
    "kind": "departure",
    "time": 1796858776,
-   "last_seen": 1796860636,
+   "last_seen": 1796860876,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",

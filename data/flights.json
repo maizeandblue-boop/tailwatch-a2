@@ -1,5 +1,5 @@
 {
- "updated": 1796911821,
+ "updated": 1796912076,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -16,10 +16,18 @@
    "code": "KYIP"
   }
  },
- "errors": [],
+ "errors": [
+  "KARB: paused after rate limit",
+  "KYIP: paused after rate limit",
+  "wide scan: paused after rate limit",
+  "national scan: 2/2 type lookups failed",
+  "track a57ed1: paused after rate limit",
+  "track a4dbd3: paused after rate limit",
+  "track ad6ef0: paused after rate limit"
+ ],
  "events": [
   {
-   "airport": "KARB",
+   "airport": "KYIP",
    "hex": "a2b143",
    "reg": "N2727M",
    "callsign": "N2727M",
@@ -29,10 +37,10 @@
    "jet": false,
    "hidden": false,
    "pia": false,
-   "id": "KARB-a2b143-1796911341",
+   "id": "KYIP-a2b143-1796912016",
    "kind": "arrival",
-   "time": 1796911341,
-   "last_seen": 1796911401,
+   "time": 1796912016,
+   "last_seen": 1796912016,
    "other": {
     "code": "KADG",
     "name": "Lenawee County Airport",
@@ -52,6 +60,28 @@
   },
   {
    "airport": "KARB",
+   "hex": "a1a4f2",
+   "reg": "N205DS",
+   "callsign": "N205DS",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a1a4f2-1796911941",
+   "kind": "ground",
+   "time": 1796911941,
+   "last_seen": 1796912016,
+   "cat": {
+    "k": "school",
+    "label": "Flight school / club",
+    "op": "University of Michigan Flyers Inc",
+    "why": "FAA owner record: flight school or flying club"
+   }
+  },
+  {
+   "airport": "KARB",
    "hex": "a0e247",
    "reg": "N156UM",
    "callsign": "N156UM",
@@ -64,7 +94,7 @@
    "id": "KARB-a0e247-1796911162",
    "kind": "ground",
    "time": 1796911162,
-   "last_seen": 1796911701,
+   "last_seen": 1796911881,
    "cat": {
     "k": "medical",
     "label": "Medical",

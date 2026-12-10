@@ -1,5 +1,5 @@
 {
- "updated": 1796924693,
+ "updated": 1796924993,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -19,6 +19,113 @@
  "errors": [],
  "events": [
   {
+   "airport": "KARB",
+   "hex": "a1f528",
+   "reg": "",
+   "callsign": "N225SD",
+   "type": "",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": false,
+   "id": "KARB-a1f528-1796924993",
+   "kind": "ground",
+   "time": 1796924993,
+   "last_seen": 1796924993,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Cirrus Design Corp",
+    "why": "Owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "~5300a8b989",
+   "reg": "",
+   "callsign": "",
+   "type": "B733",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": true,
+   "pia": true,
+   "id": "KYIP-~5300a8b989-1796924873",
+   "kind": "arrival",
+   "time": 1796924873,
+   "last_seen": 1796924993,
+   "other": {
+    "code": "KTOL",
+    "name": "Eugene F. Kranz Toledo Express Airport",
+    "city": "Toledo",
+    "region": "OH",
+    "lat": 41.5868,
+    "lon": -83.8078
+   },
+   "other_time": 1796897555,
+   "other_src": "tracked",
+   "cat": {
+    "k": "optout",
+    "label": "Private (owner opt-out)",
+    "why": "Owner is on the FAA's opt-out list, so the tail number is hidden"
+   }
+  },
+  {
+   "airport": "KARB",
+   "hex": "a4a4cb",
+   "reg": "N399FX",
+   "callsign": "LXJ399",
+   "type": "E55P",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a4a4cb-1796924753",
+   "kind": "arrival",
+   "time": 1796924753,
+   "last_seen": 1796924993,
+   "other": {
+    "code": "KTEB",
+    "name": "Teterboro Airport",
+    "city": "Teterboro",
+    "region": "NJ",
+    "lat": 40.8501,
+    "lon": -74.0608
+   },
+   "other_time": 1796914454,
+   "other_src": "tracked",
+   "cat": {
+    "k": "fractional",
+    "label": "Charter / fractional",
+    "op": "Flexjet",
+    "why": "Call sign LXJ399 belongs to Flexjet"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "ab5884",
+   "reg": "N830BS",
+   "callsign": "N830BS",
+   "type": "DA40",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab5884-1796924753",
+   "kind": "departure",
+   "time": 1796924753,
+   "last_seen": 1796924813,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Shortt Aircraft Leasing LLC",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
    "airport": "KYIP",
    "hex": "~2607a52d48",
    "reg": "",
@@ -32,7 +139,7 @@
    "id": "KYIP-~2607a52d48-1796924693",
    "kind": "departure",
    "time": 1796924693,
-   "last_seen": 1796924693,
+   "last_seen": 1796924813,
    "cat": {
     "k": "optout",
     "label": "Private (owner opt-out)",
@@ -53,7 +160,7 @@
    "id": "KARB-a6803b-1796924633",
    "kind": "arrival",
    "time": 1796924633,
-   "last_seen": 1796924693,
+   "last_seen": 1796924873,
    "local": true,
    "cat": {
     "k": "company",
@@ -98,7 +205,7 @@
    "id": "KARB-ad6d6e-1796924393",
    "kind": "arrival",
    "time": 1796924393,
-   "last_seen": 1796924693,
+   "last_seen": 1796924813,
    "local": true,
    "cat": {
     "k": "company",
@@ -121,7 +228,7 @@
    "id": "KARB-a5a038-1796924273",
    "kind": "arrival",
    "time": 1796924273,
-   "last_seen": 1796924693,
+   "last_seen": 1796924813,
    "other": {
     "code": "KTTF",
     "name": "Custer Airport",
@@ -174,7 +281,7 @@
    "id": "KARB-a9efb1-1796923853",
    "kind": "departure",
    "time": 1796923853,
-   "last_seen": 1796924693,
+   "last_seen": 1796924813,
    "cat": {
     "k": "company",
     "label": "Company-owned",
@@ -388,13 +495,14 @@
    "id": "KARB-a08181-1796921760",
    "kind": "departure",
    "time": 1796922863,
-   "last_seen": 1796922983,
+   "last_seen": 1796924993,
    "cat": {
     "k": "company",
     "label": "Company-owned",
     "op": "KKMJJ LLC",
     "why": "FAA owner record: registered to a company"
-   }
+   },
+   "local": true
   },
   {
    "airport": "KYIP",
@@ -507,7 +615,12 @@
    "id": "KYIP-a0fee1-1796922263",
    "kind": "departure",
    "time": 1796922263,
-   "last_seen": 1796922263
+   "last_seen": 1796922263,
+   "to_dir": "south",
+   "exit": {
+    "lat": 40.574,
+    "lon": -83.591
+   }
   },
   {
    "airport": "KYIP",
@@ -644,7 +757,7 @@
    "id": "KARB-a19dd0-1796920694",
    "kind": "departure",
    "time": 1796921354,
-   "last_seen": 1796924693,
+   "last_seen": 1796924993,
    "cat": {
     "k": "school",
     "label": "Flight school / club",

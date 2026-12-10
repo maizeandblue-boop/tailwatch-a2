@@ -1,5 +1,5 @@
 {
- "updated": 1796915954,
+ "updated": 1796916122,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,72 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KARB",
+   "hex": "aa352b",
+   "reg": "N757MP",
+   "callsign": "N757MP",
+   "type": "C152",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-aa352b-1796916122",
+   "kind": "ground",
+   "time": 1796916122,
+   "last_seen": 1796916122,
+   "cat": {
+    "k": "company",
+    "label": "Company-owned",
+    "op": "Avcorp Holdings Inc",
+    "why": "FAA owner record: registered to a company"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "a3136e",
+   "reg": "N298CK",
+   "callsign": "KFS84",
+   "type": "LJ35",
+   "desc": "",
+   "owner": "",
+   "jet": true,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-a3136e-1796916122",
+   "kind": "departure",
+   "time": 1796916122,
+   "last_seen": 1796916122,
+   "cat": {
+    "k": "mixed",
+    "label": "Charter (cargo or passengers)",
+    "op": "Kalitta Charters",
+    "why": "Call sign KFS84 belongs to Kalitta Charters"
+   }
+  },
+  {
+   "airport": "KYIP",
+   "hex": "0d0c9e",
+   "reg": "XA-TBC",
+   "callsign": "VTM948",
+   "type": "MD83",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-0d0c9e-1796916122",
+   "kind": "arrival",
+   "time": 1796916122,
+   "last_seen": 1796916122,
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "Aeronaves TSM",
+    "why": "Call sign VTM948 belongs to Aeronaves TSM"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~2b5c16",

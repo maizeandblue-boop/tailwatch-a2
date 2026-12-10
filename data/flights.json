@@ -1,5 +1,5 @@
 {
- "updated": 1796929197,
+ "updated": 1796929501,
  "airports": {
   "KARB": {
    "name": "Ann Arbor Municipal",
@@ -18,6 +18,64 @@
  },
  "errors": [],
  "events": [
+  {
+   "airport": "KYIP",
+   "hex": "ab5de4",
+   "reg": "N831US",
+   "callsign": "JUS525",
+   "type": "MD83",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KYIP-ab5de4-1796929363",
+   "kind": "arrival",
+   "time": 1796929363,
+   "last_seen": 1796929501,
+   "other": {
+    "code": "KFWA",
+    "name": "Fort Wayne International Airport",
+    "city": "Fort Wayne",
+    "region": "IN",
+    "lat": 40.9789,
+    "lon": -85.1945
+   },
+   "other_time": 1796927688,
+   "other_src": "tracked",
+   "cat": {
+    "k": "cargo",
+    "label": "Cargo",
+    "op": "USA Jet Airlines",
+    "why": "Call sign JUS525 belongs to USA Jet Airlines"
+   },
+   "watch": {
+    "key": "IN",
+    "state": "Indiana"
+   },
+   "alerted": "https://github.com/maizeandblue-boop/tailwatch-a2/issues/88"
+  },
+  {
+   "airport": "KARB",
+   "hex": "a098aa",
+   "reg": "N1378H",
+   "callsign": "N1378H",
+   "type": "AR15",
+   "desc": "",
+   "owner": "",
+   "jet": false,
+   "hidden": false,
+   "pia": false,
+   "id": "KARB-a098aa-1796929303",
+   "kind": "departure",
+   "time": 1796929303,
+   "last_seen": 1796929303,
+   "cat": {
+    "k": "private",
+    "label": "Private (individual owner)",
+    "why": "FAA owner record: registered to an individual"
+   }
+  },
   {
    "airport": "KYIP",
    "hex": "~5300a8b989",
@@ -785,7 +843,7 @@
    "id": "KARB-a4a4cb-1796924753",
    "kind": "arrival",
    "time": 1796924753,
-   "last_seen": 1796929197,
+   "last_seen": 1796929441,
    "other": {
     "code": "KTEB",
     "name": "Teterboro Airport",
@@ -991,7 +1049,7 @@
    "id": "KARB-a9efb1-1796923853",
    "kind": "departure",
    "time": 1796923853,
-   "last_seen": 1796926852,
+   "last_seen": 1796929501,
    "cat": {
     "k": "company",
     "label": "Company-owned",
